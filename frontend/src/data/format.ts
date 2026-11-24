@@ -311,3 +311,26 @@ export function formatDeadline(
 export function displayUrl(url: string): string {
   return url.replace(/^https?:\/\//, '')
 }
+
+const COUNTRY_FLAGS: Record<string, string> = {
+  australia: '🇦🇺',
+  canada: '🇨🇦',
+  china: '🇨🇳',
+  france: '🇫🇷',
+  germany: '🇩🇪',
+  japan: '🇯🇵',
+  netherlands: '🇳🇱',
+  'new zealand': '🇳🇿',
+  singapore: '🇸🇬',
+  'south korea': '🇰🇷',
+  sweden: '🇸🇪',
+  switzerland: '🇨🇭',
+  'united kingdom': '🇬🇧',
+  uk: '🇬🇧',
+  'united states': '🇺🇸',
+  usa: '🇺🇸',
+}
+
+export function countryFlag(country: string): string {
+  return COUNTRY_FLAGS[country.trim().toLowerCase()] ?? '🌍'
+}

@@ -4,6 +4,7 @@ import type { FormEvent } from 'react'
 import { Card } from '../components/Card'
 import { UnknownBadge } from '../components/UnknownBadge'
 import { availableCountries, matchesQuery } from '../data/filters'
+import { countryFlag } from '../data/format'
 import { fundingTypeFor } from '../data/funding'
 import {
   FUNDING_TYPES,
@@ -20,29 +21,6 @@ interface HomePageProps {
 type SortOption = 'deadline' | 'title' | 'country'
 
 const PRIMARY_LEVELS: readonly StudyLevel[] = ["Bachelor's", "Master's", 'PhD']
-
-const COUNTRY_FLAGS: Record<string, string> = {
-  australia: '🇦🇺',
-  canada: '🇨🇦',
-  china: '🇨🇳',
-  france: '🇫🇷',
-  germany: '🇩🇪',
-  japan: '🇯🇵',
-  netherlands: '🇳🇱',
-  'new zealand': '🇳🇿',
-  singapore: '🇸🇬',
-  'south korea': '🇰🇷',
-  sweden: '🇸🇪',
-  switzerland: '🇨🇭',
-  'united kingdom': '🇬🇧',
-  uk: '🇬🇧',
-  'united states': '🇺🇸',
-  usa: '🇺🇸',
-}
-
-function countryFlag(country: string): string {
-  return COUNTRY_FLAGS[country.trim().toLowerCase()] ?? '🌍'
-}
 
 function SearchIcon() {
   return (

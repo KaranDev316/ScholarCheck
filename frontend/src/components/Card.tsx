@@ -1,4 +1,4 @@
-import { formatAward, formatDate, formatDeadline } from '../data/format'
+import { countryFlag, formatAward, formatDate, formatDeadline } from '../data/format'
 import { fundingTypeFor } from '../data/funding'
 import type { Scholarship } from '../data/types'
 import { scholarshipHref } from '../routing/routes'
@@ -20,17 +20,6 @@ function InstitutionIcon() {
     <svg width="15" height="15" viewBox="0 0 20 20" fill="none" aria-hidden="true">
       <path
         d="M10 2.5L2.5 6.25V7.75H17.5V6.25L10 2.5ZM4.5 9.25V14.75H6.5V9.25H4.5ZM9 9.25V14.75H11V9.25H9ZM13.5 9.25V14.75H15.5V9.25H13.5ZM2.5 16.25V17.75H17.5V16.25H2.5Z"
-        fill="currentColor"
-      />
-    </svg>
-  )
-}
-
-function GlobePinIcon() {
-  return (
-    <svg width="15" height="15" viewBox="0 0 20 20" fill="none" aria-hidden="true">
-      <path
-        d="M10 2.25C6.82 2.25 4.25 4.82 4.25 8C4.25 12.1 10 17.75 10 17.75C10 17.75 15.75 12.1 15.75 8C15.75 4.82 13.18 2.25 10 2.25ZM10 10.1C8.84 10.1 7.9 9.16 7.9 8C7.9 6.84 8.84 5.9 10 5.9C11.16 5.9 12.1 6.84 12.1 8C12.1 9.16 11.16 10.1 10 10.1Z"
         fill="currentColor"
       />
     </svg>
@@ -128,7 +117,9 @@ export function Card({
 
         <div className="meta small muted scholarship-card-meta">
           <span className="meta-item">
-            <GlobePinIcon />
+            <span className="finder-flag" aria-hidden="true">
+              {countryFlag(record.country)}
+            </span>
             <span>{record.country}</span>
           </span>
           <span aria-hidden="true" className="meta-sep">
