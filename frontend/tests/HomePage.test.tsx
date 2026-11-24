@@ -19,10 +19,8 @@ describe('HomePage', () => {
         name: /find scholarships for your global study journey/i,
       }),
     ).toBeInTheDocument()
-    expect(screen.getByRole('link', { name: /explore scholarships/i })).toHaveAttribute(
-      'href',
-      '#explore',
-    )
+    expect(screen.queryByRole('link', { name: /explore scholarships/i })).not.toBeInTheDocument()
+    expect(screen.queryByRole('button', { name: /how it works/i })).not.toBeInTheDocument()
     expect(screen.getByText(/no published scholarships yet/i)).toBeInTheDocument()
     expect(screen.queryByText(/development preview/i)).not.toBeInTheDocument()
   })
@@ -56,22 +54,25 @@ describe('HomePage', () => {
     expect(screen.getAllByRole('link', { name: /view details/i })).toHaveLength(2)
   })
 
-  it('sends a typed search to the explore view on submit', async () => {
+  it('filters scholarships live when typing in the search bar', async () => {
     const user = userEvent.setup()
-    render(<HomePage records={[makeRecord()]} isDevelopment />)
+    const australiaRecord = makeRecord({
+      id: 'au-award',
+      title: 'Australia Research Award',
+      country: 'Australia',
+    })
+    render(<HomePage records={[makeRecord(), australiaRecord]} isDevelopment />)
 
-    await user.type(screen.getByLabelText('Search scholarships'), 'doctoral Canada')
+    await user.type(screen.getByLabelText('Search scholarships'), 'Australia')
     await user.click(screen.getByRole('button', { name: 'Search' }))
 
-    expect(window.location.hash).toBe('#explore?q=doctoral+Canada')
+    expect(screen.getAllByRole('link', { name: /view details/i })).toHaveLength(1)
+    expect(screen.getByRole('heading', { level: 3, name: /australia research award/i })).toBeVisible()
   })
 
-  it('toggles How It Works and bookmark state', async () => {
+  it('toggles bookmark state on a scholarship card', async () => {
     const user = userEvent.setup()
     render(<HomePage records={[makeRecord()]} isDevelopment />)
-
-    await user.click(screen.getByRole('button', { name: /how it works/i }))
-    expect(screen.getByText(/every listing links to the official provider page/i)).toBeVisible()
 
     const saveBtn = screen.getByRole('button', { name: /save example doctoral award/i })
     expect(saveBtn).toHaveAttribute('aria-pressed', 'false')

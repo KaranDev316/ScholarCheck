@@ -64,11 +64,11 @@ describe('App routing', () => {
     const user = userEvent.setup()
     render(<App />)
 
-    await user.click(screen.getByRole('link', { name: /explore scholarships/i }))
+    const detailLinks = screen.getAllByRole('link', { name: /view details/i })
+    await user.click(detailLinks[0])
 
     await waitFor(() => {
-      expect(screen.getByRole('heading', { level: 1, name: /find scholarships/i })).toBeInTheDocument()
+      expect(window.location.hash).not.toBe('#home')
     })
-    expect(window.location.hash).toBe('#explore')
   })
 })

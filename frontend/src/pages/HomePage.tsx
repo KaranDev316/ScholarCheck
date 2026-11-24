@@ -12,7 +12,7 @@ import {
   type Scholarship,
   type StudyLevel,
 } from '../data/types'
-import { exploreHref, scholarshipHref } from '../routing/routes'
+import { scholarshipHref } from '../routing/routes'
 
 interface HomePageProps {
   records: readonly Scholarship[]
@@ -28,15 +28,6 @@ function SearchIcon() {
     <svg className="search-icon" width="18" height="18" viewBox="0 0 20 20" fill="none" aria-hidden="true">
       <circle cx="9" cy="9" r="6" stroke="currentColor" strokeWidth="1.8" />
       <path d="M13.5 13.5L17.5 17.5" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" />
-    </svg>
-  )
-}
-
-function PlayCircleIcon() {
-  return (
-    <svg width="16" height="16" viewBox="0 0 20 20" fill="none" aria-hidden="true">
-      <circle cx="10" cy="10" r="7.5" stroke="currentColor" strokeWidth="1.6" />
-      <path d="M8.5 7.2L13.2 10L8.5 12.8V7.2Z" fill="currentColor" />
     </svg>
   )
 }
@@ -243,7 +234,6 @@ export function HomePage({ records, isDevelopment }: HomePageProps) {
   const [sortBy, setSortBy] = useState<SortOption>('deadline')
   const [viewMode, setViewMode] = useState<'list' | 'grid'>('list')
   const [savedIds, setSavedIds] = useState<string[]>([])
-  const [showHowItWorks, setShowHowItWorks] = useState(false)
 
   const countries = availableCountries(records)
   const hasResearchFallback = records.some((record) => record.levels.includes('Research degree'))
@@ -312,12 +302,6 @@ export function HomePage({ records, isDevelopment }: HomePageProps) {
 
   function submitSearch(event: FormEvent<HTMLFormElement>) {
     event.preventDefault()
-    window.location.hash = exploreHref({
-      q: query.trim(),
-      country: selectedCountries[0] ?? '',
-      level: selectedLevels[0] ?? '',
-      funding: selectedFunding[0] ?? '',
-    }).replace(/^#/, '')
   }
 
   return (
@@ -335,26 +319,6 @@ export function HomePage({ records, isDevelopment }: HomePageProps) {
                 and PhD programs around the world — backed by official sources and transparent
                 funding details.
               </p>
-              <div className="hero-actions">
-                <a className="btn btn-primary" href="#explore">
-                  Explore Scholarships <span aria-hidden="true">→</span>
-                </a>
-                <button
-                  type="button"
-                  className="btn btn-secondary"
-                  aria-expanded={showHowItWorks}
-                  onClick={() => setShowHowItWorks((open) => !open)}
-                >
-                  <PlayCircleIcon />
-                  <span>How It Works</span>
-                </button>
-              </div>
-              {showHowItWorks ? (
-                <div className="how-it-works-note">
-                  Every listing links to the official provider page, separates funding components
-                  clearly, and marks unstated details honestly as &ldquo;Not stated&rdquo;.
-                </div>
-              ) : null}
             </div>
 
             <HeroIllustration />

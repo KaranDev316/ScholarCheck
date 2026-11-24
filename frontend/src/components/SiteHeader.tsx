@@ -35,9 +35,6 @@ export function SiteHeader({ current }: { current: HeaderSection }) {
           <a href="#home" aria-current={current === 'home' ? 'page' : undefined}>
             Home
           </a>
-          <a href="#explore" aria-current={current === 'explore' ? 'page' : undefined}>
-            Find scholarships
-          </a>
         </nav>
       </div>
     </header>
