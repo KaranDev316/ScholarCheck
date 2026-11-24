@@ -20,7 +20,6 @@ interface HomePageProps {
 }
 
 type SortOption = 'deadline' | 'title' | 'country'
-type DeadlineFilter = 'upcoming' | 'varies' | 'passed'
 
 const PRIMARY_LEVELS: readonly StudyLevel[] = ["Bachelor's", "Master's", 'PhD']
 
@@ -234,19 +233,11 @@ function providerMonogram(provider: string): string {
   return (words[0]?.[0] ?? 'S').toUpperCase() + (words[1]?.[0] ?? 'C').toUpperCase()
 }
 
-function deadlineBucket(record: Scholarship): DeadlineFilter {
-  const formatted = formatDeadline(record.deadline)
-  if (formatted.badgeTone === 'closed') return 'passed'
-  if (record.deadline?.type === 'fixed' && record.deadline.date) return 'upcoming'
-  return 'varies'
-}
-
 export function HomePage({ records, isDevelopment }: HomePageProps) {
   const [query, setQuery] = useState('')
   const [selectedLevels, setSelectedLevels] = useState<StudyLevel[]>([])
   const [selectedFunding, setSelectedFunding] = useState<FundingType[]>([])
   const [selectedCountries, setSelectedCountries] = useState<string[]>([])
-  const [selectedDeadline, setSelectedDeadline] = useState<DeadlineFilter | ''>('')
   const [countrySearch, setCountrySearch] = useState('')
   const [showAllCountries, setShowAllCountries] = useState(false)
   const [sortBy, setSortBy] = useState<SortOption>('deadline')
@@ -281,9 +272,6 @@ export function HomePage({ records, isDevelopment }: HomePageProps) {
       if (selectedCountries.length > 0 && !selectedCountries.includes(record.country)) {
         return false
       }
-      if (selectedDeadline && deadlineBucket(record) !== selectedDeadline) {
-        return false
-      }
       return true
     })
 
@@ -301,14 +289,13 @@ export function HomePage({ records, isDevelopment }: HomePageProps) {
       const bDate = b.deadline?.type === 'fixed' && b.deadline.date ? b.deadline.date : '9999-99-99'
       return aDate.localeCompare(bDate) || a.title.localeCompare(b.title)
     })
-  }, [records, query, selectedLevels, selectedFunding, selectedCountries, selectedDeadline, sortBy])
+  }, [records, query, selectedLevels, selectedFunding, selectedCountries, sortBy])
 
   const hasFilters = Boolean(
     query.trim() ||
       selectedLevels.length > 0 ||
       selectedFunding.length > 0 ||
-      selectedCountries.length > 0 ||
-      selectedDeadline,
+      selectedCountries.length > 0,
   )
 
   function toggleItem<T>(list: T[], value: T, setter: (next: T[]) => void) {
@@ -320,7 +307,6 @@ export function HomePage({ records, isDevelopment }: HomePageProps) {
     setSelectedLevels([])
     setSelectedFunding([])
     setSelectedCountries([])
-    setSelectedDeadline('')
     setCountrySearch('')
   }
 
@@ -479,50 +465,6 @@ export function HomePage({ records, isDevelopment }: HomePageProps) {
               ) : null}
             </details>
           ) : null}
-
-          <details className="finder-filter-group">
-            <summary className="finder-filter-summary">Field of Study</summary>
-            <p className="small muted finder-empty-hint">
-              All fields included in the current catalogue.
-            </p>
-          </details>
-
-          <details className="finder-filter-group">
-            <summary className="finder-filter-summary">Application Deadline</summary>
-            <div className="finder-filter-list">
-              {(
-                [
-                  ['upcoming', 'Published date'],
-                  ['varies', 'Varies by institution'],
-                  ['passed', 'Date passed'],
-                ] as const
-              ).map(([bucket, label]) => {
-                const count = records.filter((r) => deadlineBucket(r) === bucket).length
-                return (
-                  <label className="finder-check-row" key={bucket}>
-                    <span className="finder-filter-label">
-                      <input
-                        type="checkbox"
-                        checked={selectedDeadline === bucket}
-                        onChange={() =>
-                          setSelectedDeadline(selectedDeadline === bucket ? '' : bucket)
-                        }
-                      />
-                      <span>{label}</span>
-                    </span>
-                    <span className="finder-filter-count">{count}</span>
-                  </label>
-                )
-              })}
-            </div>
-          </details>
-
-          <details className="finder-filter-group">
-            <summary className="finder-filter-summary">Duration</summary>
-            <p className="small muted finder-empty-hint">
-              Duration details are shown inside each scholarship&apos;s funding breakdown.
-            </p>
-          </details>
         </aside>
 
         <section className="finder-results card finder-results-shell">
