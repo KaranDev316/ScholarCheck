@@ -3,6 +3,7 @@ import { useState } from 'react'
 import { FactChip, TagChip } from '../components/Chips'
 import { CoverageChecklist } from '../components/CoverageChecklist'
 import { DateRoundTable } from '../components/DateRoundTable'
+import { DocumentsSection } from '../components/DocumentsSection'
 import { EligibilitySection } from '../components/EligibilitySection'
 import { EvidenceBlock } from '../components/EvidenceBlock'
 import { ReportDialog } from '../components/ReportDialog'
@@ -24,11 +25,12 @@ interface ScholarshipPageProps {
   isDevelopment: boolean
 }
 
-type DetailTab = 'overview' | 'eligibility' | 'benefits' | 'timeline' | 'source'
+type DetailTab = 'overview' | 'eligibility' | 'documents' | 'benefits' | 'timeline' | 'source'
 
 const TAB_LABELS: Record<DetailTab, string> = {
   overview: 'Overview',
   eligibility: 'Eligibility',
+  documents: 'Documents',
   benefits: 'Benefits',
   timeline: 'Timeline',
   source: 'Official Source',
@@ -330,6 +332,7 @@ export function ScholarshipPage({ record, isDevelopment }: ScholarshipPageProps)
               [
                 ['overview', 'Overview', <OverviewTabIcon key="ov" />],
                 ['eligibility', 'Eligibility', <EligibilityTabIcon key="el" />],
+                ['documents', 'Documents', <DocCheckIcon key="do" />],
                 ['benefits', 'Benefits', <BenefitsTabIcon key="be" />],
                 ['timeline', 'Timeline', <TimelineTabIcon key="ti" />],
                 ['source', 'Official Source', <ExternalLinkIcon key="so" />],
@@ -612,6 +615,12 @@ export function ScholarshipPage({ record, isDevelopment }: ScholarshipPageProps)
               eligibility={record.eligibility}
               sourceCheck={record.sourceCheck}
             />
+          </div>
+        ) : null}
+
+        {activeTab === 'documents' ? (
+          <div id="panel-documents" role="tabpanel" aria-labelledby="tab-documents">
+            <DocumentsSection record={record} />
           </div>
         ) : null}
 

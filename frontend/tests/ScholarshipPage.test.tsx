@@ -230,6 +230,21 @@ describe('ScholarshipPage', () => {
     expect(screen.getAllByText('Matches the official page').length).toBeGreaterThan(0)
   })
 
+  it('shows Required Documents and tracks local checklist progress on the Documents tab', async () => {
+    const user = userEvent.setup()
+    window.localStorage.clear()
+    render(<ScholarshipPage record={makeRecord()} isDevelopment={false} />)
+
+    await user.click(screen.getByRole('tab', { name: /documents/i }))
+
+    expect(screen.getByRole('heading', { level: 2, name: /required documents/i })).toBeVisible()
+    expect(screen.getByText(/0 of \d+ completed/i)).toBeInTheDocument()
+
+    const checkboxes = screen.getAllByRole('checkbox')
+    await user.click(checkboxes[0])
+    expect(screen.getByText(/1 of \d+ completed/i)).toBeInTheDocument()
+  })
+
   it('reports a problem without pretending the report was sent', async () => {
     const user = userEvent.setup()
     render(<ScholarshipPage record={makeRecord()} isDevelopment />)
