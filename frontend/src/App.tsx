@@ -1,13 +1,12 @@
 import { useEffect, useRef, useState } from 'react'
 
 import { SiteFooter } from './components/SiteFooter'
-import { SiteHeader } from './components/SiteHeader'
+import { SiteHeader, type HeaderSection } from './components/SiteHeader'
 import { findScholarship, getCatalogue, loadCatalogue } from './data/catalogue'
-import { ExplorePage } from './pages/ExplorePage'
 import { HomePage } from './pages/HomePage'
 import { NotFoundPage } from './pages/NotFoundPage'
 import { ScholarshipPage } from './pages/ScholarshipPage'
-import { exploreHref, routeKey } from './routing/routes'
+import { routeKey } from './routing/routes'
 import { useHashRoute } from './routing/useHashRoute'
 
 const preview = getCatalogue()
@@ -47,25 +46,12 @@ function App() {
   }, [current])
 
   let view
-  let section: 'home' | 'explore' = 'explore'
+  let section: HeaderSection = 'scholarship'
 
   switch (route.name) {
     case 'home':
       section = 'home'
       view = <HomePage records={catalogue.records} isDevelopment={catalogue.isDevelopment} />
-      break
-    case 'explore':
-      view = (
-        <ExplorePage
-          key={route.filters.q}
-          records={catalogue.records}
-          isDevelopment={catalogue.isDevelopment}
-          filters={route.filters}
-          onFiltersChange={(filters) => {
-            window.location.hash = exploreHref(filters).replace(/^#/, '')
-          }}
-        />
-      )
       break
     case 'scholarship': {
       const record = findScholarship(catalogue.records, route.id)

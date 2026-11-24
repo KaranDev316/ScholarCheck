@@ -14,7 +14,7 @@ const record = makeRecord({ sourceCheck: { checkedAt: '2026-11-03T12:00:00Z', re
 function reply(body: unknown, status = 200) { return Promise.resolve(new Response(JSON.stringify(body), { status })) }
 
 describe('Public journeys', () => {
-  beforeEach(() => { window.history.replaceState(null, '', '#explore') })
+  beforeEach(() => { window.history.replaceState(null, '', '#home') })
   afterEach(() => { vi.unstubAllGlobals() })
 
   it('loads the public catalogue, shows skeleton cards while loading, and renders a real check date', async () => {

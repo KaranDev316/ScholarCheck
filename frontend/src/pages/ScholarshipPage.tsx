@@ -83,7 +83,7 @@ export function ScholarshipPage({ record, isDevelopment }: ScholarshipPageProps)
   return (
     <>
       <nav className="crumbs container wrap" aria-label="Breadcrumb">
-        <a href="#explore">Find scholarships</a> <span aria-hidden="true">›</span>{' '}
+        <a href="#home">Scholarships</a> <span aria-hidden="true">›</span>{' '}
         <span>{record.title}</span>
       </nav>
 

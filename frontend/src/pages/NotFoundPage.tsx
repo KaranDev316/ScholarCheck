@@ -6,7 +6,7 @@ export function NotFoundPage({ id }: { id: string }) {
         No published record matches “{id}”. It may have been withdrawn, or the link may be out of
         date.
       </p>
-      <a className="btn btn-primary" href="#explore">
+      <a className="btn btn-primary" href="#home">
         Browse published scholarships
       </a>
     </section>

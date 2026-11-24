@@ -1,30 +1,13 @@
 import { describe, expect, it } from 'vitest'
 
-import { EMPTY_FILTERS } from '../src/data/filters'
-import { exploreHref, parseHash, routeKey, scholarshipHref } from '../src/routing/routes'
+import { parseHash, routeKey, scholarshipHref } from '../src/routing/routes'
 
 describe('hash routes', () => {
-  it('treats an empty hash as the home page', () => {
+  it('treats an empty hash, #home, or legacy #explore as the home page', () => {
     expect(parseHash('')).toEqual({ name: 'home' })
     expect(parseHash('#home')).toEqual({ name: 'home' })
-  })
-
-  it('reads filters out of an explore link', () => {
-    expect(parseHash('#explore?q=doctoral&c=Canada&l=PhD&f=Tuition')).toEqual({
-      name: 'explore',
-      filters: { q: 'doctoral', country: 'Canada', level: 'PhD', funding: 'Tuition' },
-    })
-  })
-
-  it('replaces unknown filter values with "all" instead of failing', () => {
-    expect(parseHash('#explore?l=Diploma&f=Gold')).toEqual({
-      name: 'explore',
-      filters: EMPTY_FILTERS,
-    })
-  })
-
-  it('falls back to the home page filters for a bare explore link', () => {
-    expect(parseHash('#explore')).toEqual({ name: 'explore', filters: EMPTY_FILTERS })
+    expect(parseHash('#explore')).toEqual({ name: 'home' })
+    expect(parseHash('#explore?c=Canada')).toEqual({ name: 'home' })
   })
 
   it('treats any other hash as a record id', () => {
@@ -34,23 +17,9 @@ describe('hash routes', () => {
 })
 
 describe('link building', () => {
-  it('round-trips filters through the URL', () => {
-    const href = exploreHref({ ...EMPTY_FILTERS, q: 'doctoral', country: 'Canada' })
-    expect(href).toBe('#explore?q=doctoral&c=Canada')
-    expect(parseHash(href)).toEqual({
-      name: 'explore',
-      filters: { ...EMPTY_FILTERS, q: 'doctoral', country: 'Canada' },
-    })
-  })
-
-  it('omits unused parameters', () => {
-    expect(exploreHref()).toBe('#explore')
+  it('builds shareable scholarship links and route keys', () => {
     expect(scholarshipHref('rmit-research-stipend')).toBe('#rmit-research-stipend')
-  })
-
-  it('changes the route key when the filters change', () => {
     expect(routeKey({ name: 'home' })).toBe('home')
-    expect(routeKey(parseHash('#explore?c=Canada'))).not.toBe(routeKey(parseHash('#explore')))
-    expect(routeKey(parseHash('#explore'))).toBe(routeKey(parseHash('#explore')))
+    expect(routeKey({ name: 'scholarship', id: 'cgsd-doctoral' })).toBe('scholarship|cgsd-doctoral')
   })
 })

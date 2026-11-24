@@ -1,4 +1,4 @@
-export type HeaderSection = 'home' | 'explore'
+export type HeaderSection = 'home' | 'scholarship'
 
 function BrandMark() {
   return (

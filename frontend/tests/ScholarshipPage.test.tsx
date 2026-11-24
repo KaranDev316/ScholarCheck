@@ -13,9 +13,9 @@ describe('ScholarshipPage', () => {
     render(<ScholarshipPage record={makeRecord()} isDevelopment />)
 
     const breadcrumb = screen.getByRole('navigation', { name: /breadcrumb/i })
-    expect(within(breadcrumb).getByRole('link', { name: 'Find scholarships' })).toHaveAttribute(
+    expect(within(breadcrumb).getByRole('link', { name: 'Scholarships' })).toHaveAttribute(
       'href',
-      '#explore',
+      '#home',
     )
     expect(screen.getByRole('heading', { level: 1, name: /example doctoral award/i })).toBeVisible()
     expect(screen.getByText(/example university, canada/i)).toBeInTheDocument()

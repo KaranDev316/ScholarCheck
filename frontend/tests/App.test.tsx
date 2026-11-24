@@ -52,12 +52,16 @@ describe('App routing', () => {
     expect(screen.getByText(/no published record matches “withdrawn-award”/i)).toBeInTheDocument()
   })
 
-  it('opens the explore view with the filters carried in the hash', () => {
-    goTo('#explore?c=Canada')
+  it('routes legacy #explore links to the unified home finder', () => {
+    goTo('#explore')
     render(<App />)
 
-    expect(screen.getByRole('heading', { level: 1, name: /find scholarships/i })).toBeInTheDocument()
-    expect(screen.getByRole('button', { name: 'Canada' })).toHaveAttribute('aria-pressed', 'true')
+    expect(
+      screen.getByRole('heading', {
+        level: 1,
+        name: /find scholarships for your global study journey/i,
+      }),
+    ).toBeInTheDocument()
   })
 
   it('follows a hash link without a full page reload', async () => {
