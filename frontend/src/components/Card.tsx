@@ -1,4 +1,4 @@
-import { formatAward, formatComponentLabel, formatDate } from '../data/format'
+import { formatAward, formatDate, formatDeadline } from '../data/format'
 import { fundingTypeFor } from '../data/funding'
 import type { Scholarship } from '../data/types'
 import { scholarshipHref } from '../routing/routes'
@@ -9,6 +9,10 @@ export interface CardProps {
   record: Scholarship
   isDevelopment: boolean
   layout?: 'grid' | 'list'
+  /** Only render the bookmark control for authenticated students. */
+  showBookmark?: boolean
+  isSaved?: boolean
+  onToggleSave?: (id: string) => void
 }
 
 function InstitutionIcon() {
@@ -33,21 +37,6 @@ function GlobePinIcon() {
   )
 }
 
-function VerifiedCheckIcon() {
-  return (
-    <svg width="14" height="14" viewBox="0 0 20 20" fill="none" aria-hidden="true">
-      <circle cx="10" cy="10" r="8" stroke="currentColor" strokeWidth="1.75" />
-      <path
-        d="M6.75 10.25L8.9 12.4L13.5 7.8"
-        stroke="currentColor"
-        strokeWidth="1.75"
-        strokeLinecap="round"
-        strokeLinejoin="round"
-      />
-    </svg>
-  )
-}
-
 function CapMiniIcon() {
   return (
     <svg width="13" height="13" viewBox="0 0 20 20" fill="none" aria-hidden="true">
@@ -61,27 +50,66 @@ function CapMiniIcon() {
   )
 }
 
-function countryTheme(country: string): { code: string; tone: string } {
-  const normalized = country.trim().toLowerCase()
-  if (normalized === 'canada') return { code: 'CA', tone: 'ca' }
-  if (normalized === 'australia') return { code: 'AU', tone: 'au' }
-  if (normalized === 'germany') return { code: 'DE', tone: 'de' }
-  if (normalized === 'united kingdom' || normalized === 'uk') return { code: 'UK', tone: 'uk' }
-  if (normalized === 'united states' || normalized === 'usa') return { code: 'US', tone: 'us' }
-  return { code: country.slice(0, 2).toUpperCase(), tone: 'default' }
+function CalendarIcon() {
+  return (
+    <svg width="16" height="16" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+      <rect x="3" y="4.5" width="14" height="12.5" rx="2.2" stroke="currentColor" strokeWidth="1.6" />
+      <path
+        d="M3 8.5H17M6.5 2.5V5.5M13.5 2.5V5.5"
+        stroke="currentColor"
+        strokeWidth="1.6"
+        strokeLinecap="round"
+      />
+    </svg>
+  )
 }
 
-function providerMonogram(provider: string): string {
-  const words = provider
-    .replace(/[()]/g, ' ')
-    .split(/\s+/)
-    .filter((w) => w.length > 2 && !['the', 'and', 'for', 'of'].includes(w.toLowerCase()))
-  return (words[0]?.[0] ?? 'S').toUpperCase() + (words[1]?.[0] ?? 'C').toUpperCase()
+function UsersIcon() {
+  return (
+    <svg width="16" height="16" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+      <circle cx="8" cy="7" r="2.75" stroke="currentColor" strokeWidth="1.6" />
+      <path
+        d="M3.25 16C3.6 13.4 5.5 11.75 8 11.75C10.5 11.75 12.4 13.4 12.75 16"
+        stroke="currentColor"
+        strokeWidth="1.6"
+        strokeLinecap="round"
+      />
+      <circle cx="13.75" cy="8" r="2" stroke="currentColor" strokeWidth="1.5" />
+      <path
+        d="M14.5 12.1C16 12.5 17 13.8 17.25 15.5"
+        stroke="currentColor"
+        strokeWidth="1.5"
+        strokeLinecap="round"
+      />
+    </svg>
+  )
 }
 
-export function Card({ record, isDevelopment, layout = 'grid' }: CardProps) {
+function BookmarkIcon({ filled }: { filled: boolean }) {
+  return (
+    <svg width="16" height="16" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+      <path
+        d="M5.5 3.5H14.5C15.05 3.5 15.5 3.95 15.5 4.5V16.75L10 13.5L4.5 16.75V4.5C4.5 3.95 4.95 3.5 5.5 3.5Z"
+        fill={filled ? 'currentColor' : 'none'}
+        stroke="currentColor"
+        strokeWidth="1.6"
+        strokeLinejoin="round"
+      />
+    </svg>
+  )
+}
+
+export function Card({
+  record,
+  isDevelopment,
+  layout = 'list',
+  showBookmark = false,
+  isSaved = false,
+  onToggleSave,
+}: CardProps) {
   const fundingType = fundingTypeFor(record.coverage)
   const href = scholarshipHref(record.id)
+  const deadline = formatDeadline(record.deadline)
   const award = record.headline
     ? formatAward(
         record.headline.amount,
@@ -89,44 +117,12 @@ export function Card({ record, isDevelopment, layout = 'grid' }: CardProps) {
         record.headline.basis,
       )
     : null
-  const componentLabel = record.headline
-    ? formatComponentLabel(record.headline.component, record.headline.basis)
-    : null
-  const theme = countryTheme(record.country)
-  const monogram = providerMonogram(record.provider)
 
   return (
-    <article className={`card scholarship-card scholarship-card--${layout}`}>
-      {layout === 'list' ? (
-        <a
-          className={`scholarship-thumb scholarship-thumb--${theme.tone}`}
-          href={href}
-          tabIndex={-1}
-          aria-hidden="true"
-        >
-          <span className="scholarship-thumb-code">{theme.code}</span>
-          <span className="scholarship-thumb-monogram">{monogram}</span>
-          <svg
-            className="scholarship-thumb-art"
-            viewBox="0 0 160 112"
-            fill="none"
-            aria-hidden="true"
-          >
-            <circle cx="132" cy="24" r="34" fill="currentColor" opacity="0.12" />
-            <path
-              d="M22 92H138M38 92V56L80 36L122 56V92M56 92V68H68V92M92 92V68H104V92M74 62H86V74H74V62Z"
-              stroke="currentColor"
-              strokeWidth="2.5"
-              strokeLinecap="round"
-              strokeLinejoin="round"
-              opacity="0.28"
-            />
-          </svg>
-        </a>
-      ) : null}
+    <article className={`finder-card finder-card--${layout}`}>
 
-      <div className="scholarship-card-main">
-        <h3 className="title">
+      <div className="finder-card-body">
+        <h3 className="finder-card-title">
           <a href={href}>{record.title}</a>
         </h3>
 
@@ -161,43 +157,55 @@ export function Card({ record, isDevelopment, layout = 'grid' }: CardProps) {
           ))}
           {isDevelopment ? <UnknownBadge label="Development preview" /> : null}
         </div>
+
+        <p className="finder-card-summary small muted">{record.summary}</p>
       </div>
 
-      <div className="scholarship-card-side">
-        <div className="headline-award">
-          {award ? (
-            <>
-              {componentLabel ? <div className="amount-label">{componentLabel}</div> : null}
-              <div
-                className={`amt amount-value${award.currencyNote ? ' amount-value-unconfirmed' : ''}`}
-              >
-                {award.amountText}
-              </div>
-              {award.qualifierText ? (
-                <div className="muted small amount-basis">{award.qualifierText}</div>
-              ) : null}
-              {award.currencyNote ? (
-                <div className="muted small award-note">{award.currencyNote}</div>
-              ) : null}
-            </>
-          ) : (
-            <div className="ph">Amount not stated in the source</div>
-          )}
+      <div className="finder-card-right">
+        <div className="finder-card-right-top">
+          <div className="finder-meta-block">
+            <span className="finder-meta-icon">
+              <CalendarIcon />
+            </span>
+            <div>
+              <div className="finder-meta-label">Deadline</div>
+              <div className="finder-meta-value">{deadline.text ?? deadline.badgeLabel}</div>
+            </div>
+          </div>
+          {showBookmark && onToggleSave ? (
+            <button
+              type="button"
+              className={`finder-bookmark-btn${isSaved ? ' is-saved' : ''}`}
+              aria-label={isSaved ? `Remove ${record.title} from saved` : `Save ${record.title}`}
+              aria-pressed={isSaved}
+              onClick={() => onToggleSave(record.id)}
+            >
+              <BookmarkIcon filled={isSaved} />
+            </button>
+          ) : null}
         </div>
 
-        <div className="foot">
-          <div className="small muted checkedline">
-            <VerifiedCheckIcon />
-            <span>
-              {record.sourceCheck
-                ? `Source checked ${formatDate(record.sourceCheck.checkedAt)}`
-                : 'Not source checked yet'}
-            </span>
+        <div className="finder-meta-block">
+          <span className="finder-meta-icon">
+            <UsersIcon />
+          </span>
+          <div>
+            <div className="finder-meta-label">
+              {award ? (record.headline?.component ?? 'Award') : 'Source check'}
+            </div>
+            <div className="finder-meta-subvalue">
+              {award
+                ? award.amountText
+                : record.sourceCheck
+                  ? `Checked ${formatDate(record.sourceCheck.checkedAt)}`
+                  : 'Not source checked yet'}
+            </div>
           </div>
-          <a className="btn btn-pill-outline scholarship-card-cta" href={href}>
-            See scholarship details <span aria-hidden="true">→</span>
-          </a>
         </div>
+
+        <a className="btn btn-pill-outline finder-view-btn" href={href}>
+          View Details <span aria-hidden="true">→</span>
+        </a>
       </div>
     </article>
   )

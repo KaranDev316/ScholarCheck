@@ -28,7 +28,7 @@ describe('HomePage', () => {
   it('marks development preview records clearly and lists scholarship cards with View Details links', () => {
     render(<HomePage records={[makeRecord(), fullyFundedRecord]} isDevelopment />)
 
-    expect(screen.getByText('Development preview')).toBeInTheDocument()
+    expect(screen.getAllByText('Development preview').length).toBeGreaterThan(0)
     expect(screen.getByRole('heading', { level: 3, name: /example doctoral award/i })).toBeVisible()
     expect(screen.getAllByRole('link', { name: /view details/i })).toHaveLength(2)
     expect(screen.getAllByText('CAD $20,000').length).toBeGreaterThan(0)
@@ -74,15 +74,9 @@ describe('HomePage', () => {
     expect(screen.getByRole('heading', { level: 3, name: /australia research award/i })).toBeVisible()
   })
 
-  it('toggles bookmark state on a scholarship card', async () => {
-    const user = userEvent.setup()
+  it('hides bookmark buttons on public unauthenticated cards', () => {
     render(<HomePage records={[makeRecord()]} isDevelopment />)
 
-    const saveBtn = screen.getByRole('button', { name: /save example doctoral award/i })
-    expect(saveBtn).toHaveAttribute('aria-pressed', 'false')
-    await user.click(saveBtn)
-    expect(
-      screen.getByRole('button', { name: /remove example doctoral award from saved/i }),
-    ).toHaveAttribute('aria-pressed', 'true')
+    expect(screen.queryByRole('button', { name: /save example doctoral award/i })).toBeNull()
   })
 })

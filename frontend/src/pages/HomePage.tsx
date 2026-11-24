@@ -1,10 +1,9 @@
 import { useEffect, useMemo, useState } from 'react'
 import type { FormEvent } from 'react'
 
-import { TagChip } from '../components/Chips'
+import { Card } from '../components/Card'
 import { UnknownBadge } from '../components/UnknownBadge'
 import { availableCountries, matchesQuery } from '../data/filters'
-import { formatAward, formatDate, formatDeadline } from '../data/format'
 import { fundingTypeFor } from '../data/funding'
 import {
   FUNDING_TYPES,
@@ -12,7 +11,6 @@ import {
   type Scholarship,
   type StudyLevel,
 } from '../data/types'
-import { scholarshipHref } from '../routing/routes'
 
 interface HomePageProps {
   records: readonly Scholarship[]
@@ -110,56 +108,6 @@ function GridIcon() {
   )
 }
 
-function CalendarIcon() {
-  return (
-    <svg width="16" height="16" viewBox="0 0 20 20" fill="none" aria-hidden="true">
-      <rect x="3" y="4.5" width="14" height="12.5" rx="2.2" stroke="currentColor" strokeWidth="1.6" />
-      <path d="M3 8.5H17M6.5 2.5V5.5M13.5 2.5V5.5" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" />
-    </svg>
-  )
-}
-
-function UsersIcon() {
-  return (
-    <svg width="16" height="16" viewBox="0 0 20 20" fill="none" aria-hidden="true">
-      <circle cx="8" cy="7" r="2.75" stroke="currentColor" strokeWidth="1.6" />
-      <path
-        d="M3.25 16C3.6 13.4 5.5 11.75 8 11.75C10.5 11.75 12.4 13.4 12.75 16"
-        stroke="currentColor"
-        strokeWidth="1.6"
-        strokeLinecap="round"
-      />
-      <circle cx="13.75" cy="8" r="2" stroke="currentColor" strokeWidth="1.5" />
-      <path d="M14.5 12.1C16 12.5 17 13.8 17.25 15.5" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" />
-    </svg>
-  )
-}
-
-function BookmarkIcon({ filled }: { filled: boolean }) {
-  return (
-    <svg width="16" height="16" viewBox="0 0 20 20" fill="none" aria-hidden="true">
-      <path
-        d="M5.5 3.5H14.5C15.05 3.5 15.5 3.95 15.5 4.5V16.75L10 13.5L4.5 16.75V4.5C4.5 3.95 4.95 3.5 5.5 3.5Z"
-        fill={filled ? 'currentColor' : 'none'}
-        stroke="currentColor"
-        strokeWidth="1.6"
-        strokeLinejoin="round"
-      />
-    </svg>
-  )
-}
-
-function InstitutionIcon() {
-  return (
-    <svg width="15" height="15" viewBox="0 0 20 20" fill="none" aria-hidden="true">
-      <path
-        d="M10 2.5L2.5 6.25V7.75H17.5V6.25L10 2.5ZM4.5 9.25V14.75H6.5V9.25H4.5ZM9 9.25V14.75H11V9.25H9ZM13.5 9.25V14.75H15.5V9.25H13.5ZM2.5 16.25V17.75H17.5V16.25H2.5Z"
-        fill="currentColor"
-      />
-    </svg>
-  )
-}
-
 function GlobePinIcon() {
   return (
     <svg width="15" height="15" viewBox="0 0 20 20" fill="none" aria-hidden="true">
@@ -240,24 +188,6 @@ function HeroIllustration() {
   )
 }
 
-function countryTheme(country: string): { code: string; tone: string } {
-  const normalized = country.trim().toLowerCase()
-  if (normalized === 'canada') return { code: 'CA', tone: 'ca' }
-  if (normalized === 'australia') return { code: 'AU', tone: 'au' }
-  if (normalized === 'germany') return { code: 'DE', tone: 'de' }
-  if (normalized === 'united kingdom' || normalized === 'uk') return { code: 'UK', tone: 'uk' }
-  if (normalized === 'united states' || normalized === 'usa') return { code: 'US', tone: 'us' }
-  return { code: country.slice(0, 2).toUpperCase(), tone: 'default' }
-}
-
-function providerMonogram(provider: string): string {
-  const words = provider
-    .replace(/[()]/g, ' ')
-    .split(/\s+/)
-    .filter((w) => w.length > 2 && !['the', 'and', 'for', 'of'].includes(w.toLowerCase()))
-  return (words[0]?.[0] ?? 'S').toUpperCase() + (words[1]?.[0] ?? 'C').toUpperCase()
-}
-
 export function HomePage({ records, isDevelopment }: HomePageProps) {
   const [query, setQuery] = useState('')
   const [selectedLevels, setSelectedLevels] = useState<StudyLevel[]>([])
@@ -267,7 +197,6 @@ export function HomePage({ records, isDevelopment }: HomePageProps) {
   const [showAllCountries, setShowAllCountries] = useState(false)
   const [sortBy, setSortBy] = useState<SortOption>('deadline')
   const [viewMode, setViewMode] = useState<'list' | 'grid'>('list')
-  const [savedIds, setSavedIds] = useState<string[]>([])
   const [mobileFiltersOpen, setMobileFiltersOpen] = useState(false)
 
   useEffect(() => {
@@ -680,142 +609,14 @@ export function HomePage({ records, isDevelopment }: HomePageProps) {
             </div>
           ) : (
             <div className={viewMode === 'list' ? 'finder-card-list' : 'finder-card-grid'}>
-              {filteredRecords.map((record) => {
-                const href = scholarshipHref(record.id)
-                const fundingType = fundingTypeFor(record.coverage)
-                const theme = countryTheme(record.country)
-                const monogram = providerMonogram(record.provider)
-                const deadline = formatDeadline(record.deadline)
-                const award = record.headline
-                  ? formatAward(
-                      record.headline.amount,
-                      record.headline.currency !== undefined
-                        ? record.headline.currency
-                        : record.currency,
-                      record.headline.basis,
-                    )
-                  : null
-                const isSaved = savedIds.includes(record.id)
-
-                return (
-                  <article
-                    key={record.id}
-                    className={`finder-card finder-card--${viewMode}`}
-                  >
-                    <a
-                      className={`scholarship-thumb scholarship-thumb--${theme.tone}`}
-                      href={href}
-                      tabIndex={-1}
-                      aria-hidden="true"
-                    >
-                      <span className="scholarship-thumb-code">{theme.code}</span>
-                      <span className="scholarship-thumb-monogram">{monogram}</span>
-                      <svg
-                        className="scholarship-thumb-art"
-                        viewBox="0 0 160 112"
-                        fill="none"
-                        aria-hidden="true"
-                      >
-                        <circle cx="132" cy="24" r="34" fill="currentColor" opacity="0.12" />
-                        <path
-                          d="M22 92H138M38 92V56L80 36L122 56V92M56 92V68H68V92M92 92V68H104V92M74 62H86V74H74V62Z"
-                          stroke="currentColor"
-                          strokeWidth="2.5"
-                          strokeLinecap="round"
-                          strokeLinejoin="round"
-                          opacity="0.28"
-                        />
-                      </svg>
-                    </a>
-
-                    <div className="finder-card-body">
-                      <h3 className="finder-card-title">
-                        <a href={href}>{record.title}</a>
-                      </h3>
-
-                      <div className="meta small muted scholarship-card-meta">
-                        <span className="meta-item">
-                          <GlobePinIcon />
-                          <span>{record.country}</span>
-                        </span>
-                        <span aria-hidden="true" className="meta-sep">
-                          |
-                        </span>
-                        <span className="meta-item">
-                          <InstitutionIcon />
-                          <span>{record.provider}</span>
-                        </span>
-                      </div>
-
-                      <div className="tags">
-                        {fundingType === 'Fully funded' ? (
-                          <span className="tag tag-fully-funded">Fully funded</span>
-                        ) : fundingType ? (
-                          <TagChip>{fundingType}</TagChip>
-                        ) : null}
-                        {record.levels.map((level) => (
-                          <span className="tag tag-level" key={level}>
-                            <CapMiniIcon />
-                            <span>{level}</span>
-                          </span>
-                        ))}
-                        {record.tags.map((tag) => (
-                          <TagChip key={tag}>{tag}</TagChip>
-                        ))}
-                      </div>
-
-                      <p className="finder-card-summary small muted">{record.summary}</p>
-                    </div>
-
-                    <div className="finder-card-right">
-                      <div className="finder-card-right-top">
-                        <div className="finder-meta-block">
-                          <span className="finder-meta-icon">
-                            <CalendarIcon />
-                          </span>
-                          <div>
-                            <div className="finder-meta-label">Deadline</div>
-                            <div className="finder-meta-value">
-                              {deadline.text ?? deadline.badgeLabel}
-                            </div>
-                          </div>
-                        </div>
-                        <button
-                          type="button"
-                          className={`finder-bookmark-btn${isSaved ? ' is-saved' : ''}`}
-                          aria-label={isSaved ? `Remove ${record.title} from saved` : `Save ${record.title}`}
-                          aria-pressed={isSaved}
-                          onClick={() => toggleItem(savedIds, record.id, setSavedIds)}
-                        >
-                          <BookmarkIcon filled={isSaved} />
-                        </button>
-                      </div>
-
-                      <div className="finder-meta-block">
-                        <span className="finder-meta-icon">
-                          <UsersIcon />
-                        </span>
-                        <div>
-                          <div className="finder-meta-label">
-                            {award ? (record.headline?.component ?? 'Award') : 'Source check'}
-                          </div>
-                          <div className="finder-meta-subvalue">
-                            {award
-                              ? award.amountText
-                              : record.sourceCheck
-                                ? `Checked ${formatDate(record.sourceCheck.checkedAt)}`
-                                : 'Not source checked yet'}
-                          </div>
-                        </div>
-                      </div>
-
-                      <a className="btn btn-pill-outline finder-view-btn" href={href}>
-                        View Details <span aria-hidden="true">→</span>
-                      </a>
-                    </div>
-                  </article>
-                )
-              })}
+              {filteredRecords.map((record) => (
+                <Card
+                  key={record.id}
+                  record={record}
+                  isDevelopment={isDevelopment}
+                  layout={viewMode}
+                />
+              ))}
             </div>
           )}
         </section>
