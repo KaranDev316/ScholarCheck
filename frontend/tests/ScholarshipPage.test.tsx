@@ -18,12 +18,16 @@ describe('ScholarshipPage', () => {
       '#home',
     )
     expect(screen.getByRole('heading', { level: 1, name: /example doctoral award/i })).toBeVisible()
-    expect(screen.getByText(/example university, canada/i)).toBeInTheDocument()
+    expect(screen.getAllByText('Example University').length).toBeGreaterThan(0)
+    expect(screen.getAllByText('Canada').length).toBeGreaterThan(0)
     expect(screen.queryByText('Funding type not established')).toBeNull()
   })
 
-  it('shows each coverage fact with the wording the source uses', () => {
+  it('shows each coverage fact with the wording the source uses on the Benefits tab', async () => {
+    const user = userEvent.setup()
     render(<ScholarshipPage record={makeRecord()} isDevelopment />)
+
+    await user.click(screen.getByRole('tab', { name: /benefits/i }))
 
     expect(screen.getByText('Living costs', { selector: 'span' })).toBeInTheDocument()
     expect(screen.getByText('Flights', { selector: 'span' })).toBeInTheDocument()
@@ -31,14 +35,18 @@ describe('ScholarshipPage', () => {
     expect(screen.getAllByText('Covered')).toHaveLength(1)
   })
 
-  it('never adds the components up into a total', () => {
+  it('never adds the components up into a total', async () => {
+    const user = userEvent.setup()
     render(<ScholarshipPage record={makeRecord()} isDevelopment />)
+
+    await user.click(screen.getByRole('tab', { name: /benefits/i }))
 
     expect(screen.getByRole('heading', { level: 2, name: /funding components/i })).toBeVisible()
     expect(screen.getByText(/we never add them together or call one a total/i)).toBeInTheDocument()
   })
 
-  it('uses the shared award format on the detail strip and component cards', () => {
+  it('uses the shared award format on the Overview and Benefits component cards', async () => {
+    const user = userEvent.setup()
     const unknown = makeRecord({
       currency: null,
       headline: {
@@ -61,9 +69,14 @@ describe('ScholarshipPage', () => {
     })
     render(<ScholarshipPage record={unknown} isDevelopment={false} />)
 
-    expect(screen.getAllByText('$40,000')).toHaveLength(2)
-    expect(screen.getAllByText('per year for 36 months')).toHaveLength(2)
-    expect(screen.getAllByText('Currency not stated')).toHaveLength(2)
+    expect(screen.getByText('$40,000')).toBeInTheDocument()
+    expect(screen.getByText('per year for 36 months')).toBeInTheDocument()
+    expect(screen.getByText('Currency not stated')).toBeInTheDocument()
+
+    await user.click(screen.getByRole('tab', { name: /benefits/i }))
+    expect(screen.getByText('$40,000')).toBeInTheDocument()
+    expect(screen.getByText('per year for 36 months')).toBeInTheDocument()
+    expect(screen.getByText('Currency not stated')).toBeInTheDocument()
   })
 
   it('formats the detail-page source-checked date unambiguously as 3 Nov 2026', () => {
@@ -80,7 +93,8 @@ describe('ScholarshipPage', () => {
     expect(screen.queryByText(/03\/11\/2026/)).toBeNull()
   })
 
-  it('marks a record as unpublished and marks passed rounds in the table', () => {
+  it('marks a record as unpublished and marks passed rounds in the Timeline table', async () => {
+    const user = userEvent.setup()
     render(
       <ScholarshipPage
         record={makeRecord({
@@ -99,22 +113,24 @@ describe('ScholarshipPage', () => {
     )
 
     expect(screen.getAllByText('Development preview').length).toBeGreaterThan(0)
+    await user.click(screen.getByRole('tab', { name: /timeline/i }))
     expect(screen.getAllByText('Date passed').length).toBeGreaterThan(0)
   })
 
-  it('shows the navy source-check panel with source, check date and result', () => {
+  it('shows quick info, source check date, verification result, and official source link', () => {
     render(<ScholarshipPage record={fullyFundedRecord} isDevelopment={false} />)
 
     const aside = screen.getByLabelText('Scholarship details')
-    expect(within(aside).getByRole('heading', { level: 3, name: 'Source check' })).toBeVisible()
-    expect(within(aside).getByText('27 Oct 2026')).toBeInTheDocument()
+    expect(within(aside).getByRole('heading', { level: 3, name: 'Quick Info' })).toBeVisible()
+    expect(within(aside).getByText(/source checked 27 Oct 2026/i)).toBeInTheDocument()
     expect(within(aside).getByText('Matches the official page')).toBeInTheDocument()
     expect(
       within(aside).getByRole('link', { name: 'View official source' }),
     ).toHaveAttribute('href', 'https://example.edu/scholarship')
   })
 
-  it('treats a stale published deadline as passed in the round table', () => {
+  it('treats a stale published deadline as passed in the round table', async () => {
+    const user = userEvent.setup()
     render(
       <ScholarshipPage
         record={makeRecord({
@@ -132,6 +148,7 @@ describe('ScholarshipPage', () => {
       />,
     )
 
+    await user.click(screen.getByRole('tab', { name: /timeline/i }))
     expect(screen.getByText('Date passed')).toBeInTheDocument()
     expect(screen.queryByRole('link', { name: /read the requirements/i })).toBeNull()
   })
@@ -139,6 +156,8 @@ describe('ScholarshipPage', () => {
   it('groups eligibility into expandable category cards with counts and disclaimer', async () => {
     const user = userEvent.setup()
     render(<ScholarshipPage record={makeRecord()} isDevelopment />)
+
+    await user.click(screen.getByRole('tab', { name: /eligibility/i }))
 
     expect(screen.getByRole('heading', { level: 2, name: 'Eligibility' })).toBeVisible()
     expect(screen.getByText('1 stated')).toBeInTheDocument()
@@ -153,7 +172,8 @@ describe('ScholarshipPage', () => {
     expect(screen.getByText('Be enrolled in a doctoral programme.')).toBeVisible()
   })
 
-  it('highlights Application route and extracts study-stage and cap pills for multi-rule records', () => {
+  it('highlights Application route and extracts study-stage and cap pills for multi-rule records', async () => {
+    const user = userEvent.setup()
     render(
       <ScholarshipPage
         record={makeRecord({
@@ -189,6 +209,8 @@ describe('ScholarshipPage', () => {
       />,
     )
 
+    await user.click(screen.getByRole('tab', { name: /eligibility/i }))
+
     expect(screen.getByText('5 stated')).toBeInTheDocument()
     expect(screen.getByText('3 not specified')).toBeInTheDocument()
     expect(screen.getByText('! Read first')).toBeInTheDocument()
@@ -196,8 +218,11 @@ describe('ScholarshipPage', () => {
     expect(screen.getByText('Max 3 applications')).toBeInTheDocument()
   })
 
-  it('shows exact retained evidence passages, source links, saved dates and match result', () => {
+  it('shows exact retained evidence passages, source links, saved dates and match result', async () => {
+    const user = userEvent.setup()
     render(<ScholarshipPage record={makeRecord()} isDevelopment={false} />)
+
+    await user.click(screen.getByRole('tab', { name: /official source/i }))
 
     expect(screen.getByRole('heading', { level: 2, name: /official evidence/i })).toBeVisible()
     expect(screen.getByText(/a stipend of CA\$20,000 per year\./i)).toBeInTheDocument()
