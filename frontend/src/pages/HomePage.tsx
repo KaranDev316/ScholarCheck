@@ -1,4 +1,4 @@
-import { useMemo, useState } from 'react'
+import { useEffect, useMemo, useState } from 'react'
 import type { FormEvent } from 'react'
 
 import { TagChip } from '../components/Chips'
@@ -23,6 +23,29 @@ type SortOption = 'deadline' | 'title' | 'country'
 
 const PRIMARY_LEVELS: readonly StudyLevel[] = ["Bachelor's", "Master's", 'PhD']
 
+const COUNTRY_FLAGS: Record<string, string> = {
+  australia: '🇦🇺',
+  canada: '🇨🇦',
+  china: '🇨🇳',
+  france: '🇫🇷',
+  germany: '🇩🇪',
+  japan: '🇯🇵',
+  netherlands: '🇳🇱',
+  'new zealand': '🇳🇿',
+  singapore: '🇸🇬',
+  'south korea': '🇰🇷',
+  sweden: '🇸🇪',
+  switzerland: '🇨🇭',
+  'united kingdom': '🇬🇧',
+  uk: '🇬🇧',
+  'united states': '🇺🇸',
+  usa: '🇺🇸',
+}
+
+function countryFlag(country: string): string {
+  return COUNTRY_FLAGS[country.trim().toLowerCase()] ?? '🌍'
+}
+
 function SearchIcon() {
   return (
     <svg className="search-icon" width="18" height="18" viewBox="0 0 20 20" fill="none" aria-hidden="true">
@@ -41,6 +64,24 @@ function FilterIcon() {
         strokeWidth="1.8"
         strokeLinecap="round"
       />
+    </svg>
+  )
+}
+
+function CloseIcon() {
+  return (
+    <svg width="18" height="18" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+      <path d="M5 5L15 15M15 5L5 15" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" />
+    </svg>
+  )
+}
+
+function WalletIcon() {
+  return (
+    <svg width="15" height="15" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+      <rect x="2.5" y="4.5" width="15" height="11" rx="2.2" stroke="currentColor" strokeWidth="1.6" />
+      <path d="M2.5 8.2H17.5" stroke="currentColor" strokeWidth="1.6" />
+      <circle cx="14" cy="12" r="1.2" fill="currentColor" />
     </svg>
   )
 }
@@ -132,7 +173,7 @@ function GlobePinIcon() {
 
 function CapMiniIcon() {
   return (
-    <svg width="13" height="13" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+    <svg width="14" height="14" viewBox="0 0 20 20" fill="none" aria-hidden="true">
       <path d="M10 3L2 7.2L10 11.4L16.5 8V13H18V7.2L10 3Z" fill="currentColor" />
       <path
         d="M5 10.2V13.8C5 15.1 7.2 16.4 10 16.4C12.8 16.4 15 15.1 15 13.8V10.2L10 12.8L5 10.2Z"
@@ -167,10 +208,8 @@ function HeroIllustration() {
           </linearGradient>
         </defs>
 
-        {/* Soft pedestal glow */}
         <ellipse cx="315" cy="238" rx="115" ry="22" fill="#CBDDFB" opacity="0.55" />
 
-        {/* Globe */}
         <circle cx="205" cy="128" r="88" fill="url(#globeGrad)" />
         <ellipse cx="205" cy="128" rx="46" ry="88" stroke="#FFFFFF" strokeWidth="2" opacity="0.55" />
         <ellipse cx="205" cy="128" rx="88" ry="30" stroke="#FFFFFF" strokeWidth="2" opacity="0.55" />
@@ -178,7 +217,6 @@ function HeroIllustration() {
         <path d="M214 68C234 64 256 78 260 96C264 114 244 128 228 122C212 116 202 88 214 68Z" fill="#FFFFFF" opacity="0.45" />
         <path d="M168 146C188 140 212 152 214 172C216 188 194 198 176 190C160 182 155 154 168 146Z" fill="#FFFFFF" opacity="0.5" />
 
-        {/* Orbital ring */}
         <path
           d="M84 126C105 182 224 214 334 182"
           stroke="url(#orbitGrad)"
@@ -186,18 +224,14 @@ function HeroIllustration() {
           strokeLinecap="round"
         />
 
-        {/* Stacked textbook */}
         <rect x="225" y="176" width="178" height="44" rx="14" fill="url(#bookCover)" />
         <rect x="235" y="184" width="162" height="28" rx="8" fill="#EFF6FF" />
         <path d="M244 194H388M244 202H382" stroke="#BFDBFE" strokeWidth="2.5" strokeLinecap="round" />
 
-        {/* Graduation cap base */}
         <path d="M266 126V162C266 174 288 184 316 184C344 184 366 174 366 162V126L316 150L266 126Z" fill="#1D4ED8" />
-        {/* Graduation cap mortarboard */}
         <path d="M316 68L230 108L316 148L402 108L316 68Z" fill="url(#capTop)" />
         <path d="M316 68L402 108L316 148L316 68Z" fill="#1258F0" opacity="0.35" />
 
-        {/* Gold tassel */}
         <path d="M316 108L378 124V178" stroke="#F5B82E" strokeWidth="4.5" strokeLinecap="round" strokeLinejoin="round" />
         <circle cx="316" cy="108" r="5" fill="#F5B82E" />
         <path d="M371 178H385L388 202H368L371 178Z" fill="#F5B82E" />
@@ -234,6 +268,16 @@ export function HomePage({ records, isDevelopment }: HomePageProps) {
   const [sortBy, setSortBy] = useState<SortOption>('deadline')
   const [viewMode, setViewMode] = useState<'list' | 'grid'>('list')
   const [savedIds, setSavedIds] = useState<string[]>([])
+  const [mobileFiltersOpen, setMobileFiltersOpen] = useState(false)
+
+  useEffect(() => {
+    if (!mobileFiltersOpen) return
+    function onKeyDown(event: KeyboardEvent) {
+      if (event.key === 'Escape') setMobileFiltersOpen(false)
+    }
+    window.addEventListener('keydown', onKeyDown)
+    return () => window.removeEventListener('keydown', onKeyDown)
+  }, [mobileFiltersOpen])
 
   const countries = availableCountries(records)
   const hasResearchFallback = records.some((record) => record.levels.includes('Research degree'))
@@ -249,16 +293,58 @@ export function HomePage({ records, isDevelopment }: HomePageProps) {
     return showAllCountries || term ? matched : matched.slice(0, 5)
   }, [countries, countrySearch, showAllCountries])
 
+  // Dynamic faceted counts: each group reflects the query and all other active filter groups.
+  const queryMatches = useMemo(
+    () => (query.trim() ? records.filter((r) => matchesQuery(r, query)) : records),
+    [records, query],
+  )
+
+  const recordsForLevelCounts = useMemo(
+    () =>
+      queryMatches.filter((record) => {
+        if (selectedFunding.length > 0) {
+          const ft = fundingTypeFor(record.coverage)
+          if (!ft || !selectedFunding.includes(ft)) return false
+        }
+        if (selectedCountries.length > 0 && !selectedCountries.includes(record.country)) {
+          return false
+        }
+        return true
+      }),
+    [queryMatches, selectedFunding, selectedCountries],
+  )
+
+  const recordsForFundingCounts = useMemo(
+    () =>
+      queryMatches.filter((record) => {
+        if (selectedLevels.length > 0 && !selectedLevels.some((l) => record.levels.includes(l))) {
+          return false
+        }
+        if (selectedCountries.length > 0 && !selectedCountries.includes(record.country)) {
+          return false
+        }
+        return true
+      }),
+    [queryMatches, selectedLevels, selectedCountries],
+  )
+
+  const recordsForCountryCounts = useMemo(
+    () =>
+      queryMatches.filter((record) => {
+        if (selectedLevels.length > 0 && !selectedLevels.some((l) => record.levels.includes(l))) {
+          return false
+        }
+        if (selectedFunding.length > 0) {
+          const ft = fundingTypeFor(record.coverage)
+          if (!ft || !selectedFunding.includes(ft)) return false
+        }
+        return true
+      }),
+    [queryMatches, selectedLevels, selectedFunding],
+  )
+
   const filteredRecords = useMemo(() => {
-    const base = records.filter((record) => {
-      if (query.trim() && !matchesQuery(record, query)) return false
-      if (selectedLevels.length > 0 && !selectedLevels.some((l) => record.levels.includes(l))) {
-        return false
-      }
-      if (selectedFunding.length > 0) {
-        const ft = fundingTypeFor(record.coverage)
-        if (!ft || !selectedFunding.includes(ft)) return false
-      }
+    const base = recordsForCountryCounts.filter((record) => {
       if (selectedCountries.length > 0 && !selectedCountries.includes(record.country)) {
         return false
       }
@@ -273,20 +359,16 @@ export function HomePage({ records, isDevelopment }: HomePageProps) {
         (a, b) => a.country.localeCompare(b.country) || a.title.localeCompare(b.title),
       )
     }
-    // deadline: fixed upcoming dates first, then others
     return [...base].sort((a, b) => {
       const aDate = a.deadline?.type === 'fixed' && a.deadline.date ? a.deadline.date : '9999-99-99'
       const bDate = b.deadline?.type === 'fixed' && b.deadline.date ? b.deadline.date : '9999-99-99'
       return aDate.localeCompare(bDate) || a.title.localeCompare(b.title)
     })
-  }, [records, query, selectedLevels, selectedFunding, selectedCountries, sortBy])
+  }, [recordsForCountryCounts, selectedCountries, sortBy])
 
-  const hasFilters = Boolean(
-    query.trim() ||
-      selectedLevels.length > 0 ||
-      selectedFunding.length > 0 ||
-      selectedCountries.length > 0,
-  )
+  const activeFilterCount =
+    selectedLevels.length + selectedFunding.length + selectedCountries.length
+  const hasFilters = Boolean(query.trim() || activeFilterCount > 0)
 
   function toggleItem<T>(list: T[], value: T, setter: (next: T[]) => void) {
     setter(list.includes(value) ? list.filter((item) => item !== value) : [...list, value])
@@ -302,6 +384,11 @@ export function HomePage({ records, isDevelopment }: HomePageProps) {
 
   function submitSearch(event: FormEvent<HTMLFormElement>) {
     event.preventDefault()
+  }
+
+  function applyFilters() {
+    setMobileFiltersOpen(false)
+    document.getElementById('finder-results')?.scrollIntoView({ behavior: 'smooth', block: 'start' })
   }
 
   return (
@@ -327,111 +414,177 @@ export function HomePage({ records, isDevelopment }: HomePageProps) {
       </div>
 
       <div id="finder-workspace" className="container wrap finder-layout">
-        <aside className="finder-sidebar card" aria-label="Filters">
+        {mobileFiltersOpen ? (
+          <div
+            className="finder-drawer-backdrop"
+            aria-hidden="true"
+            onClick={() => setMobileFiltersOpen(false)}
+          />
+        ) : null}
+
+        <aside
+          id="finder-filters"
+          className={`finder-sidebar card${mobileFiltersOpen ? ' is-open' : ''}`}
+          aria-label="Filters"
+        >
           <div className="finder-sidebar-head">
             <div className="finder-sidebar-title">
               <FilterIcon />
               <h2>Filters</h2>
             </div>
-            <button type="button" className="finder-clear-btn small" onClick={clearAllFilters}>
-              Clear all
-            </button>
+            <div className="finder-sidebar-actions">
+              <button type="button" className="finder-clear-btn small" onClick={clearAllFilters}>
+                Clear all
+              </button>
+              <button
+                type="button"
+                className="finder-drawer-close"
+                aria-label="Close filters"
+                onClick={() => setMobileFiltersOpen(false)}
+              >
+                <CloseIcon />
+              </button>
+            </div>
           </div>
 
-          <details className="finder-filter-group" open>
-            <summary className="finder-filter-summary">Study Level</summary>
-            <div className="finder-filter-list">
-              {levels.map((level) => {
-                const count = records.filter((r) => r.levels.includes(level)).length
-                const checked = selectedLevels.includes(level)
-                return (
-                  <label className="finder-check-row" key={level}>
-                    <span className="finder-filter-label">
-                      <input
-                        type="checkbox"
-                        checked={checked}
-                        onChange={() => toggleItem(selectedLevels, level, setSelectedLevels)}
-                      />
-                      <span>{level}</span>
-                    </span>
-                    <span className="finder-filter-count">{count}</span>
-                  </label>
-                )
-              })}
-            </div>
-          </details>
-
-          <details className="finder-filter-group" open>
-            <summary className="finder-filter-summary">Funding Type</summary>
-            <div className="finder-filter-list">
-              {FUNDING_TYPES.map((funding) => {
-                const count = records.filter((r) => fundingTypeFor(r.coverage) === funding).length
-                const checked = selectedFunding.includes(funding)
-                return (
-                  <label className="finder-check-row" key={funding}>
-                    <span className="finder-filter-label">
-                      <input
-                        type="checkbox"
-                        checked={checked}
-                        onChange={() => toggleItem(selectedFunding, funding, setSelectedFunding)}
-                      />
-                      <span>{funding}</span>
-                    </span>
-                    <span className="finder-filter-count">{count}</span>
-                  </label>
-                )
-              })}
-            </div>
-          </details>
-
-          {countries.length > 0 ? (
+          <div className="finder-sidebar-scroll">
             <details className="finder-filter-group" open>
-              <summary className="finder-filter-summary">Destination Country</summary>
-              <div className="finder-country-search">
-                <SearchIcon />
-                <input
-                  type="search"
-                  aria-label="Search country"
-                  placeholder="Search country..."
-                  value={countrySearch}
-                  onChange={(event) => setCountrySearch(event.target.value)}
-                />
-              </div>
+              <summary className="finder-filter-summary">
+                <span className="finder-summary-label">
+                  <span className="finder-summary-icon">
+                    <CapMiniIcon />
+                  </span>
+                  <span>Study Level</span>
+                </span>
+              </summary>
               <div className="finder-filter-list">
-                {visibleCountries.map((country) => {
-                  const count = records.filter((r) => r.country === country).length
-                  const checked = selectedCountries.includes(country)
+                {levels.map((level) => {
+                  const count = recordsForLevelCounts.filter((r) => r.levels.includes(level)).length
+                  const checked = selectedLevels.includes(level)
                   return (
-                    <label className="finder-check-row" key={country}>
+                    <label
+                      className={`finder-check-row${checked ? ' is-selected' : ''}`}
+                      key={level}
+                    >
                       <span className="finder-filter-label">
                         <input
                           type="checkbox"
                           checked={checked}
-                          onChange={() =>
-                            toggleItem(selectedCountries, country, setSelectedCountries)
-                          }
+                          onChange={() => toggleItem(selectedLevels, level, setSelectedLevels)}
                         />
-                        <span>{country}</span>
+                        <span>{level}</span>
                       </span>
-                      <span className="finder-filter-count">{count}</span>
+                      <span className="finder-count-pill">{count}</span>
                     </label>
                   )
                 })}
               </div>
-              {countries.length > 5 && !countrySearch.trim() ? (
-                <button
-                  type="button"
-                  className="finder-show-more small"
-                  onClick={() => setShowAllCountries((prev) => !prev)}
-                >
-                  {showAllCountries ? 'Show less ▴' : 'Show more ▾'}
-                </button>
-              ) : null}
             </details>
-          ) : null}
+
+            <details className="finder-filter-group" open>
+              <summary className="finder-filter-summary">
+                <span className="finder-summary-label">
+                  <span className="finder-summary-icon">
+                    <WalletIcon />
+                  </span>
+                  <span>Funding Type</span>
+                </span>
+              </summary>
+              <div className="finder-filter-list">
+                {FUNDING_TYPES.map((funding) => {
+                  const count = recordsForFundingCounts.filter(
+                    (r) => fundingTypeFor(r.coverage) === funding,
+                  ).length
+                  const checked = selectedFunding.includes(funding)
+                  const displayLabel = funding === 'Tuition' ? 'Tuition Only' : funding
+                  return (
+                    <label
+                      className={`finder-check-row${checked ? ' is-selected' : ''}`}
+                      key={funding}
+                    >
+                      <span className="finder-filter-label">
+                        <input
+                          type="checkbox"
+                          checked={checked}
+                          onChange={() => toggleItem(selectedFunding, funding, setSelectedFunding)}
+                        />
+                        <span>{displayLabel}</span>
+                      </span>
+                      <span className="finder-count-pill">{count}</span>
+                    </label>
+                  )
+                })}
+              </div>
+            </details>
+
+            {countries.length > 0 ? (
+              <details className="finder-filter-group" open>
+                <summary className="finder-filter-summary">
+                  <span className="finder-summary-label">
+                    <span className="finder-summary-icon">
+                      <GlobePinIcon />
+                    </span>
+                    <span>Destination Country</span>
+                  </span>
+                </summary>
+                <div className="finder-country-search">
+                  <SearchIcon />
+                  <input
+                    type="search"
+                    aria-label="Search country"
+                    placeholder="Search country..."
+                    value={countrySearch}
+                    onChange={(event) => setCountrySearch(event.target.value)}
+                  />
+                </div>
+                <div className="finder-filter-list">
+                  {visibleCountries.map((country) => {
+                    const count = recordsForCountryCounts.filter((r) => r.country === country).length
+                    const checked = selectedCountries.includes(country)
+                    return (
+                      <label
+                        className={`finder-check-row${checked ? ' is-selected' : ''}`}
+                        key={country}
+                      >
+                        <span className="finder-filter-label">
+                          <input
+                            type="checkbox"
+                            checked={checked}
+                            onChange={() =>
+                              toggleItem(selectedCountries, country, setSelectedCountries)
+                            }
+                          />
+                          <span className="finder-flag" aria-hidden="true">
+                            {countryFlag(country)}
+                          </span>
+                          <span>{country}</span>
+                        </span>
+                        <span className="finder-count-pill">{count}</span>
+                      </label>
+                    )
+                  })}
+                </div>
+                {countries.length > 5 && !countrySearch.trim() ? (
+                  <button
+                    type="button"
+                    className="finder-show-more small"
+                    onClick={() => setShowAllCountries((prev) => !prev)}
+                  >
+                    {showAllCountries ? 'Show less ▴' : 'Show more ▾'}
+                  </button>
+                ) : null}
+              </details>
+            ) : null}
+          </div>
+
+          <div className="finder-sidebar-footer">
+            <button type="button" className="btn btn-primary finder-apply-btn" onClick={applyFilters}>
+              Apply Filters ({filteredRecords.length})
+            </button>
+          </div>
         </aside>
 
-        <section className="finder-results card finder-results-shell">
+        <section id="finder-results" className="finder-results card finder-results-shell">
           <form className="search finder-search-inline" role="search" onSubmit={submitSearch}>
             <div className="search-input-wrap">
               <SearchIcon />
@@ -450,6 +603,19 @@ export function HomePage({ records, isDevelopment }: HomePageProps) {
 
           <div className="finder-toolbar">
             <div className="finder-toolbar-left">
+              <button
+                type="button"
+                className="btn btn-secondary finder-mobile-trigger"
+                aria-controls="finder-filters"
+                aria-expanded={mobileFiltersOpen}
+                onClick={() => setMobileFiltersOpen(true)}
+              >
+                <FilterIcon />
+                <span>Filters</span>
+                {activeFilterCount > 0 ? (
+                  <span className="finder-active-badge">{activeFilterCount}</span>
+                ) : null}
+              </button>
               <p className="finder-count-text">
                 <strong>{filteredRecords.length}</strong>{' '}
                 {filteredRecords.length === 1 ? 'scholarship found' : 'scholarships found'}

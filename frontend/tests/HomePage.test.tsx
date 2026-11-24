@@ -46,12 +46,16 @@ describe('HomePage', () => {
 
     expect(screen.getAllByRole('link', { name: /view details/i })).toHaveLength(2)
 
-    await user.click(screen.getByRole('checkbox', { name: /australia/i }))
+    const australiaCheckbox = screen.getByRole('checkbox', { name: /australia/i })
+    await user.click(australiaCheckbox)
+    expect(australiaCheckbox.closest('label')).toHaveClass('is-selected')
     expect(screen.getAllByRole('link', { name: /view details/i })).toHaveLength(1)
     expect(screen.getByRole('heading', { level: 3, name: /australia research award/i })).toBeVisible()
+    expect(screen.getByRole('button', { name: /apply filters \(1\)/i })).toBeInTheDocument()
 
     await user.click(screen.getByRole('button', { name: /clear all/i }))
     expect(screen.getAllByRole('link', { name: /view details/i })).toHaveLength(2)
+    expect(screen.getByRole('button', { name: /apply filters \(2\)/i })).toBeInTheDocument()
   })
 
   it('filters scholarships live when typing in the search bar', async () => {
