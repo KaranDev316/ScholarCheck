@@ -2253,16 +2253,38 @@ dialog::backdrop {
   }
 
   .hero--finder {
-    padding: 14px 0 16px;
+    padding: 20px 0 24px;
+    gap: var(--space-3);
+    text-align: center;
+    justify-items: center;
   }
 
-  .hero-illustration {
+  .hero--finder .hero-illustration {
+    order: -1;
     justify-content: center;
   }
 
+  .hero--finder .hero-copy {
+    display: grid;
+    justify-items: center;
+  }
+
+  .hero--finder h1 {
+    font-size: clamp(1.5rem, 6.2vw, 1.9rem);
+    line-height: 1.18;
+    max-width: 340px;
+  }
+
+  .hero--finder p.lead {
+    font-size: 0.92rem;
+    line-height: 1.5;
+    max-width: 330px;
+    margin: var(--space-2) auto 0;
+  }
+
   .hero-illustration-svg {
-    max-width: 190px;
-    max-height: 112px;
+    max-width: 175px;
+    max-height: 110px;
   }
 }
 
