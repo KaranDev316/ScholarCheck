@@ -23,7 +23,7 @@ describe('App routing', () => {
     expect(
       screen.getByRole('heading', {
         level: 1,
-        name: /find funding\. check the evidence\. decide for yourself/i,
+        name: /find scholarships for your global study journey/i,
       }),
     ).toBeInTheDocument()
     expect(screen.getByRole('button', { name: /skip to content/i })).toBeInTheDocument()
@@ -64,12 +64,11 @@ describe('App routing', () => {
     const user = userEvent.setup()
     render(<App />)
 
-    await user.click(screen.getByRole('link', { name: 'Canada' }))
+    await user.click(screen.getByRole('link', { name: /explore scholarships/i }))
 
     await waitFor(() => {
       expect(screen.getByRole('heading', { level: 1, name: /find scholarships/i })).toBeInTheDocument()
     })
-    expect(screen.getByRole('button', { name: 'Canada' })).toHaveAttribute('aria-pressed', 'true')
-    expect(window.location.hash).toBe('#explore?c=Canada')
+    expect(window.location.hash).toBe('#explore')
   })
 })

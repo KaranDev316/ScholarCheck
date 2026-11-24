@@ -1,13 +1,17 @@
 import { useMemo, useState } from 'react'
 import type { FormEvent } from 'react'
 
-import { Card } from '../components/Card'
-import { CoverageChecklist } from '../components/CoverageChecklist'
+import { TagChip } from '../components/Chips'
 import { UnknownBadge } from '../components/UnknownBadge'
-import { availableCountries } from '../data/filters'
-import { formatAward, formatComponentLabel, formatDate } from '../data/format'
+import { availableCountries, matchesQuery } from '../data/filters'
+import { formatAward, formatDate, formatDeadline } from '../data/format'
 import { fundingTypeFor } from '../data/funding'
-import { FUNDING_TYPES, type Scholarship, type StudyLevel } from '../data/types'
+import {
+  FUNDING_TYPES,
+  type FundingType,
+  type Scholarship,
+  type StudyLevel,
+} from '../data/types'
 import { exploreHref, scholarshipHref } from '../routing/routes'
 
 interface HomePageProps {
@@ -15,7 +19,8 @@ interface HomePageProps {
   isDevelopment: boolean
 }
 
-type SortOption = 'default' | 'title' | 'country'
+type SortOption = 'deadline' | 'title' | 'country'
+type DeadlineFilter = 'upcoming' | 'varies' | 'passed'
 
 const PRIMARY_LEVELS: readonly StudyLevel[] = ["Bachelor's", "Master's", 'PhD']
 
@@ -24,6 +29,15 @@ function SearchIcon() {
     <svg className="search-icon" width="18" height="18" viewBox="0 0 20 20" fill="none" aria-hidden="true">
       <circle cx="9" cy="9" r="6" stroke="currentColor" strokeWidth="1.8" />
       <path d="M13.5 13.5L17.5 17.5" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" />
+    </svg>
+  )
+}
+
+function PlayCircleIcon() {
+  return (
+    <svg width="16" height="16" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+      <circle cx="10" cy="10" r="7.5" stroke="currentColor" strokeWidth="1.6" />
+      <path d="M8.5 7.2L13.2 10L8.5 12.8V7.2Z" fill="currentColor" />
     </svg>
   )
 }
@@ -65,157 +79,313 @@ function GridIcon() {
   )
 }
 
+function CalendarIcon() {
+  return (
+    <svg width="16" height="16" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+      <rect x="3" y="4.5" width="14" height="12.5" rx="2.2" stroke="currentColor" strokeWidth="1.6" />
+      <path d="M3 8.5H17M6.5 2.5V5.5M13.5 2.5V5.5" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" />
+    </svg>
+  )
+}
+
+function UsersIcon() {
+  return (
+    <svg width="16" height="16" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+      <circle cx="8" cy="7" r="2.75" stroke="currentColor" strokeWidth="1.6" />
+      <path
+        d="M3.25 16C3.6 13.4 5.5 11.75 8 11.75C10.5 11.75 12.4 13.4 12.75 16"
+        stroke="currentColor"
+        strokeWidth="1.6"
+        strokeLinecap="round"
+      />
+      <circle cx="13.75" cy="8" r="2" stroke="currentColor" strokeWidth="1.5" />
+      <path d="M14.5 12.1C16 12.5 17 13.8 17.25 15.5" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" />
+    </svg>
+  )
+}
+
+function BookmarkIcon({ filled }: { filled: boolean }) {
+  return (
+    <svg width="16" height="16" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+      <path
+        d="M5.5 3.5H14.5C15.05 3.5 15.5 3.95 15.5 4.5V16.75L10 13.5L4.5 16.75V4.5C4.5 3.95 4.95 3.5 5.5 3.5Z"
+        fill={filled ? 'currentColor' : 'none'}
+        stroke="currentColor"
+        strokeWidth="1.6"
+        strokeLinejoin="round"
+      />
+    </svg>
+  )
+}
+
+function InstitutionIcon() {
+  return (
+    <svg width="15" height="15" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+      <path
+        d="M10 2.5L2.5 6.25V7.75H17.5V6.25L10 2.5ZM4.5 9.25V14.75H6.5V9.25H4.5ZM9 9.25V14.75H11V9.25H9ZM13.5 9.25V14.75H15.5V9.25H13.5ZM2.5 16.25V17.75H17.5V16.25H2.5Z"
+        fill="currentColor"
+      />
+    </svg>
+  )
+}
+
+function GlobePinIcon() {
+  return (
+    <svg width="15" height="15" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+      <path
+        d="M10 2.25C6.82 2.25 4.25 4.82 4.25 8C4.25 12.1 10 17.75 10 17.75C10 17.75 15.75 12.1 15.75 8C15.75 4.82 13.18 2.25 10 2.25ZM10 10.1C8.84 10.1 7.9 9.16 7.9 8C7.9 6.84 8.84 5.9 10 5.9C11.16 5.9 12.1 6.84 12.1 8C12.1 9.16 11.16 10.1 10 10.1Z"
+        fill="currentColor"
+      />
+    </svg>
+  )
+}
+
+function CapMiniIcon() {
+  return (
+    <svg width="13" height="13" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+      <path d="M10 3L2 7.2L10 11.4L16.5 8V13H18V7.2L10 3Z" fill="currentColor" />
+      <path
+        d="M5 10.2V13.8C5 15.1 7.2 16.4 10 16.4C12.8 16.4 15 15.1 15 13.8V10.2L10 12.8L5 10.2Z"
+        fill="currentColor"
+        opacity="0.85"
+      />
+    </svg>
+  )
+}
+
+function HeroIllustration() {
+  return (
+    <div className="hero-illustration" aria-hidden="true">
+      <svg viewBox="0 0 460 280" fill="none" className="hero-illustration-svg">
+        <defs>
+          <linearGradient id="globeGrad" x1="120" y1="20" x2="290" y2="210" gradientUnits="userSpaceOnUse">
+            <stop offset="0%" stopColor="#DCEBFF" />
+            <stop offset="100%" stopColor="#9BC2FF" />
+          </linearGradient>
+          <linearGradient id="capTop" x1="255" y1="65" x2="395" y2="145" gradientUnits="userSpaceOnUse">
+            <stop offset="0%" stopColor="#3B82F6" />
+            <stop offset="100%" stopColor="#1258F0" />
+          </linearGradient>
+          <linearGradient id="bookCover" x1="220" y1="155" x2="415" y2="235" gradientUnits="userSpaceOnUse">
+            <stop offset="0%" stopColor="#2563EB" />
+            <stop offset="100%" stopColor="#1D4ED8" />
+          </linearGradient>
+          <linearGradient id="orbitGrad" x1="70" y1="130" x2="380" y2="110" gradientUnits="userSpaceOnUse">
+            <stop offset="0%" stopColor="#93C5FD" stopOpacity="0.15" />
+            <stop offset="50%" stopColor="#3B82F6" stopOpacity="0.45" />
+            <stop offset="100%" stopColor="#93C5FD" stopOpacity="0.1" />
+          </linearGradient>
+        </defs>
+
+        {/* Soft pedestal glow */}
+        <ellipse cx="315" cy="238" rx="115" ry="22" fill="#CBDDFB" opacity="0.55" />
+
+        {/* Globe */}
+        <circle cx="205" cy="128" r="88" fill="url(#globeGrad)" />
+        <ellipse cx="205" cy="128" rx="46" ry="88" stroke="#FFFFFF" strokeWidth="2" opacity="0.55" />
+        <ellipse cx="205" cy="128" rx="88" ry="30" stroke="#FFFFFF" strokeWidth="2" opacity="0.55" />
+        <path d="M148 84C165 76 184 82 192 94C198 104 185 118 170 116C155 114 139 98 148 84Z" fill="#FFFFFF" opacity="0.55" />
+        <path d="M214 68C234 64 256 78 260 96C264 114 244 128 228 122C212 116 202 88 214 68Z" fill="#FFFFFF" opacity="0.45" />
+        <path d="M168 146C188 140 212 152 214 172C216 188 194 198 176 190C160 182 155 154 168 146Z" fill="#FFFFFF" opacity="0.5" />
+
+        {/* Orbital ring */}
+        <path
+          d="M84 126C105 182 224 214 334 182"
+          stroke="url(#orbitGrad)"
+          strokeWidth="6"
+          strokeLinecap="round"
+        />
+
+        {/* Stacked textbook */}
+        <rect x="225" y="176" width="178" height="44" rx="14" fill="url(#bookCover)" />
+        <rect x="235" y="184" width="162" height="28" rx="8" fill="#EFF6FF" />
+        <path d="M244 194H388M244 202H382" stroke="#BFDBFE" strokeWidth="2.5" strokeLinecap="round" />
+
+        {/* Graduation cap base */}
+        <path d="M266 126V162C266 174 288 184 316 184C344 184 366 174 366 162V126L316 150L266 126Z" fill="#1D4ED8" />
+        {/* Graduation cap mortarboard */}
+        <path d="M316 68L230 108L316 148L402 108L316 68Z" fill="url(#capTop)" />
+        <path d="M316 68L402 108L316 148L316 68Z" fill="#1258F0" opacity="0.35" />
+
+        {/* Gold tassel */}
+        <path d="M316 108L378 124V178" stroke="#F5B82E" strokeWidth="4.5" strokeLinecap="round" strokeLinejoin="round" />
+        <circle cx="316" cy="108" r="5" fill="#F5B82E" />
+        <path d="M371 178H385L388 202H368L371 178Z" fill="#F5B82E" />
+      </svg>
+    </div>
+  )
+}
+
+function countryTheme(country: string): { code: string; tone: string } {
+  const normalized = country.trim().toLowerCase()
+  if (normalized === 'canada') return { code: 'CA', tone: 'ca' }
+  if (normalized === 'australia') return { code: 'AU', tone: 'au' }
+  if (normalized === 'germany') return { code: 'DE', tone: 'de' }
+  if (normalized === 'united kingdom' || normalized === 'uk') return { code: 'UK', tone: 'uk' }
+  if (normalized === 'united states' || normalized === 'usa') return { code: 'US', tone: 'us' }
+  return { code: country.slice(0, 2).toUpperCase(), tone: 'default' }
+}
+
+function providerMonogram(provider: string): string {
+  const words = provider
+    .replace(/[()]/g, ' ')
+    .split(/\s+/)
+    .filter((w) => w.length > 2 && !['the', 'and', 'for', 'of'].includes(w.toLowerCase()))
+  return (words[0]?.[0] ?? 'S').toUpperCase() + (words[1]?.[0] ?? 'C').toUpperCase()
+}
+
+function deadlineBucket(record: Scholarship): DeadlineFilter {
+  const formatted = formatDeadline(record.deadline)
+  if (formatted.badgeTone === 'closed') return 'passed'
+  if (record.deadline?.type === 'fixed' && record.deadline.date) return 'upcoming'
+  return 'varies'
+}
+
 export function HomePage({ records, isDevelopment }: HomePageProps) {
   const [query, setQuery] = useState('')
+  const [selectedLevels, setSelectedLevels] = useState<StudyLevel[]>([])
+  const [selectedFunding, setSelectedFunding] = useState<FundingType[]>([])
+  const [selectedCountries, setSelectedCountries] = useState<string[]>([])
+  const [selectedDeadline, setSelectedDeadline] = useState<DeadlineFilter | ''>('')
   const [countrySearch, setCountrySearch] = useState('')
+  const [showAllCountries, setShowAllCountries] = useState(false)
+  const [sortBy, setSortBy] = useState<SortOption>('deadline')
   const [viewMode, setViewMode] = useState<'list' | 'grid'>('list')
-  const [sortBy, setSortBy] = useState<SortOption>('default')
+  const [savedIds, setSavedIds] = useState<string[]>([])
+  const [showHowItWorks, setShowHowItWorks] = useState(false)
 
   const countries = availableCountries(records)
-  const visibleCountries = useMemo(() => {
-    const term = countrySearch.trim().toLowerCase()
-    if (!term) return countries
-    return countries.filter((country) => country.toLowerCase().includes(term))
-  }, [countries, countrySearch])
-
   const hasResearchFallback = records.some((record) => record.levels.includes('Research degree'))
   const levels: readonly StudyLevel[] = hasResearchFallback
     ? [...PRIMARY_LEVELS, 'Research degree']
     : PRIMARY_LEVELS
 
-  const sortedRecords = useMemo(() => {
+  const visibleCountries = useMemo(() => {
+    const term = countrySearch.trim().toLowerCase()
+    const matched = term
+      ? countries.filter((country) => country.toLowerCase().includes(term))
+      : countries
+    return showAllCountries || term ? matched : matched.slice(0, 5)
+  }, [countries, countrySearch, showAllCountries])
+
+  const filteredRecords = useMemo(() => {
+    const base = records.filter((record) => {
+      if (query.trim() && !matchesQuery(record, query)) return false
+      if (selectedLevels.length > 0 && !selectedLevels.some((l) => record.levels.includes(l))) {
+        return false
+      }
+      if (selectedFunding.length > 0) {
+        const ft = fundingTypeFor(record.coverage)
+        if (!ft || !selectedFunding.includes(ft)) return false
+      }
+      if (selectedCountries.length > 0 && !selectedCountries.includes(record.country)) {
+        return false
+      }
+      if (selectedDeadline && deadlineBucket(record) !== selectedDeadline) {
+        return false
+      }
+      return true
+    })
+
     if (sortBy === 'title') {
-      return [...records].sort((a, b) => a.title.localeCompare(b.title))
+      return [...base].sort((a, b) => a.title.localeCompare(b.title))
     }
     if (sortBy === 'country') {
-      return [...records].sort(
+      return [...base].sort(
         (a, b) => a.country.localeCompare(b.country) || a.title.localeCompare(b.title),
       )
     }
-    return records
-  }, [records, sortBy])
+    // deadline: fixed upcoming dates first, then others
+    return [...base].sort((a, b) => {
+      const aDate = a.deadline?.type === 'fixed' && a.deadline.date ? a.deadline.date : '9999-99-99'
+      const bDate = b.deadline?.type === 'fixed' && b.deadline.date ? b.deadline.date : '9999-99-99'
+      return aDate.localeCompare(bDate) || a.title.localeCompare(b.title)
+    })
+  }, [records, query, selectedLevels, selectedFunding, selectedCountries, selectedDeadline, sortBy])
 
-  const sample = records[0]
-  const sampleAward = sample?.headline
-    ? formatAward(
-        sample.headline.amount,
-        sample.headline.currency !== undefined ? sample.headline.currency : sample.currency,
-        sample.headline.basis,
-      )
-    : null
-  const sampleComponentLabel = sample?.headline
-    ? formatComponentLabel(sample.headline.component, sample.headline.basis)
-    : null
+  const hasFilters = Boolean(
+    query.trim() ||
+      selectedLevels.length > 0 ||
+      selectedFunding.length > 0 ||
+      selectedCountries.length > 0 ||
+      selectedDeadline,
+  )
+
+  function toggleItem<T>(list: T[], value: T, setter: (next: T[]) => void) {
+    setter(list.includes(value) ? list.filter((item) => item !== value) : [...list, value])
+  }
+
+  function clearAllFilters() {
+    setQuery('')
+    setSelectedLevels([])
+    setSelectedFunding([])
+    setSelectedCountries([])
+    setSelectedDeadline('')
+    setCountrySearch('')
+  }
 
   function submitSearch(event: FormEvent<HTMLFormElement>) {
     event.preventDefault()
-    window.location.hash = exploreHref({ q: query.trim() }).replace(/^#/, '')
+    window.location.hash = exploreHref({
+      q: query.trim(),
+      country: selectedCountries[0] ?? '',
+      level: selectedLevels[0] ?? '',
+      funding: selectedFunding[0] ?? '',
+    }).replace(/^#/, '')
   }
-
-  const gridClass =
-    viewMode === 'list'
-      ? 'card-list'
-      : sortedRecords.length === 2
-        ? 'card-grid card-grid--two'
-        : 'card-grid'
 
   return (
     <>
       <div className="herobg">
-        <div className="hero-backdrop" aria-hidden="true">
-          <svg viewBox="0 0 600 360" fill="none">
-            <circle cx="430" cy="175" r="145" stroke="currentColor" strokeWidth="1.5" opacity="0.16" />
-            <ellipse cx="430" cy="175" rx="78" ry="145" stroke="currentColor" strokeWidth="1.2" opacity="0.13" />
-            <ellipse cx="430" cy="175" rx="145" ry="52" stroke="currentColor" strokeWidth="1.2" opacity="0.13" />
-            <path
-              d="M240 235C310 140 435 90 565 120"
-              stroke="currentColor"
-              strokeWidth="2"
-              strokeDasharray="6 6"
-              opacity="0.22"
-            />
-          </svg>
-        </div>
-
         <div className="container wrap">
-          <div className="hero">
+          <div className="hero hero--finder">
             <div className="hero-copy">
               <h1>
-                <span className="line">Find funding.</span>{' '}
-                <span className="line">Check the evidence.</span>{' '}
-                <span className="line">Decide for yourself.</span>
+                <span className="line">Find Scholarships</span>{' '}
+                <span className="line">for Your Global Study Journey</span>
               </h1>
               <p className="lead">
-                Every scholarship shows exact official wording, source-checked funding details and
-                visible unknowns.
+                Discover fully funded and partial scholarships for Bachelor&apos;s, Master&apos;s
+                and PhD programs around the world — backed by official sources and transparent
+                funding details.
               </p>
               <div className="hero-actions">
                 <a className="btn btn-primary" href="#explore">
                   Explore Scholarships <span aria-hidden="true">→</span>
                 </a>
-                <a className="btn btn-secondary" href="#finder-workspace">
-                  Jump to filters
-                </a>
+                <button
+                  type="button"
+                  className="btn btn-secondary"
+                  aria-expanded={showHowItWorks}
+                  onClick={() => setShowHowItWorks((open) => !open)}
+                >
+                  <PlayCircleIcon />
+                  <span>How It Works</span>
+                </button>
               </div>
-              <p className="small muted hero-note">No account needed.</p>
+              {showHowItWorks ? (
+                <div className="how-it-works-note">
+                  Every listing links to the official provider page, separates funding components
+                  clearly, and marks unstated details honestly as &ldquo;Not stated&rdquo;.
+                </div>
+              ) : null}
             </div>
 
-            {sample ? (
-              <div className="schcard card" aria-label="Example record from the catalogue">
-                <div className="schcard-top">
-                  <div className="sm">
-                    {sample.provider}, {sample.country}
-                  </div>
-                  {isDevelopment ? <UnknownBadge label="Development preview" /> : null}
-                </div>
-                <div className="st">{sample.title}</div>
-                {sampleAward ? (
-                  <div className="schcard-award">
-                    {sampleComponentLabel ? (
-                      <div className="amount-label sm">{sampleComponentLabel}</div>
-                    ) : null}
-                    <div
-                      className={`sa amount-value${sampleAward.currencyNote ? ' amount-value-unconfirmed' : ''}`}
-                    >
-                      {sampleAward.amountText}
-                    </div>
-                    {sampleAward.qualifierText ? (
-                      <div className="sm amount-basis">{sampleAward.qualifierText}</div>
-                    ) : null}
-                    {sampleAward.currencyNote ? (
-                      <div className="sm award-note">{sampleAward.currencyNote}</div>
-                    ) : null}
-                  </div>
-                ) : null}
-                {sample.sourceCheck ? (
-                  <p className="small sm">
-                    Source checked {formatDate(sample.sourceCheck.checkedAt)}
-                  </p>
-                ) : null}
-                <CoverageChecklist coverage={sample.coverage} compact />
-              </div>
-            ) : (
-              <div className="schcard card" aria-label="Catalogue status">
-                <div className="st">No published scholarships yet</div>
-                <div className="sm">
-                  Records appear here once they pass the evidence checks and are published.
-                </div>
-              </div>
-            )}
+            <HeroIllustration />
           </div>
         </div>
       </div>
 
       <div id="finder-workspace" className="container wrap finder-layout">
-        <aside className="finder-sidebar card" aria-label="Quick filters">
+        <aside className="finder-sidebar card" aria-label="Filters">
           <div className="finder-sidebar-head">
             <div className="finder-sidebar-title">
               <FilterIcon />
               <h2>Filters</h2>
             </div>
-            <a className="finder-clear-link small" href="#explore">
+            <button type="button" className="finder-clear-btn small" onClick={clearAllFilters}>
               Clear all
-            </a>
+            </button>
           </div>
 
           <details className="finder-filter-group" open>
@@ -223,18 +393,19 @@ export function HomePage({ records, isDevelopment }: HomePageProps) {
             <div className="finder-filter-list">
               {levels.map((level) => {
                 const count = records.filter((r) => r.levels.includes(level)).length
+                const checked = selectedLevels.includes(level)
                 return (
-                  <a className="finder-filter-link" key={level} href={exploreHref({ level })}>
+                  <label className="finder-check-row" key={level}>
                     <span className="finder-filter-label">
-                      <span className="finder-checkbox" aria-hidden="true" />
+                      <input
+                        type="checkbox"
+                        checked={checked}
+                        onChange={() => toggleItem(selectedLevels, level, setSelectedLevels)}
+                      />
                       <span>{level}</span>
                     </span>
-                    {records.length > 0 ? (
-                      <span className="finder-filter-count" aria-hidden="true">
-                        {count}
-                      </span>
-                    ) : null}
-                  </a>
+                    <span className="finder-filter-count">{count}</span>
+                  </label>
                 )
               })}
             </div>
@@ -245,18 +416,19 @@ export function HomePage({ records, isDevelopment }: HomePageProps) {
             <div className="finder-filter-list">
               {FUNDING_TYPES.map((funding) => {
                 const count = records.filter((r) => fundingTypeFor(r.coverage) === funding).length
+                const checked = selectedFunding.includes(funding)
                 return (
-                  <a className="finder-filter-link" key={funding} href={exploreHref({ funding })}>
+                  <label className="finder-check-row" key={funding}>
                     <span className="finder-filter-label">
-                      <span className="finder-checkbox" aria-hidden="true" />
+                      <input
+                        type="checkbox"
+                        checked={checked}
+                        onChange={() => toggleItem(selectedFunding, funding, setSelectedFunding)}
+                      />
                       <span>{funding}</span>
                     </span>
-                    {records.length > 0 ? (
-                      <span className="finder-filter-count" aria-hidden="true">
-                        {count}
-                      </span>
-                    ) : null}
-                  </a>
+                    <span className="finder-filter-count">{count}</span>
+                  </label>
                 )
               })}
             </div>
@@ -269,7 +441,7 @@ export function HomePage({ records, isDevelopment }: HomePageProps) {
                 <SearchIcon />
                 <input
                   type="search"
-                  aria-label="Filter destination countries"
+                  aria-label="Search country"
                   placeholder="Search country..."
                   value={countrySearch}
                   onChange={(event) => setCountrySearch(event.target.value)}
@@ -278,25 +450,83 @@ export function HomePage({ records, isDevelopment }: HomePageProps) {
               <div className="finder-filter-list">
                 {visibleCountries.map((country) => {
                   const count = records.filter((r) => r.country === country).length
+                  const checked = selectedCountries.includes(country)
                   return (
-                    <a className="finder-filter-link" key={country} href={exploreHref({ country })}>
+                    <label className="finder-check-row" key={country}>
                       <span className="finder-filter-label">
-                        <span className="finder-checkbox" aria-hidden="true" />
+                        <input
+                          type="checkbox"
+                          checked={checked}
+                          onChange={() =>
+                            toggleItem(selectedCountries, country, setSelectedCountries)
+                          }
+                        />
                         <span>{country}</span>
                       </span>
-                      <span className="finder-filter-count" aria-hidden="true">
-                        {count}
-                      </span>
-                    </a>
+                      <span className="finder-filter-count">{count}</span>
+                    </label>
                   )
                 })}
               </div>
+              {countries.length > 5 && !countrySearch.trim() ? (
+                <button
+                  type="button"
+                  className="finder-show-more small"
+                  onClick={() => setShowAllCountries((prev) => !prev)}
+                >
+                  {showAllCountries ? 'Show less ▴' : 'Show more ▾'}
+                </button>
+              ) : null}
             </details>
           ) : null}
+
+          <details className="finder-filter-group">
+            <summary className="finder-filter-summary">Field of Study</summary>
+            <p className="small muted finder-empty-hint">
+              All fields included in the current catalogue.
+            </p>
+          </details>
+
+          <details className="finder-filter-group">
+            <summary className="finder-filter-summary">Application Deadline</summary>
+            <div className="finder-filter-list">
+              {(
+                [
+                  ['upcoming', 'Published date'],
+                  ['varies', 'Varies by institution'],
+                  ['passed', 'Date passed'],
+                ] as const
+              ).map(([bucket, label]) => {
+                const count = records.filter((r) => deadlineBucket(r) === bucket).length
+                return (
+                  <label className="finder-check-row" key={bucket}>
+                    <span className="finder-filter-label">
+                      <input
+                        type="checkbox"
+                        checked={selectedDeadline === bucket}
+                        onChange={() =>
+                          setSelectedDeadline(selectedDeadline === bucket ? '' : bucket)
+                        }
+                      />
+                      <span>{label}</span>
+                    </span>
+                    <span className="finder-filter-count">{count}</span>
+                  </label>
+                )
+              })}
+            </div>
+          </details>
+
+          <details className="finder-filter-group">
+            <summary className="finder-filter-summary">Duration</summary>
+            <p className="small muted finder-empty-hint">
+              Duration details are shown inside each scholarship&apos;s funding breakdown.
+            </p>
+          </details>
         </aside>
 
-        <section className="finder-results">
-          <form className="search finder-search-bar" role="search" onSubmit={submitSearch}>
+        <section className="finder-results card finder-results-shell">
+          <form className="search finder-search-inline" role="search" onSubmit={submitSearch}>
             <div className="search-input-wrap">
               <SearchIcon />
               <input
@@ -314,51 +544,48 @@ export function HomePage({ records, isDevelopment }: HomePageProps) {
 
           <div className="finder-toolbar">
             <div className="finder-toolbar-left">
-              <h2>{isDevelopment ? 'Development preview scholarships' : 'Published scholarships'}</h2>
-              {records.length > 0 ? (
-                <span className="finder-total-pill small muted">
-                  {records.length} {records.length === 1 ? 'scholarship' : 'scholarships'}
-                </span>
-              ) : null}
+              <p className="finder-count-text">
+                <strong>{filteredRecords.length}</strong>{' '}
+                {filteredRecords.length === 1 ? 'scholarship found' : 'scholarships found'}
+              </p>
+              {isDevelopment ? <UnknownBadge label="Development preview" /> : null}
             </div>
 
-            {records.length > 1 ? (
-              <div className="finder-toolbar-right">
-                <label className="finder-sort">
-                  <span className="small muted">Sort by:</span>
-                  <select
-                    aria-label="Sort scholarships"
-                    value={sortBy}
-                    onChange={(event) => setSortBy(event.target.value as SortOption)}
-                  >
-                    <option value="default">Featured</option>
-                    <option value="title">Title (A–Z)</option>
-                    <option value="country">Country (A–Z)</option>
-                  </select>
-                </label>
+            <div className="finder-toolbar-right">
+              <label className="finder-sort">
+                <span className="small muted">Sort by:</span>
+                <select
+                  aria-label="Sort scholarships"
+                  value={sortBy}
+                  onChange={(event) => setSortBy(event.target.value as SortOption)}
+                >
+                  <option value="deadline">Deadline (Earliest)</option>
+                  <option value="title">Title (A–Z)</option>
+                  <option value="country">Country (A–Z)</option>
+                </select>
+              </label>
 
-                <div className="view-toggle" role="group" aria-label="Layout view">
-                  <button
-                    type="button"
-                    className={`view-toggle-btn${viewMode === 'grid' ? ' is-active' : ''}`}
-                    aria-pressed={viewMode === 'grid'}
-                    aria-label="Grid view"
-                    onClick={() => setViewMode('grid')}
-                  >
-                    <GridIcon />
-                  </button>
-                  <button
-                    type="button"
-                    className={`view-toggle-btn${viewMode === 'list' ? ' is-active' : ''}`}
-                    aria-pressed={viewMode === 'list'}
-                    aria-label="List view"
-                    onClick={() => setViewMode('list')}
-                  >
-                    <ListIcon />
-                  </button>
-                </div>
+              <div className="view-toggle" role="group" aria-label="Layout view">
+                <button
+                  type="button"
+                  className={`view-toggle-btn${viewMode === 'grid' ? ' is-active' : ''}`}
+                  aria-pressed={viewMode === 'grid'}
+                  aria-label="Grid view"
+                  onClick={() => setViewMode('grid')}
+                >
+                  <GridIcon />
+                </button>
+                <button
+                  type="button"
+                  className={`view-toggle-btn${viewMode === 'list' ? ' is-active' : ''}`}
+                  aria-pressed={viewMode === 'list'}
+                  aria-label="List view"
+                  onClick={() => setViewMode('list')}
+                >
+                  <ListIcon />
+                </button>
               </div>
-            ) : null}
+            </div>
           </div>
 
           {records.length === 0 ? (
@@ -369,36 +596,154 @@ export function HomePage({ records, isDevelopment }: HomePageProps) {
                 they are published.
               </p>
             </div>
-          ) : sortedRecords.length === 1 && sample ? (
-            <div className="published-compact-row card">
-              <div className="compact-row-main">
-                <h3>
-                  <a href={scholarshipHref(sample.id)}>{sample.title}</a>
-                </h3>
-                {isDevelopment ? <UnknownBadge label="Development preview" /> : null}
-              </div>
-              {sampleAward ? (
-                <div className="compact-row-amount">
-                  <span className="amount-value">{sampleAward.inlineText}</span>
-                  {sampleAward.currencyNote ? (
-                    <span className="small muted award-note">{sampleAward.currencyNote}</span>
-                  ) : null}
-                </div>
+          ) : filteredRecords.length === 0 ? (
+            <div className="state state-empty">
+              <h3>No scholarships match these filters</h3>
+              <p className="muted">Try removing one of your selected filters or clearing your search.</p>
+              {hasFilters ? (
+                <button type="button" className="btn btn-primary" onClick={clearAllFilters}>
+                  Clear filters
+                </button>
               ) : null}
-              <a className="btn btn-primary" href={scholarshipHref(sample.id)}>
-                See details
-              </a>
             </div>
           ) : (
-            <div className={gridClass}>
-              {sortedRecords.map((record) => (
-                <Card
-                  key={record.id}
-                  record={record}
-                  isDevelopment={isDevelopment}
-                  layout={viewMode}
-                />
-              ))}
+            <div className={viewMode === 'list' ? 'finder-card-list' : 'finder-card-grid'}>
+              {filteredRecords.map((record) => {
+                const href = scholarshipHref(record.id)
+                const fundingType = fundingTypeFor(record.coverage)
+                const theme = countryTheme(record.country)
+                const monogram = providerMonogram(record.provider)
+                const deadline = formatDeadline(record.deadline)
+                const award = record.headline
+                  ? formatAward(
+                      record.headline.amount,
+                      record.headline.currency !== undefined
+                        ? record.headline.currency
+                        : record.currency,
+                      record.headline.basis,
+                    )
+                  : null
+                const isSaved = savedIds.includes(record.id)
+
+                return (
+                  <article
+                    key={record.id}
+                    className={`finder-card finder-card--${viewMode}`}
+                  >
+                    <a
+                      className={`scholarship-thumb scholarship-thumb--${theme.tone}`}
+                      href={href}
+                      tabIndex={-1}
+                      aria-hidden="true"
+                    >
+                      <span className="scholarship-thumb-code">{theme.code}</span>
+                      <span className="scholarship-thumb-monogram">{monogram}</span>
+                      <svg
+                        className="scholarship-thumb-art"
+                        viewBox="0 0 160 112"
+                        fill="none"
+                        aria-hidden="true"
+                      >
+                        <circle cx="132" cy="24" r="34" fill="currentColor" opacity="0.12" />
+                        <path
+                          d="M22 92H138M38 92V56L80 36L122 56V92M56 92V68H68V92M92 92V68H104V92M74 62H86V74H74V62Z"
+                          stroke="currentColor"
+                          strokeWidth="2.5"
+                          strokeLinecap="round"
+                          strokeLinejoin="round"
+                          opacity="0.28"
+                        />
+                      </svg>
+                    </a>
+
+                    <div className="finder-card-body">
+                      <h3 className="finder-card-title">
+                        <a href={href}>{record.title}</a>
+                      </h3>
+
+                      <div className="meta small muted scholarship-card-meta">
+                        <span className="meta-item">
+                          <GlobePinIcon />
+                          <span>{record.country}</span>
+                        </span>
+                        <span aria-hidden="true" className="meta-sep">
+                          |
+                        </span>
+                        <span className="meta-item">
+                          <InstitutionIcon />
+                          <span>{record.provider}</span>
+                        </span>
+                      </div>
+
+                      <div className="tags">
+                        {fundingType === 'Fully funded' ? (
+                          <span className="tag tag-fully-funded">Fully funded</span>
+                        ) : fundingType ? (
+                          <TagChip>{fundingType}</TagChip>
+                        ) : null}
+                        {record.levels.map((level) => (
+                          <span className="tag tag-level" key={level}>
+                            <CapMiniIcon />
+                            <span>{level}</span>
+                          </span>
+                        ))}
+                        {record.tags.map((tag) => (
+                          <TagChip key={tag}>{tag}</TagChip>
+                        ))}
+                      </div>
+
+                      <p className="finder-card-summary small muted">{record.summary}</p>
+                    </div>
+
+                    <div className="finder-card-right">
+                      <div className="finder-card-right-top">
+                        <div className="finder-meta-block">
+                          <span className="finder-meta-icon">
+                            <CalendarIcon />
+                          </span>
+                          <div>
+                            <div className="finder-meta-label">Deadline</div>
+                            <div className="finder-meta-value">
+                              {deadline.text ?? deadline.badgeLabel}
+                            </div>
+                          </div>
+                        </div>
+                        <button
+                          type="button"
+                          className={`finder-bookmark-btn${isSaved ? ' is-saved' : ''}`}
+                          aria-label={isSaved ? `Remove ${record.title} from saved` : `Save ${record.title}`}
+                          aria-pressed={isSaved}
+                          onClick={() => toggleItem(savedIds, record.id, setSavedIds)}
+                        >
+                          <BookmarkIcon filled={isSaved} />
+                        </button>
+                      </div>
+
+                      <div className="finder-meta-block">
+                        <span className="finder-meta-icon">
+                          <UsersIcon />
+                        </span>
+                        <div>
+                          <div className="finder-meta-label">
+                            {award ? (record.headline?.component ?? 'Award') : 'Source check'}
+                          </div>
+                          <div className="finder-meta-subvalue">
+                            {award
+                              ? award.amountText
+                              : record.sourceCheck
+                                ? `Checked ${formatDate(record.sourceCheck.checkedAt)}`
+                                : 'Not source checked yet'}
+                          </div>
+                        </div>
+                      </div>
+
+                      <a className="btn btn-pill-outline finder-view-btn" href={href}>
+                        View Details <span aria-hidden="true">→</span>
+                      </a>
+                    </div>
+                  </article>
+                )
+              })}
             </div>
           )}
         </section>

@@ -10,7 +10,7 @@
    Light/dark follow the visitor's system setting. */
 
 :root {
-  color-scheme: light dark;
+  color-scheme: light;
 
   /* Brand (royal blue primary + deep navy ink) */
   --primary: #1258F0;
@@ -85,51 +85,6 @@
 
   --shadow-card: 0 1px 2px rgba(15, 23, 42, 0.04), 0 6px 18px rgba(18, 88, 240, 0.05);
   --shadow-card-hover: 0 4px 12px rgba(15, 23, 42, 0.06), 0 12px 28px rgba(18, 88, 240, 0.09);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --primary: #3B82F6;
-    --primary-hover: #2563EB;
-    --on-primary: #FFFFFF;
-    --primary-soft: #172544;
-    --primary-soft-text: #93C5FD;
-    --primary-soft-border: #273D6B;
-
-    --gold: #3B82F6;
-    --on-gold: #FFFFFF;
-
-    --bg: #0B1224;
-    --surface: #111C34;
-    --surface-subtle: #162340;
-    --surface-border: #243354;
-    --hero-bg: linear-gradient(135deg, #0E1930 0%, #111C34 55%, #152547 100%);
-    --text: #F1F5F9;
-    --text-muted: #94A3B8;
-    --link: #60A5FA;
-    --focus-ring: #93C5FD;
-
-    --band-bg: #080E1D;
-    --band-text: #F8FAFC;
-    --band-muted: #CBD5E1;
-
-    --unknown-bg: #3A2D0E;
-    --unknown-stripe: #4A3A14;
-    --unknown-text: #FFE7A3;
-    --unknown-border: #B8902A;
-
-    --covered-bg: #123624;
-    --covered-text: #A7F3D0;
-    --covered-border: #1F5B3C;
-    --danger-bg: #4A1A22;
-    --danger-text: #FFC9CF;
-    --notice-bg: #172544;
-    --notice-text: #93C5FD;
-    --notice-border: #273D6B;
-
-    --shadow-card: none;
-    --shadow-card-hover: none;
-  }
 }
 
 /* ---------- Base ---------- */
