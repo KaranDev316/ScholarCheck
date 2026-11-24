@@ -13,7 +13,7 @@ export function SiteFooter() {
       .catch(() => {})
   }, [])
   return (
-    <footer className="band site-footer">
+    <footer className="site-footer">
       <div className="container wrap">
         ScholarCheck shows what official sources say. It is not an eligibility decision and does not
         predict awards. Confirm details with the provider before applying.

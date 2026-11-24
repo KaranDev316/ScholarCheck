@@ -4,28 +4,37 @@
 @font-face { font-family: "Source Serif 4"; src: url("/fonts/SourceSerif4-Variable.woff2") format("woff2"); font-weight: 200 900; font-style: normal; font-display: swap; }
 @font-face { font-family: "Source Serif 4"; src: url("/fonts/SourceSerif4-Italic-Variable.woff2") format("woff2"); font-weight: 200 900; font-style: italic; font-display: swap; }
 
-/* ScholarCheck design tokens. Source of truth: docs/UI-SPEC.md and docs/PRP.md.
-   Light/dark follow the visitor's system setting. There is no theme switch. */
+/* ScholarCheck design tokens.
+   Light-blue / white + royal blue palette aligned with docs/design/ mockups,
+   preserving ScholarCheck's evidence-first status treatments.
+   Light/dark follow the visitor's system setting. */
 
 :root {
   color-scheme: light dark;
 
-  /* Brand (fixed in both themes) */
-  --navy: #0D173B;
-  --gold: #D4AF37;
-  --on-gold: #0D173B;           /* navy on gold ~7:1 */
+  /* Brand (royal blue primary + deep navy ink) */
+  --primary: #1258F0;
+  --primary-hover: #0D47CC;
+  --on-primary: #FFFFFF;           /* white on royal blue ~5.6:1 */
+  --primary-soft: #EBF2FF;
+  --primary-soft-text: #1248C4;    /* ~7.4:1 on --primary-soft */
+  --primary-soft-border: #C7DBFF;
+
+  --navy: #0F172A;
+  --gold: #1258F0;                 /* legacy alias mapped to primary blue */
+  --on-gold: #FFFFFF;
 
   /* Type */
   --font-heading: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
   --font-body: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-  --font-quote: "Source Serif 4", Georgia, "Times New Roman", serif; /* official wording + wordmark only */
+  --font-quote: "Source Serif 4", Georgia, "Times New Roman", serif; /* official wording quotes */
   --text-sm: 0.875rem;   /* 14 */
   --text-base: 1rem;     /* 16 */
   --text-md: 1.125rem;   /* 18 */
   --text-lg: 1.375rem;   /* 22 */
   --text-xl: 1.75rem;    /* 28 */
   --text-2xl: 2.5rem;    /* 40 */
-  --text-hero: clamp(2.5rem, 2rem + 2vw, 3.25rem); /* 40 -> 52 */
+  --text-hero: clamp(2.25rem, 1.8rem + 2vw, 3.125rem); /* 36 -> 50 */
   --leading-body: 1.5;
   --leading-heading: 1.2;
 
@@ -34,71 +43,92 @@
   --space-6: 24px; --space-8: 32px; --space-12: 48px; --space-16: 64px;
 
   /* Shape */
-  --radius-card: 12px;
-  --radius-button: 8px;
+  --radius-card: 16px;
+  --radius-button: 10px;
   --radius-chip: 999px;
   --tap-target: 44px;
-  --content-max: 1120px;
+  --content-max: 1180px;
   --reading-max: 720px;
 
   /* Surfaces: light theme */
-  --bg: #F8F9FA;
-  --surface: #FFFFFF;           /* cards */
-  --surface-border: #D9DDE8;    /* >=3:1 against bg for UI edges is met by the card shadow + border pairing */
-  --text: #0D173B;
-  --text-muted: #4A5372;        /* ~7:1 on white */
-  --link: #0D173B;
-  --focus-ring: #0D173B;        /* navy outline per PRP */
+  --bg: #F4F7FC;
+  --surface: #FFFFFF;
+  --surface-subtle: #F8FAFE;
+  --surface-border: #DDE5F3;
+  --hero-bg: linear-gradient(135deg, #EDF4FF 0%, #F7FAFF 55%, #E4EEFF 100%);
+  --text: #0F172A;
+  --text-muted: #4B5568;           /* ~7.4:1 on white */
+  --link: #1258F0;
+  --focus-ring: #1258F0;
 
-  /* Bands that stay navy in both themes (header, hero, footer, source-check) */
-  --band-bg: #0D173B;
-  --band-text: #F8F9FA;
-  --band-muted: #C3CAE3;        /* ~9:1 on navy */
-  --band-focus-ring: #F8F9FA;   /* navy ring would vanish on navy */
+  /* Dark accent panels (source-check panel, toast) */
+  --band-bg: #0F1D3A;
+  --band-text: #F8FAFC;
+  --band-muted: #CBD5E1;           /* ~11:1 on --band-bg */
+  --band-focus-ring: #93C5FD;
 
-  /* Unknown / "Not specified" (amber hatch, readable text) */
-  --unknown-bg: #FFF3D1;
-  --unknown-stripe: #F2D98A;
-  --unknown-text: #5A3A00;      /* ~9:1 on --unknown-bg */
-  --unknown-border: #C99A1B;
+  /* Unknown / "Not stated" (amber hatch, readable dark text) */
+  --unknown-bg: #FFF6DC;
+  --unknown-stripe: #F5E0A0;
+  --unknown-text: #5C3A00;         /* ~9:1 on --unknown-bg */
+  --unknown-border: #D9A726;
 
   /* Status (always paired with text/icon) */
-  --covered-bg: #E3F4E8;
-  --covered-text: #0F4D25;
-  --danger-bg: #FDE7E7;
-  --danger-text: #8A1C1C;
-  --notice-bg: #E6EBF8;
-  --notice-text: #0D173B;
+  --covered-bg: #E6F7ED;
+  --covered-text: #116137;         /* ~7.1:1 on --covered-bg */
+  --covered-border: #B8E6CB;
+  --danger-bg: #FEECEC;
+  --danger-text: #9B1C1C;
+  --notice-bg: #EBF2FF;
+  --notice-text: #1248C4;
+  --notice-border: #C7DBFF;
 
-  --shadow-card: 0 1px 2px rgba(13, 23, 59, 0.08), 0 4px 12px rgba(13, 23, 59, 0.06);
+  --shadow-card: 0 1px 2px rgba(15, 23, 42, 0.04), 0 6px 18px rgba(18, 88, 240, 0.05);
+  --shadow-card-hover: 0 4px 12px rgba(15, 23, 42, 0.06), 0 12px 28px rgba(18, 88, 240, 0.09);
 }
 
 @media (prefers-color-scheme: dark) {
   :root {
-    /* Page is slightly lighter than the navy hero so the hero still reads as a band */
-    --bg: #131D47;
-    --surface: #1B2760;
-    --surface-border: #3A4784;  /* >=3:1 against surface/bg */
-    --text: #F8F9FA;
-    --text-muted: #BAC2DE;      /* ~7:1 on --surface */
-    --link: #E8C95F;
-    --focus-ring: #F8F9FA;      /* light ring on dark surfaces */
+    --primary: #3B82F6;
+    --primary-hover: #2563EB;
+    --on-primary: #FFFFFF;
+    --primary-soft: #172544;
+    --primary-soft-text: #93C5FD;
+    --primary-soft-border: #273D6B;
 
-    --band-bg: #0D173B;
+    --gold: #3B82F6;
+    --on-gold: #FFFFFF;
 
-    --unknown-bg: #3A2F10;
-    --unknown-stripe: #4A3C14;
-    --unknown-text: #FFE7A3;    /* ~10:1 on --unknown-bg */
+    --bg: #0B1224;
+    --surface: #111C34;
+    --surface-subtle: #162340;
+    --surface-border: #243354;
+    --hero-bg: linear-gradient(135deg, #0E1930 0%, #111C34 55%, #152547 100%);
+    --text: #F1F5F9;
+    --text-muted: #94A3B8;
+    --link: #60A5FA;
+    --focus-ring: #93C5FD;
+
+    --band-bg: #080E1D;
+    --band-text: #F8FAFC;
+    --band-muted: #CBD5E1;
+
+    --unknown-bg: #3A2D0E;
+    --unknown-stripe: #4A3A14;
+    --unknown-text: #FFE7A3;
     --unknown-border: #B8902A;
 
-    --covered-bg: #143A26;
-    --covered-text: #B7EACB;
+    --covered-bg: #123624;
+    --covered-text: #A7F3D0;
+    --covered-border: #1F5B3C;
     --danger-bg: #4A1A22;
     --danger-text: #FFC9CF;
-    --notice-bg: #243073;
-    --notice-text: #F8F9FA;
+    --notice-bg: #172544;
+    --notice-text: #93C5FD;
+    --notice-border: #273D6B;
 
     --shadow-card: none;
+    --shadow-card-hover: none;
   }
 }
 
@@ -144,8 +174,8 @@ a { color: var(--link); }
 .band .muted { color: var(--band-muted); }
 .muted { color: var(--text-muted); }
 
-.site-header { border-bottom: 2px solid var(--gold); }
-.site-footer { border-top: 2px solid var(--gold); }
+.site-header { background: var(--surface); color: var(--text); border-bottom: 1px solid var(--surface-border); }
+.site-footer { background: var(--surface); color: var(--text-muted); border-top: 1px solid var(--surface-border); }
 
 /* Hero */
 .hero h1 { font-size: var(--text-hero); }
@@ -165,7 +195,9 @@ a { color: var(--link); }
   border-radius: var(--radius-card);
   box-shadow: var(--shadow-card);
   padding: var(--space-6);
+  transition: box-shadow 0.15s ease, border-color 0.15s ease;
 }
+.card:hover { box-shadow: var(--shadow-card-hover); }
 .card .title { font-family: var(--font-heading); font-weight: 600; font-size: var(--text-lg); display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
 
 /* Headline amount: label first, amount second, basis smaller */
@@ -178,42 +210,52 @@ a { color: var(--link); }
   display: inline-flex; align-items: center; justify-content: center; gap: var(--space-2);
   min-height: var(--tap-target); padding: 0 var(--space-4);
   border-radius: var(--radius-button); font: inherit; font-weight: 600; cursor: pointer;
-  border: 2px solid transparent; text-decoration: none;
+  border: 1px solid transparent; text-decoration: none;
+  transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
 }
-.btn-primary { background: var(--gold); color: var(--on-gold); }
-.btn-primary:hover { filter: brightness(1.06); }
-.btn-secondary { background: transparent; color: var(--text); border-color: var(--surface-border); }
-.band .btn-secondary { color: var(--band-text); border-color: var(--band-muted); }
+.btn-primary { background: var(--primary); color: var(--on-primary); border-color: var(--primary); }
+.btn-primary:hover { background: var(--primary-hover); border-color: var(--primary-hover); }
+.btn-secondary { background: var(--surface); color: var(--text); border-color: var(--surface-border); }
+.btn-secondary:hover { background: var(--primary-soft); border-color: var(--primary-soft-border); color: var(--primary-soft-text); }
+.band .btn-secondary { background: transparent; color: var(--band-text); border-color: var(--band-muted); }
 
 /* Chips (filters): selected state is fill + check, not colour alone */
 .chip {
   display: inline-flex; align-items: center; gap: var(--space-2);
   min-height: var(--tap-target); padding: 0 var(--space-4);
   border-radius: var(--radius-chip); font: inherit; cursor: pointer;
-  background: transparent; color: var(--text); border: 1px solid var(--surface-border);
+  background: var(--surface); color: var(--text); border: 1px solid var(--surface-border);
+  transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
 }
-.band .chip { color: var(--band-text); border-color: var(--band-muted); }
-.chip[aria-pressed="true"] { background: var(--gold); color: var(--on-gold); border-color: var(--gold); font-weight: 600; }
-.chip[aria-pressed="true"]::before { content: "✓"; }  /* swap for an icon component */
+.chip:hover { background: var(--primary-soft); border-color: var(--primary-soft-border); }
+.band .chip { background: transparent; color: var(--band-text); border-color: var(--band-muted); }
+.chip[aria-pressed="true"] { background: var(--primary); color: var(--on-primary); border-color: var(--primary); font-weight: 600; }
+.chip[aria-pressed="true"]::before { content: "✓"; }
 
 /* Static tags (non-interactive) */
 .tag {
-  display: inline-block; padding: 2px var(--space-3); border-radius: var(--radius-chip);
-  font-size: var(--text-sm); border: 1px solid var(--surface-border); color: var(--text);
+  display: inline-flex; align-items: center; gap: var(--space-1);
+  padding: 2px var(--space-3); border-radius: var(--radius-chip);
+  font-size: var(--text-sm); font-weight: 500;
+  background: var(--primary-soft); color: var(--primary-soft-text);
+  border: 1px solid var(--primary-soft-border);
 }
-/* Gold is reserved for the computed "Fully funded" chip */
-.tag-fully-funded { background: var(--gold); color: var(--on-gold); border-color: var(--gold); font-weight: 600; }
+/* Computed "Fully funded" chip: green pill matching mockups */
+.tag-fully-funded {
+  background: var(--covered-bg); color: var(--covered-text);
+  border-color: var(--covered-border); font-weight: 600;
+}
 
 /* Coverage checklist items */
 .coverage-row { display: flex; justify-content: space-between; align-items: center; gap: var(--space-3); min-height: var(--tap-target); }
 .status-covered {
   display: inline-flex; align-items: center; gap: var(--space-1);
-  background: var(--covered-bg); color: var(--covered-text);
+  background: var(--covered-bg); color: var(--covered-text); border: 1px solid var(--covered-border);
   padding: 2px var(--space-3); border-radius: var(--radius-chip); font-size: var(--text-sm); font-weight: 600;
 }
 .status-covered::before { content: "✓"; }
 
-/* Unknown / Not specified: amber hatch, dark text, icon + text always present */
+/* Unknown / Not stated: amber hatch, dark text, icon + text always present */
 .status-unknown {
   display: inline-flex; align-items: center; gap: var(--space-1);
   color: var(--unknown-text);
@@ -223,10 +265,10 @@ a { color: var(--link); }
   border: 1px solid var(--unknown-border);
   padding: 2px var(--space-3); border-radius: var(--radius-chip); font-size: var(--text-sm); font-weight: 600;
 }
-.status-unknown::before { content: "ⓘ"; }  /* swap for an icon component; add title="The official source doesn't say" */
+.status-unknown::before { content: "ⓘ"; }
 
 /* Evidence block */
-.evidence { border-left: 4px solid var(--gold); padding: var(--space-3) var(--space-4); background: var(--surface); }
+.evidence { border-left: 4px solid var(--primary); padding: var(--space-3) var(--space-4); background: var(--surface); border-radius: 0 var(--radius-button) var(--radius-button) 0; }
 .evidence blockquote { margin: 0; font-family: var(--font-quote); line-height: 1.6; max-width: var(--reading-max); }
 .evidence .result { font-weight: 600; }
 

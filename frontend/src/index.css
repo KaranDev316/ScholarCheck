@@ -94,9 +94,9 @@ p {
   left: var(--space-3);
   top: var(--space-3);
   z-index: 20;
-  background: var(--gold);
-  color: var(--on-gold);
-  border: 1px solid var(--gold);
+  background: var(--primary);
+  color: var(--on-primary);
+  border: 1px solid var(--primary);
   border-radius: var(--radius-button);
   padding: var(--space-2) var(--space-4);
   font-family: var(--font-body);
@@ -106,9 +106,9 @@ p {
 
 /* Header and footer */
 header.top {
-  background: var(--band-bg);
-  color: var(--band-text);
-  border-bottom: 2px solid var(--gold);
+  background: var(--surface);
+  color: var(--text);
+  border-bottom: 1px solid var(--surface-border);
 }
 
 header.top .wrap {
@@ -120,15 +120,21 @@ header.top .wrap {
 }
 
 .brand {
-  display: flex;
+  display: inline-flex;
   align-items: center;
   gap: var(--space-2);
-  font-family: var(--font-quote);
+  font-family: var(--font-heading);
   font-size: var(--text-lg);
-  font-weight: 600;
-  color: var(--band-text);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: var(--text);
   text-decoration: none;
   margin-right: auto;
+}
+
+.brand-mark {
+  color: var(--primary);
+  flex-shrink: 0;
 }
 
 nav {
@@ -142,38 +148,40 @@ nav a {
   min-height: var(--tap-target);
   padding: var(--space-2) var(--space-3);
   border-radius: var(--radius-button);
-  color: var(--band-muted);
+  color: var(--text-muted);
   text-decoration: none;
   font-weight: 500;
   border: 1px solid transparent;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+nav a:hover {
+  background: var(--primary-soft);
+  color: var(--primary-soft-text);
 }
 
 nav a[aria-current='page'] {
-  color: var(--band-text);
-  background: var(--surface);
-  color: var(--text);
-  border-color: var(--surface-border);
+  background: var(--primary-soft);
+  color: var(--primary-soft-text);
+  border-color: var(--primary-soft-border);
   font-weight: 600;
 }
 
-header.top :where(a, button, input, select, textarea, summary, [tabindex]):focus-visible,
-footer :where(a, button, input, select, textarea, summary, [tabindex]):focus-visible,
-.herobg :where(a, button, input, select, textarea, summary, [tabindex]):focus-visible,
 .band :where(a, button, input, select, textarea, summary, [tabindex]):focus-visible {
   outline-color: var(--band-focus-ring);
 }
 
 footer {
-  border-top: 2px solid var(--gold);
-  background: var(--band-bg);
+  border-top: 1px solid var(--surface-border);
+  background: var(--surface);
   padding: var(--space-8) 0;
   margin-top: var(--space-12);
-  color: var(--band-muted);
+  color: var(--text-muted);
   font-size: var(--text-sm);
 }
 
 footer a {
-  color: var(--band-text);
+  color: var(--link);
 }
 
 /* Buttons and chips */
@@ -218,9 +226,9 @@ footer a {
 }
 
 .chip.ff {
-  background: var(--gold);
-  color: var(--on-gold);
-  border-color: var(--gold);
+  background: var(--covered-bg);
+  color: var(--covered-text);
+  border: 1px solid var(--covered-border);
   min-height: auto;
   padding: 2px var(--space-3);
   font-size: var(--text-sm);
@@ -283,12 +291,13 @@ section {
 }
 
 .herobg {
-  background: var(--band-bg);
-  color: var(--band-text);
+  background: var(--hero-bg);
+  color: var(--text);
+  border-bottom: 1px solid var(--surface-border);
 }
 
 .herobg h1 {
-  color: var(--band-text);
+  color: var(--text);
 }
 
 .hero {
@@ -308,7 +317,7 @@ section {
 .herobg p.lead,
 .herobg .hero > div:first-child .mute,
 .herobg .hero > div:first-child .muted {
-  color: var(--band-muted);
+  color: var(--text-muted);
 }
 
 .hero-note {
