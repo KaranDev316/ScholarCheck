@@ -330,19 +330,34 @@ section {
 }
 
 .hero--finder {
-  grid-template-columns: 1.05fr 0.95fr;
-  padding: var(--space-6) 0 var(--space-8);
+  grid-template-columns: minmax(0, 1.35fr) minmax(0, 0.65fr);
+  gap: var(--space-4);
+  padding: 14px 0 16px;
+}
+
+.hero--finder h1 {
+  font-size: clamp(1.65rem, 1.35rem + 1.2vw, 2.15rem);
+  line-height: 1.15;
+  margin-bottom: 0;
+}
+
+.hero--finder p.lead {
+  font-size: 0.95rem;
+  line-height: 1.45;
+  margin: var(--space-2) 0 0;
+  max-width: 580px;
 }
 
 .hero-illustration {
   display: flex;
-  justify-content: center;
+  justify-content: flex-end;
   align-items: center;
 }
 
 .hero-illustration-svg {
   width: 100%;
-  max-width: 440px;
+  max-width: 245px;
+  max-height: 145px;
   height: auto;
 }
 
@@ -472,7 +487,7 @@ section {
   grid-template-columns: 276px minmax(0, 1fr);
   gap: var(--space-6);
   align-items: start;
-  padding-top: var(--space-8);
+  padding-top: var(--space-4);
   padding-bottom: var(--space-12);
 }
 
@@ -2235,6 +2250,19 @@ dialog::backdrop {
 
   .hero {
     padding: var(--space-8) 0;
+  }
+
+  .hero--finder {
+    padding: 14px 0 16px;
+  }
+
+  .hero-illustration {
+    justify-content: center;
+  }
+
+  .hero-illustration-svg {
+    max-width: 190px;
+    max-height: 112px;
   }
 }
 
