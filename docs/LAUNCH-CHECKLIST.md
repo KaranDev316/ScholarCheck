@@ -13,7 +13,7 @@ had passed on the real clock.
 - [x] A3. Head metadata: description, Open Graph/Twitter tags, theme colour, SVG favicon, `robots.txt`
 - [x] A4. Finder state in the URL: search, level, funding, country and sort survive Back from a detail page and can be shared
 - [x] A5. Detail tabs: arrow/Home/End keyboard navigation (WAI-ARIA tabs) and the active tab kept in the URL so it can be linked to
-- [ ] A6. Error boundary: a rendering crash shows a recoverable message, not a blank page
+- [x] A6. Error boundary: a rendering crash shows a recoverable message, not a blank page
 - [ ] A7. Backend production hardening: security headers on every response, long cache for hashed assets, no cache for `index.html`
 - [ ] A8. Re-run every check and update README status
 

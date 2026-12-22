@@ -3051,3 +3051,9 @@ dialog::backdrop {
     border-top: 1px solid var(--surface-border);
   }
 }
+
+.error-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+}

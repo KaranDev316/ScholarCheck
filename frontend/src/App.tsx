@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from 'react'
 
+import { ErrorBoundary } from './components/ErrorBoundary'
 import { SiteFooter } from './components/SiteFooter'
 import { SiteHeader, type HeaderSection } from './components/SiteHeader'
 import { findScholarship, getCatalogue, loadCatalogue } from './data/catalogue'
@@ -98,7 +99,7 @@ function App() {
             </div>
           </div>
         ) : (
-          view
+          <ErrorBoundary key={current}>{view}</ErrorBoundary>
         )}
       </main>
       <SiteFooter />
