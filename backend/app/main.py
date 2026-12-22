@@ -8,6 +8,7 @@ from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 
 from app.api import health, opportunities
+from app.api.headers import SecurityHeaders
 from app.api.limits import ReportBodyLimit
 from app.api.errors import register_exception_handlers
 from app.config import Settings, load_settings
@@ -35,6 +36,7 @@ def create_app(settings: Settings | None = None) -> FastAPI:
         allow_headers=["Content-Type"],
     )
     app.add_middleware(ReportBodyLimit)
+    app.add_middleware(SecurityHeaders, production=resolved.app_env == "production")
     register_exception_handlers(app)
     app.include_router(health.router, prefix=API_PREFIX)
     app.include_router(opportunities.router, prefix=API_PREFIX)
