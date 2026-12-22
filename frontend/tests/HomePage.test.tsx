@@ -80,3 +80,49 @@ describe('HomePage', () => {
     expect(screen.queryByRole('button', { name: /save example doctoral award/i })).toBeNull()
   })
 })
+
+describe('HomePage link state', () => {
+  const australiaRecord = makeRecord({
+    id: 'au-award',
+    title: 'Australia Research Award',
+    country: 'Australia',
+    levels: ["Master's"],
+  })
+
+  beforeEach(() => {
+    window.history.replaceState(null, '', '#home')
+  })
+
+  it('writes the search and filters into the link', async () => {
+    const user = userEvent.setup()
+    render(<HomePage records={[makeRecord(), australiaRecord]} isDevelopment />)
+
+    await user.click(screen.getByRole('checkbox', { name: /australia/i }))
+    await user.type(screen.getByLabelText('Search scholarships'), 'research')
+
+    const params = new URLSearchParams(window.location.hash.split('?')[1])
+    expect(window.location.hash.startsWith('#home?')).toBe(true)
+    expect(params.getAll('country')).toEqual(['Australia'])
+    expect(params.get('q')).toBe('research')
+
+    await user.click(screen.getByRole('button', { name: /clear all/i }))
+    expect(window.location.hash).toBe('#home')
+  })
+
+  it('restores filters from a link, as after pressing Back', () => {
+    window.history.replaceState(null, '', '#home?country=Australia&sort=title')
+    render(<HomePage records={[makeRecord(), australiaRecord]} isDevelopment />)
+
+    expect(screen.getByRole('checkbox', { name: /australia/i })).toBeChecked()
+    expect(screen.getAllByRole('link', { name: /view details/i })).toHaveLength(1)
+  })
+
+  it('accepts the legacy country key and drops values it cannot show', () => {
+    window.history.replaceState(null, '', '#explore?c=Australia&level=Wizardry&funding=Lots')
+    render(<HomePage records={[makeRecord(), australiaRecord]} isDevelopment />)
+
+    expect(screen.getByRole('checkbox', { name: /australia/i })).toBeChecked()
+    expect(screen.getAllByRole('link', { name: /view details/i })).toHaveLength(1)
+    expect(window.location.hash).toBe('#explore?country=Australia')
+  })
+})

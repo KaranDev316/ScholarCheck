@@ -3,6 +3,7 @@ import type { FormEvent } from 'react'
 
 import { Card } from '../components/Card'
 import { UnknownBadge } from '../components/UnknownBadge'
+import { readHashParams, replaceHashParams } from '../routing/hashParams'
 import { useDocumentTitle } from '../routing/useDocumentTitle'
 import { availableCountries, matchesQuery } from '../data/filters'
 import { countryFlag } from '../data/format'
@@ -20,6 +21,49 @@ interface HomePageProps {
 }
 
 type SortOption = 'deadline' | 'title' | 'country'
+
+const SORT_OPTIONS: readonly SortOption[] = ['deadline', 'title', 'country']
+const ALL_LEVELS: readonly StudyLevel[] = ["Bachelor's", "Master's", 'PhD', 'Research degree']
+
+/**
+ * Finder state read from the link (`#home?q=phd&level=PhD&country=Canada`).
+ * Unknown values are dropped, so an edited or stale link can never select a
+ * filter the page cannot show. `c` is the legacy #explore country key.
+ */
+interface FinderState {
+  query: string
+  levels: StudyLevel[]
+  funding: FundingType[]
+  countries: string[]
+  sort: SortOption
+  view: 'list' | 'grid'
+}
+
+function readFinderState(): FinderState {
+  const params = readHashParams()
+  const sort = params.get('sort') as SortOption | null
+  return {
+    query: params.get('q') ?? '',
+    levels: params.getAll('level').filter((v): v is StudyLevel => (ALL_LEVELS as string[]).includes(v)),
+    funding: params
+      .getAll('funding')
+      .filter((v): v is FundingType => (FUNDING_TYPES as readonly string[]).includes(v)),
+    countries: [...params.getAll('country'), ...params.getAll('c')].filter(Boolean),
+    sort: sort && SORT_OPTIONS.includes(sort) ? sort : 'deadline',
+    view: params.get('view') === 'grid' ? 'grid' : 'list',
+  }
+}
+
+function writeFinderState(state: FinderState): void {
+  const params = new URLSearchParams()
+  if (state.query.trim()) params.set('q', state.query)
+  state.levels.forEach((v) => params.append('level', v))
+  state.funding.forEach((v) => params.append('funding', v))
+  state.countries.forEach((v) => params.append('country', v))
+  if (state.sort !== 'deadline') params.set('sort', state.sort)
+  if (state.view !== 'list') params.set('view', state.view)
+  replaceHashParams(params)
+}
 
 const PRIMARY_LEVELS: readonly StudyLevel[] = ["Bachelor's", "Master's", 'PhD']
 
@@ -169,14 +213,28 @@ function HeroIllustration() {
 
 export function HomePage({ records, isDevelopment }: HomePageProps) {
   useDocumentTitle(null)
-  const [query, setQuery] = useState('')
-  const [selectedLevels, setSelectedLevels] = useState<StudyLevel[]>([])
-  const [selectedFunding, setSelectedFunding] = useState<FundingType[]>([])
-  const [selectedCountries, setSelectedCountries] = useState<string[]>([])
+  const [initial] = useState(readFinderState)
+  const [query, setQuery] = useState(initial.query)
+  const [selectedLevels, setSelectedLevels] = useState<StudyLevel[]>(initial.levels)
+  const [selectedFunding, setSelectedFunding] = useState<FundingType[]>(initial.funding)
+  const [selectedCountries, setSelectedCountries] = useState<string[]>(initial.countries)
   const [countrySearch, setCountrySearch] = useState('')
   const [showAllCountries, setShowAllCountries] = useState(false)
-  const [sortBy, setSortBy] = useState<SortOption>('deadline')
-  const [viewMode, setViewMode] = useState<'list' | 'grid'>('list')
+  const [sortBy, setSortBy] = useState<SortOption>(initial.sort)
+  const [viewMode, setViewMode] = useState<'list' | 'grid'>(initial.view)
+
+  // Keep the link in step with the finder so Back from a scholarship, a
+  // reload or a shared link restores the same results.
+  useEffect(() => {
+    writeFinderState({
+      query,
+      levels: selectedLevels,
+      funding: selectedFunding,
+      countries: selectedCountries,
+      sort: sortBy,
+      view: viewMode,
+    })
+  }, [query, selectedLevels, selectedFunding, selectedCountries, sortBy, viewMode])
   const [mobileFiltersOpen, setMobileFiltersOpen] = useState(false)
 
   useEffect(() => {

@@ -19,6 +19,8 @@ export function hashWithParams(hash: string, params: URLSearchParams): string {
 }
 
 export function replaceHashParams(params: URLSearchParams): void {
+  // Nothing to record and nothing recorded: leave a bare or empty hash alone.
+  if (!params.toString() && !window.location.hash.includes('?')) return
   const next = hashWithParams(window.location.hash || '#home', params)
   if (next === window.location.hash) return
   const url = `${window.location.pathname}${window.location.search}${next}`
