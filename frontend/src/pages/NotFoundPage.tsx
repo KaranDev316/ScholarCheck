@@ -1,4 +1,7 @@
+import { useDocumentTitle } from '../routing/useDocumentTitle'
+
 export function NotFoundPage({ id }: { id: string }) {
+  useDocumentTitle('Scholarship not found')
   return (
     <section className="container wrap notfound">
       <h1 className="h-section">This scholarship isn’t available</h1>

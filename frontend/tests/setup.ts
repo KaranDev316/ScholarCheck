@@ -20,6 +20,9 @@ afterEach(() => {
 // Without `test.globals`, Testing Library cannot register its own cleanup.
 afterEach(() => {
   cleanup()
+  // Views keep filter and tab state in the URL; start every test from a clean one.
+  window.history.replaceState(null, '', '/')
+  document.title = ''
 })
 
 vi.stubEnv('VITE_PREVIEW_DATA', 'true')

@@ -1,4 +1,5 @@
-import { useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
+import type { KeyboardEvent } from 'react'
 
 import { FactChip, TagChip } from '../components/Chips'
 import { CoverageChecklist } from '../components/CoverageChecklist'
@@ -19,6 +20,8 @@ import {
 } from '../data/format'
 import { fundingTypeFor, isOpenRound } from '../data/funding'
 import { COVERAGE_KEYS, COVERAGE_LABELS, type Scholarship } from '../data/types'
+import { readHashParams, replaceHashParams } from '../routing/hashParams'
+import { useDocumentTitle } from '../routing/useDocumentTitle'
 
 interface ScholarshipPageProps {
   record: Scholarship
@@ -34,6 +37,18 @@ const TAB_LABELS: Record<DetailTab, string> = {
   benefits: 'Benefits',
   timeline: 'Timeline',
   source: 'Official Source',
+}
+
+const TAB_ORDER = Object.keys(TAB_LABELS) as DetailTab[]
+
+function isDetailTab(value: string | null): value is DetailTab {
+  return value !== null && (TAB_ORDER as string[]).includes(value)
+}
+
+/** A shared link can open a specific tab: `#cgsd-doctoral?tab=documents`. */
+function initialTab(): DetailTab {
+  const requested = readHashParams().get('tab')
+  return isDetailTab(requested) ? requested : 'overview'
 }
 
 function HomeMiniIcon() {
@@ -185,7 +200,32 @@ function CheckCircleGreen() {
 }
 
 export function ScholarshipPage({ record, isDevelopment }: ScholarshipPageProps) {
-  const [activeTab, setActiveTab] = useState<DetailTab>('overview')
+  const [activeTab, setActiveTab] = useState<DetailTab>(initialTab)
+  const tabRefs = useRef<Partial<Record<DetailTab, HTMLButtonElement | null>>>({})
+  useDocumentTitle(record.title)
+
+  useEffect(() => {
+    const params = readHashParams()
+    if (activeTab === 'overview') params.delete('tab')
+    else params.set('tab', activeTab)
+    replaceHashParams(params)
+  }, [activeTab])
+
+  // WAI-ARIA tabs: arrows move between tabs, Home/End jump to the ends, and
+  // only the active tab is in the Tab sequence.
+  function handleTabKeyDown(event: KeyboardEvent<HTMLDivElement>) {
+    const index = TAB_ORDER.indexOf(activeTab)
+    let next: number | null = null
+    if (event.key === 'ArrowRight') next = (index + 1) % TAB_ORDER.length
+    else if (event.key === 'ArrowLeft') next = (index - 1 + TAB_ORDER.length) % TAB_ORDER.length
+    else if (event.key === 'Home') next = 0
+    else if (event.key === 'End') next = TAB_ORDER.length - 1
+    if (next === null) return
+    event.preventDefault()
+    const tab = TAB_ORDER[next]
+    setActiveTab(tab)
+    tabRefs.current[tab]?.focus()
+  }
   const [reportOpen, setReportOpen] = useState(false)
   const [toast, setToast] = useState('')
 
@@ -327,7 +367,12 @@ export function ScholarshipPage({ record, isDevelopment }: ScholarshipPageProps)
             </div>
           </div>
 
-          <div className="detail-tabs" role="tablist" aria-label="Scholarship sections">
+          <div
+            className="detail-tabs"
+            role="tablist"
+            aria-label="Scholarship sections"
+            onKeyDown={handleTabKeyDown}
+          >
             {(
               [
                 ['overview', 'Overview', <OverviewTabIcon key="ov" />],
@@ -343,8 +388,12 @@ export function ScholarshipPage({ record, isDevelopment }: ScholarshipPageProps)
                 type="button"
                 role="tab"
                 id={`tab-${tabId}`}
+                ref={(node) => {
+                  tabRefs.current[tabId] = node
+                }}
                 aria-selected={activeTab === tabId}
                 aria-controls={`panel-${tabId}`}
+                tabIndex={activeTab === tabId ? 0 : -1}
                 className={`detail-tab${activeTab === tabId ? ' is-active' : ''}`}
                 onClick={() => setActiveTab(tabId)}
               >

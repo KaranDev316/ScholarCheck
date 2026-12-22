@@ -379,3 +379,56 @@ describe('ActionBar', () => {
     }
   })
 })
+
+describe('ScholarshipPage tabs and title', () => {
+  it('names the browser tab after the scholarship', () => {
+    render(<ScholarshipPage record={makeRecord()} isDevelopment />)
+    expect(document.title).toBe('Example Doctoral Award · ScholarCheck')
+  })
+
+  it('moves between tabs with the arrow, Home and End keys', async () => {
+    const user = userEvent.setup()
+    render(<ScholarshipPage record={makeRecord()} isDevelopment />)
+
+    const overview = screen.getByRole('tab', { name: /overview/i })
+    expect(overview).toHaveAttribute('tabindex', '0')
+    expect(screen.getByRole('tab', { name: /eligibility/i })).toHaveAttribute('tabindex', '-1')
+
+    overview.focus()
+    await user.keyboard('{ArrowRight}')
+    expect(screen.getByRole('tab', { name: /eligibility/i })).toHaveFocus()
+    expect(screen.getByRole('tab', { name: /eligibility/i })).toHaveAttribute('aria-selected', 'true')
+
+    await user.keyboard('{End}')
+    expect(screen.getByRole('tab', { name: /official source/i })).toHaveFocus()
+
+    await user.keyboard('{ArrowRight}')
+    expect(screen.getByRole('tab', { name: /overview/i })).toHaveFocus()
+
+    await user.keyboard('{ArrowLeft}')
+    expect(screen.getByRole('tab', { name: /official source/i })).toHaveFocus()
+
+    await user.keyboard('{Home}')
+    expect(screen.getByRole('tab', { name: /overview/i })).toHaveAttribute('aria-selected', 'true')
+  })
+
+  it('keeps the active tab in the link and opens a linked tab directly', async () => {
+    window.history.replaceState(null, '', '#example-doctoral?tab=documents')
+    const user = userEvent.setup()
+    render(<ScholarshipPage record={makeRecord()} isDevelopment />)
+
+    expect(screen.getByRole('tab', { name: /documents/i })).toHaveAttribute('aria-selected', 'true')
+
+    await user.click(screen.getByRole('tab', { name: /benefits/i }))
+    expect(window.location.hash).toBe('#example-doctoral?tab=benefits')
+
+    await user.click(screen.getByRole('tab', { name: /overview/i }))
+    expect(window.location.hash).toBe('#example-doctoral')
+  })
+
+  it('ignores an unknown tab in the link', () => {
+    window.history.replaceState(null, '', '#example-doctoral?tab=nonsense')
+    render(<ScholarshipPage record={makeRecord()} isDevelopment />)
+    expect(screen.getByRole('tab', { name: /overview/i })).toHaveAttribute('aria-selected', 'true')
+  })
+})

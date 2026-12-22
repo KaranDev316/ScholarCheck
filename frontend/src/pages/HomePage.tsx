@@ -3,6 +3,7 @@ import type { FormEvent } from 'react'
 
 import { Card } from '../components/Card'
 import { UnknownBadge } from '../components/UnknownBadge'
+import { useDocumentTitle } from '../routing/useDocumentTitle'
 import { availableCountries, matchesQuery } from '../data/filters'
 import { countryFlag } from '../data/format'
 import { fundingTypeFor } from '../data/funding'
@@ -167,6 +168,7 @@ function HeroIllustration() {
 }
 
 export function HomePage({ records, isDevelopment }: HomePageProps) {
+  useDocumentTitle(null)
   const [query, setQuery] = useState('')
   const [selectedLevels, setSelectedLevels] = useState<StudyLevel[]>([])
   const [selectedFunding, setSelectedFunding] = useState<FundingType[]>([])
