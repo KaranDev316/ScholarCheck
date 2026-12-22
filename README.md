@@ -134,6 +134,17 @@ deprecation. No failing check was found, so no release-critical code defect is
 open from this baseline; the remaining blockers are the external ones above.
 
 
+### Launch preparation — 23 December 2026
+
+Branch `launch-prep` made the test suite independent of today's date and added:
+per-page titles, page metadata, a favicon and `robots.txt`; finder search, filters
+and sort, plus the active detail tab, kept in the link; keyboard-accessible tabs;
+an error boundary; security and cache headers; and the self-hosted fonts the
+stylesheet already referenced. Frontend **84 passed**; backend **270 passed** against a
+disposable PostgreSQL database; the production rehearsal smoke test passed. The
+remaining launch steps need owner inputs (host, domain, contact address). See
+[the launch checklist](docs/LAUNCH-CHECKLIST.md).
+
 ### Local environment and occupied ports
 
 The backend reads process environment variables; to load the private root `.env`
