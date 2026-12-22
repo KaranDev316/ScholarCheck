@@ -10,7 +10,7 @@ had passed on the real clock.
 
 - [x] A1. Make deadline tests independent of the real date (pin the test clock)
 - [x] A2. Page titles: each scholarship page sets `document.title`; not-found and home pages reset it
-- [ ] A3. Head metadata: description, Open Graph/Twitter tags, theme colour, SVG favicon, `robots.txt`
+- [x] A3. Head metadata: description, Open Graph/Twitter tags, theme colour, SVG favicon, `robots.txt`
 - [ ] A4. Finder state in the URL: search, level, funding, country and sort survive Back from a detail page and can be shared
 - [x] A5. Detail tabs: arrow/Home/End keyboard navigation (WAI-ARIA tabs) and the active tab kept in the URL so it can be linked to
 - [ ] A6. Error boundary: a rendering crash shows a recoverable message, not a blank page
