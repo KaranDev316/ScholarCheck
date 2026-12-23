@@ -13,7 +13,7 @@ from app.config import Settings
 from app.main import create_app
 from app.publication.candidate import ExtractionProposal, extract_candidate
 from app.publication.evidence_check import Adjudication, check_candidate
-from app.publication.contracts import ValidationReport, DecisionType, CheckResult
+from app.publication.contracts import ValidationReport, DecisionType, CheckResult, OmissionCheck
 from app.publication.facts import MaterialFacts, MaterialFact, FactReading
 from app.publication.gates import evaluate, PublicationBlocked
 from app.publication.register import load_register
@@ -26,13 +26,18 @@ ROOT = Path(__file__).resolve().parents[2]
 LAUNCH = ROOT/'content/publication/cgrs-d'
 
 
+def silent(candidate):
+    """What a checker says when the source really does not state the unspecified fields."""
+    return [OmissionCheck(fact=f.key, stated=False) for f in candidate.facts.unspecified]
+
+
 def launch():
     proposal = ExtractionProposal.model_validate_json((LAUNCH/'proposal.json').read_text())
     artifact = load_artifact(next((ROOT/'content/snapshots').glob('nserc*.json')))
     candidate = extract_candidate(proposal,{artifact.snapshot.id: artifact.snapshot})
     adjudications = [Adjudication.model_validate(v) for v in json.loads((LAUNCH/'adjudications.json').read_text())]
     original = ValidationReport.model_validate_json((LAUNCH/'complete-run/report.json').read_text())
-    report = check_candidate(candidate, adjudications, checked_at=original.checked_at)
+    report = check_candidate(candidate, adjudications, checked_at=original.checked_at, omissions=silent(candidate))
     return candidate.opportunity,report,artifact
 
 
@@ -103,6 +108,11 @@ def test_real_candidate_publication_rejection_and_public_contract(test_dsn):
         assert conn.execute('SELECT count(*) FROM problem_reports').fetchone()[0]==5
 
 
+def answer(payload, verdicts):
+    unspecified = [f for f in payload['candidate']['facts']['facts'] if f['state'] == 'unspecified']
+    return {'adjudications': verdicts, 'omissions': [{'fact': f"{f['subject']}.{f['kind']}", 'stated': False} for f in unspecified]}
+
+
 def test_monitor_unchanged_hold_retry_preserves_published_revision(test_dsn,tmp_path):
     r,p,a=launch()
     with psycopg.connect(test_dsn) as conn:
@@ -146,10 +156,10 @@ def test_monitor_validates_changed_amount_and_publishes_or_holds(test_dsn,tmp_pa
         def reject(_):
             failed=[dict(v) for v in verdicts]
             failed[0].update(result='unsupported',reason='Unconfirmed amount',applies_to=None)
-            return failed
+            return answer(_, failed)
         assert monitor(conn,r.id,fetch=lambda _:changed,extractor=lambda _:proposal,checker=reject,audit_root=tmp_path,force=True)=='held'
         assert conn.execute('SELECT revision FROM publication_state').fetchone()[0]==1
-        assert monitor(conn,r.id,fetch=lambda _:changed,extractor=lambda _:proposal,checker=lambda _:verdicts,audit_root=tmp_path,force=True)=='published'
+        assert monitor(conn,r.id,fetch=lambda _:changed,extractor=lambda _:proposal,checker=lambda p:answer(p,verdicts),audit_root=tmp_path,force=True)=='published'
         assert conn.execute('SELECT revision FROM publication_state').fetchone()[0]==2
         stored=conn.execute('SELECT payload FROM opportunity_revisions WHERE revision=2').fetchone()[0]
         assert stored['funding_components'][0]['amount']=='41000'
@@ -203,21 +213,19 @@ def test_monitor_respects_the_publication_lock(test_dsn, tmp_path):
         assert monitor(worker,r.id,fetch=never_fetch,audit_root=tmp_path,force=True)=='busy'
 
 
-@pytest.mark.parametrize('name', __import__('app.manage', fromlist=['LAUNCH_RECORDS']).LAUNCH_RECORDS)
-def test_every_launch_record_replays_to_a_publish_decision(name):
-    """Each launch record rebuilds from its retained proposal, verdicts and snapshots and passes the gate."""
-    from app.manage import launch_inputs
-    candidate, report, snapshots = launch_inputs(ROOT, name)
-    recorded = ValidationReport.model_validate_json((ROOT/'content/publication'/name/'complete-run/report.json').read_text())
-    assert report.content_hash == recorded.content_hash
-    assert report.facts_hash == recorded.facts_hash
-    decision = evaluate(candidate.opportunity, report, {s.id: s for s in snapshots}, register=load_register())
-    assert decision.decision is DecisionType.PUBLISH, decision.reasons
-
-
-def test_rmit_stays_out_of_the_launch_set():
-    from app.manage import LAUNCH_RECORDS
-    assert not any('rmit' in name for name in LAUNCH_RECORDS)
+@pytest.mark.parametrize('name', ['cgrs-d', 'udem-exemption-doctoral', 'usyd-rtp-stipend'])
+def test_approvals_from_before_silence_checks_cannot_be_republished(name):
+    """The first three records passed policy 3; policy 4 needs every "not stated" confirmed."""
+    directory = ROOT/'content/publication'/name
+    proposal = ExtractionProposal.model_validate_json((directory/'proposal.json').read_text())
+    wanted = {r.snapshot_id for f in proposal.facts for r in f.readings}
+    snapshots = {a.snapshot.id: a.snapshot for a in map(load_artifact, (ROOT/'content/snapshots').glob('*.json')) if a.snapshot.id in wanted}
+    verdicts = [Adjudication.model_validate(v) for v in json.loads((directory/'adjudications.json').read_text())]
+    candidate = extract_candidate(proposal, snapshots)
+    report = check_candidate(candidate, verdicts, checked_at=max(s.retrieved_at for s in snapshots.values()))
+    decision = evaluate(candidate.opportunity, report, snapshots, register=load_register())
+    assert decision.decision is DecisionType.HOLD
+    assert any('no check confirms that the source does not state this' in r for r in decision.reasons)
 
 
 def test_monitor_recollects_with_the_parser_version_of_the_published_snapshot(test_dsn, tmp_path, monkeypatch):

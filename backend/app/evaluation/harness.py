@@ -70,6 +70,12 @@ def case_snapshots(case: dict, parser: str = 'html-text/1') -> list[SourceSnapsh
     return [load_artifact(SNAPSHOT_DIRS[parser] / name).snapshot for name in case[SNAPSHOT_KEYS[parser]]]
 
 
+def case_identity(case: dict) -> dict:
+    """Which award the case is about; a queue candidate carries the same thing."""
+    from app.publication.draft import identity_of
+    return case.get('identity') or identity_of(reference_proposal(case)['opportunity'])
+
+
 def reference_proposal(case: dict) -> dict | None:
     return json.loads((ROOT / case['reference']).read_text()) if case.get('reference') else None
 
@@ -138,7 +144,7 @@ def _failed_before_checker(error: BaseException) -> bool:
 
 
 def run_case(case: dict, extractor: JsonPass, checker: JsonPass, audit: Path,
-             parser: str = 'html-text/1', targeted: bool = False) -> dict:
+             parser: str = 'html-text/1', targeted: bool = False, repairs: int = 0) -> dict:
     """One unassisted pipeline run; never raises for a pipeline failure."""
     from app.publication.pipeline import validate
 
@@ -148,7 +154,8 @@ def run_case(case: dict, extractor: JsonPass, checker: JsonPass, audit: Path,
     decision = None
     try:
         _, _, decision = validate(snapshots, extractor, checker, audit,
-                                  target=case['target']['award'] if targeted else None)
+                                  target=case['target']['award'] if targeted else None,
+                                  identity=case_identity(case), study_levels=case['target']['degree_levels'], repairs=repairs)
     except Exception as caught:  # every failure is a measured outcome
         error = caught
     stage = _stage_from_audit(audit, error)

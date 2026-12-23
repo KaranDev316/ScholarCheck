@@ -1,87 +1,241 @@
+"""The model adapter: compact drafts in, checklists out, nothing trusted."""
 import io
 import json
+from datetime import UTC, datetime
+from email.message import Message
+from urllib.error import HTTPError
+
 import pytest
-from app.publication.model_pass import ModelPass
+
+from app.publication.candidate import ExtractionProposal, extract_candidate
+from app.publication.contracts import SourceSnapshot
+from app.publication.draft import DraftRefused, plain_amount
+from app.publication.model_pass import ModelPass, ModelQuotaExhausted, ModelUnavailable
+
+BODY = """Example Doctoral Award – program
+Value
+$40,000 per year for up to three years
+Applications close 5 February 2027
+You must be enrolled in a doctoral program.
+Preference may be given to first-year students."""
+SNAPSHOT = SourceSnapshot(id='snap-example', url='https://nserc-crsng.canada.ca/example', body=BODY,
+                          retrieved_at=datetime(2026, 12, 1, tzinfo=UTC), parser_version='html-text/3')
+URL = str(SNAPSHOT.url)
+IDENTITY = {'id': 'example-award', 'scheme_name': 'Example Doctoral Award', 'funder': 'Example council',
+            'destinations': ['CA'], 'links': {'summary_url': URL, 'requirements_url': URL, 'portal_url': URL}}
 
 
-def test_model_adapter_is_stateless_and_validates_envelope():
-    requests=[]
-    def transport(request,timeout):
-        requests.append(json.loads(request.data))
-        return io.BytesIO(json.dumps({'id':'response-test','model':'configured-model','status':'completed','output':[{'type':'message','content':[{'type':'output_text','text':'{"result": []}'}]}]}).encode())
-    adapter=ModelPass('configured-model','test-key',transport=transport)
-    assert adapter({'instructions':'Independently check evidence','schema':{}})==[]
-    assert requests[0]['store'] is False
-    assert 'json' in requests[0]['input'].lower()
-    assert 'previous_response_id' not in requests[0]
-    assert 'tools' not in requests[0]
-    assert adapter.last_metadata['id']=='response-test'
+def stated(value, first, last=None):
+    return {'value': value, 'first_line': first, 'last_line': last or first, 'not_stated_reason': None}
 
 
-def test_model_adapter_uses_strict_schema_and_utf8_input():
-    from app.publication.candidate import ExtractionProposal
-    requests=[]
-    def transport(request,timeout):
-        requests.append(json.loads(request.data))
-        return io.BytesIO(json.dumps({'id':'response-test','model':'configured-model','status':'completed','output':[{'type':'message','content':[{'type':'output_text','text':'{"result": {"ok": true}}'}]}]}).encode())
-    adapter=ModelPass('configured-model','test-key',transport=transport)
-    assert adapter({'task':'extract','instructions':'Extract','snapshots':[{'body':'Doctoral – program'}],'schema':ExtractionProposal.model_json_schema()})=={'ok':True}
-    fmt=requests[0]['text']['format']
-    assert fmt['type']=='json_schema'
-    assert fmt['strict'] is True
-    assert 'Doctoral – program' in requests[0]['input']
+def silent(reason='The source does not say.'):
+    return {'value': None, 'first_line': None, 'last_line': None, 'not_stated_reason': reason}
 
 
-@pytest.mark.parametrize('payload',[
-    {'status':'incomplete'},
-    {'status':'completed','output':[{'type':'message','content':[{'type':'refusal','refusal':'No'}]}]},
-    {'status':'completed','output':[{'type':'message','content':[{'type':'output_text','text':'{"publish":true}'}]}]},
+def draft(**changes):
+    return {**{
+        'award_described': True,
+        'summary': stated('A doctoral award of $40,000 per year for up to three years.', 0, 2),
+        'programmes': [{'id': 'doctoral', 'name': 'Doctoral study', 'degree_level': 'doctoral', 'institution': None,
+                        'country': 'CA', 'duration_years': None, 'research_component': None, 'first_line': 0, 'last_line': 0}],
+        'funding': [{'id': 'award', 'kind': 'other', 'status': 'specified', 'description': stated('$40,000 per year.', 2),
+                     'conditions': stated('Paid for up to three years.', 2), 'amount': stated('$40,000', 2), 'currency': silent(),
+                     'period': stated('per year', 2), 'rate_year': silent(), 'coverage': silent(),
+                     'funding_relationship': stated('grant', 0)}],
+        'rounds': [{'id': 'round-2027', 'label': stated('Applications', 3), 'intake': silent(), 'application_route': silent(),
+                    'deadline': stated('5 February 2027', 3), 'stage': stated('scholarship', 3)}],
+        'eligibility': [{'id': 'enrolled', 'requirement': 'Be enrolled in a doctoral program.', 'kind': 'enrolment_status',
+                         'blocking': True, 'first_line': 4, 'last_line': 4}]}, **changes}
+
+
+def reply(output, **extra):
+    return json.dumps({'id': 'r1', 'model': 'm', 'status': 'completed', 'usage': {'total_tokens': 30}, 'output': [
+        {'type': 'message', 'content': [{'type': 'output_text', 'text': json.dumps(output)}]}], **extra}).encode()
+
+
+def adapter(output, seen=None):
+    def transport(request, timeout):
+        if seen is not None:
+            seen.append(json.loads(request.data))
+        return io.BytesIO(output if isinstance(output, bytes) else reply(output))
+    return ModelPass('configured-model', 'test-key', transport=transport, sleep=lambda _: None)
+
+
+def extract(output, seen=None, **payload):
+    return adapter(output, seen)({'task': 'extract', 'snapshots': [SNAPSHOT.model_dump(mode='json')], 'identity': IDENTITY, **payload})
+
+
+def test_the_request_is_stateless_strict_and_carries_numbered_lines():
+    seen = []
+    extract(draft(), seen)
+    request = seen[0]
+    assert request['store'] is False and 'tools' not in request and 'previous_response_id' not in request
+    assert request['text']['format']['strict'] is True
+    assert '2: $40,000 per year for up to three years' in request['input']
+    assert 'Example Doctoral Award – program' in request['input']
+
+
+def test_code_compiles_a_draft_into_a_consistent_proposal():
+    raw = extract(draft())
+    proposal = ExtractionProposal.model_validate(raw)
+    candidate = extract_candidate(proposal, {SNAPSHOT.id: SNAPSHOT})
+    assert candidate.missing_fact_keys == ()
+    record = candidate.opportunity
+    assert str(record.funding_components[0].amount) == '40000' and record.funding_components[0].currency is None
+    cited = {r.evidence_id for f in candidate.facts.stated for r in f.readings}
+    assert cited == {e.id for e in record.evidence}
+    assert all(e.passage in BODY for e in record.evidence)
+    assert record.eligibility_rules[0].evidence_refs
+
+
+def test_a_compiled_draft_passes_the_code_gate():
+    from app.publication.self_check import mechanical
+    assert mechanical(extract(draft()), [SNAPSHOT])['ok']
+
+
+@pytest.mark.parametrize('change,problem', [
+    ({'award_described': False}, 'does not describe the named award'),
+    ({'summary': stated('Text', 99)}, 'do not exist'),
+    ({'summary': {**stated('Text', 0), 'first_line': None}}, 'without the source lines'),
+    ({'eligibility': []}, 'record the stated requirements'),
+    ({'funding': [{**draft()['funding'][0], 'amount': stated('10%', 2)}]}, 'not one sum of money'),
+    ({'rounds': [{**draft()['rounds'][0], 'application_route': stated('x' * 201, 3)}]}, 'at most 200'),
 ])
-def test_refusal_or_incomplete_output_cannot_produce_candidate(payload):
-    adapter=ModelPass('configured-model','test-key',transport=lambda *a,**k:io.BytesIO(json.dumps(payload).encode()))
-    with pytest.raises(ValueError): adapter({'instructions':'Check','schema':{}})
+def test_an_unusable_draft_is_refused_with_its_reasons(change, problem):
+    with pytest.raises(DraftRefused) as error:
+        extract(draft(**change))
+    assert any(problem in p for p in error.value.problems)
 
 
-def test_extraction_selects_exact_source_blocks_without_copying_quotes():
-    from app.publication.candidate import ExtractionProposal
-    requests = []
+@pytest.mark.parametrize('text,value', [('$40,000', '40000'), ('534,84 $', '534.84'), ('24 067,80', '24067.80'),
+                                        ('CAD 1,500', '1500'), ('10%', None), ('$175 - $16,000', None)])
+def test_amounts_are_read_as_printed(text, value):
+    assert plain_amount(text) == value
+
+
+def test_a_retry_sends_the_draft_and_its_problems():
+    from app.publication.self_check import SelfCorrecting
+    seen, outputs = [], [draft(summary=stated('Text', 99)), draft()]
     def transport(request, timeout):
-        requests.append(json.loads(request.data))
-        return io.BytesIO(json.dumps({'status': 'completed', 'output': [{'type': 'message', 'content': [
-            {'type': 'output_text', 'text': json.dumps({'result': {'passage': '1', 'excerpt': '0'}})}]}]}).encode())
-    adapter = ModelPass('test', 'key', transport=transport)
-    result = adapter({'task': 'extract', 'instructions': 'Extract',
-                      'snapshots': [{'body': 'First sentence.\nTo the limit of available funding, awards are offered.'}],
-                      'schema': ExtractionProposal.model_json_schema()})
-    assert result == {'passage': 'To the limit of available funding, awards are offered.', 'excerpt': 'First sentence.'}
-    wire = json.loads(requests[0]['input'].split('\n', 1)[1])
-    assert 'schema' not in wire and 'instructions' not in wire
-    assert 'body' not in wire['snapshots'][0]
+        seen.append(json.loads(request.data))
+        return io.BytesIO(reply(outputs[len(seen) - 1]))
+    passing = SelfCorrecting(ModelPass('m', 'k', transport=transport))
+    passing({'task': 'extract', 'snapshots': [SNAPSHOT.model_dump(mode='json')], 'identity': IDENTITY})
+    second = json.loads(seen[1]['input'].split('\n', 1)[1])
+    assert any('do not exist' in p for p in second['problems']) and second['previous_attempt']['summary']['first_line'] == 99
+    assert passing.last_metadata['attempts'] == 2
 
 
-def test_checker_returns_ids_and_restores_bindings_without_changing_verdicts():
-    from pydantic import TypeAdapter
-    from app.publication.evidence_check import Adjudication
-    from app.publication.model_pass import _checker_protocol
-    payload = {'task': 'check', 'instructions': 'Check', 'schema': TypeAdapter(list[Adjudication]).json_schema(),
-               'snapshots': [{'body': 'Full source context remains here.'}],
-               'candidate': {'opportunity': {'evidence': [{'passage': 'Repeated quote'}]}, 'facts': {'facts': [
-                   {'subject': 'record', 'kind': 'summary', 'state': 'stated', 'readings': [
-                       {'value': 'claim', 'snapshot_id': 'source-1', 'evidence_id': 'evidence-1', 'excerpt': 'Repeated quote'}]}]}}}
-    wire, bindings = _checker_protocol(payload)
-    assert wire['excerpts'] == {'0': 'Repeated quote'}
-    assert 'excerpt' not in wire['candidate']['facts']['facts'][0]['readings'][0]
-    assert set(wire['schema']['$defs']['Adjudication']['properties']) == {'result', 'reason', 'appliesTo', 'reading_id'}
-    assert payload['candidate']['opportunity']['evidence'][0]['passage'] == 'Repeated quote'
+def check(mutate=None):
+    candidate = extract_candidate(ExtractionProposal.model_validate(extract(draft())), {SNAPSHOT.id: SNAPSHOT}).model_dump(mode='json')
+    seen = []
+    from app.publication.checklist import build_checklist
+    body, claims, silences = build_checklist(candidate, [SNAPSHOT])
+    answers = {'claims': [{'claim_id': k, 'lines_say': 'the claim', 'difference': None, 'about_this_award': True, 'result': 'supported'} for k in claims],
+               'silences': [{'question_id': k, 'stated_in_source': False, 'line': None, 'what_it_says': None} for k in silences], 'missing': []}
+    if mutate:
+        mutate(answers, claims, silences)
+    return adapter(answers, seen)({'task': 'check', 'candidate': candidate, 'snapshots': [SNAPSHOT.model_dump(mode='json')]}), candidate
+
+
+def decide(answers, candidate):
+    from app.publication.candidate import ExtractedCandidate
+    from app.publication.contracts import OmissionCheck
+    from app.publication.evidence_check import Adjudication, check_candidate
+    from app.publication.gates import evaluate
+    from tests.publication_helpers import no_findings
+    candidate = ExtractedCandidate.model_validate(candidate)
+    report = check_candidate(candidate, [Adjudication.model_validate(a) for a in answers['adjudications']],
+                             omissions=[OmissionCheck.model_validate(o) for o in answers['omissions']], checked_at=datetime(2026, 12, 2, tzinfo=UTC))
+    return evaluate(candidate.opportunity, report, {SNAPSHOT.id: SNAPSHOT}, register=no_findings())
+
+
+def test_full_support_and_confirmed_silence_publish():
+    decision = decide(*check())
+    assert decision.decision.value == 'publish', decision.reasons
+
+
+def test_a_named_difference_overrides_a_supported_verdict():
+    def doubt(answers, claims, silences):
+        answers['claims'][0]['difference'] = 'The source says preference, not requirement.'
+    answers, candidate = check(doubt)
+    assert answers['adjudications'][0]['result'] == 'unclear'
+    assert decide(answers, candidate).decision.value == 'hold'
+
+
+def test_lines_about_another_award_are_not_support():
+    def doubt(answers, claims, silences):
+        answers['claims'][0]['about_this_award'] = False
+    assert decide(*check(doubt)).decision.value == 'hold'
+
+
+def test_a_value_wrongly_called_not_stated_is_held():
+    def find(answers, claims, silences):
+        answers['silences'][0].update(stated_in_source=True, line=2, what_it_says='Canadian dollars')
+    decision = decide(*check(find))
+    assert decision.decision.value == 'hold'
+    assert any('marked not stated, but the source states it' in r for r in decision.reasons)
+
+
+def test_a_material_omission_is_held():
+    def find(answers, claims, silences):
+        answers['missing'].append({'kind': 'eligibility', 'line': 5, 'detail': 'first-year students are preferred'})
+    assert any('leaves out something material' in r for r in decide(*check(find)).reasons)
+
+
+@pytest.mark.parametrize('part', ['claims', 'silences'])
+def test_a_skipped_question_is_refused(part):
+    with pytest.raises(ValueError, match='omitted'):
+        check(lambda answers, claims, silences: answers[part].pop())
+
+
+@pytest.mark.parametrize('payload', [
+    {'status': 'incomplete'},
+    {'status': 'completed', 'output': [{'type': 'message', 'content': [{'type': 'refusal', 'refusal': 'No'}]}]},
+    {'status': 'completed', 'output': [{'type': 'message', 'content': [{'type': 'output_text', 'text': '{"publish":true}'}]}]},
+])
+def test_refusal_or_incomplete_output_cannot_produce_a_candidate(payload):
+    with pytest.raises(ValueError):
+        extract(json.dumps(payload).encode())
+
+
+def failing(codes, body=b'{}'):
+    calls, waits = [], []
     def transport(request, timeout):
-        output = [{'reading_id': '0', 'result': 'unsupported', 'reason': 'Wrong applicant category', 'applies_to': None}]
-        return io.BytesIO(json.dumps({'status': 'completed', 'usage': {'input_tokens': 20, 'output_tokens': 10, 'total_tokens': 30},
-            'output': [{'type': 'message', 'content': [{'type': 'output_text', 'text': json.dumps({'result': output})}]}]}).encode())
-    adapter = ModelPass('test', 'key', transport=transport)
-    result = adapter(payload)
-    assert result[0]['excerpt'] == bindings['0']['excerpt']
-    assert result[0]['result'] == 'unsupported'
-    assert adapter.last_metadata['usage']['total_tokens'] == 30
+        calls.append(1)
+        if len(calls) <= len(codes):
+            raise HTTPError('u', codes[len(calls) - 1], 'x', Message(), io.BytesIO(body))
+        return io.BytesIO(reply(draft()))
+    return ModelPass('m', 'k', transport=transport, sleep=waits.append), calls, waits
+
+
+def run(passing):
+    return passing({'task': 'extract', 'snapshots': [SNAPSHOT.model_dump(mode='json')], 'identity': IDENTITY})
+
+
+def test_service_faults_are_retried_with_growing_waits():
+    passing, calls, waits = failing([429, 503])
+    run(passing)
+    assert len(calls) == 3 and waits == sorted(waits) and waits[0] > 0
+
+
+def test_retries_are_bounded_and_client_errors_are_not_retried():
+    passing, calls, _ = failing([500] * 50)
+    with pytest.raises(ModelUnavailable):
+        run(passing)
+    assert len(calls) == 7
+    passing, calls, _ = failing([400] * 5)
+    with pytest.raises(ModelUnavailable):
+        run(passing)
+    assert len(calls) == 1
+
+
+def test_an_account_without_credit_stops_at_once():
+    passing, calls, waits = failing([429] * 5, b'{"error": {"type": "insufficient_quota", "code": "credit_balance_exhausted"}}')
+    with pytest.raises(ModelQuotaExhausted):
+        run(passing)
+    assert len(calls) == 1 and waits == []
 
 
 def test_pipeline_retains_usage_even_when_extraction_fails(tmp_path):

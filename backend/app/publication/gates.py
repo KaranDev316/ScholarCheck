@@ -238,6 +238,8 @@ def evaluate(
                     f"{reading.snapshot_id}"
                 )
     held.extend(_record_fact_disagreements(record, report.facts))
+    held.extend(_silence_problems(report))
+    held.extend(_quoted_but_unstated(record, report.facts))
     held.extend(_qualifier_problems(record, report.facts))
 
     if rejected:
@@ -461,6 +463,70 @@ def _same_reading(key: str, shown: str, stated: str) -> bool:
     if key.endswith(f".{MaterialFactKind.AMOUNT.value}"):
         return same_amount(shown, stated)
     return normalise(shown.replace("_", " ")) == normalise(stated.replace("_", " "))
+
+
+MONTH = (r"(?:jan(?:uary)?|feb(?:ruary)?|mar(?:ch)?|apr(?:il)?|may|june?|july?|aug(?:ust)?|"
+         r"sept?(?:ember)?|oct(?:ober)?|nov(?:ember)?|dec(?:ember)?)")
+DATE = re.compile(rf"\b(?:\d{{1,2}}(?:st|nd|rd|th)?(?: of)? {MONTH}|{MONTH} \d{{1,2}}(?:st|nd|rd|th)?)\b(?:,? \d{{4}})?", re.I)
+# A date only counts as a missed deadline when the same clause calls it one.
+DUE_DATE = re.compile(rf"(?:deadlines?|clos(?:e|es|ing)(?: date)?|\bdue|submit\w*(?: \w+){{0,4}} by|apply by)\b[^.;\n]{{0,40}}?(?P<date>{DATE.pattern})", re.I)
+MONEY = re.compile(r"(?:[$€£]\s?|\b(?:CAD|AUD|EUR|USD|CA\$|A\$)\s?\$?)(\d[\d, ]*(?:\.\d{2})?)|(\d[\d,. ]*)\s?(?:€|euros?\b|EUR\b)", re.I)
+QUALIFIER = re.compile(r"\b(up to|at least|minimum(?: of)?|maximum(?: of)?|from|approximately|approx\.?|about|between|starting at)\s*(?:[A-Z]{0,3}\s?[$€£]?\s?)?$", re.I)
+
+
+def _silence_problems(report: ValidationReport) -> list[str]:
+    """"Not stated" is a claim about the source, so it needs its own check."""
+
+    held: list[str] = []
+    answers = {entry.fact: entry for entry in report.omissions if entry.fact is not None}
+    for fact in report.facts.unspecified:
+        answer = answers.get(fact.key)
+        if answer is None:
+            held.append(f"{fact.key}: no check confirms that the source does not state this")
+        elif answer.stated:
+            held.append(f"{fact.key}: marked not stated, but the source states it: "
+                        f"{answer.detail or answer.excerpt or 'see source'}")
+    held.extend(f"the record leaves out something material: {entry.detail}"
+                for entry in report.omissions if entry.fact is None and entry.stated)
+    return held
+
+
+def _quoted_but_unstated(record: Opportunity, facts: MaterialFacts) -> list[str]:
+    """A span the record itself quotes may not hold the value it calls unstated."""
+
+    held: list[str] = []
+    stated_dates = {normalise(f.value or "").casefold() for f in facts.stated
+                    if f.kind is MaterialFactKind.DEADLINE}
+    for round_entry in record.rounds:
+        prefix = subject("round", round_entry.id)
+        deadline = facts.find(f"{prefix}.deadline")
+        if deadline is None or deadline.state is not FactState.UNSPECIFIED:
+            continue
+        for kind in ("label", "intake", "application_route"):
+            fact = facts.find(f"{prefix}.{kind}")
+            dates = {m.group("date") for span in (fact.excerpts if fact else ()) for m in DUE_DATE.finditer(span)}
+            loose = [d for d in dates if not any(normalise(d).casefold() in s for s in stated_dates)]
+            if loose:
+                held.append(f"{prefix}.deadline: marked not stated, but the quoted source line gives {sorted(loose)[0]}")
+                break
+    for component in record.funding_components:
+        prefix = subject("component", component.id)
+        amount = facts.find(f"{prefix}.amount")
+        description = component.description or ""
+        if amount is not None and amount.state is FactState.UNSPECIFIED:
+            shown = facts.find(f"{prefix}.description")
+            figures = {digits_only(m.group()) for span in (shown.excerpts if shown else ()) for m in MONEY.finditer(span)}
+            if len(figures) == 1 and not next(iter(figures)) in digits_only(description):
+                held.append(f"{prefix}.amount: marked not stated, but the quoted source line gives one figure")
+        elif component.amount is not None and amount is not None:
+            for span in amount.excerpts:
+                for match in re.finditer(r"\d[\d, ]*(?:\.\d{1,2})?", span):
+                    found = QUALIFIER.search(span[:match.start()])
+                    if (found and amount_in_text(component.amount, match.group().strip(" ,"))
+                            and found.group(1).split()[0].casefold() not in description.casefold()):
+                        held.append(f"{prefix}.amount: the source says \"{found.group(1)}\" this figure; "
+                                    "the description must say so")
+    return list(dict.fromkeys(held))
 
 
 def _qualifier_problems(record: Opportunity, facts: MaterialFacts) -> list[str]:

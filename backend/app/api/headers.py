@@ -36,6 +36,8 @@ DOC_PATHS = ("/api/docs", "/api/openapi.json")
 
 
 def _cache_control(path: str) -> bytes | None:
+    if path.startswith("/api/v1/operations"):
+        return b"no-store"
     if path.startswith("/assets/"):
         return IMMUTABLE
     if path.startswith("/fonts/"):

@@ -147,6 +147,22 @@ class ClaimCheck(DomainModel):
         return self
 
 
+class OmissionCheck(DomainModel):
+    """The checker's answer to "is this really absent from the source?".
+
+    ``fact`` names a field the extractor marked unspecified; None means the
+    checker found something material the record leaves out altogether. A field
+    called "not stated" that the source does state misleads as much as a wrong
+    value, so the gate holds the record until it is resolved.
+    """
+
+    fact: FactKey | None = None
+    stated: bool = Field(description="True when the source does state it.")
+    detail: str | None = None
+    snapshot_id: Identifier | None = None
+    excerpt: str | None = None
+
+
 class ValidationReport(DomainModel):
     """The evidence check over one exact candidate revision.
 
@@ -167,6 +183,7 @@ class ValidationReport(DomainModel):
     facts_hash: str = Field(default="", pattern=r"^(|[0-9a-f]{64})$")
     snapshot_hashes: dict[str, str] = Field(default_factory=dict)
     checks: tuple[ClaimCheck, ...] = Field(min_length=1)
+    omissions: tuple[OmissionCheck, ...] = ()
 
     @field_validator("checked_at")
     @classmethod
@@ -218,6 +235,7 @@ __all__ = [
     "CheckResult",
     "ClaimCheck",
     "DecisionType",
+    "OmissionCheck",
     "PublicationDecision",
     "PublishedRevision",
     "SourceSnapshot",

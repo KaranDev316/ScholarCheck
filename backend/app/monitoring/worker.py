@@ -1,12 +1,22 @@
-"""One-record worker: unchanged, validated revision, hold or retry.
+"""Scheduled rechecks of every published record.
 
-Run from a scheduler every hour. PostgreSQL locks prevent overlapping runs;
-next_run_at provides a daily cadence and bounded exponential failure backoff.
-Only URLs already backing the published record may be fetched.
+``run_due`` is the dispatcher: it takes the records whose next check has come,
+one at a time, and is safe to start twice. ``monitor`` rechecks one record:
+
+* ``unchanged`` / ``immaterial`` — the source still says what was published;
+* ``published`` — a material change passed extraction, checking and the gate;
+* ``held`` — a change that is unsupported, conflicting or unclear;
+* ``failed`` — the source or the model could not be reached.
+
+Only ``published`` alters what students see. A failed fetch never closes,
+removes or rewrites a record: it is recorded, retried with backoff, and shown to
+the operator. Only addresses already backing the record are fetched.
 """
 import argparse
 import json
+import logging
 import os
+import time
 from datetime import UTC, datetime, timedelta
 from pathlib import Path
 from uuid import uuid4
@@ -15,11 +25,26 @@ import psycopg
 from psycopg.types.json import Jsonb
 
 from app.collect.extract import PARSER_VERSIONS
-from app.collect.snapshot import PARSER_VERSION, collect, write_artifact, SnapshotExists
+from app.collect.snapshot import PARSER_VERSION, SnapshotExists, collect, write_artifact
+from app.ingest.queue import classify, hold_category, retained
+from app.monitoring.changes import is_material
 from app.publication.contracts import DecisionType
-from app.publication.pipeline import validate, command_pass
-from app.publication.policy import is_approved_source, APPROVED_SOURCE_HOSTS
+from app.publication.draft import identity_of
+from app.publication.pipeline import validate
+from app.publication.policy import APPROVED_SOURCE_HOSTS, POLICY_VERSION, is_approved_source
+from app.publication.self_check import SelfCorrecting, describe
 from app.publication.store import publish, read_snapshot
+
+log = logging.getLogger('scholarcheck.monitor')
+
+CADENCE = timedelta(hours=24)
+MAX_BACKOFF_HOURS = 24
+# A held change is tried again on this many later days, then waits for the
+# source to change or for an operator.
+HELD_RETRIES = 2
+STALE_AFTER = timedelta(hours=72)
+DISPATCH_LOCK = 'scholarcheck-monitor-dispatch'
+SUCCESS = ('unchanged', 'immaterial', 'published')
 
 
 def monitored_fetch(url, parser_version=PARSER_VERSION):
@@ -27,93 +52,196 @@ def monitored_fetch(url, parser_version=PARSER_VERSION):
     return collect(url, allowed_hosts=APPROVED_SOURCE_HOSTS, parser_version=parser_version)
 
 
+def _links_at_new_addresses(identity, moved):
+    links = {name: moved.get(str(url), str(url)) for name, url in identity['links'].items()}
+    return {**identity, 'links': links}
+
+
 def monitor(conn, opportunity_id, *, fetch=None, extractor=None, checker=None,
-            audit_root=Path('var/monitoring'), force=False, now=None):
+            audit_root=Path('var/monitoring'), force=False, now=None, trigger='schedule'):
     now = now or datetime.now(UTC)
+    clock = time.monotonic()
     # A transaction lock covers fetch, validation and publication; a second worker
     # returns promptly rather than doing duplicate network or model work.
     with conn.transaction():
         if not conn.execute('SELECT pg_try_advisory_xact_lock(hashtext(%s))', (opportunity_id,)).fetchone()[0]:
             return 'busy'
-        current = conn.execute("SELECT revision FROM publication_state WHERE opportunity_id=%s AND assurance='source_checked'", (opportunity_id,)).fetchone()
+        current = conn.execute("SELECT revision, validation_policy_version FROM publication_state WHERE opportunity_id=%s AND assurance='source_checked'", (opportunity_id,)).fetchone()
         if not current:
             raise ValueError('Monitoring requires a published record')
+        revision, checked_policy = current
         conn.execute('INSERT INTO monitor_state(opportunity_id) VALUES (%s) ON CONFLICT DO NOTHING', (opportunity_id,))
-        due, failures, previous_hashes = conn.execute('SELECT next_run_at, failures, last_hashes FROM monitor_state WHERE opportunity_id=%s FOR UPDATE', (opportunity_id,)).fetchone()
+        due, failures, previous_hashes, held_attempts, last_outcome = conn.execute(
+            'SELECT next_run_at, failures, last_hashes, held_attempts, last_outcome FROM monitor_state WHERE opportunity_id=%s FOR UPDATE',
+            (opportunity_id,)).fetchone()
         if not force and due > now:
             return 'not_due'
-        old = [read_snapshot(conn, row[0]) for row in conn.execute('SELECT snapshot_id FROM revision_snapshots WHERE opportunity_id=%s AND revision=%s', (opportunity_id,current[0]))]
-        urls = sorted({str(s.url) for s in old})
-        baseline = {str(s.url): s.content_hash for s in old}
-        renderings = {str(s.url): s.parser_version if s.parser_version in PARSER_VERSIONS else PARSER_VERSION
-                      for s in old}
+        old = {}
+        for row in conn.execute('SELECT snapshot_id FROM revision_snapshots WHERE opportunity_id=%s AND revision=%s', (opportunity_id, revision)):
+            snapshot = read_snapshot(conn, row[0])
+            old[str(snapshot.url)] = snapshot
+        payload = conn.execute('SELECT payload FROM opportunity_revisions WHERE opportunity_id=%s AND revision=%s', (opportunity_id, revision)).fetchone()[0]
+        renderings = {url: s.parser_version if s.parser_version in PARSER_VERSIONS else PARSER_VERSION for url, s in old.items()}
         if fetch is None:
             fetch = lambda url: monitored_fetch(url, renderings[url])
         identifier = uuid4()
-        outcome, detail, hashes = 'failed', '', {}
+        audit = audit_root / str(identifier)
+        outcome, category, reasons, detail, hashes, proposal = 'failed', None, [], '', {}, None
         try:
-            snapshots=[]
-            for url in urls:
+            snapshots, moved = [], {}
+            for url in sorted(old):
                 if not is_approved_source(url, APPROVED_SOURCE_HOSTS):
                     raise ValueError('Source no longer approved')
-                artifact=fetch(url)
+                artifact = fetch(url)
                 if not is_approved_source(artifact.snapshot.url, APPROVED_SOURCE_HOSTS):
                     raise ValueError('Redirect destination is not approved')
                 try:
-                    write_artifact(artifact, audit_root/'snapshots')
+                    write_artifact(artifact, audit_root / 'snapshots')
                 except SnapshotExists as exists:
                     if not exists.same_text:
                         raise
-                snapshots.append(artifact.snapshot)
-                hashes[url]=artifact.snapshot.content_hash
-            if hashes == baseline:
-                outcome, detail = 'unchanged', 'Retained text is unchanged; no extraction or publication work.'
-            elif hashes == previous_hashes and not force:
-                outcome, detail = 'held', 'Previously held source content is unchanged; awaiting new source evidence.'
+                snapshot = retained(conn, artifact.snapshot)
+                if str(snapshot.url) != url:
+                    moved[url] = str(snapshot.url)
+                snapshots.append((url, snapshot))
+                hashes[url] = artifact.snapshot.content_hash
+            same_text = all(hashes[url] == old[url].content_hash for url in old)
+            passages = [e['passage'] for e in payload.get('evidence', [])]
+            outdated = checked_policy != POLICY_VERSION
+            material = moved or any(is_material(old[url], snapshot, passages) for url, snapshot in snapshots)
+            if same_text and not moved and not (outdated and extractor and checker):
+                outcome, detail = 'unchanged', 'The source text is unchanged.'
+                if outdated:
+                    category = 'rules_changed'
+                    detail += f' The record was checked under {checked_policy} and needs a full recheck under {POLICY_VERSION}.'
+            elif not same_text and not material and not outdated:
+                outcome, detail = 'immaterial', 'The page changed, but not in anything the record relies on.'
+            elif last_outcome == 'held' and hashes == previous_hashes and not force and held_attempts > HELD_RETRIES:
+                outcome, category = 'held', 'awaiting_review'
+                detail = 'The same changed source is still held; it waits for a source change or an operator retry.'
             elif extractor is None or checker is None:
-                outcome, detail = 'held', 'Source changed; extraction and checking commands are not configured.'
+                outcome, category, detail = 'held', 'model_not_configured', 'The source changed, but extraction and checking are not configured.'
             else:
-                previous=conn.execute('SELECT payload FROM opportunity_revisions WHERE opportunity_id=%s AND revision=%s',(opportunity_id,current[0])).fetchone()[0]
-                candidate, report, decision=validate(snapshots,extractor,checker,audit_root/str(identifier),previous_record=previous)
+                identity = _links_at_new_addresses(identity_of(payload), moved)
+                levels = sorted({p['degree_level'] for p in payload.get('programmes', [])})
+                candidate, report, decision = validate(
+                    [s for _, s in snapshots], SelfCorrecting(extractor, retries=1), checker, audit,
+                    previous_record=payload, identity=identity, study_levels=levels, repairs=1)
                 if candidate.opportunity.id != opportunity_id:
                     raise ValueError('Extraction changed the registered opportunity identity')
                 if decision.decision is DecisionType.PUBLISH:
                     with conn.transaction():
-                        publish(conn,candidate.opportunity,report,snapshots)
-                    outcome,detail='published','Published a supported revision from changed source content.'
+                        publish(conn, candidate.opportunity, report, [s for _, s in snapshots])
+                    outcome, detail = 'published', 'A revision supported by the current source was published.'
                 else:
-                    outcome,detail='held','; '.join(decision.reasons)
-        except ValueError as exc:
-            outcome,detail='held',f'Candidate or evidence check refused ({type(exc).__name__}); last supported revision retained.'
+                    outcome, reasons = 'held', list(decision.reasons)
+                    category, detail = hold_category(reasons), 'The proposed revision is not fully supported; the published version is unchanged.'
         except Exception as exc:
-            # Persist a safe failure class, not a transport message containing credentials.
-            outcome,detail='failed',f'Collection or validation failed ({type(exc).__name__}); last supported revision retained.'
-        failures = failures+1 if outcome=='failed' else 0
-        delay = min(24, 2 ** min(failures,5)) if failures else 24
-        conn.execute('UPDATE monitor_state SET next_run_at=%s, failures=%s, last_hashes=%s WHERE opportunity_id=%s',
-                     (now+timedelta(hours=delay),failures,Jsonb(hashes if outcome!='failed' else previous_hashes),opportunity_id))
-        freshness = 'stale' if outcome=='failed' else 'needs_recheck' if outcome=='held' else 'current'
-        conn.execute('UPDATE publication_state SET freshness=%s WHERE opportunity_id=%s',(freshness,opportunity_id))
-        conn.execute('INSERT INTO monitor_runs(id,opportunity_id,attempted_at,outcome,detail,snapshot_hashes) VALUES (%s,%s,%s,%s,%s,%s)',
-                     (identifier,opportunity_id,now,outcome,detail,Jsonb(hashes)))
-        return outcome
+            category = classify(exc)
+            # A page that was read but could not be turned into a record is held;
+            # a page or model that could not be reached is a failure.
+            outcome = 'held' if category == 'extraction' else 'failed'
+            reasons = list(getattr(exc, 'problems', None) or [describe(exc) if category != 'internal' else type(exc).__name__])
+            detail = 'The published version is unchanged. ' + FAILURE_DETAIL.get(category, 'The recheck could not finish.')
+            if category == 'internal':
+                log.exception('monitoring %s failed', opportunity_id)
+        if outcome == 'held' and (audit / 'proposal.json').exists():
+            proposal = json.loads((audit / 'proposal.json').read_text())
+        failures = failures + 1 if outcome == 'failed' else 0
+        held_attempts = (held_attempts + 1 if hashes == previous_hashes else 1) if outcome == 'held' else 0
+        wait = timedelta(hours=min(MAX_BACKOFF_HOURS, 2 ** min(failures, 5))) if failures else CADENCE
+        success = outcome in SUCCESS
+        conn.execute(
+            '''UPDATE monitor_state SET next_run_at=%s, failures=%s, last_hashes=%s, held_attempts=%s, last_run_at=%s,
+                   last_success_at=CASE WHEN %s THEN %s ELSE last_success_at END, last_outcome=%s, last_category=%s, last_detail=%s
+               WHERE opportunity_id=%s''',
+            (now + wait, failures, Jsonb(hashes if outcome != 'failed' else previous_hashes), held_attempts, now,
+             success, now, outcome, category, detail, opportunity_id))
+        freshness = 'stale' if outcome == 'failed' else 'needs_recheck' if outcome == 'held' or category == 'rules_changed' else 'current'
+        conn.execute('UPDATE publication_state SET freshness=%s WHERE opportunity_id=%s', (freshness, opportunity_id))
+        final = conn.execute('SELECT revision FROM publication_state WHERE opportunity_id=%s', (opportunity_id,)).fetchone()[0]
+        conn.execute(
+            '''INSERT INTO monitor_runs(id,opportunity_id,attempted_at,outcome,detail,snapshot_hashes,category,reasons,seconds,trigger,proposal,revision)
+               VALUES (%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s)''',
+            (identifier, opportunity_id, now, outcome, detail, Jsonb(hashes), category, Jsonb(reasons),
+             round(time.monotonic() - clock, 1), trigger, Jsonb(proposal) if proposal else None, final))
+    log.info('record=%s outcome=%s category=%s', opportunity_id, outcome, category)
+    return outcome
+
+
+FAILURE_DETAIL = {
+    'source_not_found': 'The official page was not found: it may have been moved or removed. Check the source address.',
+    'source_blocked': 'The official site refused the request.',
+    'source_refused': 'The site\'s access rules or our safety rules do not allow this address.',
+    'source_unavailable': 'The official site could not be reached; the check is retried with increasing delays.',
+    'source_rate_limited': 'The official site asked us to slow down; the check is retried later.',
+    'source_unreadable': 'The page was fetched but holds too little readable text.',
+    'model_unavailable': 'The model service could not be reached; the check is retried.',
+    'model_quota': 'The model account has no credit left. Add credit, then retry.',
+    'extraction': 'The changed page could not be turned into a complete record.',
+}
+
+
+def run_due(dsn, *, extractor=None, checker=None, fetch=None, audit_root=Path('var/monitoring'),
+            force=False, now=None, limit=None, trigger='schedule'):
+    """Recheck every record that is due. Returns {id: outcome}, or None if a dispatcher is already running."""
+
+    results = {}
+    with psycopg.connect(dsn, autocommit=True) as conn:
+        if not conn.execute('SELECT pg_try_advisory_lock(hashtext(%s))', (DISPATCH_LOCK,)).fetchone()[0]:
+            return None
+        try:
+            conn.execute("""INSERT INTO monitor_state(opportunity_id) SELECT opportunity_id FROM publication_state
+                            WHERE assurance='source_checked' ON CONFLICT DO NOTHING""")
+            rows = conn.execute(
+                """SELECT m.opportunity_id FROM monitor_state m JOIN publication_state p USING (opportunity_id)
+                   WHERE p.assurance='source_checked' AND (%s OR m.next_run_at <= %s)
+                   ORDER BY m.next_run_at, m.opportunity_id LIMIT %s""",
+                (force, now or datetime.now(UTC), limit)).fetchall()
+            for (opportunity_id,) in rows:
+                try:
+                    results[opportunity_id] = monitor(conn, opportunity_id, fetch=fetch, extractor=extractor, checker=checker,
+                                                      audit_root=audit_root, force=force, now=now, trigger=trigger)
+                except Exception:  # one record's fault must not stop the others
+                    log.exception('monitoring %s could not be recorded', opportunity_id)
+                    results[opportunity_id] = 'error'
+        finally:
+            conn.execute('SELECT pg_advisory_unlock(hashtext(%s))', (DISPATCH_LOCK,))
+    return results
 
 
 def main():
-    parser=argparse.ArgumentParser()
-    parser.add_argument('opportunity_id')
-    parser.add_argument('--force',action='store_true')
-    parser.add_argument('--loop', action='store_true')
-    args=parser.parse_args()
+    logging.basicConfig(level=logging.INFO, format='%(asctime)s %(levelname)s %(name)s %(message)s')
+    parser = argparse.ArgumentParser(description='Recheck published records against their official sources.')
+    parser.add_argument('opportunity_id', nargs='?', help='one record; every due record when omitted')
+    parser.add_argument('--force', action='store_true', help='recheck now even if not due')
+    parser.add_argument('--loop', action='store_true', help='keep running and look for due records every --interval seconds')
+    parser.add_argument('--interval', type=int, default=900)
+    args = parser.parse_args()
     from app.publication.model_pass import configured_pass
-    import time
+    dsn = os.environ['DATABASE_URL']
     while True:
-        with psycopg.connect(os.environ['DATABASE_URL']) as conn:
-            print(monitor(conn,args.opportunity_id,force=args.force,
-                extractor=configured_pass('EXTRACT'), checker=configured_pass('CHECK')), flush=True)
+        extractor, checker = configured_pass('EXTRACT'), configured_pass('CHECK')
+        try:
+            if args.opportunity_id:
+                with psycopg.connect(dsn) as conn:
+                    print(args.opportunity_id, monitor(conn, args.opportunity_id, force=args.force, extractor=extractor,
+                                                       checker=checker, trigger='manual' if args.force else 'schedule'), flush=True)
+            else:
+                results = run_due(dsn, extractor=extractor, checker=checker, force=args.force,
+                                  trigger='manual' if args.force else 'schedule')
+                if results is None:
+                    print('another dispatcher is already running', flush=True)
+                for name, outcome in (results or {}).items():
+                    print(name, outcome, flush=True)
+        except psycopg.OperationalError:
+            if not args.loop:
+                raise
+            log.exception('database unavailable; trying again later')
         if not args.loop:
             break
-        time.sleep(3600)
+        time.sleep(args.interval)
 
-if __name__=='__main__':
+
+if __name__ == '__main__':
     main()

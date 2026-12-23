@@ -10,6 +10,11 @@ about each decision-critical field, back each statement with its own quoted span
 and agree with the values the record displays. A report written for
 ``s01.publication.1`` carries no fact table and is held rather than published.
 
+``s01.publication.4`` closes the silence gap: every field called "not stated"
+needs the checker's confirmation that the source is silent, a quoted span may not
+contain the date or figure its record calls unstated, and a figure the source
+qualifies ("up to") must keep its qualifier in the description.
+
 The approved hosts are the official providers the regression fixtures and the
 launch set cite. Government portals, universities and established scholarship
 NGOs only (``ARCHITECTURE.md`` boundary 1). The list moves to configuration when
@@ -27,7 +32,7 @@ from urllib.parse import urlsplit
 
 from pydantic import HttpUrl
 
-POLICY_VERSION = "s01.publication.3"
+POLICY_VERSION = "s01.publication.4"
 
 APPROVED_SOURCE_HOSTS: tuple[str, ...] = (
     "nserc-crsng.canada.ca",
@@ -35,6 +40,28 @@ APPROVED_SOURCE_HOSTS: tuple[str, ...] = (
     "esp.umontreal.ca",
     "rmit.edu.au",
     "sydney.edu.au",
+    # Canada
+    "www.grad.ubc.ca",
+    "www.sgs.utoronto.ca",
+    "www.mcgill.ca",
+    "mccallmacbainscholars.org",
+    "uwaterloo.ca",
+    # Australia
+    "www.deakin.edu.au",
+    "www.monash.edu",
+    "www.griffith.edu.au",
+    "study.anu.edu.au",
+    "scholarships.unimelb.edu.au",
+    "adelaide.edu.au",
+    "www.uwa.edu.au",
+    "www.mq.edu.au",
+    "scholarships.uq.edu.au",
+    # Germany
+    "www.kas.de",
+    "www.boell.de",
+    "www.kaad.de",
+    "www.freiheit.org",
+    "www.hss.de",
 )
 
 

@@ -16,6 +16,7 @@ findings out, and an unreadable register holds every candidate.
 """
 
 from collections.abc import Sequence
+from datetime import UTC
 
 import psycopg
 from psycopg.types.json import Jsonb
@@ -93,7 +94,8 @@ def read_snapshot(conn: psycopg.Connection, snapshot_id: str) -> SourceSnapshot 
         url=row[1],
         body=row[2],
         response_status=row[3],
-        retrieved_at=row[4],
+        # The driver answers in the session's time zone; the fingerprint is of UTC.
+        retrieved_at=row[4].astimezone(UTC),
         parser_version=row[5],
     )
 
@@ -149,6 +151,13 @@ def publish(
             WHERE opportunity_id = %s
             """,
             (record.id, revision, decision.policy_version, revision, record.id),
+        )
+        # Publication and the monitoring schedule are one step: no record can be
+        # public without a date for its next check.
+        conn.execute(
+            "INSERT INTO monitor_state (opportunity_id, next_run_at) "
+            "VALUES (%s, now() + interval '24 hours') ON CONFLICT DO NOTHING",
+            (record.id,),
         )
 
     return PublishedRevision(

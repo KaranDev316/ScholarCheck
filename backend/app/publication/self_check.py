@@ -20,7 +20,8 @@ from datetime import UTC, datetime
 from pydantic import ValidationError
 
 from app.publication.candidate import ExtractionProposal, ExtractionRefused, extract_candidate
-from app.publication.contracts import SourceSnapshot
+from app.publication.contracts import OmissionCheck, SourceSnapshot
+from app.publication.draft import DraftRefused
 from app.publication.evidence_check import Adjudication, EvidenceCheckRefused, check_candidate
 from app.publication.facts import FactState, required_fact_keys
 from app.publication.gates import evaluate
@@ -70,7 +71,8 @@ def mechanical(proposal_raw: object, snapshots: list[SourceSnapshot]) -> dict:
                             'rate_year': year(fact.subject), 'application_route': route,
                             'note': 'mechanical check: support assumed'}))
     try:
-        report = check_candidate(candidate, verdicts, checked_at=datetime.now(UTC))
+        report = check_candidate(candidate, verdicts, checked_at=datetime.now(UTC),
+                                 omissions=[OmissionCheck(fact=f.key, stated=False) for f in candidate.facts.unspecified])
     except (EvidenceCheckRefused, ValidationError, ValueError) as error:
         return {'ok': False, 'stage': 'evidence_check', 'reasons': [describe(error)]}
     decision = evaluate(record, report, {s.id: s for s in snapshots}, register=load_register())
@@ -100,16 +102,22 @@ class SelfCorrecting:
     def __init__(self, extractor, retries: int = 1):
         self.extractor, self.retries = extractor, retries
         self.last_metadata: dict = {}
+        self.last_draft: object = None
 
     def __call__(self, payload: dict) -> object:
         snapshots = [SourceSnapshot.model_validate(s) for s in payload.get('snapshots', [])]
         self.last_metadata = {}
         attempts, usages, problems_seen, outputs, retry_error = 0, [], [], [], None
         current = payload
+        output, refusal = None, None
         while True:
             attempts += 1
             try:
-                output = self.extractor(current)
+                output, refusal = self.extractor(current), None
+                check = mechanical(output, snapshots)
+                problems = check.get('defects', check['reasons'])
+            except DraftRefused as error:
+                refusal, problems = error, error.problems
             except Exception as error:
                 if attempts == 1:
                     raise
@@ -117,14 +125,14 @@ class SelfCorrecting:
                 retry_error = describe(error)
                 usages.append(getattr(self.extractor, 'last_metadata', {}).get('usage'))
                 break
-            outputs.append(output)
+            outputs.append(None if refusal else output)
             usages.append(getattr(self.extractor, 'last_metadata', {}).get('usage'))
-            check = mechanical(output, snapshots)
-            problems = check.get('defects', check['reasons']) if check['stage'] == 'decided' else check['reasons']
             problems_seen.append(problems[:MAX_PROBLEMS])
             if not problems or attempts > self.retries:
                 break
-            current = {**payload, 'previous_attempt': output, 'problems': problems[:MAX_PROBLEMS]}
+            self.last_draft = getattr(self.extractor, 'last_draft', None) or output
+            current = {**payload, 'previous_attempt': self.last_draft, 'problems': problems[:MAX_PROBLEMS]}
+        self.last_draft = getattr(self.extractor, 'last_draft', None) or output
         self.last_metadata = {
             'adapter': 'self-correcting',
             'inner': getattr(self.extractor, 'last_metadata', {}),
@@ -134,6 +142,8 @@ class SelfCorrecting:
             'retry_error': retry_error,
             'usage': _sum_usage(usages),
         }
+        if refusal is not None:
+            raise refusal
         return output
 
 

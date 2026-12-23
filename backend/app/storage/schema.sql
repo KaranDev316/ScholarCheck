@@ -180,3 +180,89 @@ CREATE TABLE IF NOT EXISTS monitor_state (
  failures integer NOT NULL DEFAULT 0,
  last_hashes jsonb NOT NULL DEFAULT '{}'
 );
+
+-- Candidate queue: every scholarship considered, whatever became of it.
+CREATE TABLE IF NOT EXISTS candidates (
+ id text PRIMARY KEY,
+ name text NOT NULL,
+ provider text NOT NULL,
+ country text NOT NULL CHECK (country ~ '^[A-Z]{2}$'),
+ official_url text NOT NULL,
+ supporting_urls jsonb NOT NULL DEFAULT '[]',
+ apply_url text,
+ study_levels text[] NOT NULL DEFAULT '{}',
+ target text,
+ source_name text NOT NULL,
+ cohort text NOT NULL DEFAULT 'catalogue',
+ url_key text NOT NULL,
+ name_key text NOT NULL,
+ provider_key text NOT NULL,
+ state text NOT NULL DEFAULT 'queued' CHECK (state IN
+   ('discovered','queued','fetched','extracted','validating','published','on_hold','failed')),
+ source_status text NOT NULL DEFAULT 'unknown' CHECK (source_status IN
+   ('unknown','accessible','blocked','not_found','unavailable','unreadable')),
+ evidence_status text NOT NULL DEFAULT 'unknown' CHECK (evidence_status IN
+   ('unknown','sufficient','insufficient')),
+ failure_category text,
+ failure_reason text,
+ attempts integer NOT NULL DEFAULT 0,
+ retries integer NOT NULL DEFAULT 0,
+ last_attempt_at timestamptz,
+ next_attempt_at timestamptz,
+ lease_until timestamptz,
+ created_at timestamptz NOT NULL DEFAULT now(),
+ updated_at timestamptz NOT NULL DEFAULT now(),
+ UNIQUE (url_key, name_key),
+ UNIQUE (provider_key, name_key)
+);
+CREATE TABLE IF NOT EXISTS candidate_attempts (
+ id uuid PRIMARY KEY,
+ candidate_id text NOT NULL REFERENCES candidates(id),
+ number integer NOT NULL,
+ trigger text NOT NULL DEFAULT 'queue',
+ started_at timestamptz NOT NULL,
+ seconds numeric,
+ fetched boolean NOT NULL DEFAULT false,
+ first_extraction_ok boolean,
+ first_decision text,
+ model_retries integer NOT NULL DEFAULT 0,
+ outcome text NOT NULL CHECK (outcome IN ('published','on_hold','failed')),
+ category text,
+ reasons jsonb NOT NULL DEFAULT '[]',
+ snapshot_ids jsonb NOT NULL DEFAULT '[]',
+ proposal jsonb,
+ models jsonb NOT NULL DEFAULT '{}',
+ tokens integer,
+ audit text,
+ UNIQUE (candidate_id, number)
+);
+
+ALTER TABLE monitor_state
+ ADD COLUMN IF NOT EXISTS last_run_at timestamptz,
+ ADD COLUMN IF NOT EXISTS last_success_at timestamptz,
+ ADD COLUMN IF NOT EXISTS last_outcome text,
+ ADD COLUMN IF NOT EXISTS last_category text,
+ ADD COLUMN IF NOT EXISTS last_detail text,
+ ADD COLUMN IF NOT EXISTS held_attempts integer NOT NULL DEFAULT 0;
+ALTER TABLE monitor_runs
+ ADD COLUMN IF NOT EXISTS category text,
+ ADD COLUMN IF NOT EXISTS reasons jsonb NOT NULL DEFAULT '[]',
+ ADD COLUMN IF NOT EXISTS seconds numeric,
+ ADD COLUMN IF NOT EXISTS trigger text NOT NULL DEFAULT 'schedule',
+ ADD COLUMN IF NOT EXISTS proposal jsonb,
+ ADD COLUMN IF NOT EXISTS revision integer;
+CREATE INDEX IF NOT EXISTS monitor_runs_history ON monitor_runs(opportunity_id, attempted_at DESC);
+-- Every published record is on the monitoring schedule, including earlier ones.
+INSERT INTO monitor_state(opportunity_id)
+ SELECT opportunity_id FROM publication_state WHERE assurance = 'source_checked'
+ ON CONFLICT DO NOTHING;
+
+-- What an operator did, for the manual-intervention measure and accountability.
+CREATE TABLE IF NOT EXISTS operator_actions (
+ id uuid PRIMARY KEY,
+ action text NOT NULL CHECK (action IN ('retry_candidate','recheck_record')),
+ target text NOT NULL,
+ channel text NOT NULL CHECK (channel IN ('api','cli')),
+ created_at timestamptz NOT NULL DEFAULT now()
+);
+ALTER TABLE candidates ADD COLUMN IF NOT EXISTS next_trigger text NOT NULL DEFAULT 'queue';

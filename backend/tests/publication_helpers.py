@@ -23,6 +23,7 @@ from app.publication.contracts import (
     Applicability,
     CheckResult,
     ClaimCheck,
+    OmissionCheck,
     SourceSnapshot,
     ValidationReport,
 )
@@ -379,6 +380,7 @@ def build_report(
         facts_hash=facts.fingerprint,
         snapshot_hashes={s.id: s.fingerprint for s in snapshots},
         checks=tuple(checks),
+        omissions=tuple(OmissionCheck(fact=fact.key, stated=False) for fact in facts.unspecified),
     )
 
 

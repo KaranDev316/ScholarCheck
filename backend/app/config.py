@@ -6,7 +6,7 @@ has a default here.
 """
 
 import os
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 
 DEFAULT_CORS_ORIGINS = ("http://localhost:5173", "http://127.0.0.1:5173")
 
@@ -21,6 +21,7 @@ class Settings:
     report_hash_key: str | None = None
     contact_email: str | None = None
     frontend_dist: str | None = None
+    operator_token: str | None = field(default=None, repr=False)
 
 
 def _split_origins(raw: str | None) -> tuple[str, ...]:
@@ -40,4 +41,5 @@ def load_settings(environ: dict[str, str] | None = None) -> Settings:
         report_hash_key=source.get("REPORT_HASH_KEY"),
         contact_email=source.get("CONTACT_EMAIL"),
         frontend_dist=source.get("FRONTEND_DIST"),
+        operator_token=source.get("OPERATOR_TOKEN") or None,
     )

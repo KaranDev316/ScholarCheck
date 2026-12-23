@@ -1,0 +1,485 @@
+{
+ "note": "Official candidates for the catalogue. Names, addresses and study levels only identify an award: no value here reaches a record, which must be read from the retained page. source_name must appear on the page. cohort separates the pages used while fixing extraction (development) from those first read after the prompts were frozen (unseen).",
+ "candidates": [
+  {
+   "id": "cgsd-doctoral",
+   "name": "Canada Graduate Research Scholarship – Doctoral (CGRS D)",
+   "provider": "Government of Canada – NSERC, CIHR and SSHRC",
+   "country": "CA",
+   "official_url": "https://nserc-crsng.canada.ca/en/funding-opportunity/canada-graduate-research-scholarship-doctoral-program",
+   "source_name": "Canada Graduate Research Scholarship",
+   "study_levels": [
+    "doctoral"
+   ],
+   "target": "the CGRS D award itself, not supplements",
+   "cohort": "development"
+  },
+  {
+   "id": "udem-exemption-doctoral",
+   "name": "UdeM Exemption Scholarship for international doctoral students (Bourse d'exemption, 3e cycle)",
+   "provider": "Université de Montréal",
+   "country": "CA",
+   "official_url": "https://registraire.umontreal.ca/droits-de-scolarite/bourse-exemption/",
+   "source_name": "exemption",
+   "study_levels": [
+    "doctoral"
+   ],
+   "target": "Bourse d'exemption for international students at the 3e cycle (doctoral) only",
+   "cohort": "development"
+  },
+  {
+   "id": "udem-exemption-masters",
+   "name": "UdeM Exemption Scholarship for international master's students (Bourse d'exemption, 2e cycle)",
+   "provider": "Université de Montréal",
+   "country": "CA",
+   "official_url": "https://registraire.umontreal.ca/droits-de-scolarite/bourse-exemption/",
+   "source_name": "exemption",
+   "study_levels": [
+    "taught_master",
+    "research_master"
+   ],
+   "target": "Bourse d'exemption for international students at the 2e cycle (master's) only; not the 1er or 3e cycle awards",
+   "cohort": "development"
+  },
+  {
+   "id": "udem-exemption-bachelor",
+   "name": "UdeM Exemption Scholarship for international undergraduates (Bourse d'exemption, 1er cycle)",
+   "provider": "Université de Montréal",
+   "country": "CA",
+   "official_url": "https://registraire.umontreal.ca/droits-de-scolarite/bourse-exemption/",
+   "source_name": "exemption",
+   "study_levels": [
+    "bachelor"
+   ],
+   "target": "Bourse d'exemption for international students at the 1er cycle (bachelor's) only; not the 2e or 3e cycle awards",
+   "cohort": "development"
+  },
+  {
+   "id": "usyd-rtp-stipend",
+   "name": "Research Training Program (RTP) Stipend Scholarship – international students",
+   "provider": "The University of Sydney",
+   "country": "AU",
+   "official_url": "https://www.sydney.edu.au/scholarships/australian-government-research-training-program/rtp-international.html",
+   "source_name": "RTP Stipend Scholarship",
+   "study_levels": [
+    "doctoral",
+    "research_master"
+   ],
+   "target": "RTP Stipend Scholarship for international students, with the RTP Fee Offset its holders receive automatically; not the University of Sydney International Stipend Scholarship",
+   "supporting_urls": [
+    "https://www.sydney.edu.au/scholarships/australian-government-research-training-program.html"
+   ],
+   "cohort": "development"
+  },
+  {
+   "id": "ubc-international-tuition-award",
+   "name": "International Tuition Award",
+   "provider": "University of British Columbia",
+   "country": "CA",
+   "official_url": "https://www.grad.ubc.ca/awards/international-tuition-award",
+   "source_name": "International Tuition Award",
+   "study_levels": [
+    "research_master",
+    "doctoral"
+   ],
+   "cohort": "development"
+  },
+  {
+   "id": "mq-alumni-scholarship",
+   "name": "Macquarie University Alumni Scholarship",
+   "provider": "Macquarie University",
+   "country": "AU",
+   "official_url": "https://www.mq.edu.au/study/admissions-and-entry/scholarships/international/macquarie-university-alumni-scholarship/",
+   "source_name": "Macquarie University Alumni Scholarship",
+   "study_levels": [
+    "taught_master"
+   ],
+   "cohort": "development"
+  },
+  {
+   "id": "deakin-rtp",
+   "name": "Research Training Program (RTP) and Deakin University Postgraduate Research (DUPR) Scholarships",
+   "provider": "Deakin University",
+   "country": "AU",
+   "official_url": "https://www.deakin.edu.au/study/fees-and-scholarships/scholarships/find-a-scholarship/rtp-and-duprs",
+   "source_name": "Research Training Program Scholarship",
+   "study_levels": [
+    "doctoral",
+    "research_master"
+   ],
+   "cohort": "development"
+  },
+  {
+   "id": "ubc-four-year-doctoral-fellowship",
+   "name": "Four Year Doctoral Fellowship (4YF)",
+   "provider": "University of British Columbia",
+   "country": "CA",
+   "official_url": "https://www.grad.ubc.ca/awards/four-year-doctoral-fellowship-4yf",
+   "source_name": "Four Year Doctoral Fellowship",
+   "study_levels": [
+    "doctoral"
+   ],
+   "cohort": "unseen"
+  },
+  {
+   "id": "ubc-killam-doctoral",
+   "name": "Killam Doctoral Scholarships",
+   "provider": "University of British Columbia",
+   "country": "CA",
+   "official_url": "https://www.grad.ubc.ca/awards/killam-doctoral-scholarships",
+   "source_name": "Killam Doctoral Scholarships",
+   "study_levels": [
+    "doctoral"
+   ],
+   "cohort": "unseen"
+  },
+  {
+   "id": "ubc-affiliated-fellowships-masters",
+   "name": "Affiliated Fellowships – Master's Program",
+   "provider": "University of British Columbia",
+   "country": "CA",
+   "official_url": "https://www.grad.ubc.ca/awards/affiliated-fellowships-masters-program",
+   "source_name": "Affiliated Fellowships",
+   "study_levels": [
+    "taught_master",
+    "research_master"
+   ],
+   "cohort": "unseen"
+  },
+  {
+   "id": "ubc-cgrs-masters",
+   "name": "Canada Graduate Research Scholarships – Master's (CGRS M) at UBC",
+   "provider": "Government of Canada – NSERC, CIHR and SSHRC",
+   "country": "CA",
+   "official_url": "https://www.grad.ubc.ca/awards/canada-graduate-research-scholarships-masters-cgrs-m-program",
+   "source_name": "CGRS M",
+   "study_levels": [
+    "research_master"
+   ],
+   "cohort": "unseen"
+  },
+  {
+   "id": "ubc-academic-excellence-phd",
+   "name": "President's Academic Excellence Initiative PhD Award",
+   "provider": "University of British Columbia",
+   "country": "CA",
+   "official_url": "https://www.grad.ubc.ca/awards/presidents-academic-excellence-initiative-phd-award",
+   "source_name": "President's Academic Excellence Initiative PhD Award",
+   "study_levels": [
+    "doctoral"
+   ],
+   "cohort": "unseen"
+  },
+  {
+   "id": "ubc-bpoc-graduate-excellence",
+   "name": "BPOC Graduate Excellence Award",
+   "provider": "University of British Columbia",
+   "country": "CA",
+   "official_url": "https://www.grad.ubc.ca/awards/bpoc-graduate-excellence-award",
+   "source_name": "BPOC",
+   "study_levels": [
+    "research_master",
+    "taught_master",
+    "doctoral"
+   ],
+   "cohort": "unseen"
+  },
+  {
+   "id": "utoronto-connaught-doctoral",
+   "name": "Connaught Doctoral Scholarships",
+   "provider": "University of Toronto",
+   "country": "CA",
+   "official_url": "https://www.sgs.utoronto.ca/awards/connaught-doctoral-scholarships/",
+   "source_name": "Connaught Doctoral Scholarships",
+   "study_levels": [
+    "doctoral"
+   ],
+   "cohort": "unseen"
+  },
+  {
+   "id": "utoronto-sandra-irving",
+   "name": "Sandra Irving Fellowships",
+   "provider": "University of Toronto",
+   "country": "CA",
+   "official_url": "https://www.sgs.utoronto.ca/awards/sandra-irving-fellowships/",
+   "source_name": "Sandra Irving Fellowships",
+   "study_levels": [
+    "doctoral"
+   ],
+   "cohort": "unseen"
+  },
+  {
+   "id": "utoronto-doctoral-excellence",
+   "name": "University Doctoral Excellence Award (UDEA)",
+   "provider": "University of Toronto",
+   "country": "CA",
+   "official_url": "https://www.sgs.utoronto.ca/awards/university-doctoral-excellence-award/",
+   "source_name": "University Doctoral Excellence Award",
+   "study_levels": [
+    "doctoral"
+   ],
+   "cohort": "unseen"
+  },
+  {
+   "id": "utoronto-taiwan-scholarship",
+   "name": "Taiwan–U of T Scholarship",
+   "provider": "University of Toronto and the Ministry of Education, Taiwan",
+   "country": "CA",
+   "official_url": "https://www.sgs.utoronto.ca/awards/taiwan-u-of-t-scholarship/",
+   "source_name": "Taiwan-U of T Scholarship",
+   "study_levels": [
+    "doctoral"
+   ],
+   "cohort": "unseen"
+  },
+  {
+   "id": "mccall-macbain-scholarship",
+   "name": "McCall MacBain Scholarships at McGill",
+   "provider": "McCall MacBain Foundation and McGill University",
+   "country": "CA",
+   "official_url": "https://mccallmacbainscholars.org/apply/",
+   "source_name": "McCall MacBain Scholarships",
+   "study_levels": [
+    "taught_master",
+    "research_master"
+   ],
+   "target": "the full McCall MacBain Scholarship for master's study",
+   "supporting_urls": [
+    "https://mccallmacbainscholars.org/faq/"
+   ],
+   "cohort": "unseen"
+  },
+  {
+   "id": "waterloo-imae",
+   "name": "International Master's Award of Excellence (IMAE)",
+   "provider": "University of Waterloo",
+   "country": "CA",
+   "official_url": "https://uwaterloo.ca/current-graduate-students/awards-and-funding/international-student-funding",
+   "source_name": "International Master's Award of Excellence",
+   "study_levels": [
+    "research_master"
+   ],
+   "cohort": "unseen"
+  },
+  {
+   "id": "monash-rtp-stipend",
+   "name": "Research Training Program (RTP) Stipend – Monash",
+   "provider": "Monash University",
+   "country": "AU",
+   "official_url": "https://www.monash.edu/study/fees-scholarships/scholarships/find-a-scholarship/research-training-program-scholarship",
+   "source_name": "Research Training Program (RTP) Stipend",
+   "study_levels": [
+    "doctoral",
+    "research_master"
+   ],
+   "cohort": "unseen"
+  },
+  {
+   "id": "griffith-rtp-stipend",
+   "name": "Research Training Program (RTP) Stipend Scholarship – Griffith",
+   "provider": "Griffith University",
+   "country": "AU",
+   "official_url": "https://www.griffith.edu.au/research-study/scholarships/au-gov-research-training-program",
+   "source_name": "RTP Stipend Scholarship",
+   "study_levels": [
+    "doctoral",
+    "research_master"
+   ],
+   "cohort": "unseen"
+  },
+  {
+   "id": "anu-rtp-stipend",
+   "name": "Australian Government Research Training Program (RTP) Stipend Scholarship – ANU",
+   "provider": "Australian National University",
+   "country": "AU",
+   "official_url": "https://study.anu.edu.au/scholarships/find-scholarship/australian-government-research-training-program-rtp-stipend",
+   "source_name": "Research Training Program (RTP) Stipend Scholarship",
+   "study_levels": [
+    "doctoral",
+    "research_master"
+   ],
+   "cohort": "unseen"
+  },
+  {
+   "id": "anu-international-achievement",
+   "name": "ANU International Achievement Award",
+   "provider": "Australian National University",
+   "country": "AU",
+   "official_url": "https://study.anu.edu.au/scholarships/find-scholarship/anu-international-achievement-award",
+   "source_name": "ANU International Achievement Award",
+   "study_levels": [
+    "bachelor",
+    "taught_master"
+   ],
+   "cohort": "unseen"
+  },
+  {
+   "id": "anu-vc-international-achievement",
+   "name": "ANU Vice-Chancellor's International Achievement Award",
+   "provider": "Australian National University",
+   "country": "AU",
+   "official_url": "https://study.anu.edu.au/scholarships/find-scholarship/anu-vice-chancellors-international-achievement-award",
+   "source_name": "ANU Vice-Chancellor's International Achievement Award",
+   "study_levels": [
+    "bachelor",
+    "taught_master"
+   ],
+   "cohort": "unseen"
+  },
+  {
+   "id": "melbourne-research-scholarship",
+   "name": "Melbourne Research Scholarship",
+   "provider": "University of Melbourne",
+   "country": "AU",
+   "official_url": "https://scholarships.unimelb.edu.au/awards/melbourne-research-scholarship",
+   "source_name": "Melbourne Research Scholarship",
+   "study_levels": [
+    "doctoral",
+    "research_master"
+   ],
+   "cohort": "unseen"
+  },
+  {
+   "id": "adelaide-research-scholarships",
+   "name": "Adelaide University Research Scholarships (AURS) and Research Training Program Scholarships (RTPS)",
+   "provider": "Adelaide University",
+   "country": "AU",
+   "official_url": "https://adelaide.edu.au/research/research-degrees/research-scholarships/",
+   "source_name": "Adelaide University Research Scholarships",
+   "study_levels": [
+    "doctoral",
+    "research_master"
+   ],
+   "cohort": "unseen"
+  },
+  {
+   "id": "mq-vice-chancellors-international",
+   "name": "Vice-Chancellor's International Scholarship",
+   "provider": "Macquarie University",
+   "country": "AU",
+   "official_url": "https://www.mq.edu.au/study/admissions-and-entry/scholarships/international/vice-chancellor-s-international-scholarship/",
+   "source_name": "Vice-Chancellor's International Scholarship",
+   "study_levels": [
+    "bachelor",
+    "taught_master"
+   ],
+   "cohort": "unseen"
+  },
+  {
+   "id": "mq-regional-scholarship",
+   "name": "Macquarie University $5,000 Regional Scholarship",
+   "provider": "Macquarie University",
+   "country": "AU",
+   "official_url": "https://www.mq.edu.au/study/admissions-and-entry/scholarships/international/macquarie-university-5-000-regional-scholarship/",
+   "source_name": "Macquarie University $5,000 Regional Scholarship",
+   "study_levels": [
+    "bachelor",
+    "taught_master"
+   ],
+   "cohort": "unseen"
+  },
+  {
+   "id": "uq-international-excellence",
+   "name": "UQ International Excellence Scholarship",
+   "provider": "The University of Queensland",
+   "country": "AU",
+   "official_url": "https://scholarships.uq.edu.au/scholarship/uq-international-excellence-scholarship",
+   "source_name": "UQ International Excellence Scholarship",
+   "study_levels": [
+    "bachelor",
+    "taught_master"
+   ],
+   "cohort": "unseen"
+  },
+  {
+   "id": "usyd-fass-international-coursework",
+   "name": "FASS International Postgraduate Coursework Commencing Scholarship",
+   "provider": "The University of Sydney – Faculty of Arts and Social Sciences",
+   "country": "AU",
+   "official_url": "https://www.sydney.edu.au/scholarships/b/international-postgraduate-masters-coursework-commencing-scholar.html",
+   "source_name": "FASS International Postgraduate Coursework Commencing Scholarship",
+   "study_levels": [
+    "taught_master"
+   ],
+   "cohort": "unseen"
+  },
+  {
+   "id": "kas-international-masters",
+   "name": "KAS Scholarship for international master's students",
+   "provider": "Konrad-Adenauer-Stiftung",
+   "country": "DE",
+   "official_url": "https://www.kas.de/en/web/begabtenfoerderung-und-kultur/international-talent-development",
+   "source_name": "International Talent Development",
+   "study_levels": [
+    "taught_master"
+   ],
+   "target": "scholarship for international master's students; not the bachelor's or doctoral scholarships",
+   "cohort": "unseen"
+  },
+  {
+   "id": "kas-international-doctoral",
+   "name": "KAS Scholarship for international doctoral candidates",
+   "provider": "Konrad-Adenauer-Stiftung",
+   "country": "DE",
+   "official_url": "https://www.kas.de/en/web/begabtenfoerderung-und-kultur/international-talent-development",
+   "source_name": "International Talent Development",
+   "study_levels": [
+    "doctoral"
+   ],
+   "target": "scholarship for international doctoral candidates; not the bachelor's or master's scholarships",
+   "cohort": "unseen"
+  },
+  {
+   "id": "boell-international-scholarship",
+   "name": "Heinrich Böll Foundation scholarships for international graduates and doctoral students",
+   "provider": "Heinrich-Böll-Stiftung",
+   "country": "DE",
+   "official_url": "https://www.boell.de/en/application",
+   "source_name": "Heinrich Böll Foundation",
+   "study_levels": [
+    "taught_master",
+    "doctoral"
+   ],
+   "cohort": "unseen"
+  },
+  {
+   "id": "kaad-programme-1",
+   "name": "KAAD Scholarship Programme 1",
+   "provider": "Catholic Academic Exchange Service (KAAD)",
+   "country": "DE",
+   "official_url": "https://www.kaad.de/en/stipendien/stipendienprogramm-1",
+   "source_name": "KAAD Scholarship Programme 1",
+   "study_levels": [
+    "taught_master",
+    "doctoral"
+   ],
+   "cohort": "unseen"
+  },
+  {
+   "id": "kaad-programme-2",
+   "name": "KAAD Scholarship Programme 2 (students already in Germany)",
+   "provider": "Catholic Academic Exchange Service (KAAD)",
+   "country": "DE",
+   "official_url": "https://www.kaad.de/en/stipendien/stipendienprogramm-2",
+   "source_name": "KAAD",
+   "study_levels": [
+    "taught_master",
+    "doctoral"
+   ],
+   "cohort": "unseen"
+  },
+  {
+   "id": "kaad-eastern-europe",
+   "name": "KAAD Eastern Europe Programme",
+   "provider": "Catholic Academic Exchange Service (KAAD)",
+   "country": "DE",
+   "official_url": "https://www.kaad.de/en/stipendien/osteuropaprogramm",
+   "source_name": "Eastern Europe",
+   "study_levels": [
+    "taught_master",
+    "doctoral"
+   ],
+   "cohort": "unseen"
+  }
+ ]
+}

@@ -89,6 +89,19 @@
           "doctoral",
           "research_master"
         ]
+      },
+      "identity": {
+        "id": "rmit-research-stipend",
+        "scheme_name": "RMIT Research Stipend Scholarships",
+        "funder": "RMIT University",
+        "destinations": [
+          "AU"
+        ],
+        "links": {
+          "summary_url": "https://www.rmit.edu.au/scholarships/research/research-stipend",
+          "requirements_url": "https://www.rmit.edu.au/scholarships/research/research-stipend",
+          "portal_url": "https://www.rmit.edu.au/scholarships/research/research-stipend"
+        }
       }
     }
   ]

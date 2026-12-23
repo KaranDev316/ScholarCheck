@@ -28,7 +28,8 @@ def supported_checker(payload):
                 'applies_to': {'scholarship': record['scheme_name'], 'rounds': rounds,
                                'rate_year': years.get(subject), 'application_route': routes.get(subject),
                                'note': 'test'}})
-    return verdicts
+    omissions = [{'fact': f"{f['subject']}.{f['kind']}", 'stated': False} for f in facts if f['state'] == 'unspecified']
+    return {'adjudications': verdicts, 'omissions': omissions}
 
 
 def reference_extractor(case_id):
@@ -87,9 +88,9 @@ def test_a_failing_checker_call_is_its_own_stage(tmp_path):
 
 def test_an_unsupported_verdict_is_a_decided_hold(tmp_path):
     def doubting_checker(payload):
-        verdicts = supported_checker(payload)
-        verdicts[0] = {**verdicts[0], 'result': 'unclear', 'reason': 'test', 'applies_to': None}
-        return verdicts
+        answers = supported_checker(payload)
+        answers['adjudications'][0].update(result='unclear', reason='test', applies_to=None)
+        return answers
     result = harness.run_case(CASES['cgrs-d'], reference_extractor('cgrs-d'), doubting_checker, tmp_path / 'run')
     assert result['stage'] == 'decided'
     assert result['decision'] == 'hold'

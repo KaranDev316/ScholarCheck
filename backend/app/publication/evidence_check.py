@@ -24,6 +24,7 @@ from app.publication.contracts import (
     Applicability,
     CheckResult,
     ClaimCheck,
+    OmissionCheck,
     ValidationReport,
 )
 from app.publication.facts import FactKey, FactState
@@ -78,6 +79,7 @@ def check_candidate(
     adjudications: Sequence[Adjudication],
     *,
     checked_at: datetime,
+    omissions: Sequence[OmissionCheck] = (),
     policy_version: str = POLICY_VERSION,
 ) -> ValidationReport:
     """Build the validation report for one extracted candidate.
@@ -147,6 +149,10 @@ def check_candidate(
     ]
     if unchecked:
         raise EvidenceCheckRefused("no evidence check covers: " + ", ".join(unchecked))
+    unspecified = {fact.key for fact in candidate.facts.unspecified}
+    asked = [entry.fact for entry in omissions if entry.fact is not None]
+    if len(asked) != len(set(asked)) or not set(asked) <= unspecified:
+        raise EvidenceCheckRefused("an omission check must name one unspecified fact, once")
     if not checks:
         raise EvidenceCheckRefused(
             f"{record.id}: nothing to check; the candidate states no material fact"
@@ -161,6 +167,7 @@ def check_candidate(
         facts_hash=candidate.facts.fingerprint,
         snapshot_hashes=candidate.snapshot_hashes,
         checks=tuple(checks),
+        omissions=tuple(omissions),
     )
 
 

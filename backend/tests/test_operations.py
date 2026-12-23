@@ -1,0 +1,397 @@
+"""Queue, monitoring, operator access and measures, end to end on a real database."""
+import json
+from datetime import UTC, datetime, timedelta
+from pathlib import Path
+
+import psycopg
+import pytest
+from fastapi.testclient import TestClient
+
+from app.collect.snapshot import FetchFailed, FetchRefused, load_artifact, snapshot_id
+from app.config import Settings
+from app.ingest.queue import (
+    MAX_AUTOMATIC_RETRIES, Candidate, DuplicateCandidate, claim, load_candidates, process, register, requeue,
+)
+from app.main import create_app
+from app.monitoring.changes import is_material
+from app.monitoring.worker import monitor, run_due
+from app.operations.actions import recheck_record, retry_candidate
+from app.operations.metrics import pipeline_metrics
+from app.publication.catalogue import export, load
+from app.publication.model_pass import ModelQuotaExhausted, ModelUnavailable
+from tests.test_evaluation import supported_checker
+from tests.test_model_pass import draft, reply, stated
+
+ROOT = Path(__file__).resolve().parents[2]
+URL = 'https://nserc-crsng.canada.ca/en/funding-opportunity/example-doctoral-award'
+BODY = '''Example Doctoral Award – program
+Value
+$40,000 per year for up to three years
+Applications close 5 February 2027
+You must be enrolled in a doctoral program.
+Preference may be given to first-year students.
+Follow us on social media'''
+TEMPLATE = load_artifact(next((ROOT / 'content/snapshots').glob('nserc*.json')))
+AWARD = Candidate(id='example-award', name='Example Doctoral Award', provider='Example council', country='CA',
+                  official_url=URL, source_name='Example Doctoral Award', study_levels=('doctoral',))
+TOKEN = 'operator-token-for-tests-0123456789'
+
+
+def page(body=BODY, url=URL, when=None):
+    snapshot = TEMPLATE.snapshot.model_copy(update={
+        'id': snapshot_id(url, body), 'url': type(TEMPLATE.snapshot.url)(url), 'body': body,
+        'parser_version': 'html-text/3', 'retrieved_at': when or datetime.now(UTC).replace(microsecond=0)})
+    return TEMPLATE.model_copy(update={'snapshot': snapshot})
+
+
+class Extractor:
+    """The real adapter over canned drafts, so compilation is part of the test."""
+    model = 'test-extractor'
+
+    def __init__(self, *drafts):
+        self.drafts, self.calls, self.last_draft, self.last_metadata = list(drafts or [draft()]), [], None, {}
+
+    def __call__(self, payload):
+        import io
+        from app.publication.model_pass import ModelPass
+        self.calls.append(payload)
+        body = self.drafts[min(len(self.calls), len(self.drafts)) - 1]
+        if isinstance(body, Exception):
+            raise body
+        inner = ModelPass(self.model, 'k', transport=lambda *a, **k: io.BytesIO(reply(body)))
+        try:
+            return inner(payload)
+        finally:
+            self.last_draft, self.last_metadata = inner.last_draft, inner.last_metadata
+
+
+def doubting(payload):
+    answers = supported_checker(payload)
+    answers['adjudications'][0].update(result='unsupported', reason='The page does not say this.', applies_to=None)
+    return answers
+
+
+@pytest.fixture
+def conn(test_dsn):
+    with psycopg.connect(test_dsn, autocommit=True) as connection:
+        yield connection
+
+
+def ingest(conn, tmp_path, *, extractor=None, checker=supported_checker, fetch=None, now=None):
+    candidate = claim(conn, AWARD.id, now=now)
+    assert candidate is not None
+    return process(conn, candidate, extractor or Extractor(), checker, fetch=fetch or (lambda url: page()),
+                   audit_root=tmp_path / 'ingest', now=now)
+
+
+def row(conn, columns, table='candidates', key='id', name='example-award'):
+    return conn.execute(f'SELECT {columns} FROM {table} WHERE {key} = %s', (name,)).fetchone()
+
+
+# ------------------------------------------------------------- registration
+def test_registration_is_idempotent_and_refuses_duplicates(conn):
+    assert register(conn, AWARD) and not register(conn, AWARD)
+    same_page = Candidate(**{**AWARD.__dict__, 'id': 'other-id', 'name': 'The Example Doctoral  Award',
+                             'official_url': URL.replace('https://', 'https://www.') + '/?utm_source=x'})
+    other_page = Candidate(**{**AWARD.__dict__, 'id': 'third-id', 'official_url': URL + '-2'})
+    for twin in (same_page, other_page):
+        with pytest.raises(DuplicateCandidate):
+            register(conn, twin)
+    assert register(conn, Candidate(**{**AWARD.__dict__, 'id': 'sibling-award', 'name': "Example Master's Award"}))
+    assert conn.execute('SELECT count(*) FROM candidates').fetchone()[0] == 2
+
+
+@pytest.mark.parametrize('url', ['https://scholarship-portal.example/award', 'http://127.0.0.1/', 'file:///etc/passwd',
+                                 'https://user:pw@nserc-crsng.canada.ca/x'])
+def test_only_safe_official_addresses_are_registered(conn, url):
+    with pytest.raises(ValueError):
+        register(conn, Candidate(**{**AWARD.__dict__, 'official_url': url}))
+
+
+def test_the_shipped_register_is_valid_and_free_of_duplicates(conn):
+    candidates = load_candidates(ROOT / 'content/candidates.json')
+    assert len(candidates) >= 30 and all(register(conn, c) for c in candidates)
+
+
+# --------------------------------------------------------------- processing
+def test_a_supported_candidate_is_published_and_scheduled(conn, tmp_path):
+    register(conn, AWARD)
+    assert ingest(conn, tmp_path) == 'published'
+    assert row(conn, 'state, source_status, evidence_status, attempts, lease_until') == ('published', 'accessible', 'sufficient', 1, None)
+    assert row(conn, 'next_run_at > now()', 'monitor_state', 'opportunity_id') == (True,)
+    assert claim(conn, AWARD.id) is None and not requeue(conn, AWARD.id)
+
+
+def test_two_workers_never_take_the_same_candidate(conn, test_dsn):
+    register(conn, AWARD)
+    assert claim(conn).id == AWARD.id
+    with psycopg.connect(test_dsn, autocommit=True) as other:
+        assert claim(other) is None
+        assert claim(other, now=datetime.now(UTC) + timedelta(hours=1)).id == AWARD.id  # a crashed worker's lease ends
+
+
+def test_an_unsupported_claim_is_repaired_from_the_source_then_checked_again(conn, tmp_path):
+    register(conn, AWARD)
+    verdicts = iter([doubting, supported_checker])
+    extractor = Extractor()
+    assert ingest(conn, tmp_path, extractor=extractor, checker=lambda p: next(verdicts)(p)) == 'published'
+    assert any('The page does not say this' in p for p in extractor.calls[1]['problems'])
+    assert row(conn, 'first_extraction_ok, first_decision, outcome, model_retries', 'candidate_attempts', 'candidate_id') == (True, 'hold', 'published', 1)
+
+
+def test_a_claim_that_stays_unsupported_is_held_with_its_reason_and_not_retried(conn, tmp_path):
+    register(conn, AWARD)
+    assert ingest(conn, tmp_path, checker=doubting) == 'on_hold'
+    state, category, reason, next_at = row(conn, 'state, failure_category, failure_reason, next_attempt_at')
+    assert (state, category, next_at) == ('on_hold', 'unsupported_claim', None) and 'The page does not say this' in reason
+    assert conn.execute('SELECT count(*) FROM opportunities').fetchone()[0] == 0
+    assert row(conn, 'proposal IS NOT NULL', 'candidate_attempts', 'candidate_id') == (True,)
+    assert claim(conn) is None
+    assert retry_candidate(conn, AWARD.id) and ingest(conn, tmp_path) == 'published'
+    assert conn.execute('SELECT trigger FROM candidate_attempts ORDER BY number').fetchall() == [('queue',), ('operator',)]
+
+
+def test_an_unusable_repair_keeps_the_first_decision(conn, tmp_path):
+    register(conn, AWARD)
+    bad = draft(summary=stated('Text', 99))
+    assert ingest(conn, tmp_path, extractor=Extractor(draft(), bad, bad), checker=doubting) == 'on_hold'
+    assert row(conn, 'failure_category')[0] == 'unsupported_claim'
+
+
+def test_a_page_that_does_not_name_the_award_is_held(conn, tmp_path):
+    register(conn, AWARD)
+    assert ingest(conn, tmp_path, fetch=lambda url: page('Page moved. ' * 40)) == 'on_hold'
+    assert 'does not name' in row(conn, 'failure_reason')[0]
+
+
+def test_transient_failures_back_off_and_stop(conn, tmp_path):
+    register(conn, AWARD)
+    def down(url):
+        raise FetchFailed('timed out', kind='unavailable')
+    now, waits = datetime.now(UTC), []
+    for _ in range(MAX_AUTOMATIC_RETRIES + 1):
+        assert ingest(conn, tmp_path, fetch=down, now=now) == 'failed'
+        due = row(conn, 'next_attempt_at')[0]
+        if due is None:
+            break
+        assert claim(conn, AWARD.id, now=due - timedelta(minutes=1)) is None
+        waits.append(due - now)
+        now = due
+    assert waits == [timedelta(hours=h) for h in (1, 2, 4, 8)]
+    assert row(conn, 'next_attempt_at, source_status') == (None, 'unavailable')
+
+
+@pytest.mark.parametrize('error,category,status', [
+    (FetchFailed('gone', kind='not_found'), 'source_not_found', 'not_found'),
+    (FetchRefused('robots'), 'source_refused', 'blocked')])
+def test_permanent_source_failures_wait_for_an_operator(conn, tmp_path, error, category, status):
+    register(conn, AWARD)
+    def fail(url):
+        raise error
+    assert ingest(conn, tmp_path, fetch=fail) == 'failed'
+    assert row(conn, 'failure_category, source_status, next_attempt_at') == (category, status, None)
+
+
+def test_running_out_of_credit_is_named_and_not_retried(conn, tmp_path):
+    register(conn, AWARD)
+    assert ingest(conn, tmp_path, extractor=Extractor(ModelQuotaExhausted('no credit'))) == 'failed'
+    assert row(conn, 'failure_category, next_attempt_at, source_status') == ('model_quota', None, 'accessible')
+
+
+# --------------------------------------------------------------- monitoring
+@pytest.fixture
+def live(conn, tmp_path):
+    register(conn, AWARD)
+    assert ingest(conn, tmp_path) == 'published'
+    return conn
+
+
+def recheck(conn, tmp_path, body=BODY, url=URL, **options):
+    return monitor(conn, AWARD.id, fetch=lambda _: page(body, url, datetime.now(UTC)), audit_root=tmp_path / 'monitor', force=True, **options)
+
+
+def published(conn):
+    return row(conn, 'revision, assurance, freshness', 'publication_state', 'opportunity_id')
+
+
+def test_unchanged_and_immaterial_rechecks_succeed_without_a_revision(live, tmp_path):
+    assert recheck(live, tmp_path) == 'unchanged'
+    assert recheck(live, tmp_path, BODY.replace('Follow us on social media', 'Find us on the web')) == 'immaterial'
+    assert published(live) == (1, 'source_checked', 'current')
+    assert row(live, 'last_success_at IS NOT NULL, last_outcome', 'monitor_state', 'opportunity_id') == (True, 'immaterial')
+
+
+@pytest.mark.parametrize('new', [
+    BODY.replace('5 February 2027', '12 March 2027'), BODY.replace('$40,000', '$45,000'),
+    BODY + '\nApplications are now closed.', BODY + '\nOnly Canadian citizens may apply.',
+    BODY.replace('doctoral program', "master's program"), BODY + '\nThis award has been discontinued.'])
+def test_deadline_funding_status_and_eligibility_changes_are_material(new):
+    old = page().snapshot
+    assert is_material(old, page(new).snapshot, ['$40,000 per year for up to three years'])
+
+
+def test_reordering_or_rewording_unrelated_text_is_not_material():
+    lines = BODY.split('\n')
+    assert not is_material(page().snapshot, page('\n'.join([lines[-1], *lines[:-1]])).snapshot, [lines[2]])
+
+
+def test_a_supported_deadline_change_is_published_as_a_new_revision(live, tmp_path):
+    changed = draft(rounds=[{**draft()['rounds'][0], 'deadline': stated('12 March 2027', 3)}])
+    body = BODY.replace('5 February 2027', '12 March 2027')
+    assert recheck(live, tmp_path, body, extractor=Extractor(changed), checker=supported_checker) == 'published'
+    assert published(live) == (2, 'source_checked', 'current')
+    assert live.execute('SELECT count(*) FROM opportunity_revisions').fetchone()[0] == 2
+    assert recheck(live, tmp_path, body) == 'unchanged' and published(live)[0] == 2
+
+
+def test_an_unsupported_change_is_held_and_never_overwrites(live, tmp_path):
+    before = live.execute('SELECT payload FROM opportunity_revisions').fetchall()
+    body = BODY.replace('$40,000', '$45,000')
+    assert recheck(live, tmp_path, body, extractor=Extractor(), checker=doubting) == 'held'
+    assert published(live) == (1, 'source_checked', 'needs_recheck')
+    assert live.execute('SELECT payload FROM opportunity_revisions').fetchall() == before
+    held = live.execute("SELECT reasons, category FROM monitor_runs WHERE outcome = 'held'").fetchone()
+    assert held[0] and held[1]
+
+
+def test_the_same_held_change_stops_using_the_model_after_its_retries(live, tmp_path):
+    body, extractor = BODY.replace('$40,000', '$45,000'), Extractor()
+    outcome = lambda: monitor(live, AWARD.id, fetch=lambda _: page(body), extractor=extractor, checker=doubting,
+                              audit_root=tmp_path / 'm', now=datetime.now(UTC) + timedelta(days=len(extractor.calls) + 2 + seen))
+    counts = []
+    for seen in range(0, 60, 10):
+        assert outcome() == 'held'
+        counts.append(len(extractor.calls))
+    assert counts[-1] == counts[2]
+    assert row(live, 'last_category', 'monitor_state', 'opportunity_id')[0] == 'awaiting_review'
+
+
+@pytest.mark.parametrize('kind', ['unavailable', 'not_found', 'blocked'])
+def test_a_failed_fetch_changes_nothing_students_see(live, tmp_path, kind):
+    def fail(_):
+        raise FetchFailed('no page', kind=kind)
+    now, gaps = datetime.now(UTC), []
+    for _ in range(7):
+        assert monitor(live, AWARD.id, fetch=fail, audit_root=tmp_path / 'm', force=True, now=now) == 'failed'
+        gaps.append((row(live, 'next_run_at', 'monitor_state', 'opportunity_id')[0] - now).total_seconds() / 3600)
+    assert gaps == [2, 4, 8, 16, 24, 24, 24]
+    assert published(live) == (1, 'source_checked', 'stale')
+    assert row(live, 'last_category', 'monitor_state', 'opportunity_id')[0] == f'source_{kind}'
+    assert recheck(live, tmp_path) == 'unchanged' and published(live)[2] == 'current'
+
+
+def test_a_moved_page_is_rechecked_and_its_links_follow(live, tmp_path):
+    new = URL + '-2027'
+    assert recheck(live, tmp_path, url=new, extractor=Extractor(), checker=supported_checker) == 'published'
+    links = live.execute('SELECT payload->%s FROM opportunity_revisions WHERE revision = 2', ('links',)).fetchone()[0]
+    assert set(links.values()) == {new}
+
+
+def test_a_model_outage_during_a_change_is_a_retryable_failure(live, tmp_path):
+    assert recheck(live, tmp_path, BODY.replace('$40,000', '$45,000'), extractor=Extractor(ModelUnavailable('down')),
+                   checker=supported_checker) == 'failed'
+    assert published(live)[0] == 1
+
+
+def test_the_dispatcher_covers_every_record_once_and_cannot_overlap(live, test_dsn, tmp_path):
+    live.execute('DELETE FROM monitor_state')  # a record from before scheduling existed
+    calls = []
+    def fetch(url):
+        calls.append(url)
+        assert run_due(test_dsn, fetch=lambda _: page(), audit_root=tmp_path / 'm', force=True) is None
+        return page()
+    assert run_due(test_dsn, fetch=fetch, audit_root=tmp_path / 'm', force=True) == {AWARD.id: 'unchanged'}
+    assert run_due(test_dsn, fetch=fetch, audit_root=tmp_path / 'm') == {}
+    assert len(calls) == 1
+
+
+# ------------------------------------------------- operator access, measures
+@pytest.fixture
+def client(test_dsn):
+    settings = Settings('test', ('http://localhost:5173',), test_dsn, operator_token=TOKEN)
+    with TestClient(create_app(settings)) as test_client:
+        yield test_client
+
+
+HEADERS = {'Authorization': f'Bearer {TOKEN}'}
+
+
+def test_operator_pages_are_closed_without_a_configured_and_correct_token(test_dsn, client):
+    with TestClient(create_app(Settings('test', (), test_dsn))) as closed:
+        assert closed.get('/api/v1/operations/overview', headers=HEADERS).status_code == 404
+    assert client.get('/api/v1/operations/overview').status_code == 401
+    assert client.post('/api/v1/operations/candidates/x/retry').status_code == 401
+    for _ in range(9):
+        client.get('/api/v1/operations/overview', headers={'Authorization': 'Bearer wrong'})
+    assert client.get('/api/v1/operations/overview', headers={'Authorization': 'Bearer wrong'}).status_code == 429
+    good = client.get('/api/v1/operations/overview', headers=HEADERS)
+    assert good.status_code == 200 and good.headers['cache-control'] == 'no-store'
+    assert TOKEN not in repr(client.app.state.settings)
+
+
+def test_failures_are_visible_and_an_operator_can_retry_but_not_publish(conn, client, tmp_path):
+    register(conn, AWARD)
+    ingest(conn, tmp_path, checker=doubting)
+    listed = client.get('/api/v1/operations/candidates', headers=HEADERS).json()['candidates'][0]
+    assert listed['state'] == 'on_hold' and 'The page does not say this' in listed['failure_reason']
+    history = client.get(f'/api/v1/operations/candidates/{AWARD.id}', headers=HEADERS).json()['attempts']
+    assert history[0]['proposal']['opportunity']['id'] == AWARD.id
+    path = f'/api/v1/operations/candidates/{AWARD.id}/retry'
+    assert client.post(path, headers=HEADERS).status_code == 202
+    assert client.post(path, headers=HEADERS).status_code == 409
+    assert row(conn, 'state')[0] == 'queued' and conn.execute('SELECT count(*) FROM opportunities').fetchone()[0] == 0
+    assert client.get('/api/v1/opportunities').json()['total'] == 0
+
+
+def test_an_operator_recheck_makes_the_record_due(live, client):
+    assert client.post(f'/api/v1/operations/records/{AWARD.id}/recheck', headers=HEADERS).status_code == 202
+    assert row(live, 'next_run_at <= now()', 'monitor_state', 'opportunity_id')[0]
+    assert client.post('/api/v1/operations/records/unknown/recheck', headers=HEADERS).status_code == 409
+    record = client.get('/api/v1/operations/records', headers=HEADERS).json()['records'][0]
+    assert record['id'] == AWARD.id and record['stale'] is False
+    assert client.get(f'/api/v1/operations/records/{AWARD.id}', headers=HEADERS).json()['revisions'][0]['revision'] == 1
+
+
+def test_measures_come_from_stored_attempts_with_honest_denominators(conn, client, tmp_path):
+    empty = pipeline_metrics(conn)
+    assert empty['extraction']['first_publication'] == {'count': 0, 'total': 0, 'percent': None}
+    register(conn, AWARD)
+    register(conn, Candidate(**{**AWARD.__dict__, 'id': 'waiting-award', 'name': 'Waiting Award'}))
+    def down(_):
+        raise FetchFailed('timed out', kind='unavailable')
+    now = datetime.now(UTC)
+    ingest(conn, tmp_path, fetch=down, now=now)
+    retry_candidate(conn, AWARD.id)
+    verdicts = iter([doubting, supported_checker])
+    ingest(conn, tmp_path, checker=lambda p: next(verdicts)(p))
+    recheck(conn, tmp_path)
+    measures = client.get('/api/v1/operations/overview', headers=HEADERS).json()
+    assert [s['count'] for s in measures['funnel']] == [2, 1, 1, 1]
+    extraction = measures['extraction']
+    # The outage is a fetch failure, not a failed first extraction.
+    assert (extraction['first_publication']['count'], extraction['first_publication']['total']) == (0, 1)
+    assert extraction['publication_after_retry']['percent'] == 100.0
+    assert (extraction['fetch_failed']['count'], extraction['fetch_failed']['total']) == (1, 2)
+    assert measures['catalogue']['published'] == 1 and measures['catalogue']['rechecked']['percent'] == 100.0
+    assert measures['catalogue']['by_level'] == {'PhD': 1} and measures['manual_interventions'] == 1
+
+
+def test_an_exported_catalogue_loads_through_the_gate(live, tmp_path):
+    from app.publication.gates import PublicationBlocked
+    assert export(live, tmp_path / 'packs') == [AWARD.id]
+    live.execute('TRUNCATE opportunities, candidates CASCADE')
+    live.execute('ALTER TABLE opportunity_revisions DISABLE TRIGGER ALL')
+    assert load(live, tmp_path / 'packs') == [AWARD.id] and load(live, tmp_path / 'packs') == []
+    path = tmp_path / 'packs' / f'{AWARD.id}.json'
+    pack = json.loads(path.read_text())
+    pack['record']['summary'] = 'Everyone gets $90,000.'
+    path.write_text(json.dumps(pack))
+    live.execute('TRUNCATE opportunities CASCADE')
+    with pytest.raises(PublicationBlocked):
+        load(live, tmp_path / 'packs')
+
+
+def test_the_schema_can_be_applied_again_without_losing_data(live):
+    from app.storage.opportunities import create_schema
+    create_schema(live)
+    assert published(live)[0] == 1 and row(live, 'state')[0] == 'published'

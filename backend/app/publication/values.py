@@ -50,19 +50,19 @@ def value_in_text(kind: str, value: str, excerpt: str) -> bool:
         return any(re.search(r'(?<!\w)' + re.escape(term) + r'(?![a-z])', text)
                    for term in aliases.get(value, (value,)))
     if kind == 'period':
-        aliases = {'per year': ('per year', 'p.a.', 'annually', 'par année'),
-                   'per month': ('per month', 'monthly', 'par mois')}
+        aliases = {'per year': ('per year', 'p.a.', 'annually', 'per annum', 'a year', 'each year', 'yearly', '/year', '/ year', 'annual', 'par année'),
+                   'per month': ('per month', 'monthly', 'a month', 'each month', '/month', '/ month', 'par mois')}
         return any(term in text for term in aliases.get(value, (value,)))
     if kind == 'funding_relationship':
-        aliases = {'grant': ('scholarship', 'stipend', 'award', 'grant', 'bourse'),
-                   'tuition reduction': ('tuition', 'fee offset', 'exemption'),
+        aliases = {'grant': ('scholarship', 'stipend', 'award', 'grant', 'bourse', 'fellowship', 'bursary', 'allowance'),
+                   'tuition reduction': ('tuition', 'fee offset', 'fees offset', 'exemption', 'fee waiver', 'course fee', 'program fee'),
                    'loan': ('loan',), 'employment': ('employment', 'salary')}
         return any(term in text for term in aliases.get(value, (value,)))
     if kind == 'coverage':
         if re.search(r'\b(not|no|partial|partially|excluding|excludes)\b', text):
             return False
-        patterns = {'full tuition': ('100% tuition', 'full tuition', 'all tuition'),
-                    'living costs': ('stipend', 'living allowance', 'living costs'),
+        patterns = {'full tuition': ('100% tuition', '100% of tuition', '100 per cent of tuition', '100 percent of tuition', 'full tuition', 'full course fee', 'all tuition'),
+                    'living costs': ('stipend', 'living allowance', 'living costs', 'living expenses'),
                     'flights': ('airfare', 'flights', 'air ticket')}
         return value in patterns and any(term in text for term in patterns[value])
     if kind == 'rate_year':
