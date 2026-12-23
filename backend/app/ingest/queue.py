@@ -39,7 +39,7 @@ from app.publication.model_pass import ModelNotConfigured, ModelQuotaExhausted, 
 from app.publication.pipeline import validate
 from app.publication.policy import APPROVED_SOURCE_HOSTS, is_approved_source
 from app.publication.self_check import SelfCorrecting, describe
-from app.publication.store import publish, read_snapshot
+from app.publication.store import SnapshotConflict, publish, read_snapshot, store_snapshot
 
 log = logging.getLogger('scholarcheck.ingest')
 
@@ -216,9 +216,20 @@ def hold_category(reasons: list[str]) -> str:
 
 
 def retained(conn: psycopg.Connection, snapshot):
-    """The stored copy of the same page text, so its first retrieval time is kept."""
+    """The stored copy of the same page text, so its first retrieval time is kept.
 
-    return read_snapshot(conn, snapshot.id) or snapshot
+    Stored at once: two workers reading one page must share one copy, or the
+    second could not publish what it read.
+    """
+
+    stored = read_snapshot(conn, snapshot.id)
+    if stored is None:
+        try:
+            store_snapshot(conn, snapshot)
+        except (psycopg.errors.UniqueViolation, SnapshotConflict):
+            pass
+        stored = read_snapshot(conn, snapshot.id)
+    return stored
 
 
 def _state(conn, candidate_id: str, state: str, **changes) -> None:

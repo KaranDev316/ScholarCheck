@@ -516,6 +516,8 @@ def _quoted_but_unstated(record: Opportunity, facts: MaterialFacts) -> list[str]
         if amount is not None and amount.state is FactState.UNSPECIFIED:
             shown = facts.find(f"{prefix}.description")
             figures = {digits_only(m.group()) for span in (shown.excerpts if shown else ()) for m in MONEY.finditer(span)}
+            # A line may price another benefit: "$44,293 stipend, relocation allowance".
+            figures -= {digits_only(str(c.amount)) for c in record.funding_components if c.amount is not None}
             if len(figures) == 1 and not next(iter(figures)) in digits_only(description):
                 held.append(f"{prefix}.amount: marked not stated, but the quoted source line gives one figure")
         elif component.amount is not None and amount is not None:
@@ -530,6 +532,7 @@ def _quoted_but_unstated(record: Opportunity, facts: MaterialFacts) -> list[str]
 
 
 MAX_TABLE_ROWS = 12
+ALL_AMOUNTS = re.compile(r"\b(?:all (?:the )?(?:amounts|figures|values)|tous les montants)\b", re.I)
 
 
 def _cells(line: str) -> list[str]:
@@ -541,8 +544,8 @@ def _beside_amount(kind: str, value: str, fact: MaterialFact | None, amount, lin
     """Whether ``value`` belongs to the amount on ``line``.
 
     It does when it is on the same line. In a table it may instead be the header
-    of the amount's own column (period), or a note touching the table (currency,
-    year). Anything else could belong to another figure, so it does not count.
+    of the amount's own column (period), or a note (currency, year) that touches
+    the table or says it covers all amounts on the page. Anything else could belong to another figure, so it does not count.
     """
 
     if value_in_text(kind, value, line):
@@ -554,6 +557,8 @@ def _beside_amount(kind: str, value: str, fact: MaterialFact | None, amount, lin
     column = next((i for i, cell in enumerate(_cells(line)) if amount_in_text(amount, cell)), None)
     for reading in fact.readings:
         snapshot = snapshots.get(reading.snapshot_id)
+        if kind != "period" and any(ALL_AMOUNTS.search(row) and value_in_text(kind, value, row) for row in reading.excerpt.split("\n")):
+            return snapshot is not None and line in snapshot.body
         body = [row for row in snapshot.body.split("\n") if row.strip()] if snapshot else []
         cited = {row.strip() for row in reading.excerpt.split("\n")}
         for at in (i for i, row in enumerate(body) if row.strip() == line.strip()):

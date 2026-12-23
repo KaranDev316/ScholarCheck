@@ -387,3 +387,23 @@ def test_a_table_gives_its_amounts_their_own_header_and_the_note_that_touches_it
 ])
 def test_a_value_from_another_column_or_table_is_not_attached(fields):
     assert any('not associated' in p for p in table_problems(**fields))
+
+
+def test_a_statement_about_all_amounts_covers_every_table():
+    global TABLE
+    before = TABLE
+    try:
+        TABLE = before.replace('You must be', 'Tarification 2026-2027. Tous les montants indiqués sont en dollars canadiens. You must be')
+        assert table_problems(currency=stated('CAD', 1), rate_year=stated('2026-2027', 1)) == []
+    finally:
+        TABLE = before
+
+
+def test_a_figure_that_prices_another_benefit_is_not_demanded_for_this_one():
+    from app.publication.self_check import mechanical
+    main = draft()['funding'][0]
+    extra = {**main, 'id': 'relocation', 'description': stated('Relocation help.', 2), 'amount': silent(), 'period': silent(), 'conditions': silent()}
+    both = mechanical(extract(draft(funding=[main, extra])), [SNAPSHOT])
+    alone = mechanical(extract(draft(funding=[extra])), [SNAPSHOT])
+    assert both['ok'], both
+    assert any('gives one figure' in r for r in alone['reasons'])

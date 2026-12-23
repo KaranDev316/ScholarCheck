@@ -447,3 +447,13 @@ def test_students_see_partial_support_and_a_tentative_date_in_the_providers_word
     tentative = shown.rounds[0].model_copy(update={'date_as_published': 'Likely in December 2026'})
     deadline = _derive_deadline(record, [tentative])
     assert deadline.date is None and 'Likely in December 2026' in deadline.note
+
+
+def test_two_workers_reading_one_page_share_its_snapshot(conn, test_dsn):
+    from app.ingest.queue import retained
+    first, second = page().snapshot, page().snapshot
+    second = second.model_copy(update={'retrieved_at': first.retrieved_at + timedelta(seconds=1)})
+    with psycopg.connect(test_dsn, autocommit=True) as other:
+        conn.commit()
+        kept = retained(other, first)
+    assert retained(conn, second) == kept and kept.retrieved_at == first.retrieved_at
