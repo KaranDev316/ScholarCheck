@@ -223,6 +223,23 @@ export function HomePage({ records, isDevelopment }: HomePageProps) {
   const [sortBy, setSortBy] = useState<SortOption>(initial.sort)
   const [viewMode, setViewMode] = useState<'list' | 'grid'>(initial.view)
 
+  // A link opened while the finder is already showing (a pasted or edited
+  // #home?... URL) changes only the hash, so the page does not remount. Read
+  // the new filters from it instead of writing the old ones back over it.
+  useEffect(() => {
+    function onHashChange() {
+      const next = readFinderState()
+      setQuery(next.query)
+      setSelectedLevels(next.levels)
+      setSelectedFunding(next.funding)
+      setSelectedCountries(next.countries)
+      setSortBy(next.sort)
+      setViewMode(next.view)
+    }
+    window.addEventListener('hashchange', onHashChange)
+    return () => window.removeEventListener('hashchange', onHashChange)
+  }, [])
+
   // Keep the link in step with the finder so Back from a scholarship, a
   // reload or a shared link restores the same results.
   useEffect(() => {

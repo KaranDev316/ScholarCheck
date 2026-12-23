@@ -43,7 +43,8 @@ function App() {
       firstRender.current = false
       return
     }
-    mainRef.current?.focus()
+    // preventScroll keeps the page at the top, with the site header in view.
+    mainRef.current?.focus({ preventScroll: true })
   }, [current])
 
   let view

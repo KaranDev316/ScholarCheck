@@ -126,3 +126,22 @@ describe('HomePage link state', () => {
     expect(window.location.hash).toBe('#explore?country=Australia')
   })
 })
+
+describe('HomePage link changes while open', () => {
+  it('applies filters from a link opened while the finder is already showing', async () => {
+    window.history.replaceState(null, '', '#home')
+    const records = [
+      makeRecord(),
+      makeRecord({ id: 'au-award', title: 'Australia Research Award', country: 'Australia', levels: ["Master's"] }),
+    ]
+    render(<HomePage records={records} isDevelopment />)
+    expect(screen.getAllByRole('link', { name: /view details/i })).toHaveLength(2)
+
+    window.history.replaceState(null, '', '#home?country=Australia')
+    window.dispatchEvent(new HashChangeEvent('hashchange'))
+
+    expect(await screen.findByRole('checkbox', { name: /australia/i })).toBeChecked()
+    expect(screen.getAllByRole('link', { name: /view details/i })).toHaveLength(1)
+    expect(window.location.hash).toBe('#home?country=Australia')
+  })
+})
