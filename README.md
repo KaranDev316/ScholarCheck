@@ -64,9 +64,10 @@ export DATABASE_URL='postgresql://localhost/scholarcheck'
 
 The loader is repeatable and refuses to overwrite a source-checked record.
 Fixtures remain unpublished. Every public opportunity endpoint reads only
-published revisions, including in development. To publish the audited CGRS D
-candidate in a configured database, run `.venv/bin/python -m app.manage
-publish-launch` from `backend`. RMIT remains held. See [deployment and
+published revisions, including in development. To publish the audited launch
+records (CGRS D, the UdeM doctoral exemption and the Sydney RTP stipend) in a
+configured database, run `.venv/bin/python -m app.manage publish-launch` from
+`backend`. RMIT remains held. See [deployment and
 monitoring instructions](docs/DEPLOYMENT.md).
 
 ### Frontend (port 5173)

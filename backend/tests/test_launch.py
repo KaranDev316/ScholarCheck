@@ -201,3 +201,20 @@ def test_monitor_respects_the_publication_lock(test_dsn, tmp_path):
         def never_fetch(_):
             raise AssertionError('Locked records must not be fetched or overwritten')
         assert monitor(worker,r.id,fetch=never_fetch,audit_root=tmp_path,force=True)=='busy'
+
+
+@pytest.mark.parametrize('name', __import__('app.manage', fromlist=['LAUNCH_RECORDS']).LAUNCH_RECORDS)
+def test_every_launch_record_replays_to_a_publish_decision(name):
+    """Each launch record rebuilds from its retained proposal, verdicts and snapshots and passes the gate."""
+    from app.manage import launch_inputs
+    candidate, report, snapshots = launch_inputs(ROOT, name)
+    recorded = ValidationReport.model_validate_json((ROOT/'content/publication'/name/'complete-run/report.json').read_text())
+    assert report.content_hash == recorded.content_hash
+    assert report.facts_hash == recorded.facts_hash
+    decision = evaluate(candidate.opportunity, report, {s.id: s for s in snapshots}, register=load_register())
+    assert decision.decision is DecisionType.PUBLISH, decision.reasons
+
+
+def test_rmit_stays_out_of_the_launch_set():
+    from app.manage import LAUNCH_RECORDS
+    assert not any('rmit' in name for name in LAUNCH_RECORDS)

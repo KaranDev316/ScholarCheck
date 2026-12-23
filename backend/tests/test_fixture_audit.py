@@ -67,8 +67,26 @@ def _artifacts() -> dict[str, dict]:
     }
 
 
-def _snapshots_by_url() -> dict[str, dict]:
-    return {data["snapshot"]["url"]: data["snapshot"] for data in _artifacts().values()}
+def _snapshots_by_url() -> dict[str, list[dict]]:
+    """Every retained retrieval of each page; a page can be retrieved more than once."""
+
+    by_url: dict[str, list[dict]] = {}
+    for data in _artifacts().values():
+        by_url.setdefault(data["snapshot"]["url"], []).append(data["snapshot"])
+    return by_url
+
+
+def _retrieved_at(snapshot: dict) -> datetime:
+    return datetime.fromisoformat(snapshot["retrievedAt"].replace("Z", "+00:00"))
+
+
+def _cited_snapshot(entry, retained: dict[str, list[dict]]) -> dict | None:
+    """The retained retrieval an evidence entry says it was checked against."""
+
+    return next(
+        (s for s in retained.get(str(entry.url), []) if _retrieved_at(s) == entry.retrieved_at),
+        None,
+    )
 
 
 def test_the_register_is_readable_and_names_only_real_fixtures() -> None:
@@ -106,7 +124,9 @@ def test_every_passage_occurs_in_its_retained_snapshot(path: Path) -> None:
     retained = _snapshots_by_url()
 
     for entry in record.evidence:
-        body = retained[str(entry.url)]["body"]
+        snapshot = _cited_snapshot(entry, retained)
+        assert snapshot is not None, f"{entry.id} cites a retrieval that was never retained"
+        body = snapshot["body"]
         quoted = " ".join(entry.passage.split())
         assert quoted in " ".join(body.split()), (
             f"{entry.id} quotes text that is not in the retained snapshot"
@@ -121,10 +141,8 @@ def test_the_fixture_records_the_retrieval_it_was_checked_against(path: Path) ->
     retained = _snapshots_by_url()
 
     for entry in record.evidence:
-        stamped = datetime.fromisoformat(
-            retained[str(entry.url)]["retrievedAt"].replace("Z", "+00:00")
-        )
-        assert entry.retrieved_at == stamped, f"{entry.id} records a different retrieval"
+        stamps = [_retrieved_at(s) for s in retained[str(entry.url)]]
+        assert entry.retrieved_at in stamps, f"{entry.id} records a different retrieval"
 
 
 def test_retained_snapshots_keep_their_provenance() -> None:

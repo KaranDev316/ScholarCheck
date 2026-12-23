@@ -1,0 +1,598 @@
+{
+  "opportunity": {
+    "id": "usyd-rtp-stipend",
+    "scheme_name": "Research Training Program (RTP) Stipend Scholarship – international students",
+    "funder": "Australian Government Research Training Program, administered by the University of Sydney",
+    "destinations": [
+      "AU"
+    ],
+    "summary": "A competitively awarded stipend for international students commencing or enrolled in a higher degree by research at the University of Sydney. The page lists $44,293 a year at the 2027 rate, plus a relocation and thesis allowance. Holders are automatically awarded the RTP Fee Offset, which covers 100% of tuition fees for up to 14 research periods and includes Overseas Student Health Cover. The page lists only the 2027 stipend rate.",
+    "links": {
+      "summary_url": "https://www.sydney.edu.au/scholarships/australian-government-research-training-program/rtp-international.html",
+      "requirements_url": "https://www.sydney.edu.au/scholarships/australian-government-research-training-program/rtp-international.html",
+      "portal_url": "https://www.sydney.edu.au/scholarships/australian-government-research-training-program.html"
+    },
+    "programmes": [
+      {
+        "id": "usyd-hdr-programme",
+        "name": "Higher degree by research",
+        "degree_level": "doctoral",
+        "institution": "The University of Sydney",
+        "country": "AU",
+        "duration_years": null,
+        "research_component": true
+      }
+    ],
+    "rounds": [
+      {
+        "id": "usyd-rp3-4-2027",
+        "label": "Research Period 3 and 4, 2027",
+        "intake": "2027",
+        "route": "Submit the scholarship application form by the deadlines"
+      },
+      {
+        "id": "usyd-rp1-2-2028",
+        "label": "Research Period 1 and 2, 2028",
+        "intake": "2028",
+        "route": "Submit the scholarship application form by the deadlines"
+      }
+    ],
+    "eligibility_rules": [
+      {
+        "id": "usyd-international-hdr",
+        "requirement": "Be a commencing or enrolled international higher degree by research student.",
+        "kind": "enrolment_status",
+        "blocking": true,
+        "evidence_refs": [
+          "ev-usyd-eligibility"
+        ]
+      },
+      {
+        "id": "usyd-academic-record",
+        "requirement": "Have an outstanding record of academic achievement and previous research experience.",
+        "kind": "other",
+        "blocking": true,
+        "evidence_refs": [
+          "ev-usyd-academic-record"
+        ]
+      },
+      {
+        "id": "usyd-commencing-admission",
+        "requirement": "Commencing students: apply for admission to a higher degree by research through Sydney Courses, with all required documentation, by the deadlines in the application and award timeline.",
+        "kind": "other",
+        "blocking": true,
+        "evidence_refs": [
+          "ev-usyd-apply"
+        ]
+      },
+      {
+        "id": "usyd-enrolled-students",
+        "requirement": "Currently enrolled students: be enrolled in a higher degree by research.",
+        "kind": "enrolment_status",
+        "blocking": true,
+        "evidence_refs": [
+          "ev-usyd-apply"
+        ]
+      },
+      {
+        "id": "usyd-scholarship-form",
+        "requirement": "Submit the scholarship application form by the deadlines.",
+        "kind": "other",
+        "blocking": true,
+        "evidence_refs": [
+          "ev-usyd-apply"
+        ]
+      },
+      {
+        "id": "usyd-preference",
+        "requirement": "Preference may be given to applicants intending to enrol or enrolled in a PhD, who have not previously received an Australian Government or University scholarship for an HDR course at the same level, and who have not previously completed an HDR course at the same level.",
+        "kind": "other",
+        "blocking": false,
+        "evidence_refs": [
+          "ev-usyd-preference"
+        ]
+      }
+    ],
+    "funding_components": [
+      {
+        "id": "usyd-stipend",
+        "kind": "living_support",
+        "status": "specified",
+        "relationship": "grant",
+        "description": "RTP Stipend Scholarship, competitively awarded; a relocation and thesis allowance is also listed, without an amount.",
+        "amount": "44293",
+        "currency": null,
+        "period": "per year",
+        "conditions": [
+          "Competitively awarded."
+        ],
+        "evidence_refs": [
+          "ev-usyd-stipend"
+        ]
+      },
+      {
+        "id": "usyd-fee-offset",
+        "kind": "tuition",
+        "status": "specified",
+        "relationship": "tuition_reduction",
+        "description": "RTP Fee Offset: 100% of tuition fees, with Overseas Student Health Cover (OSHC).",
+        "amount": null,
+        "currency": null,
+        "period": "up to 14 research periods",
+        "conditions": [
+          "Awarded automatically to holders of an RTP Stipend Scholarship."
+        ],
+        "evidence_refs": [
+          "ev-usyd-offset"
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "id": "ev-usyd-stipend",
+        "url": "https://www.sydney.edu.au/scholarships/australian-government-research-training-program/rtp-international.html",
+        "passage": "RTP Stipend Scholarship\nInternational students\nCommencing or enrolled in a higher degree by research\nCompetitively awarded\n$44,293 p.a. stipend (2027 rate)\nRelocation and thesis allowance",
+        "retrieved_at": "2026-12-23T01:53:55Z"
+      },
+      {
+        "id": "ev-usyd-offset",
+        "url": "https://www.sydney.edu.au/scholarships/australian-government-research-training-program/rtp-international.html",
+        "passage": "RTP Fee Offset\nInternational students\nCommencing or enrolled in a higher degree by research\nThose awarded with a RTP Stipend Scholarship will automatically be awarded this scholarship\n100% tuition fees for up to 14 research periods.\nOverseas Student Health Cover (OSHC)",
+        "retrieved_at": "2026-12-23T01:53:55Z"
+      },
+      {
+        "id": "ev-usyd-timeline",
+        "url": "https://www.sydney.edu.au/scholarships/australian-government-research-training-program/rtp-international.html",
+        "passage": "Application and award timeline' table – these differ for domestic students and international students.\nSubmit the scholarship application form by the deadlines.\nCurrently enrolled students\nBe currently enrolled in a higher degree by research.\nSubmit the scholarship application form by the deadlines.\nispopup: false Submit RTP form ispopup:\nApplication and award timeline\nScholarship Commencing research period\nSubmission deadline\nOutcomes Issued from\nOutcomes Finalised*\nResearch Period 1 and 2, 2027\n11 September 2026\n10 November 2026\n17 December 2026\nResearch Period 3 and 4, 2027\n18 December 2026\n26 February 2027\nOff-Shore Applicants: 18 May 2027\n^ On-Shore Applicants : 30 June 2027\nResearch Period 1 and 2, 2028\n10 September 2027\n16 November 2027\n20 December 2027\nResearch Period 3 and 4, 2028*\nMid-December 2027\nMid-Feb 2028\nMid-March 2028\n* Estimate\n^ Applicants completing a degree in Australia",
+        "retrieved_at": "2026-12-23T01:53:55Z"
+      },
+      {
+        "id": "ev-usyd-apply",
+        "url": "https://www.sydney.edu.au/scholarships/australian-government-research-training-program/rtp-international.html",
+        "passage": "How to apply\nTo be considered for a RTP scholarship and equivalent University scholarships, you must:\nCommencing students\nApply for admission and submit all required documentation for admission to a higher degree by research through Sydney Courses by the deadlines outlined in the 'Application and award timeline' table – these differ for domestic students and international students.\nSubmit the scholarship application form by the deadlines.\nCurrently enrolled students\nBe currently enrolled in a higher degree by research.\nSubmit the scholarship application form by the deadlines.",
+        "retrieved_at": "2026-12-23T01:53:55Z"
+      },
+      {
+        "id": "ev-usyd-preference",
+        "url": "https://www.sydney.edu.au/scholarships/australian-government-research-training-program/rtp-international.html",
+        "passage": "Preference may be given to applicants who:\nintending to enrol or currently enrolled in a PhD,\nhave not previously received an Australian Government or University Scholarship to complete an HDR course at the same level,\nhave not previously completed an HDR course at the same level of study.",
+        "retrieved_at": "2026-12-23T01:53:55Z"
+      },
+      {
+        "id": "ev-usyd-academic-record",
+        "url": "https://www.sydney.edu.au/scholarships/australian-government-research-training-program.html",
+        "passage": "You must have an outstanding record of academic achievement and previous research experience.",
+        "retrieved_at": "2026-11-02T14:32:38Z"
+      },
+      {
+        "id": "ev-usyd-eligibility",
+        "url": "https://www.sydney.edu.au/scholarships/australian-government-research-training-program.html",
+        "passage": "You must be a commencing or enrolled domestic or international higher degree by research student.",
+        "retrieved_at": "2026-11-02T14:32:38Z"
+      },
+      {
+        "id": "ev-usyd-context",
+        "url": "https://www.sydney.edu.au/scholarships/australian-government-research-training-program/rtp-international.html",
+        "passage": "/content/dam/campus-facilities-and-amenities/research-facilities/2018/_yd_7895_1.jpg\n35%\nAustralian Government Research Training Program (RTP)\nScholarships for international students pursuing higher degree by research\nm-hero--simple\n220.330.2x.jpeg 440w, 1280.1280.jpeg 1280w, 800.1200.2x.jpeg 1600w, 440.660.2x.jpeg 880w\nfalse\nThe Research Training Program (RTP) scholarships and equivalent university scholarships provide financial support to international postgraduate research students.\nScholarships\nScholarship\nEligibility and award process\nBenefits\nTerms and Conditions\nRTP Stipend Scholarship\nInternational students\nCommencing or enrolled in a higher degree by research\nCompetitively awarded\n$44,293 p.a. stipend (2027 rate)\nRelocation and thesis allowance\nRTP Stipend (international) (pdf, 180kb)\nRTP Fee Offset\nInternational students\nCommencing or enrolled in a higher degree by research\nThose awarded with a RTP Stipend Scholarship will automatically be awarded this scholarship\n100% tuition fees for up to 14 research periods.\nOverseas Student Health Cover (OSHC)\nRTP Fee Offset (pdf, 209kb)\nUniversity of Sydney International Stipend Scholarship (USYDIS)\nInternational students\nCommencing or enrolled in a higher degree by research\nCompetitively awarded\n$44,293 p.a. stipend (2027 rate)\nRelocation and thesis allowance\nUSYDIS (pdf, 209kb)\nUniversity of Sydney Tuition Fee Scholarship\nInternational students\nCommencing or enrolled in a higher degree by research\nThose awarded with a USYDIS will automatically be awarded this scholarship\n100% tuition fees for up to 14 research periods.\nInternational Tuition Fee Scholarship (pdf, 246kb)\nPreference\nPreference may be given to applicants who:\nintending to enrol or currently enrolled in a PhD,\nhave not previously received an Australian Government or University Scholarship to complete an HDR course at the same level,\nhave not previously completed an HDR course at the same level of study.\nHow to apply\nTo be considered for a RTP scholarship and equivalent University scholarships, you must:\nCommencing students\nApply for admission and submit all required documentation for admission to a higher degree by research through Sydney Courses by the deadlines outlined in the 'Application and award timeline' table – these differ for domestic students and international students.\nSubmit the scholarship application form by the deadlines.\nCurrently enrolled students\nBe currently enrolled in a higher degree by research.\nSubmit the scholarship application form by the deadlines.\nispopup: false Submit RTP form ispopup:\nApplication and award timeline\nScholarship Commencing research period\nSubmission deadline\nOutcomes Issued from\nOutcomes Finalised*\nResearch Period 1 and 2, 2027\n11 September 2026\n10 November 2026\n17 December 2026\nResearch Period 3 and 4, 2027\n18 December 2026\n26 February 2027\nOff-Shore Applicants: 18 May 2027\n^ On-Shore Applicants : 30 June 2027\nResearch Period 1 and 2, 2028\n10 September 2027\n16 November 2027\n20 December 2027\nResearch Period 3 and 4, 2028*\nMid-December 2027\nMid-Feb 2028\nMid-March 2028\n* Estimate\n^ Applicants completing a degree in Australia\nRelated documents\nPlease read these documents thoroughly before you start your scholarship application.\nHDR scholarship selection process (pdf, 221KB) false /content/dam/icons/approved-icons/project-management.svg\nResearch experience evidence template (doc, 104KB) false /content/dam/icons/approved-icons/pencil-edit-document.svg\nResearch experience information and appendix guide (doc, 66KB) false /content/dam/icons/approved-icons/guide.svg\nFrequently asked questions (FAQs) false /content/dam/icons/approved-icons/question-mark.svg\nStay informed\nKey dates, event invites and more - we’ll keep you in the loop.\nispopup: true Subscribe ispopup: false Contact us",
+        "retrieved_at": "2026-12-23T01:53:55Z"
+      }
+    ],
+    "last_retrieved_at": "2026-12-23T01:53:55Z"
+  },
+  "facts": [
+    {
+      "kind": "summary",
+      "subject": "record",
+      "readings": [
+        {
+          "value": "A competitively awarded stipend for international students commencing or enrolled in a higher degree by research at the University of Sydney. The page lists $44,293 a year at the 2027 rate, plus a relocation and thesis allowance. Holders are automatically awarded the RTP Fee Offset, which covers 100% of tuition fees for up to 14 research periods and includes Overseas Student Health Cover. The page lists only the 2027 stipend rate.",
+          "evidence_id": "ev-usyd-context",
+          "snapshot_id": "www-sydney-edu-au-rtp-international-html-ab82b518",
+          "excerpt": "/content/dam/campus-facilities-and-amenities/research-facilities/2018/_yd_7895_1.jpg\n35%\nAustralian Government Research Training Program (RTP)\nScholarships for international students pursuing higher degree by research\nm-hero--simple\n220.330.2x.jpeg 440w, 1280.1280.jpeg 1280w, 800.1200.2x.jpeg 1600w, 440.660.2x.jpeg 880w\nfalse\nThe Research Training Program (RTP) scholarships and equivalent university scholarships provide financial support to international postgraduate research students.\nScholarships\nScholarship\nEligibility and award process\nBenefits\nTerms and Conditions\nRTP Stipend Scholarship\nInternational students\nCommencing or enrolled in a higher degree by research\nCompetitively awarded\n$44,293 p.a. stipend (2027 rate)\nRelocation and thesis allowance\nRTP Stipend (international) (pdf, 180kb)\nRTP Fee Offset\nInternational students\nCommencing or enrolled in a higher degree by research\nThose awarded with a RTP Stipend Scholarship will automatically be awarded this scholarship\n100% tuition fees for up to 14 research periods.\nOverseas Student Health Cover (OSHC)\nRTP Fee Offset (pdf, 209kb)\nUniversity of Sydney International Stipend Scholarship (USYDIS)\nInternational students\nCommencing or enrolled in a higher degree by research\nCompetitively awarded\n$44,293 p.a. stipend (2027 rate)\nRelocation and thesis allowance\nUSYDIS (pdf, 209kb)\nUniversity of Sydney Tuition Fee Scholarship\nInternational students\nCommencing or enrolled in a higher degree by research\nThose awarded with a USYDIS will automatically be awarded this scholarship\n100% tuition fees for up to 14 research periods.\nInternational Tuition Fee Scholarship (pdf, 246kb)\nPreference\nPreference may be given to applicants who:\nintending to enrol or currently enrolled in a PhD,\nhave not previously received an Australian Government or University Scholarship to complete an HDR course at the same level,\nhave not previously completed an HDR course at the same level of study.\nHow to apply\nTo be considered for a RTP scholarship and equivalent University scholarships, you must:\nCommencing students\nApply for admission and submit all required documentation for admission to a higher degree by research through Sydney Courses by the deadlines outlined in the 'Application and award timeline' table – these differ for domestic students and international students.\nSubmit the scholarship application form by the deadlines.\nCurrently enrolled students\nBe currently enrolled in a higher degree by research.\nSubmit the scholarship application form by the deadlines.\nispopup: false Submit RTP form ispopup:\nApplication and award timeline\nScholarship Commencing research period\nSubmission deadline\nOutcomes Issued from\nOutcomes Finalised*\nResearch Period 1 and 2, 2027\n11 September 2026\n10 November 2026\n17 December 2026\nResearch Period 3 and 4, 2027\n18 December 2026\n26 February 2027\nOff-Shore Applicants: 18 May 2027\n^ On-Shore Applicants : 30 June 2027\nResearch Period 1 and 2, 2028\n10 September 2027\n16 November 2027\n20 December 2027\nResearch Period 3 and 4, 2028*\nMid-December 2027\nMid-Feb 2028\nMid-March 2028\n* Estimate\n^ Applicants completing a degree in Australia\nRelated documents\nPlease read these documents thoroughly before you start your scholarship application.\nHDR scholarship selection process (pdf, 221KB) false /content/dam/icons/approved-icons/project-management.svg\nResearch experience evidence template (doc, 104KB) false /content/dam/icons/approved-icons/pencil-edit-document.svg\nResearch experience information and appendix guide (doc, 66KB) false /content/dam/icons/approved-icons/guide.svg\nFrequently asked questions (FAQs) false /content/dam/icons/approved-icons/question-mark.svg\nStay informed\nKey dates, event invites and more - we’ll keep you in the loop.\nispopup: true Subscribe ispopup: false Contact us"
+        }
+      ],
+      "reason": null
+    },
+    {
+      "kind": "programme",
+      "subject": "programme:usyd-hdr-programme",
+      "readings": [
+        {
+          "value": "{\"name\":\"Higher degree by research\",\"degree_level\":\"doctoral\",\"institution\":\"The University of Sydney\",\"country\":\"AU\",\"duration_years\":null,\"research_component\":true}",
+          "evidence_id": "ev-usyd-context",
+          "snapshot_id": "www-sydney-edu-au-rtp-international-html-ab82b518",
+          "excerpt": "/content/dam/campus-facilities-and-amenities/research-facilities/2018/_yd_7895_1.jpg\n35%\nAustralian Government Research Training Program (RTP)\nScholarships for international students pursuing higher degree by research\nm-hero--simple\n220.330.2x.jpeg 440w, 1280.1280.jpeg 1280w, 800.1200.2x.jpeg 1600w, 440.660.2x.jpeg 880w\nfalse\nThe Research Training Program (RTP) scholarships and equivalent university scholarships provide financial support to international postgraduate research students.\nScholarships\nScholarship\nEligibility and award process\nBenefits\nTerms and Conditions\nRTP Stipend Scholarship\nInternational students\nCommencing or enrolled in a higher degree by research\nCompetitively awarded\n$44,293 p.a. stipend (2027 rate)\nRelocation and thesis allowance\nRTP Stipend (international) (pdf, 180kb)\nRTP Fee Offset\nInternational students\nCommencing or enrolled in a higher degree by research\nThose awarded with a RTP Stipend Scholarship will automatically be awarded this scholarship\n100% tuition fees for up to 14 research periods.\nOverseas Student Health Cover (OSHC)\nRTP Fee Offset (pdf, 209kb)\nUniversity of Sydney International Stipend Scholarship (USYDIS)\nInternational students\nCommencing or enrolled in a higher degree by research\nCompetitively awarded\n$44,293 p.a. stipend (2027 rate)\nRelocation and thesis allowance\nUSYDIS (pdf, 209kb)\nUniversity of Sydney Tuition Fee Scholarship\nInternational students\nCommencing or enrolled in a higher degree by research\nThose awarded with a USYDIS will automatically be awarded this scholarship\n100% tuition fees for up to 14 research periods.\nInternational Tuition Fee Scholarship (pdf, 246kb)\nPreference\nPreference may be given to applicants who:\nintending to enrol or currently enrolled in a PhD,\nhave not previously received an Australian Government or University Scholarship to complete an HDR course at the same level,\nhave not previously completed an HDR course at the same level of study.\nHow to apply\nTo be considered for a RTP scholarship and equivalent University scholarships, you must:\nCommencing students\nApply for admission and submit all required documentation for admission to a higher degree by research through Sydney Courses by the deadlines outlined in the 'Application and award timeline' table – these differ for domestic students and international students.\nSubmit the scholarship application form by the deadlines.\nCurrently enrolled students\nBe currently enrolled in a higher degree by research.\nSubmit the scholarship application form by the deadlines.\nispopup: false Submit RTP form ispopup:\nApplication and award timeline\nScholarship Commencing research period\nSubmission deadline\nOutcomes Issued from\nOutcomes Finalised*\nResearch Period 1 and 2, 2027\n11 September 2026\n10 November 2026\n17 December 2026\nResearch Period 3 and 4, 2027\n18 December 2026\n26 February 2027\nOff-Shore Applicants: 18 May 2027\n^ On-Shore Applicants : 30 June 2027\nResearch Period 1 and 2, 2028\n10 September 2027\n16 November 2027\n20 December 2027\nResearch Period 3 and 4, 2028*\nMid-December 2027\nMid-Feb 2028\nMid-March 2028\n* Estimate\n^ Applicants completing a degree in Australia\nRelated documents\nPlease read these documents thoroughly before you start your scholarship application.\nHDR scholarship selection process (pdf, 221KB) false /content/dam/icons/approved-icons/project-management.svg\nResearch experience evidence template (doc, 104KB) false /content/dam/icons/approved-icons/pencil-edit-document.svg\nResearch experience information and appendix guide (doc, 66KB) false /content/dam/icons/approved-icons/guide.svg\nFrequently asked questions (FAQs) false /content/dam/icons/approved-icons/question-mark.svg\nStay informed\nKey dates, event invites and more - we’ll keep you in the loop.\nispopup: true Subscribe ispopup: false Contact us"
+        }
+      ],
+      "reason": null
+    },
+    {
+      "kind": "description",
+      "subject": "component:usyd-stipend",
+      "readings": [
+        {
+          "value": "RTP Stipend Scholarship, competitively awarded; a relocation and thesis allowance is also listed, without an amount.",
+          "evidence_id": "ev-usyd-stipend",
+          "snapshot_id": "www-sydney-edu-au-rtp-international-html-ab82b518",
+          "excerpt": "RTP Stipend Scholarship\nInternational students\nCommencing or enrolled in a higher degree by research\nCompetitively awarded\n$44,293 p.a. stipend (2027 rate)\nRelocation and thesis allowance"
+        }
+      ],
+      "reason": null
+    },
+    {
+      "kind": "conditions",
+      "subject": "component:usyd-stipend",
+      "readings": [
+        {
+          "value": "Competitively awarded.",
+          "evidence_id": "ev-usyd-stipend",
+          "snapshot_id": "www-sydney-edu-au-rtp-international-html-ab82b518",
+          "excerpt": "RTP Stipend Scholarship\nInternational students\nCommencing or enrolled in a higher degree by research\nCompetitively awarded\n$44,293 p.a. stipend (2027 rate)\nRelocation and thesis allowance"
+        }
+      ],
+      "reason": null
+    },
+    {
+      "kind": "period",
+      "subject": "component:usyd-stipend",
+      "readings": [
+        {
+          "value": "per year",
+          "evidence_id": "ev-usyd-stipend",
+          "snapshot_id": "www-sydney-edu-au-rtp-international-html-ab82b518",
+          "excerpt": "RTP Stipend Scholarship\nInternational students\nCommencing or enrolled in a higher degree by research\nCompetitively awarded\n$44,293 p.a. stipend (2027 rate)\nRelocation and thesis allowance"
+        }
+      ],
+      "reason": null
+    },
+    {
+      "kind": "coverage",
+      "subject": "component:usyd-stipend",
+      "readings": [
+        {
+          "value": "living costs",
+          "evidence_id": "ev-usyd-stipend",
+          "snapshot_id": "www-sydney-edu-au-rtp-international-html-ab82b518",
+          "excerpt": "RTP Stipend Scholarship\nInternational students\nCommencing or enrolled in a higher degree by research\nCompetitively awarded\n$44,293 p.a. stipend (2027 rate)\nRelocation and thesis allowance"
+        }
+      ],
+      "reason": null
+    },
+    {
+      "kind": "amount",
+      "subject": "component:usyd-stipend",
+      "readings": [
+        {
+          "value": "44293",
+          "evidence_id": "ev-usyd-stipend",
+          "snapshot_id": "www-sydney-edu-au-rtp-international-html-ab82b518",
+          "excerpt": "RTP Stipend Scholarship\nInternational students\nCommencing or enrolled in a higher degree by research\nCompetitively awarded\n$44,293 p.a. stipend (2027 rate)\nRelocation and thesis allowance"
+        }
+      ],
+      "reason": null
+    },
+    {
+      "kind": "currency",
+      "subject": "component:usyd-stipend",
+      "readings": [],
+      "reason": "The page shows $ without naming the currency."
+    },
+    {
+      "kind": "funding_relationship",
+      "subject": "component:usyd-stipend",
+      "readings": [
+        {
+          "value": "grant",
+          "evidence_id": "ev-usyd-stipend",
+          "snapshot_id": "www-sydney-edu-au-rtp-international-html-ab82b518",
+          "excerpt": "RTP Stipend Scholarship\nInternational students\nCommencing or enrolled in a higher degree by research\nCompetitively awarded\n$44,293 p.a. stipend (2027 rate)\nRelocation and thesis allowance"
+        }
+      ],
+      "reason": null
+    },
+    {
+      "kind": "rate_year",
+      "subject": "component:usyd-stipend",
+      "readings": [
+        {
+          "value": "2027",
+          "evidence_id": "ev-usyd-stipend",
+          "snapshot_id": "www-sydney-edu-au-rtp-international-html-ab82b518",
+          "excerpt": "RTP Stipend Scholarship\nInternational students\nCommencing or enrolled in a higher degree by research\nCompetitively awarded\n$44,293 p.a. stipend (2027 rate)\nRelocation and thesis allowance"
+        }
+      ],
+      "reason": null
+    },
+    {
+      "kind": "description",
+      "subject": "component:usyd-fee-offset",
+      "readings": [
+        {
+          "value": "RTP Fee Offset: 100% of tuition fees, with Overseas Student Health Cover (OSHC).",
+          "evidence_id": "ev-usyd-offset",
+          "snapshot_id": "www-sydney-edu-au-rtp-international-html-ab82b518",
+          "excerpt": "RTP Fee Offset\nInternational students\nCommencing or enrolled in a higher degree by research\nThose awarded with a RTP Stipend Scholarship will automatically be awarded this scholarship\n100% tuition fees for up to 14 research periods.\nOverseas Student Health Cover (OSHC)"
+        }
+      ],
+      "reason": null
+    },
+    {
+      "kind": "conditions",
+      "subject": "component:usyd-fee-offset",
+      "readings": [
+        {
+          "value": "Awarded automatically to holders of an RTP Stipend Scholarship.",
+          "evidence_id": "ev-usyd-offset",
+          "snapshot_id": "www-sydney-edu-au-rtp-international-html-ab82b518",
+          "excerpt": "RTP Fee Offset\nInternational students\nCommencing or enrolled in a higher degree by research\nThose awarded with a RTP Stipend Scholarship will automatically be awarded this scholarship\n100% tuition fees for up to 14 research periods.\nOverseas Student Health Cover (OSHC)"
+        }
+      ],
+      "reason": null
+    },
+    {
+      "kind": "period",
+      "subject": "component:usyd-fee-offset",
+      "readings": [
+        {
+          "value": "up to 14 research periods",
+          "evidence_id": "ev-usyd-offset",
+          "snapshot_id": "www-sydney-edu-au-rtp-international-html-ab82b518",
+          "excerpt": "RTP Fee Offset\nInternational students\nCommencing or enrolled in a higher degree by research\nThose awarded with a RTP Stipend Scholarship will automatically be awarded this scholarship\n100% tuition fees for up to 14 research periods.\nOverseas Student Health Cover (OSHC)"
+        }
+      ],
+      "reason": null
+    },
+    {
+      "kind": "coverage",
+      "subject": "component:usyd-fee-offset",
+      "readings": [
+        {
+          "value": "full tuition",
+          "evidence_id": "ev-usyd-offset",
+          "snapshot_id": "www-sydney-edu-au-rtp-international-html-ab82b518",
+          "excerpt": "RTP Fee Offset\nInternational students\nCommencing or enrolled in a higher degree by research\nThose awarded with a RTP Stipend Scholarship will automatically be awarded this scholarship\n100% tuition fees for up to 14 research periods.\nOverseas Student Health Cover (OSHC)"
+        }
+      ],
+      "reason": null
+    },
+    {
+      "kind": "amount",
+      "subject": "component:usyd-fee-offset",
+      "readings": [],
+      "reason": "The offset is stated as a percentage of tuition fees, not an amount."
+    },
+    {
+      "kind": "currency",
+      "subject": "component:usyd-fee-offset",
+      "readings": [],
+      "reason": "No amount is stated, so no currency applies."
+    },
+    {
+      "kind": "funding_relationship",
+      "subject": "component:usyd-fee-offset",
+      "readings": [
+        {
+          "value": "tuition_reduction",
+          "evidence_id": "ev-usyd-offset",
+          "snapshot_id": "www-sydney-edu-au-rtp-international-html-ab82b518",
+          "excerpt": "RTP Fee Offset\nInternational students\nCommencing or enrolled in a higher degree by research\nThose awarded with a RTP Stipend Scholarship will automatically be awarded this scholarship\n100% tuition fees for up to 14 research periods.\nOverseas Student Health Cover (OSHC)"
+        }
+      ],
+      "reason": null
+    },
+    {
+      "kind": "rate_year",
+      "subject": "component:usyd-fee-offset",
+      "readings": [],
+      "reason": "No rate year is attached to the fee offset."
+    },
+    {
+      "kind": "label",
+      "subject": "round:usyd-rp3-4-2027",
+      "readings": [
+        {
+          "value": "Research Period 3 and 4, 2027",
+          "evidence_id": "ev-usyd-timeline",
+          "snapshot_id": "www-sydney-edu-au-rtp-international-html-ab82b518",
+          "excerpt": "Application and award timeline' table – these differ for domestic students and international students.\nSubmit the scholarship application form by the deadlines.\nCurrently enrolled students\nBe currently enrolled in a higher degree by research.\nSubmit the scholarship application form by the deadlines.\nispopup: false Submit RTP form ispopup:\nApplication and award timeline\nScholarship Commencing research period\nSubmission deadline\nOutcomes Issued from\nOutcomes Finalised*\nResearch Period 1 and 2, 2027\n11 September 2026\n10 November 2026\n17 December 2026\nResearch Period 3 and 4, 2027\n18 December 2026\n26 February 2027\nOff-Shore Applicants: 18 May 2027\n^ On-Shore Applicants : 30 June 2027\nResearch Period 1 and 2, 2028\n10 September 2027\n16 November 2027\n20 December 2027\nResearch Period 3 and 4, 2028*\nMid-December 2027\nMid-Feb 2028\nMid-March 2028\n* Estimate\n^ Applicants completing a degree in Australia"
+        }
+      ],
+      "reason": null
+    },
+    {
+      "kind": "intake",
+      "subject": "round:usyd-rp3-4-2027",
+      "readings": [
+        {
+          "value": "2027",
+          "evidence_id": "ev-usyd-timeline",
+          "snapshot_id": "www-sydney-edu-au-rtp-international-html-ab82b518",
+          "excerpt": "Application and award timeline' table – these differ for domestic students and international students.\nSubmit the scholarship application form by the deadlines.\nCurrently enrolled students\nBe currently enrolled in a higher degree by research.\nSubmit the scholarship application form by the deadlines.\nispopup: false Submit RTP form ispopup:\nApplication and award timeline\nScholarship Commencing research period\nSubmission deadline\nOutcomes Issued from\nOutcomes Finalised*\nResearch Period 1 and 2, 2027\n11 September 2026\n10 November 2026\n17 December 2026\nResearch Period 3 and 4, 2027\n18 December 2026\n26 February 2027\nOff-Shore Applicants: 18 May 2027\n^ On-Shore Applicants : 30 June 2027\nResearch Period 1 and 2, 2028\n10 September 2027\n16 November 2027\n20 December 2027\nResearch Period 3 and 4, 2028*\nMid-December 2027\nMid-Feb 2028\nMid-March 2028\n* Estimate\n^ Applicants completing a degree in Australia"
+        }
+      ],
+      "reason": null
+    },
+    {
+      "kind": "application_route",
+      "subject": "round:usyd-rp3-4-2027",
+      "readings": [
+        {
+          "value": "Submit the scholarship application form by the deadlines",
+          "evidence_id": "ev-usyd-apply",
+          "snapshot_id": "www-sydney-edu-au-rtp-international-html-ab82b518",
+          "excerpt": "How to apply\nTo be considered for a RTP scholarship and equivalent University scholarships, you must:\nCommencing students\nApply for admission and submit all required documentation for admission to a higher degree by research through Sydney Courses by the deadlines outlined in the 'Application and award timeline' table – these differ for domestic students and international students.\nSubmit the scholarship application form by the deadlines.\nCurrently enrolled students\nBe currently enrolled in a higher degree by research.\nSubmit the scholarship application form by the deadlines."
+        }
+      ],
+      "reason": null
+    },
+    {
+      "kind": "deadline",
+      "subject": "round:usyd-rp3-4-2027",
+      "readings": [
+        {
+          "value": "18 December 2026",
+          "evidence_id": "ev-usyd-timeline",
+          "snapshot_id": "www-sydney-edu-au-rtp-international-html-ab82b518",
+          "excerpt": "Application and award timeline' table – these differ for domestic students and international students.\nSubmit the scholarship application form by the deadlines.\nCurrently enrolled students\nBe currently enrolled in a higher degree by research.\nSubmit the scholarship application form by the deadlines.\nispopup: false Submit RTP form ispopup:\nApplication and award timeline\nScholarship Commencing research period\nSubmission deadline\nOutcomes Issued from\nOutcomes Finalised*\nResearch Period 1 and 2, 2027\n11 September 2026\n10 November 2026\n17 December 2026\nResearch Period 3 and 4, 2027\n18 December 2026\n26 February 2027\nOff-Shore Applicants: 18 May 2027\n^ On-Shore Applicants : 30 June 2027\nResearch Period 1 and 2, 2028\n10 September 2027\n16 November 2027\n20 December 2027\nResearch Period 3 and 4, 2028*\nMid-December 2027\nMid-Feb 2028\nMid-March 2028\n* Estimate\n^ Applicants completing a degree in Australia"
+        }
+      ],
+      "reason": null
+    },
+    {
+      "kind": "stage",
+      "subject": "round:usyd-rp3-4-2027",
+      "readings": [
+        {
+          "value": "scholarship",
+          "evidence_id": "ev-usyd-timeline",
+          "snapshot_id": "www-sydney-edu-au-rtp-international-html-ab82b518",
+          "excerpt": "Application and award timeline' table – these differ for domestic students and international students.\nSubmit the scholarship application form by the deadlines.\nCurrently enrolled students\nBe currently enrolled in a higher degree by research.\nSubmit the scholarship application form by the deadlines.\nispopup: false Submit RTP form ispopup:\nApplication and award timeline\nScholarship Commencing research period\nSubmission deadline\nOutcomes Issued from\nOutcomes Finalised*\nResearch Period 1 and 2, 2027\n11 September 2026\n10 November 2026\n17 December 2026\nResearch Period 3 and 4, 2027\n18 December 2026\n26 February 2027\nOff-Shore Applicants: 18 May 2027\n^ On-Shore Applicants : 30 June 2027\nResearch Period 1 and 2, 2028\n10 September 2027\n16 November 2027\n20 December 2027\nResearch Period 3 and 4, 2028*\nMid-December 2027\nMid-Feb 2028\nMid-March 2028\n* Estimate\n^ Applicants completing a degree in Australia"
+        }
+      ],
+      "reason": null
+    },
+    {
+      "kind": "label",
+      "subject": "round:usyd-rp1-2-2028",
+      "readings": [
+        {
+          "value": "Research Period 1 and 2, 2028",
+          "evidence_id": "ev-usyd-timeline",
+          "snapshot_id": "www-sydney-edu-au-rtp-international-html-ab82b518",
+          "excerpt": "Application and award timeline' table – these differ for domestic students and international students.\nSubmit the scholarship application form by the deadlines.\nCurrently enrolled students\nBe currently enrolled in a higher degree by research.\nSubmit the scholarship application form by the deadlines.\nispopup: false Submit RTP form ispopup:\nApplication and award timeline\nScholarship Commencing research period\nSubmission deadline\nOutcomes Issued from\nOutcomes Finalised*\nResearch Period 1 and 2, 2027\n11 September 2026\n10 November 2026\n17 December 2026\nResearch Period 3 and 4, 2027\n18 December 2026\n26 February 2027\nOff-Shore Applicants: 18 May 2027\n^ On-Shore Applicants : 30 June 2027\nResearch Period 1 and 2, 2028\n10 September 2027\n16 November 2027\n20 December 2027\nResearch Period 3 and 4, 2028*\nMid-December 2027\nMid-Feb 2028\nMid-March 2028\n* Estimate\n^ Applicants completing a degree in Australia"
+        }
+      ],
+      "reason": null
+    },
+    {
+      "kind": "intake",
+      "subject": "round:usyd-rp1-2-2028",
+      "readings": [
+        {
+          "value": "2028",
+          "evidence_id": "ev-usyd-timeline",
+          "snapshot_id": "www-sydney-edu-au-rtp-international-html-ab82b518",
+          "excerpt": "Application and award timeline' table – these differ for domestic students and international students.\nSubmit the scholarship application form by the deadlines.\nCurrently enrolled students\nBe currently enrolled in a higher degree by research.\nSubmit the scholarship application form by the deadlines.\nispopup: false Submit RTP form ispopup:\nApplication and award timeline\nScholarship Commencing research period\nSubmission deadline\nOutcomes Issued from\nOutcomes Finalised*\nResearch Period 1 and 2, 2027\n11 September 2026\n10 November 2026\n17 December 2026\nResearch Period 3 and 4, 2027\n18 December 2026\n26 February 2027\nOff-Shore Applicants: 18 May 2027\n^ On-Shore Applicants : 30 June 2027\nResearch Period 1 and 2, 2028\n10 September 2027\n16 November 2027\n20 December 2027\nResearch Period 3 and 4, 2028*\nMid-December 2027\nMid-Feb 2028\nMid-March 2028\n* Estimate\n^ Applicants completing a degree in Australia"
+        }
+      ],
+      "reason": null
+    },
+    {
+      "kind": "application_route",
+      "subject": "round:usyd-rp1-2-2028",
+      "readings": [
+        {
+          "value": "Submit the scholarship application form by the deadlines",
+          "evidence_id": "ev-usyd-apply",
+          "snapshot_id": "www-sydney-edu-au-rtp-international-html-ab82b518",
+          "excerpt": "How to apply\nTo be considered for a RTP scholarship and equivalent University scholarships, you must:\nCommencing students\nApply for admission and submit all required documentation for admission to a higher degree by research through Sydney Courses by the deadlines outlined in the 'Application and award timeline' table – these differ for domestic students and international students.\nSubmit the scholarship application form by the deadlines.\nCurrently enrolled students\nBe currently enrolled in a higher degree by research.\nSubmit the scholarship application form by the deadlines."
+        }
+      ],
+      "reason": null
+    },
+    {
+      "kind": "deadline",
+      "subject": "round:usyd-rp1-2-2028",
+      "readings": [
+        {
+          "value": "10 September 2027",
+          "evidence_id": "ev-usyd-timeline",
+          "snapshot_id": "www-sydney-edu-au-rtp-international-html-ab82b518",
+          "excerpt": "Application and award timeline' table – these differ for domestic students and international students.\nSubmit the scholarship application form by the deadlines.\nCurrently enrolled students\nBe currently enrolled in a higher degree by research.\nSubmit the scholarship application form by the deadlines.\nispopup: false Submit RTP form ispopup:\nApplication and award timeline\nScholarship Commencing research period\nSubmission deadline\nOutcomes Issued from\nOutcomes Finalised*\nResearch Period 1 and 2, 2027\n11 September 2026\n10 November 2026\n17 December 2026\nResearch Period 3 and 4, 2027\n18 December 2026\n26 February 2027\nOff-Shore Applicants: 18 May 2027\n^ On-Shore Applicants : 30 June 2027\nResearch Period 1 and 2, 2028\n10 September 2027\n16 November 2027\n20 December 2027\nResearch Period 3 and 4, 2028*\nMid-December 2027\nMid-Feb 2028\nMid-March 2028\n* Estimate\n^ Applicants completing a degree in Australia"
+        }
+      ],
+      "reason": null
+    },
+    {
+      "kind": "stage",
+      "subject": "round:usyd-rp1-2-2028",
+      "readings": [
+        {
+          "value": "scholarship",
+          "evidence_id": "ev-usyd-timeline",
+          "snapshot_id": "www-sydney-edu-au-rtp-international-html-ab82b518",
+          "excerpt": "Application and award timeline' table – these differ for domestic students and international students.\nSubmit the scholarship application form by the deadlines.\nCurrently enrolled students\nBe currently enrolled in a higher degree by research.\nSubmit the scholarship application form by the deadlines.\nispopup: false Submit RTP form ispopup:\nApplication and award timeline\nScholarship Commencing research period\nSubmission deadline\nOutcomes Issued from\nOutcomes Finalised*\nResearch Period 1 and 2, 2027\n11 September 2026\n10 November 2026\n17 December 2026\nResearch Period 3 and 4, 2027\n18 December 2026\n26 February 2027\nOff-Shore Applicants: 18 May 2027\n^ On-Shore Applicants : 30 June 2027\nResearch Period 1 and 2, 2028\n10 September 2027\n16 November 2027\n20 December 2027\nResearch Period 3 and 4, 2028*\nMid-December 2027\nMid-Feb 2028\nMid-March 2028\n* Estimate\n^ Applicants completing a degree in Australia"
+        }
+      ],
+      "reason": null
+    },
+    {
+      "kind": "eligibility_restriction",
+      "subject": "rule:usyd-international-hdr",
+      "readings": [
+        {
+          "value": "Be a commencing or enrolled international higher degree by research student.",
+          "evidence_id": "ev-usyd-eligibility",
+          "snapshot_id": "www-sydney-edu-au-australian-government-research-training-program-html-838a7bab",
+          "excerpt": "You must be a commencing or enrolled domestic or international higher degree by research student."
+        }
+      ],
+      "reason": null
+    },
+    {
+      "kind": "eligibility_restriction",
+      "subject": "rule:usyd-academic-record",
+      "readings": [
+        {
+          "value": "Have an outstanding record of academic achievement and previous research experience.",
+          "evidence_id": "ev-usyd-academic-record",
+          "snapshot_id": "www-sydney-edu-au-australian-government-research-training-program-html-838a7bab",
+          "excerpt": "You must have an outstanding record of academic achievement and previous research experience."
+        }
+      ],
+      "reason": null
+    },
+    {
+      "kind": "eligibility_restriction",
+      "subject": "rule:usyd-commencing-admission",
+      "readings": [
+        {
+          "value": "Commencing students: apply for admission to a higher degree by research through Sydney Courses, with all required documentation, by the deadlines in the application and award timeline.",
+          "evidence_id": "ev-usyd-apply",
+          "snapshot_id": "www-sydney-edu-au-rtp-international-html-ab82b518",
+          "excerpt": "How to apply\nTo be considered for a RTP scholarship and equivalent University scholarships, you must:\nCommencing students\nApply for admission and submit all required documentation for admission to a higher degree by research through Sydney Courses by the deadlines outlined in the 'Application and award timeline' table – these differ for domestic students and international students.\nSubmit the scholarship application form by the deadlines.\nCurrently enrolled students\nBe currently enrolled in a higher degree by research.\nSubmit the scholarship application form by the deadlines."
+        }
+      ],
+      "reason": null
+    },
+    {
+      "kind": "eligibility_restriction",
+      "subject": "rule:usyd-enrolled-students",
+      "readings": [
+        {
+          "value": "Currently enrolled students: be enrolled in a higher degree by research.",
+          "evidence_id": "ev-usyd-apply",
+          "snapshot_id": "www-sydney-edu-au-rtp-international-html-ab82b518",
+          "excerpt": "How to apply\nTo be considered for a RTP scholarship and equivalent University scholarships, you must:\nCommencing students\nApply for admission and submit all required documentation for admission to a higher degree by research through Sydney Courses by the deadlines outlined in the 'Application and award timeline' table – these differ for domestic students and international students.\nSubmit the scholarship application form by the deadlines.\nCurrently enrolled students\nBe currently enrolled in a higher degree by research.\nSubmit the scholarship application form by the deadlines."
+        }
+      ],
+      "reason": null
+    },
+    {
+      "kind": "eligibility_restriction",
+      "subject": "rule:usyd-scholarship-form",
+      "readings": [
+        {
+          "value": "Submit the scholarship application form by the deadlines.",
+          "evidence_id": "ev-usyd-apply",
+          "snapshot_id": "www-sydney-edu-au-rtp-international-html-ab82b518",
+          "excerpt": "How to apply\nTo be considered for a RTP scholarship and equivalent University scholarships, you must:\nCommencing students\nApply for admission and submit all required documentation for admission to a higher degree by research through Sydney Courses by the deadlines outlined in the 'Application and award timeline' table – these differ for domestic students and international students.\nSubmit the scholarship application form by the deadlines.\nCurrently enrolled students\nBe currently enrolled in a higher degree by research.\nSubmit the scholarship application form by the deadlines."
+        }
+      ],
+      "reason": null
+    },
+    {
+      "kind": "eligibility_restriction",
+      "subject": "rule:usyd-preference",
+      "readings": [
+        {
+          "value": "Preference may be given to applicants intending to enrol or enrolled in a PhD, who have not previously received an Australian Government or University scholarship for an HDR course at the same level, and who have not previously completed an HDR course at the same level.",
+          "evidence_id": "ev-usyd-preference",
+          "snapshot_id": "www-sydney-edu-au-rtp-international-html-ab82b518",
+          "excerpt": "Preference may be given to applicants who:\nintending to enrol or currently enrolled in a PhD,\nhave not previously received an Australian Government or University Scholarship to complete an HDR course at the same level,\nhave not previously completed an HDR course at the same level of study."
+        }
+      ],
+      "reason": null
+    }
+  ]
+}

@@ -184,3 +184,28 @@ snapshot. It is not the evidence for fresh-source closure.
 
 All runtime artifacts remain gitignored/private. Local retention was checked;
 they are not distributed by a fresh clone. Next: B05 catalogue correctness.
+
+
+## B05 - launch catalogue: 23 December 2026
+
+Fresh permitted collections on 23 December 2026: the UdeM registrar page and the
+Sydney RTP overview returned text identical (same snapshot id) to the retained
+2 November artifacts, so those are cited; the Sydney international RTP page had
+changed and is retained as `www-sydney-edu-au-rtp-international-html-ab82b518`.
+
+Live GPT-4.1 extraction was refused by the candidate checks for both records
+(repeated field keys; an amount its quote did not state). Extraction proposals
+were then written from the retained text, and the live GPT-4.1 checker
+adjudicated them independently through `app.publication.pipeline`; the code gate
+decided. Results, with artifacts in `content/publication/<id>/`:
+
+| Record | Decision | Notes |
+|---|---|---|
+| `cgsd-doctoral` | publish (unchanged revision 1) | |
+| `udem-exemption-doctoral` | publish | Figures carried in checked prose; no structured amount, because the table puts amount, year and currency on separate rows and the gate requires one row. No round: no application or deadline exists. |
+| `usyd-rtp-stipend` | publish | First run held one rule whose excerpt carried the 2027 rate; re-cited to the overview's eligibility sentence and fully re-checked. Rounds RP3-4 2027 (passed) and RP1-2 2028 (10 September 2027). Only the 2027 stipend rate is published. |
+| `rmit-research-stipend` | hold | Open finding unchanged. |
+
+`app.manage publish-launch` now publishes all three; gates were not relaxed.
+`tests/test_fixture_audit.py` now matches each fixture citation to the retained
+retrieval it records, since a page may be retained more than once.
