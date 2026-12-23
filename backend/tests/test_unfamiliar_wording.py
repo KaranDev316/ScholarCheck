@@ -122,6 +122,9 @@ def test_a_stipend_beside_money_for_the_institution_is_not_deleted():
     assert [f.id for f in settle([line], funding=[stipend, fees])[0].funding] == ['stipend', 'fees']
     overhead = {**funding(1, 'Overhead', kind='other'), 'id': 'overhead', 'amount': stated('16000', 1)}
     assert [f.id for f in settle([line], funding=[stipend, overhead])[0].funding] == ['stipend']
+    from app.publication.semantics import paid_to_others  # the gate uses the same rule
+    assert paid_to_others(line, 16000) and not paid_to_others(line, 37000) and not paid_to_others(line)
+    assert paid_to_others('$1,500 is paid to the department.') and paid_to_others('$1,500 is paid to the department.', 1500)
 
 
 @pytest.mark.parametrize('label, later', [('Third Stage registration deadline', True), ('Final stage interviews', True),

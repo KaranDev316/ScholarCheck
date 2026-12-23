@@ -90,6 +90,21 @@ def sentences(text: str) -> list[str]:
     return [part.strip() for line in text.splitlines() for part in re.split(r'(?<=[.!?])\s+(?=[A-Z“"(])', line) if part.strip()]
 
 
+OTHER_FIGURE = re.compile(r'\b(?:plus|and)\b(?=\s+(?:an?\s+|the\s+)?(?:[A-Z]{3}\s?)?[$€£¥]?\s?\d)')
+
+
+def paid_to_others(sentence: str, amount=None) -> bool:
+    """The sentence sends this money to a department or institution, not to the student.
+
+    "$37,000 stipend plus $16,000 paid to the institution" gives each figure its own
+    destination: only the part with this amount counts or, without an amount, every part.
+    """
+    parts = OTHER_FIGURE.split(sentence)
+    if amount is not None:
+        parts = [p for p in parts if amount_in_text(amount, p)] or [sentence]
+    return all((TO_BODY.search(p) or BODY_GETS.search(p)) and not TO_STUDENT.search(p) for p in parts)
+
+
 def _quotes(*facts: MaterialFact | None) -> list[str]:
     return [reading.excerpt for fact in facts if fact is not None for reading in fact.readings]
 
@@ -141,7 +156,7 @@ def _funding(record, facts, pages) -> list[str]:
                         'record it as a grant and give the repayment rule in its conditions')
         if _any(FORGIVABLE, relation + carrying) and not FORGIVABLE.search(shown):
             held.append(f'{name}.conditions: the source says the money can be forgiven; the conditions must say when')
-        if not fees and any((TO_BODY.search(s) or BODY_GETS.search(s)) and not TO_STUDENT.search(s) for s in carrying):
+        if not fees and any(paid_to_others(s, part.amount if priced else None) for s in carrying):
             held.append(f'{name}: the source pays this to a department, supervisor or institution, not to the student; it is not a student benefit, so leave it out')
         if part.kind.value != 'upfront_cost' and part.relationship.value == 'not_stated' and carrying and all(EXTRA_COST.search(s) for s in carrying):
             held.append(f'{name}: the source describes a cost that is extra or not covered, not a benefit; leave it out or use the kind "upfront_cost"')
@@ -332,4 +347,4 @@ def _eligibility(record, facts) -> list[str]:
     return held
 
 
-__all__ = ['LATER_PAPERS', 'LATER_STAGE', 'marked_estimate', 'semantic_problems', 'sentences']
+__all__ = ['LATER_PAPERS', 'LATER_STAGE', 'marked_estimate', 'paid_to_others', 'semantic_problems', 'sentences']

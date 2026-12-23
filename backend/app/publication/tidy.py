@@ -15,7 +15,7 @@ from typing import TYPE_CHECKING
 
 from app.domain.enums import FundingStatus
 from app.publication.semantics import (
-    AWARDED_EVERY, BODY_GETS, MANDATORY, PER_TIME, WHEN_TO_APPLY, PREFERENCE, SAYS_ESTIMATE, TO_BODY, TO_STUDENT, marked_estimate, sentences,
+    AWARDED_EVERY, MANDATORY, PER_TIME, WHEN_TO_APPLY, PREFERENCE, SAYS_ESTIMATE, marked_estimate, paid_to_others, sentences,
 )
 from app.publication.values import amount_in_text, contradiction, number, value_in_text
 
@@ -28,7 +28,6 @@ PERIOD_HEADING = re.compile(r'\b(?:per|par|year|yearly|annual|année|month|mois|
 MONEY = re.compile(r'[$€£]\s?\d|\d\s?[$€£]|\b(?:CAD|AUD|EUR|USD)\s?\$?\s?\d')
 ALL_AMOUNTS = re.compile(r'\b(?:all (?:the )?(?:amounts|figures|values)|tous les montants|les montants indiqués)\b', re.I)
 NEARBY = 4
-OTHER_FIGURE = re.compile(r'\b(?:plus|and)\b(?=\s+(?:an?\s+|the\s+)?(?:[A-Z]{3}\s?)?[$€£¥]?\s?\d)')
 COVERAGE = {'tuition': 'full tuition', 'living_support': 'living costs', 'travel': 'flights'}
 
 FLIGHT = re.compile(r'\b(?:airfares?|flights?|air tickets?)\b', re.I)
@@ -233,17 +232,15 @@ def _says_nothing(item: DraftFunding) -> bool:
 
 def _paid_to_others(page: _Page, item: DraftFunding) -> bool:
     field = item.amount if item.amount.value else item.description
-    said = sentences(page.text(field.first_line, field.last_line))
+    said, value = sentences(page.text(field.first_line, field.last_line)), None
     if item.amount.value:
         try:
             value = number(re.sub(r'[$€£]|[A-Z]{1,3}\b', '', item.amount.value))
             said = [s for s in said if amount_in_text(value, s)]
-            # "$37,000 stipend plus $16,000 paid to the institution": each figure has its own destination.
-            said = [next((p for p in OTHER_FIGURE.split(s) if amount_in_text(value, p)), s) for s in said]
         except ArithmeticError:
             return False
     return (item.kind.value != 'tuition' and item.funding_relationship.value != 'tuition_reduction' and bool(said)
-            and all((TO_BODY.search(s) or BODY_GETS.search(s)) and not TO_STUDENT.search(s) for s in said))
+            and all(paid_to_others(s, value) for s in said))
 
 
 def tidy(draft: Draft, lines) -> Draft:
