@@ -95,7 +95,16 @@ class CatalogueResponse(DomainModel):
     offset: int
     limit: int
 
-COUNTRIES = {'CA': 'Canada', 'AU': 'Australia', 'DE': 'Germany'}
+COUNTRIES = {
+    'CA': 'Canada', 'AU': 'Australia', 'DE': 'Germany',
+    'AT': 'Austria', 'AZ': 'Azerbaijan', 'BE': 'Belgium', 'BR': 'Brazil', 'CH': 'Switzerland',
+    'CL': 'Chile', 'CN': 'China', 'DK': 'Denmark', 'EE': 'Estonia', 'FR': 'France',
+    'GB': 'United Kingdom', 'HK': 'Hong Kong', 'HU': 'Hungary', 'ID': 'Indonesia', 'IE': 'Ireland',
+    'JP': 'Japan', 'KR': 'South Korea', 'LV': 'Latvia', 'MY': 'Malaysia', 'NG': 'Nigeria',
+    'NL': 'Netherlands', 'NZ': 'New Zealand', 'PE': 'Peru', 'PL': 'Poland', 'PT': 'Portugal',
+    'QA': 'Qatar', 'RS': 'Serbia', 'RU': 'Russia', 'SA': 'Saudi Arabia', 'SG': 'Singapore',
+    'TH': 'Thailand', 'TR': 'Türkiye', 'US': 'United States', 'ZA': 'South Africa',
+}
 LEVELS = {'doctoral': 'PhD', 'bachelor': "Bachelor's", 'research_master': "Master's", 'taught_master': "Master's"}
 
 

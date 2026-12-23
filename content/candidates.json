@@ -480,6 +480,728 @@
     "doctoral"
    ],
    "cohort": "unseen"
+  },
+  {
+   "id": "australia-awards-scholarships",
+   "name": "Australia Awards Scholarships",
+   "provider": "Department of Foreign Affairs and Trade",
+   "country": "AU",
+   "official_url": "https://www.studyaustralia.gov.au/en/tools-and-resources/news/australia-awards-scholarships-applications-2027",
+   "source_name": "Australia Awards Scholarships",
+   "study_levels": [
+    "bachelor",
+    "taught_master",
+    "research_master",
+    "doctoral"
+   ]
+  },
+  {
+   "id": "heydar-aliyev-international-education-grant-program",
+   "name": "Heydar Aliyev International Education Grant Program",
+   "provider": "Government of Azerbaijan",
+   "country": "AZ",
+   "official_url": "https://brussels.mfa.gov.az/en/news/heydar-aliyev-international-education-grant-program",
+   "source_name": "Heydar Aliyev International Education Grant Program",
+   "study_levels": [
+    "bachelor",
+    "taught_master",
+    "doctoral"
+   ]
+  },
+  {
+   "id": "pec-g-brazil-undergraduate-agreement-programme",
+   "name": "PEC-G (Brazil undergraduate agreement programme)",
+   "provider": "Ministry of Foreign Affairs, Brazil",
+   "country": "BR",
+   "official_url": "https://www.gov.br/mre/pt-br/assuntos/cultura-e-educacao/temas-educacionais/programas-de-estudo-para-estrangeiros/pec-g/processo-seletivo",
+   "source_name": "PEC-G",
+   "study_levels": [
+    "bachelor"
+   ]
+  },
+  {
+   "id": "pec-pg-brazil-graduate-agreement-programme",
+   "name": "PEC-PG (Brazil graduate agreement programme)",
+   "provider": "Ministry of Foreign Affairs, CAPES and CNPq",
+   "country": "BR",
+   "official_url": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/multinacional/programa-de-estudantes-convenio-de-pos-graduacao-pec-pg",
+   "source_name": "PEC-PG",
+   "study_levels": [
+    "research_master",
+    "doctoral"
+   ]
+  },
+  {
+   "id": "estonian-scholarship-programme-for-international-students",
+   "name": "Estonian Scholarship Programme for International Students",
+   "provider": "Ministry of Education and Research / Harno",
+   "country": "EE",
+   "official_url": "https://harno.ee/en/scholarships-and-grants/scholarships-studying-and-working-estonia/scholarships-international",
+   "source_name": "Scholarships for international students",
+   "study_levels": [
+    "taught_master",
+    "research_master",
+    "doctoral"
+   ],
+   "target": "scholarships for degree study by international students; not summer courses, researcher grants or teaching staff grants"
+  },
+  {
+   "id": "france-excellence-eiffel-scholarship-master-s",
+   "name": "France Excellence Eiffel Scholarship - Master's",
+   "provider": "Ministry for Europe and Foreign Affairs",
+   "country": "FR",
+   "official_url": "https://www.campusfrance.org/en/the-france-excellence-eiffel-scholarship-program",
+   "source_name": "France Excellence Eiffel",
+   "study_levels": [
+    "taught_master",
+    "research_master"
+   ],
+   "target": "the master's element of the France Excellence Eiffel programme only; not the doctoral element"
+  },
+  {
+   "id": "france-excellence-eiffel-scholarship-doctorate",
+   "name": "France Excellence Eiffel Scholarship - Doctorate",
+   "provider": "Ministry for Europe and Foreign Affairs",
+   "country": "FR",
+   "official_url": "https://www.campusfrance.org/en/the-france-excellence-eiffel-scholarship-program",
+   "source_name": "France Excellence Eiffel",
+   "study_levels": [
+    "doctoral"
+   ],
+   "target": "the doctoral element of the France Excellence Eiffel programme only; not the master's element"
+  },
+  {
+   "id": "stipendium-hungaricum-bachelor-s-and-master-s",
+   "name": "Stipendium Hungaricum - Bachelor's and Master's",
+   "provider": "Government of Hungary",
+   "country": "HU",
+   "official_url": "https://stipendiumhungaricum.hu/about/",
+   "source_name": "Stipendium Hungaricum",
+   "study_levels": [
+    "bachelor",
+    "taught_master",
+    "research_master"
+   ],
+   "target": "the scholarship for bachelor's, master's and one-tier master's study; not the doctoral level"
+  },
+  {
+   "id": "stipendium-hungaricum-doctoral",
+   "name": "Stipendium Hungaricum - Doctoral",
+   "provider": "Government of Hungary",
+   "country": "HU",
+   "official_url": "https://stipendiumhungaricum.hu/about/",
+   "source_name": "Stipendium Hungaricum",
+   "study_levels": [
+    "doctoral"
+   ],
+   "target": "the scholarship for doctoral study only; not the bachelor's or master's level"
+  },
+  {
+   "id": "knb-scholarship-kemitraan-negara-berkembang",
+   "name": "KNB Scholarship (Kemitraan Negara Berkembang)",
+   "provider": "Government of Indonesia",
+   "country": "ID",
+   "official_url": "https://international.unej.ac.id/knb-unej/",
+   "source_name": "Kemitraan Negara Berkembang",
+   "study_levels": [
+    "bachelor",
+    "taught_master",
+    "research_master",
+    "doctoral"
+   ]
+  },
+  {
+   "id": "government-of-ireland-international-education-scholarships",
+   "name": "Government of Ireland International Education Scholarships",
+   "provider": "Higher Education Authority",
+   "country": "IE",
+   "official_url": "https://hea.ie/policy/internationalisation/goi-ies/",
+   "source_name": "Government of Ireland International Education Scholarships",
+   "study_levels": [
+    "taught_master",
+    "research_master",
+    "doctoral"
+   ]
+  },
+  {
+   "id": "mext-scholarship-undergraduate-students",
+   "name": "MEXT Scholarship - Undergraduate Students",
+   "provider": "Government of Japan (MEXT)",
+   "country": "JP",
+   "official_url": "https://www.studyinjapan.go.jp/en/planning/scholarships/mext-scholarships/",
+   "source_name": "Undergraduate",
+   "study_levels": [
+    "bachelor"
+   ],
+   "target": "the MEXT scholarship for undergraduate students only; not the other MEXT categories"
+  },
+  {
+   "id": "mext-scholarship-research-students-embassy-recommendation",
+   "name": "MEXT Scholarship - Research Students (Embassy Recommendation)",
+   "provider": "Government of Japan (MEXT)",
+   "country": "JP",
+   "official_url": "https://www.studyinjapan.go.jp/en/planning/scholarships/mext-scholarships/",
+   "source_name": "Research",
+   "study_levels": [
+    "research_master",
+    "doctoral"
+   ],
+   "target": "the MEXT scholarship for research students (graduate level) only; not the other MEXT categories"
+  },
+  {
+   "id": "mext-young-leaders-program",
+   "name": "MEXT Young Leaders' Program",
+   "provider": "Government of Japan (MEXT)",
+   "country": "JP",
+   "official_url": "https://www.studyinjapan.go.jp/en/planning/scholarships/mext-scholarships/",
+   "source_name": "Young Leaders",
+   "study_levels": [
+    "taught_master"
+   ],
+   "target": "the MEXT Young Leaders' Program only; not the other MEXT categories"
+  },
+  {
+   "id": "latvian-state-scholarships",
+   "name": "Latvian State Scholarships",
+   "provider": "State Education Development Agency (VIAA)",
+   "country": "LV",
+   "official_url": "https://www.viaa.gov.lv/en/latvian-state-scholarships",
+   "source_name": "Latvian state scholarships",
+   "study_levels": [
+    "bachelor",
+    "taught_master",
+    "research_master",
+    "doctoral"
+   ],
+   "target": "scholarships for degree studies; not summer schools"
+  },
+  {
+   "id": "manaaki-new-zealand-scholarships-tertiary",
+   "name": "Manaaki New Zealand Scholarships - Tertiary",
+   "provider": "New Zealand Government (MFAT)",
+   "country": "NZ",
+   "official_url": "https://www.nzscholarships.govt.nz/check-eligibility-criteria/",
+   "source_name": "scholarship",
+   "study_levels": [
+    "bachelor",
+    "taught_master",
+    "research_master",
+    "doctoral"
+   ],
+   "target": "Manaaki New Zealand tertiary scholarships; not short-term training or English language training",
+   "supporting_urls": [
+    "https://www.nzscholarships.govt.nz/"
+   ]
+  },
+  {
+   "id": "open-doors-russian-scholarship-project",
+   "name": "Open Doors: Russian Scholarship Project",
+   "provider": "Government of the Russian Federation (education quota)",
+   "country": "RU",
+   "official_url": "https://od.globaluni.ru/",
+   "source_name": "Open Doors",
+   "study_levels": [
+    "bachelor",
+    "taught_master",
+    "research_master",
+    "doctoral"
+   ]
+  },
+  {
+   "id": "saudi-cultural-exchange-scholarship",
+   "name": "Saudi Cultural Exchange Scholarship",
+   "provider": "Ministry of Education, Saudi Arabia",
+   "country": "SA",
+   "official_url": "https://kau.edu.sa/en/page-legacy/cultural-exchange-scholarship-programs-arab-countries-gcc-states",
+   "source_name": "Cultural Exchange Scholarship",
+   "study_levels": [
+    "bachelor",
+    "taught_master",
+    "research_master",
+    "doctoral"
+   ]
+  },
+  {
+   "id": "world-in-serbia-svet-u-srbiji",
+   "name": "World in Serbia (Svet u Srbiji)",
+   "provider": "Government of the Republic of Serbia",
+   "country": "RS",
+   "official_url": "https://prosveta.gov.rs/vesti/konkurs-za-dodelu-stipendija-u-okviru-projekta-svet-u-srbiji/?pismo=lat",
+   "source_name": "Svet u Srbiji",
+   "study_levels": [
+    "bachelor",
+    "taught_master",
+    "doctoral"
+   ]
+  },
+  {
+   "id": "global-korea-scholarship-graduate-gks-g",
+   "name": "Global Korea Scholarship - Graduate (GKS-G)",
+   "provider": "Government of Korea (NIIED)",
+   "country": "KR",
+   "official_url": "https://www.niied.go.kr/web/niied/contents/niiedEng/eng_gksDegree",
+   "source_name": "GKS",
+   "study_levels": [
+    "taught_master",
+    "research_master",
+    "doctoral"
+   ],
+   "target": "the GKS graduate degree programme only; not undergraduate or non-degree programmes"
+  },
+  {
+   "id": "global-korea-scholarship-undergraduate-gks-u",
+   "name": "Global Korea Scholarship - Undergraduate (GKS-U)",
+   "provider": "Government of Korea (NIIED)",
+   "country": "KR",
+   "official_url": "https://www.niied.go.kr/web/niied/contents/niiedEng/eng_gksDegree",
+   "source_name": "GKS",
+   "study_levels": [
+    "bachelor"
+   ],
+   "target": "the GKS undergraduate degree programme only; not graduate or non-degree programmes"
+  },
+  {
+   "id": "thailand-international-postgraduate-programme-tipp",
+   "name": "Thailand International Postgraduate Programme (TIPP)",
+   "provider": "Thailand International Cooperation Agency (TICA)",
+   "country": "TH",
+   "official_url": "https://tica-thaigov.mfa.go.th/en/page/long-term-scholarships",
+   "source_name": "Thailand International Postgraduate Programme",
+   "study_levels": [
+    "taught_master"
+   ],
+   "target": "TIPP only; not bilateral, trilateral or regional scholarships"
+  },
+  {
+   "id": "tica-bilateral-long-term-scholarships",
+   "name": "TICA Bilateral Long-term Scholarships",
+   "provider": "Thailand International Cooperation Agency (TICA)",
+   "country": "TH",
+   "official_url": "https://tica-thaigov.mfa.go.th/en/page/long-term-scholarships",
+   "source_name": "Bilateral Long-term Scholarships",
+   "study_levels": [
+    "taught_master"
+   ],
+   "target": "Bilateral Long-term Scholarships only; not TIPP, trilateral or regional scholarships"
+  },
+  {
+   "id": "turkiye-scholarships-turkiye-burslari",
+   "name": "Türkiye Scholarships (Türkiye Bursları)",
+   "provider": "Presidency for Turks Abroad and Related Communities (YTB)",
+   "country": "TR",
+   "official_url": "https://www.turkiyeburslari.gov.tr/scholarshipsprograms",
+   "source_name": "Türkiye Scholarships",
+   "study_levels": [
+    "bachelor",
+    "taught_master",
+    "research_master",
+    "doctoral"
+   ],
+   "target": "the full-time degree scholarships; not research or short-term scholarships"
+  },
+  {
+   "id": "chevening-scholarships",
+   "name": "Chevening Scholarships",
+   "provider": "UK Foreign, Commonwealth & Development Office",
+   "country": "GB",
+   "official_url": "https://www.chevening.org/scholarships/",
+   "source_name": "Chevening Scholarships",
+   "study_levels": [
+    "taught_master"
+   ],
+   "supporting_urls": [
+    "https://www.chevening.org/faqs/what-does-a-chevening-scholarship-cover/",
+    "https://www.chevening.org/resource-hub/guidance/eligibility/"
+   ]
+  },
+  {
+   "id": "commonwealth-master-s-scholarships",
+   "name": "Commonwealth Master's Scholarships",
+   "provider": "UK FCDO / Commonwealth Scholarship Commission",
+   "country": "GB",
+   "official_url": "https://cscuk.fcdo.gov.uk/scholarships/commonwealth-masters-scholarships/",
+   "source_name": "Commonwealth Master’s Scholarships",
+   "study_levels": [
+    "taught_master"
+   ]
+  },
+  {
+   "id": "commonwealth-phd-scholarships",
+   "name": "Commonwealth PhD Scholarships",
+   "provider": "UK FCDO / Commonwealth Scholarship Commission",
+   "country": "GB",
+   "official_url": "https://cscuk.fcdo.gov.uk/scholarships/commonwealth-phd-scholarships-for-least-developed-countries-and-vulnerable-states/",
+   "source_name": "Commonwealth PhD Scholarships",
+   "study_levels": [
+    "doctoral"
+   ]
+  },
+  {
+   "id": "commonwealth-shared-scholarships",
+   "name": "Commonwealth Shared Scholarships",
+   "provider": "UK FCDO and UK universities",
+   "country": "GB",
+   "official_url": "https://cscuk.fcdo.gov.uk/scholarships/commonwealth-shared-scholarships-applications/",
+   "source_name": "Commonwealth Shared Scholarships",
+   "study_levels": [
+    "taught_master"
+   ]
+  },
+  {
+   "id": "commonwealth-distance-learning-scholarships",
+   "name": "Commonwealth Distance Learning Scholarships",
+   "provider": "UK FCDO / Commonwealth Scholarship Commission",
+   "country": "GB",
+   "official_url": "https://cscuk.fcdo.gov.uk/commonwealth-distance-learning-scholarships-university-bidding/",
+   "source_name": "Commonwealth Distance Learning Scholarships",
+   "study_levels": [
+    "taught_master"
+   ],
+   "target": "what the scholarship offers candidates; not the requirements for universities that bid"
+  },
+  {
+   "id": "fulbright-foreign-student-program",
+   "name": "Fulbright Foreign Student Program",
+   "provider": "US Department of State",
+   "country": "US",
+   "official_url": "https://foreign.fulbrightonline.org/about/foreign-student-program",
+   "source_name": "Fulbright Foreign Student Program",
+   "study_levels": [
+    "taught_master",
+    "research_master",
+    "doctoral"
+   ]
+  },
+  {
+   "id": "ernst-mach-grant-worldwide",
+   "name": "Ernst Mach Grant – Worldwide",
+   "provider": "OeAD",
+   "country": "AT",
+   "official_url": "https://oead.at/en/study-research-teaching/overview-grants-and-scholarships/ernst-mach-grant",
+   "source_name": "Ernst Mach Grant",
+   "study_levels": [
+    "doctoral"
+   ],
+   "target": "the Ernst Mach Grant - worldwide only; not the grants for universities of applied sciences, follow-up or other regions"
+  },
+  {
+   "id": "ares-scholarships",
+   "name": "ARES Scholarships",
+   "provider": "Belgian development cooperation",
+   "country": "BE",
+   "official_url": "https://www.ares-ac.be/en/international-training-scholarships-2027-2028",
+   "source_name": "International Training Scholarships",
+   "study_levels": [
+    "bachelor",
+    "taught_master"
+   ]
+  },
+  {
+   "id": "master-mind-scholarships",
+   "name": "Master Mind Scholarships",
+   "provider": "Flemish Ministry of Education and Training",
+   "country": "BE",
+   "official_url": "https://www.studyinflanders.be/scholarships/master-mind-scholarships",
+   "source_name": "Master Mind",
+   "study_levels": [
+    "taught_master",
+    "research_master"
+   ]
+  },
+  {
+   "id": "vlir-uos-scholarships",
+   "name": "VLIR-UOS Scholarships",
+   "provider": "Belgian development cooperation",
+   "country": "BE",
+   "official_url": "https://www.vliruos.be/get-funded/study-scholarships",
+   "source_name": "ICP Connect",
+   "study_levels": [
+    "taught_master"
+   ],
+   "target": "the ICP Connect scholarships for master's programmes"
+  },
+  {
+   "id": "chile-agcid-horizontal-cooperation-scholarships",
+   "name": "Chile AGCID Horizontal Cooperation Scholarships",
+   "provider": "Chilean Agency for International Development Cooperation (AGCID)",
+   "country": "CL",
+   "official_url": "https://www.agcid.gob.cl/index.php/becas/becas-para-extranjeros",
+   "source_name": "AGCID",
+   "study_levels": [
+    "taught_master",
+    "research_master"
+   ],
+   "target": "the horizontal cooperation (Cooperación Horizontal) scholarships only; not Nelson Mandela or other agreements"
+  },
+  {
+   "id": "nelson-mandela-scholarship",
+   "name": "Nelson Mandela Scholarship",
+   "provider": "Chilean Agency for International Development Cooperation (AGCID)",
+   "country": "CL",
+   "official_url": "https://www.agcid.gob.cl/index.php/becas/becas-para-extranjeros",
+   "source_name": "Nelson Mandela",
+   "study_levels": [
+    "taught_master",
+    "research_master"
+   ],
+   "target": "the Nelson Mandela scholarships only; not other AGCID scholarships"
+  },
+  {
+   "id": "shanghai-government-scholarship",
+   "name": "Shanghai Government Scholarship",
+   "provider": "Shanghai Municipal People's Government",
+   "country": "CN",
+   "official_url": "https://english.shanghai.gov.cn/en-ApplyforScholarships/20240208/a21ea5f94b2f42959635d72308606778.html",
+   "source_name": "Shanghai Municipal Government Scholarship",
+   "study_levels": [
+    "bachelor",
+    "taught_master",
+    "research_master",
+    "doctoral"
+   ]
+  },
+  {
+   "id": "danish-government-scholarships",
+   "name": "Danish Government Scholarships",
+   "provider": "Danish Government",
+   "country": "DK",
+   "official_url": "https://studyindenmark.dk/study-options/scholarships",
+   "source_name": "government scholarship",
+   "study_levels": [
+    "taught_master",
+    "research_master"
+   ],
+   "target": "the Danish government scholarships for highly qualified non-EU/EEA full-degree students only; not Erasmus or other programmes"
+  },
+  {
+   "id": "hong-kong-phd-fellowship-scheme",
+   "name": "Hong Kong PhD Fellowship Scheme",
+   "provider": "Research Grants Council of Hong Kong",
+   "country": "HK",
+   "official_url": "https://www.ugc.edu.hk/eng/rgc/funding_opport/hkpfs/index.html",
+   "source_name": "Hong Kong PhD Fellowship Scheme",
+   "study_levels": [
+    "doctoral"
+   ]
+  },
+  {
+   "id": "hungarian-diaspora-scholarship",
+   "name": "Hungarian Diaspora Scholarship",
+   "provider": "Government of Hungary",
+   "country": "HU",
+   "official_url": "https://diasporascholarship.hu/en/",
+   "source_name": "Hungarian Diaspora Scholarship",
+   "study_levels": [
+    "bachelor",
+    "taught_master",
+    "research_master",
+    "doctoral"
+   ],
+   "supporting_urls": [
+    "https://diasporascholarship.hu/en/about/",
+    "https://diasporascholarship.hu/en/apply/"
+   ]
+  },
+  {
+   "id": "scholarship-programme-for-christian-young-people",
+   "name": "Scholarship Programme for Christian Young People",
+   "provider": "Hungary Helps Agency",
+   "country": "HU",
+   "official_url": "https://hungaryhelps.gov.hu/en/programs/scholarship",
+   "source_name": "Scholarship Programme for Christian Young People",
+   "study_levels": [
+    "bachelor",
+    "taught_master",
+    "research_master"
+   ]
+  },
+  {
+   "id": "malaysia-international-scholarship-mis",
+   "name": "Malaysia International Scholarship (MIS)",
+   "provider": "Ministry of Higher Education, Malaysia",
+   "country": "MY",
+   "official_url": "https://biasiswa.mohe.gov.my/INTER/",
+   "source_name": "Malaysia International Scholarship",
+   "study_levels": [
+    "taught_master",
+    "research_master",
+    "doctoral"
+   ]
+  },
+  {
+   "id": "nl-scholarship",
+   "name": "NL Scholarship",
+   "provider": "Dutch Ministry of Education and universities",
+   "country": "NL",
+   "official_url": "https://www.studyinnl.org/finances/nl-scholarship",
+   "source_name": "NL Scholarship",
+   "study_levels": [
+    "bachelor",
+    "taught_master",
+    "research_master"
+   ]
+  },
+  {
+   "id": "ptdf-in-country-scholarship",
+   "name": "PTDF In-Country Scholarship",
+   "provider": "Petroleum Technology Development Fund (PTDF)",
+   "country": "NG",
+   "official_url": "https://scholarship.ptdf.gov.ng/guidelines",
+   "source_name": "IN-COUNTRY SCHOLARSHIP SCHEME",
+   "study_levels": [
+    "taught_master",
+    "research_master",
+    "doctoral"
+   ],
+   "target": "the 2026/27 in-country scheme at master's and PhD level; not undergraduate or overseas awards"
+  },
+  {
+   "id": "beca-18",
+   "name": "Beca 18",
+   "provider": "PRONABEC",
+   "country": "PE",
+   "official_url": "https://www.gob.pe/41355-beca-18-modalidad-ordinaria",
+   "source_name": "Beca 18",
+   "study_levels": [
+    "bachelor"
+   ]
+  },
+  {
+   "id": "anders-scholarship-programme",
+   "name": "Anders Scholarship Programme",
+   "provider": "Polish National Agency for Academic Exchange (NAWA)",
+   "country": "PL",
+   "official_url": "https://nawa.gov.pl/en/students/foreign-students/the-gen-anders-programme",
+   "source_name": "General Anders Scholarship Programme",
+   "study_levels": [
+    "bachelor",
+    "taught_master"
+   ]
+  },
+  {
+   "id": "banach-scholarship-programme",
+   "name": "Banach Scholarship Programme",
+   "provider": "Polish National Agency for Academic Exchange (NAWA)",
+   "country": "PL",
+   "official_url": "https://nawa.gov.pl/en/students/foreign-students/the-banach-scholarship-programme",
+   "source_name": "Banach NAWA",
+   "study_levels": [
+    "taught_master"
+   ],
+   "supporting_urls": [
+    "https://nawa.gov.pl/en/students/foreign-students/the-banach-scholarship-programme/information-for-applicants"
+   ]
+  },
+  {
+   "id": "poland-my-first-choice",
+   "name": "Poland My First Choice",
+   "provider": "Polish National Agency for Academic Exchange (NAWA)",
+   "country": "PL",
+   "official_url": "https://nawa.gov.pl/en/students/foreign-students/poland-my-first-choice-programme",
+   "source_name": "Poland My First Choice",
+   "study_levels": [
+    "taught_master"
+   ]
+  },
+  {
+   "id": "camoes-institute-scholarships",
+   "name": "Camões Institute Scholarships",
+   "provider": "Camões, I.P.",
+   "country": "PT",
+   "official_url": "https://www.instituto-camoes.pt/activity/o-que-fazemos/bolsas-estudo/bolsas-camoes/bolsas-cooperacao/formacao-em-portugal",
+   "source_name": "Formação em Portugal",
+   "study_levels": [
+    "bachelor",
+    "taught_master",
+    "research_master"
+   ]
+  },
+  {
+   "id": "qatar-government-scholarships",
+   "name": "Qatar Government Scholarships",
+   "provider": "Qatar Fund for Development / universities",
+   "country": "QA",
+   "official_url": "https://www.qatarfund.org.qa/qatar-scholarships/",
+   "source_name": "Qatar Scholarships",
+   "study_levels": [
+    "bachelor",
+    "taught_master"
+   ]
+  },
+  {
+   "id": "a-star-graduate-scholarship",
+   "name": "A*STAR Graduate Scholarship",
+   "provider": "A*STAR (Agency for Science, Technology and Research)",
+   "country": "SG",
+   "official_url": "https://www.a-star.edu.sg/scholarships/scholarships/ags--scholarship",
+   "source_name": "A*STAR Graduate Scholarship",
+   "study_levels": [
+    "doctoral"
+   ]
+  },
+  {
+   "id": "nrf-master-s-scholarships",
+   "name": "NRF Master's Scholarships",
+   "provider": "National Research Foundation (NRF), South Africa",
+   "country": "ZA",
+   "official_url": "https://www.nrf.ac.za/dsti-nrf-postgraduate-student-funding-for-the-2027-academic-year/",
+   "source_name": "DSTI-NRF",
+   "study_levels": [
+    "research_master"
+   ],
+   "target": "master's funding only; not doctoral or honours"
+  },
+  {
+   "id": "nrf-doctoral-scholarships",
+   "name": "NRF Doctoral Scholarships",
+   "provider": "National Research Foundation (NRF), South Africa",
+   "country": "ZA",
+   "official_url": "https://www.nrf.ac.za/dsti-nrf-postgraduate-student-funding-for-the-2027-academic-year/",
+   "source_name": "DSTI-NRF",
+   "study_levels": [
+    "doctoral"
+   ],
+   "target": "doctoral funding only; not master's or honours"
+  },
+  {
+   "id": "swiss-government-excellence-scholarships",
+   "name": "Swiss Government Excellence Scholarships",
+   "provider": "State Secretariat for Education, Research and Innovation",
+   "country": "CH",
+   "official_url": "https://www.sbfi.admin.ch/en/swiss-government-excellence-scholarships",
+   "source_name": "Swiss Government Excellence Scholarships",
+   "study_levels": [
+    "doctoral"
+   ]
+  },
+  {
+   "id": "nsf-graduate-research-fellowship-program",
+   "name": "NSF Graduate Research Fellowship Program",
+   "provider": "US National Science Foundation (NSF)",
+   "country": "US",
+   "official_url": "https://www.nsf.gov/funding/initiatives/grfp",
+   "source_name": "NSF Graduate Research Fellowship Program",
+   "study_levels": [
+    "research_master",
+    "doctoral"
+   ],
+   "supporting_urls": [
+    "https://www.nsf.gov/funding/opportunities/grfp-nsf-graduate-research-fellowship-program"
+   ]
+  },
+  {
+   "id": "smart-scholarship-for-service",
+   "name": "SMART Scholarship-for-Service",
+   "provider": "SMART Scholarship-for-Service Program, US Department of War",
+   "country": "US",
+   "official_url": "https://dowstem.us/participate/smart/",
+   "source_name": "SMART",
+   "study_levels": [
+    "bachelor",
+    "taught_master",
+    "research_master",
+    "doctoral"
+   ]
   }
  ]
 }
