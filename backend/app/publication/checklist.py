@@ -80,7 +80,7 @@ In `missing`, list only material facts for this award that `record` leaves out a
 COVERAGE_QUESTIONS = {
     'tuition': 'Does the source say, in any words or language, that this benefit pays the WHOLE tuition fee (full, whole, all, 100%, waived, exempt, free)? Part of tuition, a fee other than tuition, or tuition that is only named or said to be paid or covered without saying how much of it, or that may be full or partial, does not count: answer no. Benefit: {}',
     'living_support': 'Does the source say that this benefit is a stipend or living allowance in its own right? A top-up or supplement to other support does not count. Benefit: {}',
-    'travel': 'Does the source say that this benefit covers airfare? A capped or partial contribution does not count. Benefit: {}'}
+    'travel': 'Does the source say that this benefit covers airfare? A capped or partial contribution, or a ticket in one direction only (for example only from the host country home), does not count: answer no. Benefit: {}'}
 OTHER_COVERAGE = 'Does the source say that this benefit itself pays the whole tuition fee, living costs or airfare? Naming the benefit is not enough. Benefit: {}'
 
 
