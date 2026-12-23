@@ -38,7 +38,7 @@ All 61 proposals that it passed were compared with their pages. Verdicts and tod
 
 The 14 records whose first version was misleading were read in full against their saved pages. The other 24 waiting
 records were read for the same faults, without a new comparison with their pages. For all 38, and for the 31 catalogue
-records, it was checked that the record says who may apply. Nothing was published and no model was used.
+records, it was checked that the record says who may apply. No model was used.
 
 | Record | Decision | Reason |
 |---|---|---|
@@ -46,7 +46,16 @@ records, it was checked that the record says who may apply. Nothing was publishe
 | `commonwealth-distance-learning-scholarships` | Do not publish | The main amount is £1,378 per month, which is paid only during a residential stay in the UK. The page held is written for universities. |
 | `queen-elizabeth-commonwealth-scholarships` | Do not publish | The provider's FAQ asks for citizenship of, or refugee status in, a Commonwealth country, and study outside the home country. The page held does not say so. Found by a search; the FAQ itself was not read. |
 | `adelaide-research-scholarships`, `boell-international-scholarship`, `kaad-programme-2` | Fix first | Findings of the current rules, see the catalogue. |
-| The other 35 waiting and 28 catalogue records | Can be published once approved | |
+| `utoronto-connaught-doctoral`, `utoronto-sandra-irving` | Fix first | The current gate refuses them; found only when publishing. |
+| The other 35 waiting and 26 catalogue records | Published in the local test database | |
+
+**Published locally:** the owner approved 63 records as a one-time exception; the gate refused two, so 61 are public in the
+local database `integration` (35 `operator_approved`, 26 `imported`), each with a date for its next check. The API returns
+exactly these 61. The automatic release stays closed. Nothing was deployed.
+
+**Before going live:** `publish-catalogue` would also load Adelaide, Böll and KAAD Programme 2, because it runs the gate
+but not the independent reading. Fix or remove these files first. The 35 are only in the local database, not yet in
+`content/catalogue`.
 
 **Gap in the checks:** two of the three passed every rule because the page that was read leaves out who may apply, and
 nothing asks whether that is missing. A rule for it is still to be written.
