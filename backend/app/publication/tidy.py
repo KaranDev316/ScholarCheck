@@ -135,6 +135,15 @@ def _funding(page: _Page, item: DraftFunding) -> None:
                 item.funding_relationship.first_line = item.description.first_line
                 item.funding_relationship.last_line = item.description.last_line
                 item.funding_relationship.not_stated_reason = None
+    stated = item.funding_relationship
+    if stated.value and not value_in_text('funding_relationship', stated.value, page.text(stated.first_line, stated.last_line)):
+        # Right word, wrong line: the benefit's own lines may say it. If not, it is not claimed.
+        for other in (item.description, item.amount, item.conditions):
+            if value_in_text('funding_relationship', stated.value, page.text(other.first_line, other.last_line)):
+                stated.first_line, stated.last_line = other.first_line, other.last_line
+                break
+        else:
+            _withdraw(stated, 'The source does not say how this money is given.')
     if item.coverage.value:
         lines = page.text(item.coverage.first_line, item.coverage.last_line)
         wrong = (item.coverage.value != COVERAGE.get(item.kind.value) or item.status.value != 'specified'

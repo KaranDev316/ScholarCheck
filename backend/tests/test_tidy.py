@@ -69,6 +69,14 @@ def test_full_coverage_is_withdrawn_when_the_source_does_not_say_full():
     assert done.funding[0].coverage.value is None and defects == []
 
 
+def test_the_kind_of_money_is_cited_where_it_is_said_or_not_claimed():
+    lines = ['The scholarship pays students.', 'Contact us']
+    part = {**funding(1, 'A scholarship.'), 'funding_relationship': stated('grant', 2)}
+    assert settle(lines, funding=[part])[0].funding[0].funding_relationship.first_line == 1
+    part = {**funding(1, 'Support.'), 'funding_relationship': stated('grant', 2)}
+    assert settle(['CIHR has a mechanism.', 'Contact us'], funding=[part])[0].funding[0].funding_relationship.value is None
+
+
 @pytest.mark.parametrize('line,requirement,blocking', [
     ('Preference may be given to first-year students.', 'Preference for first-year students.', False),
     ('Preference may be given to first-year students.', 'Be a first-year student.', True)])  # a changed meaning is not tidied away
