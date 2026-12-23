@@ -26,6 +26,14 @@
         "result": "unsupported",
         "reason": "the page offers a ticket from Brazil abroad (\"Passagem Brasil – exterior\"), one direction only; the record shows flights as covered. Two evidence checks accepted it"
       }
+    ],
+    "beca-18": [
+      {
+        "evidence_id": "ev-1",
+        "evidence_url": "https://www.gob.pe/41355-beca-18-modalidad-ordinaria",
+        "result": "unclear",
+        "reason": "the page prints two benefits on one line (\"Pensión de estudios Nivelación académica\"), and the record therefore limits tuition to the levelling course; another official source has to show that programme tuition is paid"
+      }
     ]
   }
 }

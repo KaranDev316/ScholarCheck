@@ -8,9 +8,9 @@ read from an official page, must pass the evidence gate, and then waits for an o
 
 | Outcome | Entries |
 |---|---|
-| Passed the gate, waiting for operator approval | 27 |
-| Passed the gate but wrong; do not approve (`beca-18`, `quad-fellowship`, `anid-becas-chile`) | 3 |
-| Held by the gate | 35 |
+| Passed the gate, waiting for operator approval | 61 |
+| Wrong or incomplete, blocked by a recorded finding (`beca-18`, `pec-pg-brazil-graduate-agreement-programme`, `anid-becas-chile`) | 3 |
+| Held by the gate (`camoes-institute-scholarships`) | 1 |
 | Already in the catalogue | 2 |
 | Possible duplicate of another entry in the list | 5 |
 | Out of scope: not a bachelor's, master's or doctoral award | 55 |
@@ -26,13 +26,13 @@ reviewed one by one: 9 registered, 14 out of scope, 25 for manual review.
   Skłodowska-Curie Doctoral Networks, PTDF Overseas, Beca Generación del Bicentenario, Doctorado Becas Chile, Beca
   Carlos Quijano and Quad Fellowship. The Quad page says study is in the United States, so it has one destination.
 - PTDF, Bicentenario and Becas Chile describe rounds that have closed.
-- All nine were extracted and checked for $0.20. Four passed: Erasmus Mundus and Doctoral Networks agree with their
-  pages; Quad and Becas Chile are misleading (see the ledger) and must not be approved. Five are held.
+- Eight now wait for approval. Becas Chile is blocked: its benefits are only in a PDF whose host does not permit
+  automated reading.
 - **A fixed list** is stored country by country and found under each country in the filter. The gate holds the record
   unless the page names every country.
 - **A destination that varies** is stored as `XX`, a code ISO reserves for private use. It is shown and filtered as
   "Multiple countries"; no country is guessed. The checker must find support for it on the page.
-- Records with one country are checked, and the models asked, exactly as before, so the policy version is unchanged.
+- Records with one country are checked, and the models asked, exactly as before by this change.
 
 ## Before approving
 
@@ -44,38 +44,70 @@ with the retained page. That is not a full second check.
 - **Page does not itemise the coverage (14), and the record says so:** Anders, Ernst Mach worldwide, Fulbright
   Foreign Student, GOI-IES, Hungarian Diaspora, KNB, Latvia, MIS, NRF master's, NRF doctoral, PTDF in-country,
   SCYP, TICA bilateral, TIPP. Accurate, but of limited use to a student.
-- **`beca-18` is wrong.** The page prints "Pensión de estudios" and "Nivelación académica" on one line. The record
-  limits tuition to levelling courses and shows the exam fee, a benefit, as an upfront cost. The gate missed both.
+- **`beca-18` is blocked.** The page prints "Pensión de estudios" and "Nivelación académica" on one line, so the
+  record limits tuition to levelling courses. Another official source has to settle it.
 - **Master Mind** copies the page's "€5.375 or €10.750" (a thousands point). Readers may take it for about five euros.
 - **None is labelled fully funded.** The policy needs tuition, living costs and flights all stated on the page.
 - **Closed rounds:** SCYP says it is closed; PTDF, NRF, MIS, Serbia and Estonia describe rounds that have ended.
 
-## Held records
+## The 35 held records, rerun
 
-Most holds are caused by our own code, not by the pages or the models. `tidy.py` withdraws an answer when the quoted
-line does not contain a phrase from a short list in `values.py` (`value_in_text`). The checker then reads the page, sees
-that the cost is covered, and refuses the blank. A repair is withdrawn the same way, so the record can never pass.
+The holds came mostly from our own clean-up code. It deleted a correct answer when the quoted line lacked a phrase from
+a short, mostly English list; the checker then refused the blank. Policy `s01.publication.12` changes this:
 
-| Page says | Phrases accepted |
-|---|---|
-| "Fully-funded tuition fees" (Queen Elizabeth) | "full tuition", "100% tuition", "all tuition" and similar |
-| "Economy class air travel" (World Bank), "Return flight tickets" (PTDF) | "airfare", "flights", "air ticket" |
-| "Transporte internacional", "Matrícula pagada", "subvención" (Peru, Uruguay) | almost only English |
+- Code refuses a cover or grant answer only when the clause about that same benefit contradicts it.
+- Wording or a language the code does not recognise is kept, with its quote, for the checker to judge by meaning.
+- A stated limit turns "covered" into "partly covered"; it no longer deletes the answer.
 
-Measured on the last attempt of all 35 held records: 57 of 66 disputed blanks were made by the code and 9 by the model;
-30 records are affected, and for 22 it is the only reason. The coverage fix in `570e7dc` was already merged when the
-last five were held. The lists were left alone because that code belongs to the work on `b05-launch-catalogue`.
+**The tradeoff:** for unrecognised wording the checker model is now the only automatic check. It can be wrong.
+
+| | Before | After |
+|---|---|---|
+| Disputed blanks made by code | 57 | 0 |
+| Disputed blanks made by the model | 9 | 0 |
+| Held | 35 | 1 (Camões), plus PEC-PG blocked by a finding |
+
+"After" is each record's last attempt. The rerun, with Quad and Beca 18, took 44 extractor and 80 checker calls and cost
+$0.93 by account balance.
+
+**Wrong proposals that passed, found only by comparing each with its page:**
+
+| Record | Error | Now |
+|---|---|---|
+| Qatar | doctoral level missing | corrected, rerun |
+| Carlos Quijano | Uruguayan pesos shown as "$" | rule added, rerun |
+| Commonwealth Distance Learning | "mid-March" without its year | rule added, rerun |
+| NSF GRFP | $37,000 stipend deleted by our code | code fixed, rerun |
+| Open Doors | a later interview step shown as the deadline | display fixed |
+| PEC-PG | one-way ticket shown as flights covered; passed again after the rule was added | blocked |
+| Beca 18 | tuition limited to levelling | blocked |
+
+**Accurate, with something to know before approving:**
+
+- Türkiye Scholarships: the page does not say what the award pays, so the record is of little use.
+- Eiffel: tuition is not covered; the record says so as a cost.
+- Stipendium Hungaricum (both): living costs show as covered, but the stipend is only a contribution. The conditions of
+  the master's record and the doctoral summary say so. Neither shows a deadline.
+- NSF: amounts have no currency, because the page prints only "$".
+- Quad: the page still shows a June 2022 deadline; both rounds are marked closed.
+- Manaaki: one sentence reads like an internal note.
+
+**Camões** is held because its amounts cannot be tied to a currency and period in one table row, and the checker rejects
+its nationality rule.
 
 ## Changes
 
 | File | Change |
 |---|---|
 | `content/candidates.json` | 65 candidates added |
-| `backend/app/publication/policy.py` | their official hosts approved; no gate rule changed |
+| `backend/app/publication/policy.py` | their official hosts approved; policy `s01.publication.12` |
 | `backend/app/models/public.py` | country names for the new destinations |
 | `backend/app/ingest/queue.py`, `storage/schema.sql` | a candidate may list several countries (new column, empty by default) |
 | `backend/app/publication/gates.py`, `checklist.py`, `model_pass.py` | the page must support several or varying destinations |
 | `backend/app/api/opportunities.py`, `frontend/src/` | an award is found under each of its countries |
+| `backend/app/publication/values.py`, `tidy.py`, `semantics.py`, `gates.py`, `checklist.py` | the clean-up change above |
+| `content/publication/first-pass-review.json` | open findings on three queued candidates |
+| `backend/tests/test_unfamiliar_wording.py`, `tests/data/removed_answers.json` | regression tests, including all 57 cases |
 | `docs/` | this report and the ledger |
 
 DAAD (11 entries) redirects to an interim site after a cyberattack. That site belongs to the held-out evaluation
