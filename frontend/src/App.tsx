@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from 'react'
+import { lazy, Suspense, useEffect, useRef, useState } from 'react'
 
 import { ErrorBoundary } from './components/ErrorBoundary'
 import { SiteFooter } from './components/SiteFooter'
@@ -11,6 +11,11 @@ import { routeKey } from './routing/routes'
 import { useHashRoute } from './routing/useHashRoute'
 
 const preview = getCatalogue()
+
+// Visitors never download the operator view.
+const OperationsPage = lazy(() =>
+  import('./pages/OperationsPage').then((page) => ({ default: page.OperationsPage })),
+)
 
 function App() {
   const route = useHashRoute()
@@ -55,6 +60,13 @@ function App() {
       section = 'home'
       view = <HomePage records={catalogue.records} isDevelopment={catalogue.isDevelopment} />
       break
+    case 'operations':
+      view = (
+        <Suspense fallback={<p className="container wrap">Loading…</p>}>
+          <OperationsPage />
+        </Suspense>
+      )
+      break
     case 'scholarship': {
       const record = findScholarship(catalogue.records, route.id)
       view = record ? (
@@ -73,7 +85,9 @@ function App() {
       </button>
       <SiteHeader current={section} />
       <main id="main" ref={mainRef} tabIndex={-1}>
-        {loading ? (
+        {route.name === 'operations' ? (
+          <ErrorBoundary key={current}>{view}</ErrorBoundary>
+        ) : loading ? (
           <div className="container wrap loading-state" role="status">
             <p className="small muted">Loading scholarships…</p>
             <div className="card-grid" aria-hidden="true">

@@ -10,6 +10,11 @@ describe('hash routes', () => {
     expect(parseHash('#explore?c=Canada')).toEqual({ name: 'home' })
   })
 
+  it('keeps #operations for the operator view', () => {
+    expect(parseHash('#operations')).toEqual({ name: 'operations' })
+    expect(routeKey({ name: 'operations' })).toBe('operations')
+  })
+
   it('treats any other hash as a record id', () => {
     expect(parseHash('#cgsd-doctoral')).toEqual({ name: 'scholarship', id: 'cgsd-doctoral' })
     expect(parseHash('#usyd-rtp-stipend')).toEqual({ name: 'scholarship', id: 'usyd-rtp-stipend' })

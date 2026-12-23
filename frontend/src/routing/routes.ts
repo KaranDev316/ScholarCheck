@@ -1,9 +1,10 @@
 /**
  * The product has two public views: the unified landing/finder page (#home)
- * and individual scholarship detail pages (#cgsd-doctoral). Hash routes keep
+ * and individual scholarship detail pages (#cgsd-doctoral). #operations is the
+ * operator view: it is not linked from the site and needs a token. Hash routes keep
  * links shareable without adding a router dependency.
  */
-export type Route = { name: 'home' } | { name: 'scholarship'; id: string }
+export type Route = { name: 'home' } | { name: 'operations' } | { name: 'scholarship'; id: string }
 
 export function parseHash(hash: string): Route {
   const raw = hash.replace(/^#/, '')
@@ -11,6 +12,10 @@ export function parseHash(hash: string): Route {
 
   if (path === '' || path === 'home' || path === 'explore') {
     return { name: 'home' }
+  }
+
+  if (path === 'operations') {
+    return { name: 'operations' }
   }
 
   return { name: 'scholarship', id: safeDecode(path) }
@@ -24,7 +29,8 @@ export function scholarshipHref(id: string): string {
 export function routeKey(route: Route): string {
   switch (route.name) {
     case 'home':
-      return 'home'
+    case 'operations':
+      return route.name
     case 'scholarship':
       return `scholarship|${route.id}`
   }
