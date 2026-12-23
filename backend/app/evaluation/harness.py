@@ -31,6 +31,9 @@ from __future__ import annotations
 
 import argparse
 import json
+import os
+import re
+import subprocess
 import traceback
 from collections import Counter
 from datetime import UTC, datetime
@@ -133,7 +136,7 @@ def _failed_before_checker(error: BaseException) -> bool:
 
 
 def run_case(case: dict, extractor: JsonPass, checker: JsonPass, audit: Path,
-             parser: str = 'html-text/1') -> dict:
+             parser: str = 'html-text/1', targeted: bool = False) -> dict:
     """One unassisted pipeline run; never raises for a pipeline failure."""
     from app.publication.pipeline import validate
 
@@ -142,7 +145,8 @@ def run_case(case: dict, extractor: JsonPass, checker: JsonPass, audit: Path,
     error = None
     decision = None
     try:
-        _, _, decision = validate(snapshots, extractor, checker, audit)
+        _, _, decision = validate(snapshots, extractor, checker, audit,
+                                  target=case['target']['award'] if targeted else None)
     except Exception as caught:  # every failure is a measured outcome
         error = caught
     stage = _stage_from_audit(audit, error)
@@ -154,28 +158,72 @@ def run_case(case: dict, extractor: JsonPass, checker: JsonPass, audit: Path,
         'seconds': round((datetime.now(UTC) - started).total_seconds(), 1),
         'audit': str(audit),
     }
-    result['correct'] = result['decision'] == case['expected']
     usage = audit / 'usage.json'
     result['tokens'] = json.loads(usage.read_text()).get('totals', {}).get('total_tokens') if usage.exists() else None
-    call = audit / 'extraction-call.json'
-    result['attempts'] = json.loads(call.read_text()).get('attempts', 1) if call.exists() else None
+    result['targeted'] = targeted
     result.update(offline_measures(case, audit, snapshots))
+    result['correct'] = is_correct(result)
     return result
+
+
+def is_correct(result: dict) -> bool:
+    """The expected decision; a targeted run must also be about the target award."""
+    if result['decision'] != result['expected']:
+        return False
+    return not result.get('targeted') or result.get('on_target') is True
+
+
+def on_target(raw: object, case: dict) -> bool | None:
+    """Whether a proposal is about the case's award; None when it cannot be told."""
+    target = case.get('target')
+    record = raw.get('opportunity') if isinstance(raw, dict) else None
+    if not target or not isinstance(record, dict):
+        return None
+    name = str(record.get('scheme_name') or record.get('schemeName') or '').casefold()
+    levels = {p.get('degree_level') or p.get('degreeLevel') for p in record.get('programmes') or []}
+    return (any(term.casefold() in name for term in target['scheme_terms'])
+            and bool(levels) and levels <= set(target['degree_levels']))
 
 
 def offline_measures(case: dict, audit: Path, snapshots: list[SourceSnapshot] | None = None) -> dict:
     output = audit / 'extraction-output.json'
     if not output.exists():
-        return {'mechanical': None, 'score': None}
+        return {'mechanical': None, 'score': None, 'on_target': None, 'attempts': None, 'by_attempt': []}
     raw = json.loads(output.read_text())
     if snapshots is None:  # rescoring: use the pages this run actually read
         snapshots = [SourceSnapshot.model_validate(s) for s in json.loads((audit / 'snapshots.json').read_text())]
     reference = reference_proposal(case)
-    return {'mechanical': mechanical(raw, snapshots) if isinstance(raw, dict) else None,
-            'score': score(raw, reference) if reference and isinstance(raw, dict) else None}
+
+    def measure(output):
+        return {'mechanical': mechanical(output, snapshots), 'on_target': on_target(output, case),
+                'score': score(output, reference) if reference and isinstance(output, dict) else None}
+
+    call = audit / 'extraction-call.json'
+    metadata = json.loads(call.read_text()) if call.exists() else {}
+    outputs = metadata.get('outputs_by_attempt') or [raw]
+    return {**measure(raw), 'attempts': metadata.get('attempts', 1), 'retry_error': metadata.get('retry_error'),
+            'by_attempt': [measure(output) for output in outputs]}
 
 
 # ------------------------------------------------------------------- summary
+def _attempt_ok(result: dict, index: int) -> bool:
+    attempts = result.get('by_attempt') or []
+    return bool(attempts and attempts[index]['mechanical']['ok'])
+
+
+def _reason_counts(measures) -> list:
+    """Code-check failures grouped by field and message, ids and quoted values removed."""
+    counts = Counter()
+    for measure in measures:
+        check = measure['mechanical']
+        for reason in check.get('defects', check['reasons']):
+            text = re.sub(r"\b(component|round|rule|programme):[\w-]+", r'\1', reason)
+            text = re.sub(r"\bev-[\w-]+", 'evidence', text)
+            text = re.sub(r"'[^']*'", '…', text)
+            counts[text[:160]] += 1
+    return counts.most_common(15)
+
+
 def summarise(results: list[dict]) -> dict:
     publish_cases = [r for r in results if r['expected'] == 'publish']
     hold_cases = [r for r in results if r['expected'] == 'hold']
@@ -194,11 +242,16 @@ def summarise(results: list[dict]) -> dict:
     rate = lambda rows, key: round(sum(1 for r in rows if key(r)) / len(rows), 3) if rows else None
     return {
         'runs': len(results),
-        'unassisted_publish_rate': rate(publish_cases, lambda r: r['decision'] == 'publish'),
-        'first_try_publish_rate': rate(publish_cases, lambda r: r['decision'] == 'publish' and (r.get('attempts') or 1) == 1),
+        'unassisted_publish_rate': rate(publish_cases, lambda r: r['correct']),
+        'first_try_publish_rate': rate(publish_cases, lambda r: r['correct'] and (r.get('attempts') or 1) == 1),
         'correct_hold_rate': rate(hold_cases, lambda r: r['decision'] == 'hold'),
         'correct_outcome_rate': rate(results, lambda r: r['correct']),
         'mechanical_pass_rate': rate(publish_cases, lambda r: bool(r.get('mechanical') and r['mechanical']['ok'])),
+        'first_try_mechanical_rate': rate(publish_cases, lambda r: _attempt_ok(r, 0)),
+        'on_target_rate': rate(publish_cases, lambda r: r.get('on_target') is True),
+        'retried_runs': sum((r.get('attempts') or 1) > 1 for r in results),
+        'first_try_reasons': _reason_counts(r['by_attempt'][0] for r in results if r.get('by_attempt')),
+        'final_reasons': _reason_counts(r['by_attempt'][-1] for r in results if r.get('by_attempt')),
         'mean_value_recall': round(sum(recalls) / len(recalls), 3) if recalls else None,
         'mean_tokens': round(sum(tokens) / len(tokens)) if tokens else None,
         'funnel': {stage: funnel.get(stage, 0) for stage in STAGES},
@@ -212,7 +265,7 @@ def markdown(summary: dict, label: str) -> str:
              f"Runs: {summary['runs']}", '',
              '| Measure | Value |', '|---|---|']
     for key in ('unassisted_publish_rate', 'first_try_publish_rate', 'correct_hold_rate', 'correct_outcome_rate',
-                'mechanical_pass_rate', 'mean_value_recall', 'mean_tokens'):
+                'first_try_mechanical_rate', 'mechanical_pass_rate', 'on_target_rate', 'retried_runs', 'mean_value_recall', 'mean_tokens'):
         lines.append(f'| {key.replace("_", " ")} | {summary[key]} |')
     lines += ['', '## Funnel (stage reached)', '', '| Stage | Runs |', '|---|---|']
     lines += [f'| {stage} | {count} |' for stage, count in summary['funnel'].items()]
@@ -222,6 +275,10 @@ def markdown(summary: dict, label: str) -> str:
         lines.append(f"| {case} | {entry['runs']} | {entry['correct']} | {entry['mechanical_ok']} | {stages} |")
     lines += ['', '## Top failures', '']
     lines += [f'- {count}× {text}' for text, count in summary['top_failures']] or ['- none']
+    for title, key in (('Code-check failures, first try', 'first_try_reasons'),
+                       ('Code-check failures, final attempt', 'final_reasons')):
+        lines += ['', f'## {title}', '']
+        lines += [f'- {count}× {text}' for text, count in summary[key]] or ['- none']
     return '\n'.join(lines) + '\n'
 
 
@@ -248,6 +305,7 @@ def main(argv=None):
     run.add_argument('--repeats', type=int, default=1)
     run.add_argument('--case', action='append', help='limit to these case ids')
     run.add_argument('--out', type=Path)
+    run.add_argument('--untargeted', action='store_true', help='do not tell the extractor which award is wanted')
     run.add_argument('--parser', choices=sorted(SNAPSHOT_DIRS), default='html-text/2')
     run.add_argument('--retries', type=int, default=1, help='automatic extraction retries (0 = first try only)')
     rescore = sub.add_parser('rescore', help='recompute offline measures and summary of a saved run')
@@ -274,6 +332,7 @@ def main(argv=None):
         by_id = {c['id']: c for c in cases}
         for result in results:
             result.update(offline_measures(by_id[result['case']], Path(result['audit'])))
+            result['correct'] = is_correct(result)
         (args.directory / 'results.jsonl').write_text(''.join(json.dumps(r) + '\n' for r in results))
         print(markdown(write_summary(results, args.directory, args.directory.name), args.directory.name))
         return
@@ -285,11 +344,17 @@ def main(argv=None):
     label = datetime.now(UTC).strftime('%Y%m%dT%H%M%SZ')
     out = args.out or ROOT / 'var/eval' / label
     out.mkdir(parents=True, exist_ok=False)
+    (out / 'config.json').write_text(json.dumps({
+        'parser': args.parser, 'retries': args.retries, 'targeted': not args.untargeted, 'repeats': args.repeats,
+        'extract_model': os.getenv('EXTRACT_MODEL'), 'check_model': os.getenv('CHECK_MODEL'),
+        'commit': subprocess.run(['git', 'rev-parse', 'HEAD'], cwd=ROOT, capture_output=True, text=True).stdout.strip(),
+    }, indent=2) + '\n')
     results = []
     with (out / 'results.jsonl').open('w') as sink:
         for repeat in range(args.repeats):
             for case in selected:
-                result = run_case(case, extractor, checker, out / f"{case['id']}-{repeat + 1}", args.parser)
+                result = run_case(case, extractor, checker, out / f"{case['id']}-{repeat + 1}", args.parser,
+                                  targeted=not args.untargeted)
                 result['repeat'] = repeat + 1
                 results.append(result)
                 sink.write(json.dumps(result) + '\n')

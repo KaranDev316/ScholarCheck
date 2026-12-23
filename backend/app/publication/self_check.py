@@ -103,11 +103,21 @@ class SelfCorrecting:
 
     def __call__(self, payload: dict) -> object:
         snapshots = [SourceSnapshot.model_validate(s) for s in payload.get('snapshots', [])]
-        attempts, usages, problems_seen = 0, [], []
+        self.last_metadata = {}
+        attempts, usages, problems_seen, outputs, retry_error = 0, [], [], [], None
         current = payload
         while True:
             attempts += 1
-            output = self.extractor(current)
+            try:
+                output = self.extractor(current)
+            except Exception as error:
+                if attempts == 1:
+                    raise
+                # A failed retry leaves the refused first proposal as the result.
+                retry_error = describe(error)
+                usages.append(getattr(self.extractor, 'last_metadata', {}).get('usage'))
+                break
+            outputs.append(output)
             usages.append(getattr(self.extractor, 'last_metadata', {}).get('usage'))
             check = mechanical(output, snapshots)
             problems = check.get('defects', check['reasons']) if check['stage'] == 'decided' else check['reasons']
@@ -120,6 +130,8 @@ class SelfCorrecting:
             'inner': getattr(self.extractor, 'last_metadata', {}),
             'attempts': attempts,
             'problems_by_attempt': problems_seen,
+            'outputs_by_attempt': outputs,
+            'retry_error': retry_error,
             'usage': _sum_usage(usages),
         }
         return output

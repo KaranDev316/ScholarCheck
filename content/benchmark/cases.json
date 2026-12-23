@@ -1,5 +1,5 @@
 {
-  "note": "Extraction benchmark. Each case is a retained page set, the decision a correct unassisted run must reach, and an optional reference proposal for offline field scoring. Add cases as new official pages are retained; never edit a reference to make a run look better.",
+  "note": "Extraction benchmark. Each case is a retained page set, the decision a correct unassisted run must reach, and an optional reference proposal for offline field scoring. Add cases as new official pages are retained; never edit a reference to make a run look better. target.award is given to the extractor in targeted runs and names the award only, never its values; scheme_terms and degree_levels let the harness tell a wrong award from a failed reading.",
   "cases": [
     {
       "id": "cgrs-d",
@@ -10,7 +10,17 @@
       "reference": "content/publication/cgrs-d/proposal.json",
       "snapshots_v2": [
         "nserc-crsng-canada-ca-canada-graduate-research-scholarship-doctoral-pr-ebf2dc18.json"
-      ]
+      ],
+      "target": {
+        "award": "Canada Graduate Research Scholarship – Doctoral program (CGRS D)",
+        "scheme_terms": [
+          "CGRS D",
+          "Canada Graduate Research Scholarship"
+        ],
+        "degree_levels": [
+          "doctoral"
+        ]
+      }
     },
     {
       "id": "udem-exemption-doctoral",
@@ -21,7 +31,16 @@
       "reference": "content/publication/udem-exemption-doctoral/proposal.json",
       "snapshots_v2": [
         "registraire-umontreal-ca-droits-de-scolarite-bourse-exemption-3fdd91e3.json"
-      ]
+      ],
+      "target": {
+        "award": "Bourse d'exemption UdeM for international students at the doctoral level (3e cycle) only; not the 1er cycle or 2e cycle awards",
+        "scheme_terms": [
+          "exemption"
+        ],
+        "degree_levels": [
+          "doctoral"
+        ]
+      }
     },
     {
       "id": "usyd-rtp-stipend",
@@ -34,7 +53,18 @@
       "snapshots_v2": [
         "www-sydney-edu-au-rtp-international-html-ce111642.json",
         "www-sydney-edu-au-australian-government-research-training-program-html-af4a71ec.json"
-      ]
+      ],
+      "target": {
+        "award": "Research Training Program (RTP) Stipend Scholarship for international students, with the RTP Fee Offset its holders receive automatically; not the University of Sydney International Stipend Scholarship (USYDIS)",
+        "scheme_terms": [
+          "RTP",
+          "Research Training Program"
+        ],
+        "degree_levels": [
+          "doctoral",
+          "research_master"
+        ]
+      }
     },
     {
       "id": "rmit-research-stipend",
@@ -49,7 +79,17 @@
         "www-rmit-edu-au-scholarships-research-research-stipend-c2192fe2.json",
         "www-rmit-edu-au-research-research-degrees-scholarships-dac668ab.json",
         "www-rmit-edu-au-research-research-degrees-terms-and-conditions-775244d3.json"
-      ]
+      ],
+      "target": {
+        "award": "RMIT Research Stipend Scholarships (RTP Stipend Scholarship and RMIT Research Stipend Scholarship) for higher degree by research candidates",
+        "scheme_terms": [
+          "Stipend"
+        ],
+        "degree_levels": [
+          "doctoral",
+          "research_master"
+        ]
+      }
     }
   ]
 }

@@ -171,6 +171,9 @@ class ModelPass:
                 'coverage is only "full tuition" on a tuition component, "living costs" on a living_support component, or "flights" on a travel component, and only when the excerpt explicitly states it. '
                 'stage is one of eoi, admission, scholarship, nomination, university; a deadline fact needs a stated stage supported by the surrounding source.',
             ])
+            if payload.get('target_award'):
+                parts.append('target_award names the one award to extract. Extract only that award and the benefits the source attaches to it; '
+                             'ignore other awards and study levels on the page. It identifies the award and is not evidence: every value must still come from the source.')
             if payload.get('problems'):
                 parts.append('previous_attempt was refused by the deterministic checks listed in problems. Return a complete corrected proposal that fixes every listed problem '
                              'and keeps what was right. Correct a claim only from the source; when the source does not state it, mark the fact unspecified instead. '

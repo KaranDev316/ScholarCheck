@@ -159,3 +159,51 @@ def test_both_renderings_cover_the_same_pages(case_id):
     assert [s.url for s in old] == [s.url for s in new]
     assert {s.parser_version for s in old} == {'html-text/1'}
     assert {s.parser_version for s in new} == {'html-text/2'}
+
+
+def test_every_reference_is_on_target_and_a_bachelor_award_is_not():
+    for case in CASES.values():
+        reference = harness.reference_proposal(case)
+        if reference:
+            assert harness.on_target(reference, case) is True, case['id']
+    wrong = harness.reference_proposal(CASES['udem-exemption-doctoral'])
+    wrong['opportunity']['programmes'][0]['degree_level'] = 'bachelor'
+    assert harness.on_target(wrong, CASES['udem-exemption-doctoral']) is False
+
+
+def test_the_target_reaches_only_the_extractor_and_a_wrong_award_is_not_a_pass(tmp_path):
+    case = {**CASES['cgrs-d'], 'target': {'award': 'Another award', 'scheme_terms': ['another'], 'degree_levels': ['doctoral']}}
+    seen = {}
+
+    def extractor(payload):
+        seen['extract'] = payload.get('target_award')
+        return harness.reference_proposal(case)
+
+    def checker(payload):
+        seen['check'] = 'target_award' in payload
+        return supported_checker(payload)
+
+    result = harness.run_case(case, extractor, checker, tmp_path / 'run', targeted=True)
+    assert seen == {'extract': 'Another award', 'check': False}
+    assert result['decision'] == 'publish' and result['on_target'] is False and not result['correct']
+
+
+def test_first_try_failures_survive_a_successful_retry_and_a_failed_one(tmp_path):
+    calls = []
+
+    def extractor(payload):
+        calls.append(payload)
+        if len(calls) == 1:
+            return _broken_reference()
+        if len(calls) == 4:
+            raise TimeoutError('slow')
+        return _broken_reference() if len(calls) == 3 else harness.reference_proposal(CASES['usyd-rtp-stipend'])
+
+    good = harness.run_case(CASES['usyd-rtp-stipend'], harness.SelfCorrecting(extractor), supported_checker, tmp_path / 'a')
+    assert [a['mechanical']['ok'] for a in good['by_attempt']] == [False, True]
+    summary = harness.summarise([good])
+    assert summary['first_try_mechanical_rate'] == 0 and summary['mechanical_pass_rate'] == 1
+    assert summary['first_try_reasons'] and not summary['final_reasons']
+
+    failed = harness.run_case(CASES['usyd-rtp-stipend'], harness.SelfCorrecting(extractor), supported_checker, tmp_path / 'b')
+    assert failed['stage'] == 'candidate' and 'TimeoutError' in failed['retry_error']
