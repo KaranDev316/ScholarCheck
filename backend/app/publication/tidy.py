@@ -174,6 +174,12 @@ def _funding(page: _Page, item: DraftFunding) -> None:
                  or not value_in_text('coverage', item.coverage.value, lines))
         if wrong:
             _withdraw(item.coverage, 'The source does not say that this cost is covered in full.')
+    elif item.status.value == 'specified' and item.funding_relationship.value == 'grant' and item.kind.value in ('living_support', 'travel'):
+        # Both the benefit and its own line name the cost; the checker still judges the claim.
+        name, at = COVERAGE[item.kind.value], item.description
+        if at.value and not re.search(r'\btop[- ]?up|\bsupplement', at.value, re.I) and value_in_text('coverage', name, at.value) and value_in_text('coverage', name, page.text(at.first_line, at.last_line)):
+            item.coverage.value, item.coverage.not_stated_reason = name, None
+            item.coverage.first_line, item.coverage.last_line = at.first_line, at.last_line
     if item.period.value:
         said = sentences(page.text(item.period.first_line, item.period.last_line))
         if any(m['often'].casefold() in item.period.value.casefold() and not PER_TIME.search(f'{s[:m.start()]} {s[m.end():]}')

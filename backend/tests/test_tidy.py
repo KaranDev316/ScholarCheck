@@ -124,3 +124,14 @@ def test_only_an_identical_supported_claim_is_not_asked_again():
     assert len(asked) == 1 and 'Women are preferred' in asked[0]['claim']
     verdicts[0]['result'] = 'unclear'
     assert len(build_checklist(first, [page], settled_claims(first, verdicts))[0]['claims']) == 1
+
+
+def test_a_named_cost_is_recorded_as_covered_but_a_top_up_is_not():
+    line = 'CSC will provide each student with a living allowance for the term of the scholarship, a return airfare to Australia and health cover.'
+    cover = lambda text, kind, at=line: settle([at], funding=[funding(1, text, kind=kind)])[0].funding[0].coverage.value
+    assert cover('A living allowance for the term of the scholarship.', 'living_support') == 'living costs'
+    assert cover('A return airfare to Australia.', 'travel') == 'flights'
+    assert cover('The cost of health cover.', 'insurance') is None
+    top_up = 'UOW will also provide a top-up living allowance stipend.'
+    assert cover('A top-up living allowance stipend.', 'living_support', top_up) is None
+    assert cover('A travel grant for conferences.', 'travel', 'A travel grant for conferences; airfare is not included.') is None
