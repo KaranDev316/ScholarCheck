@@ -5,8 +5,9 @@ Every entry's outcome, source and reason: [`scholarship-integration-ledger.csv`]
 
 **Nothing from this list is published, and nobody has to approve anything.** Verified records are published
 automatically once the reliability evaluation has passed (`PUBLICATION-POLICY.md`). Two evaluations on 24
-December 2026 **failed** ([`EXTRACTION-BENCHMARK.md`](EXTRACTION-BENCHMARK.md)), so the release is closed. A further one
-needs new unseen pages, costs model tokens and needs the owner's agreement.
+December 2026 **failed** ([`EXTRACTION-BENCHMARK.md`](EXTRACTION-BENCHMARK.md)), so the release is closed. A third set,
+24 unseen pages labelled before any model read them, is in `content/benchmark/release-20261225.json`. It costs model tokens
+and needs the owner's agreement. It is small and comes from three universities, so a pass would be weak evidence.
 
 | Outcome | Entries |
 |---|---|

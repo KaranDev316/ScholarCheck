@@ -1,0 +1,390 @@
+{
+ "what": "Unseen official pages, chosen at random before any model read them.",
+ "name": "release-20261225",
+ "seed": 20261225,
+ "chosen_at": "2026-12-23T19:33:55+00:00",
+ "cases": [
+  {
+   "id": "utoronto-connaught-phds-for-public-impact-fellowship-program",
+   "name": "Connaught PhDs for Public Impact Fellowship Program",
+   "provider": "University of Toronto",
+   "country": "CA",
+   "official_url": "https://www.sgs.utoronto.ca/awards/connaught-phds-for-public-impact-fellowship-program/",
+   "source_name": "Connaught PhDs for Public Impact Fellowship Program",
+   "target": "Connaught PhDs for Public Impact Fellowship Program (University of Toronto)",
+   "text_sha256": "816590bb528f563215ecb20ef4dbbf438b738437d2d2614cef27158df98e5185",
+   "expected": "publish"
+  },
+  {
+   "id": "utoronto-rhodes-scholarship",
+   "name": "Rhodes Scholarship",
+   "provider": "University of Toronto",
+   "country": "CA",
+   "official_url": "https://www.sgs.utoronto.ca/awards/rhodes-scholarship-2/",
+   "source_name": "Rhodes Scholarship",
+   "target": "Rhodes Scholarship (University of Toronto)",
+   "text_sha256": "3cbf6e9fbdc437b4a9e48bb771463c2ca6edf0bd08bca754303c301f7481867e",
+   "expected": "publish"
+  },
+  {
+   "id": "edinburgh-msc-education-early-childhood-practice-and-froebel-scholarship",
+   "name": "MSc Education (Early Childhood Practice and Froebel) Scholarship",
+   "provider": "University of Edinburgh",
+   "country": "GB",
+   "official_url": "https://registryservices.ed.ac.uk/student-funding/postgraduate/uk-eu/humanities/education/msc-education-froebel",
+   "source_name": "MSc Education (Early Childhood Practice and Froebel) Scholarship",
+   "target": "MSc Education (Early Childhood Practice and Froebel) Scholarship (University of Edinburgh)",
+   "text_sha256": "dd8fc3f5367d496530d4f041cbe130045f53f84692d1c5b94277f9b8b520f9e8",
+   "expected": "publish"
+  },
+  {
+   "id": "auckland-university-of-auckland-transnational-education-partner-high-achiever-aw",
+   "name": "University of Auckland Transnational Education Partner High Achiever Award",
+   "provider": "University of Auckland",
+   "country": "NZ",
+   "official_url": "https://www.auckland.ac.nz/en/study/scholarships-and-awards/find-a-scholarship/uoa-tne-partner-high-achiever-award-1134-all.html",
+   "source_name": "University of Auckland Transnational Education Partner High Achiever Award",
+   "target": "University of Auckland Transnational Education Partner High Achiever Award (University of Auckland)",
+   "text_sha256": "71e166dde75e4d7d635e4f90036cc1308d988e99457d03676ceb1ff3e5cbefba",
+   "expected": "publish"
+  },
+  {
+   "id": "auckland-waste-management-nz-taumata-hangarau-technology-scholarship",
+   "name": "Waste Management NZ -Taumata Hangarau Technology Scholarship",
+   "provider": "University of Auckland",
+   "country": "NZ",
+   "official_url": "https://www.auckland.ac.nz/en/study/scholarships-and-awards/find-a-scholarship/waste-management-nz-taumata-hangarau-technology-scholarship-1190-all.html",
+   "source_name": "Waste Management NZ -Taumata Hangarau Technology Scholarship",
+   "target": "Waste Management NZ -Taumata Hangarau Technology Scholarship (University of Auckland)",
+   "text_sha256": "9c585a7f72d04e1e965e233337f9277f1520ab057214cb73452c57a2d03a233a",
+   "expected": "publish"
+  },
+  {
+   "id": "utoronto-vanier-canada-graduate-scholarship",
+   "name": "Vanier Canada Graduate Scholarship",
+   "provider": "University of Toronto",
+   "country": "CA",
+   "official_url": "https://www.sgs.utoronto.ca/awards/vanier-canada-graduate-scholarship/",
+   "source_name": "Vanier Canada Graduate Scholarship",
+   "target": "Vanier Canada Graduate Scholarship (University of Toronto)",
+   "text_sha256": "1f00ef412667aa6442b1a242ac9069c1f4937d40e654ec806a0cde1af7d7318d",
+   "expected": "publish"
+  },
+  {
+   "id": "edinburgh-the-leverhulme-trade-charities-trust-undergraduate-bursaries",
+   "name": "The Leverhulme Trade Charities Trust Undergraduate Bursaries",
+   "provider": "University of Edinburgh",
+   "country": "GB",
+   "official_url": "https://registryservices.ed.ac.uk/student-funding/current-students/trusts/national-trusts/leverhulme-trade",
+   "source_name": "The Leverhulme Trade Charities Trust Undergraduate Bursaries",
+   "target": "The Leverhulme Trade Charities Trust Undergraduate Bursaries (University of Edinburgh)",
+   "text_sha256": "f051f270cad406c855547d7fde76fb46466c246255abf8bef76396ef1902be93",
+   "expected": "publish"
+  },
+  {
+   "id": "utoronto-google-phd-fellowship",
+   "name": "Google PhD Fellowship",
+   "provider": "University of Toronto",
+   "country": "CA",
+   "official_url": "https://www.sgs.utoronto.ca/awards/google-phd-fellowship/",
+   "source_name": "Google PhD Fellowship",
+   "target": "Google PhD Fellowship (University of Toronto)",
+   "text_sha256": "1257571491271768027b1dc8c20ad0b35946f23b6bad4f1c4b86598bd0e4bf0a",
+   "expected": "publish"
+  },
+  {
+   "id": "edinburgh-edinburgh-surgery-online-global-scholarships",
+   "name": "Edinburgh Surgery Online Global Scholarships",
+   "provider": "University of Edinburgh",
+   "country": "GB",
+   "official_url": "https://registryservices.ed.ac.uk/student-funding/postgraduate/e-learning/surgery-online",
+   "source_name": "Edinburgh Surgery Online Global Scholarships",
+   "target": "Edinburgh Surgery Online Global Scholarships (University of Edinburgh)",
+   "text_sha256": "014f74a2656b9acfbfc255521af5b0244e8003ae0dbac16f0985391f47abf285",
+   "expected": "publish"
+  },
+  {
+   "id": "edinburgh-llm-european-law-scholarship",
+   "name": "LLM European Law Scholarship",
+   "provider": "University of Edinburgh",
+   "country": "GB",
+   "official_url": "https://registryservices.ed.ac.uk/student-funding/postgraduate/international/humanities/law/edinburgh-law-school-llm-in-european-law-scholarsh",
+   "source_name": "LLM European Law Scholarship",
+   "target": "LLM European Law Scholarship (University of Edinburgh)",
+   "text_sha256": "495b9ad9296f6df37386948dfa80d45414b6e88a649042ad8443fef43cd7b439",
+   "expected": "publish"
+  },
+  {
+   "id": "edinburgh-carnegie-morgan-scholarships",
+   "name": "Carnegie-Morgan Scholarships",
+   "provider": "University of Edinburgh",
+   "country": "GB",
+   "official_url": "https://registryservices.ed.ac.uk/scholarships-and-student-funding/prospective-postgraduates/funding-for-uk-students/college-of-28",
+   "source_name": "Carnegie-Morgan Scholarships",
+   "target": "Carnegie-Morgan Scholarships (University of Edinburgh)",
+   "text_sha256": "c296c4c1ce0e318a707e4379f3abafe69a558f63cc8f2831e96271954280868e",
+   "expected": "publish"
+  },
+  {
+   "id": "edinburgh-scotland-scholarship",
+   "name": "Scotland Scholarship",
+   "provider": "University of Edinburgh",
+   "country": "GB",
+   "official_url": "https://registryservices.ed.ac.uk/student-funding/current-students/external-funds/accommodation",
+   "source_name": "Scotland Scholarship",
+   "target": "Scotland Scholarship (University of Edinburgh)",
+   "text_sha256": "84bf2bda99342edb21838bd5e58ef722315200eea7f7c8b4b9c97ebc713ea2df",
+   "expected": "refuse",
+   "why": "Only for students who entered before 2020; closed to new students."
+  },
+  {
+   "id": "auckland-edmund-crampin-bioengineering-masters-scholarship",
+   "name": "Edmund Crampin Bioengineering Masters Scholarship",
+   "provider": "University of Auckland",
+   "country": "NZ",
+   "official_url": "https://www.auckland.ac.nz/en/study/scholarships-and-awards/find-a-scholarship/edmund-crampin-bioengineering-masters-scholarship-1162-abi.html",
+   "source_name": "Edmund Crampin Bioengineering Masters Scholarship",
+   "target": "Edmund Crampin Bioengineering Masters Scholarship (University of Auckland)",
+   "text_sha256": "b85d651bcf7605ae4ae0a8da7faaea182782bb0cc0448a225bb21bda4e1f46d4",
+   "expected": "publish"
+  },
+  {
+   "id": "auckland-auea-m-ori-engineering-pathway-award",
+   "name": "AUEA Māori Engineering Pathway Award",
+   "provider": "University of Auckland",
+   "country": "NZ",
+   "official_url": "https://www.auckland.ac.nz/en/study/scholarships-and-awards/find-a-scholarship/auea-maori-engineering-pathway-award-934-eng.html",
+   "source_name": "AUEA Māori Engineering Pathway Award",
+   "target": "AUEA Māori Engineering Pathway Award (University of Auckland)",
+   "text_sha256": "6bdea5ba44e36b2004b46acf29fa5f2e5ee82d3d37b4e4553c263d9342066e12",
+   "expected": "publish"
+  },
+  {
+   "id": "auckland-toi-uru-roa-paul-kelly-m-ori-undergraduate-scholarship",
+   "name": "Toi Uru Roa: Paul Kelly Māori Undergraduate Scholarship",
+   "provider": "University of Auckland",
+   "country": "NZ",
+   "official_url": "https://www.auckland.ac.nz/en/study/scholarships-and-awards/find-a-scholarship/toi-uru-roa-paul-kelly-maori-undergraduate-scholarship-539-bus.html",
+   "source_name": "Toi Uru Roa: Paul Kelly Māori Undergraduate Scholarship",
+   "target": "Toi Uru Roa: Paul Kelly Māori Undergraduate Scholarship (University of Auckland)",
+   "text_sha256": "5951911de022de3b8ee1dfe201dd4f89a93b1fc6931e6c08f64caa7abfa7b57b",
+   "expected": "publish"
+  },
+  {
+   "id": "utoronto-ghana-scholarship-secretariat-scholarships",
+   "name": "Ghana Scholarship Secretariat: Scholarships",
+   "provider": "University of Toronto",
+   "country": "CA",
+   "official_url": "https://www.sgs.utoronto.ca/awards/ghana-scholarship-secretariat/",
+   "source_name": "Ghana Scholarship Secretariat: Scholarships",
+   "target": "Ghana Scholarship Secretariat: Scholarships (University of Toronto)",
+   "text_sha256": "c2d0d1dcb42576dede812641fa84a3785fa3017dae8c1c35dbb75c12578b4e11",
+   "expected": "publish"
+  },
+  {
+   "id": "edinburgh-philosophy-psychology-and-language-sciences-awards",
+   "name": "Philosophy, Psychology and Language Sciences awards",
+   "provider": "University of Edinburgh",
+   "country": "GB",
+   "official_url": "https://registryservices.ed.ac.uk/student-funding/current-students/university-prizes-awards/humanities/philosophy-psychology",
+   "source_name": "Philosophy, Psychology and Language Sciences awards",
+   "target": "Philosophy, Psychology and Language Sciences awards (University of Edinburgh)",
+   "text_sha256": "518d1dfb21dc11162e56b01684ab537037ecc8535018cf11a8b14580157e68b3",
+   "expected": "refuse",
+   "why": "A list of different prizes."
+  },
+  {
+   "id": "ubc-graduate-support-initiative-gsi-awards",
+   "name": "Graduate Support Initiative (GSI) Awards",
+   "provider": "University of British Columbia",
+   "country": "CA",
+   "official_url": "https://www.grad.ubc.ca/awards/graduate-support-initiative-gsi-awards",
+   "source_name": "Graduate Support Initiative (GSI) Awards",
+   "target": "Graduate Support Initiative (GSI) Awards (University of British Columbia)",
+   "text_sha256": "d1dbec5f1f05aebb3f75753c408fcc74e5e5accffbd4e19603e7d9ce88732873",
+   "expected": "refuse",
+   "why": "A budget that faculties divide into many awards; no amount, no application."
+  },
+  {
+   "id": "auckland-gwr-ardley-philosophy-masters-research-award",
+   "name": "GWR Ardley Philosophy Masters Research Award",
+   "provider": "University of Auckland",
+   "country": "NZ",
+   "official_url": "https://www.auckland.ac.nz/en/study/scholarships-and-awards/find-a-scholarship/gwr-ardley-philosophy-masters-research-award-793-art.html",
+   "source_name": "GWR Ardley Philosophy Masters Research Award",
+   "target": "GWR Ardley Philosophy Masters Research Award (University of Auckland)",
+   "text_sha256": "a747d78828e0f873ba7ebe99486fc898d713e504a073bde1031d7c7f8f55aa03",
+   "expected": "publish"
+  },
+  {
+   "id": "utoronto-canada-research-training-awards-suite",
+   "name": "Canada Research Training Awards Suite",
+   "provider": "University of Toronto",
+   "country": "CA",
+   "official_url": "https://www.sgs.utoronto.ca/awards/crtas-rts/",
+   "source_name": "Canada Research Training Awards Suite",
+   "target": "Canada Research Training Awards Suite (University of Toronto)",
+   "text_sha256": "00f03ec348b2430555453d4dc96504be04a8ffb7ddb862c3cf1ca67c03ddf135",
+   "expected": "refuse",
+   "why": "A travel supplement for people who already hold another award."
+  },
+  {
+   "id": "auckland-douglas-goodfellow-award-in-engineering",
+   "name": "Douglas Goodfellow Award in Engineering",
+   "provider": "University of Auckland",
+   "country": "NZ",
+   "official_url": "https://www.auckland.ac.nz/en/study/scholarships-and-awards/find-a-scholarship/douglas-goodfellow-award-in-engineering-137-eng.html",
+   "source_name": "Douglas Goodfellow Award in Engineering",
+   "target": "Douglas Goodfellow Award in Engineering (University of Auckland)",
+   "text_sha256": "769b74bcf850ef1ab43d45f2b251710de54653cb6f6a8cfa93d5af57e7d4c5aa",
+   "expected": "publish"
+  },
+  {
+   "id": "auckland-edna-and-denis-moloney-scholarship",
+   "name": "Edna and Denis Moloney Scholarship",
+   "provider": "University of Auckland",
+   "country": "NZ",
+   "official_url": "https://www.auckland.ac.nz/en/study/scholarships-and-awards/find-a-scholarship/edna-and-denis-moloney-scholarship-740-fmhs.html",
+   "source_name": "Edna and Denis Moloney Scholarship",
+   "target": "Edna and Denis Moloney Scholarship (University of Auckland)",
+   "text_sha256": "245b44344c73874804490eadd3de9bb16c00d33a1114de6c5e985b8a3356a9b9",
+   "expected": "publish"
+  },
+  {
+   "id": "auckland-allan-robertson-memorial-scholarship",
+   "name": "Allan Robertson Memorial Scholarship",
+   "provider": "University of Auckland",
+   "country": "NZ",
+   "official_url": "https://www.auckland.ac.nz/en/study/scholarships-and-awards/find-a-scholarship/allan-robertson-memorial-scholarship-1116-art.html",
+   "source_name": "Allan Robertson Memorial Scholarship",
+   "target": "Allan Robertson Memorial Scholarship (University of Auckland)",
+   "text_sha256": "33ede214c4b0715874cf4210b5295888efd2f121e761dffef2ed4d99235e6d21",
+   "expected": "publish"
+  },
+  {
+   "id": "edinburgh-the-alistair-henderson-bursary",
+   "name": "The Alistair Henderson Bursary",
+   "provider": "University of Edinburgh",
+   "country": "GB",
+   "official_url": "https://registryservices.ed.ac.uk/scholarships-and-student-funding/prospective-undergraduates/uk-students/access-awards/the-alistair",
+   "source_name": "The Alistair Henderson Bursary",
+   "target": "The Alistair Henderson Bursary (University of Edinburgh)",
+   "text_sha256": "ffcae56e5c9449e093203a19089f5d87e5df00a4a33aafcf9734bcfff1a54ab6",
+   "expected": "publish"
+  }
+ ],
+ "passed_over": [
+  {
+   "id": "nawa-nawa-urgency-grants",
+   "reason": "the pages held do not say a study level or what the award pays"
+  },
+  {
+   "id": "campusfrance-scholarships-for-french-students-or-students-living-in-france",
+   "reason": "the page does not name 'Scholarships for French students or students living in France'"
+  },
+  {
+   "id": "campusfrance-france-excellence-eiffel-scholarship-program",
+   "reason": "the pages held do not say what the award pays"
+  },
+  {
+   "id": "anu-acspri-fellowship-program",
+   "reason": "redirect or source host is not registered for collection"
+  },
+  {
+   "id": "anu-agrifutures-horizon-scholarship",
+   "reason": "redirect or source host is not registered for collection"
+  },
+  {
+   "id": "anu-action-trust-scholarship",
+   "reason": "the pages held do not say a study level"
+  },
+  {
+   "id": "ubc-department-awards",
+   "reason": "the pages held do not say what the award pays"
+  },
+  {
+   "id": "ubc-killam-awards-fellowships",
+   "reason": "the page does not name 'Killam Awards & Fellowships'"
+  },
+  {
+   "id": "utoronto-sgs-accessibility-grant",
+   "reason": "the pages held do not say what the award pays"
+  },
+  {
+   "id": "utoronto-doctoral-completion-award",
+   "reason": "the pages held do not say what the award pays"
+  },
+  {
+   "id": "utoronto-completion-awards",
+   "reason": "the pages held do not say what the award pays"
+  },
+  {
+   "id": "utoronto-queen-elizabeth-ii-graduate-scholarship-in-science-technology",
+   "reason": "the pages held do not say what the award pays"
+  },
+  {
+   "id": "utoronto-indigenous-student-awards",
+   "reason": "the pages held do not say what the award pays"
+  },
+  {
+   "id": "https://www.ox.ac.uk/admissions/graduate/fees-and-funding/fees-funding-and-scholarship-search/scholarships-a-z-listing",
+   "reason": "https://www.ox.ac.uk/admissions/graduate/fees-and-funding/fees-funding-and-scholarship-search/scholarships-a-z-listing may not be fetched: robots.txt answered 403"
+  },
+  {
+   "id": "edinburgh-multi-regional-awards",
+   "reason": "the pages held do not say what the award pays"
+  },
+  {
+   "id": "lse-lse-excellence-scholarship",
+   "reason": "only 0 characters of page text were readable; a snapshot that thin cannot support a claim"
+  },
+  {
+   "id": "lse-anniversary-scholarships",
+   "reason": "only 0 characters of page text were readable; a snapshot that thin cannot support a claim"
+  },
+  {
+   "id": "lse-lse-master-s-awards",
+   "reason": "only 0 characters of page text were readable; a snapshot that thin cannot support a claim"
+  },
+  {
+   "id": "lse-lse-access-to-education-graduate-scholarship",
+   "reason": "only 0 characters of page text were readable; a snapshot that thin cannot support a claim"
+  },
+  {
+   "id": "auckland-university-of-auckland-faculty-of-law-entry-level-scholarship",
+   "reason": "the pages held do not say a study level"
+  },
+  {
+   "id": "auckland-nzibs-scholarship-in-building-surveying",
+   "reason": "the pages held do not say a study level"
+  },
+  {
+   "id": "auckland-360-international-award-for-pacific-students",
+   "reason": "the pages held do not say a study level"
+  },
+  {
+   "id": "auckland-w-w-phillipps-award-in-medicine",
+   "reason": "the pages held do not say a study level"
+  },
+  {
+   "id": "utoronto-canada-graduate-research-scholarships-master-s-cgrs-m-program",
+   "reason": "CGRS-M is already in the catalogue, the candidates or an earlier test"
+  },
+  {
+   "id": "utoronto-mackenzie-king-open-travelling-scholarship",
+   "reason": "Mackenzie King is already in the catalogue, the candidates or an earlier test"
+  },
+  {
+   "id": "ubc-canada-graduate-research-scholarships-doctoral-cgrs-d-program",
+   "reason": "CGRS-D is already in the catalogue, the candidates or an earlier test"
+  },
+  {
+   "id": "utoronto-canada-impact-research-training-awards",
+   "reason": "Canada Impact+ is already in the catalogue, the candidates or an earlier test"
+  },
+  {
+   "id": "edinburgh-mccall-macbain-scholarship",
+   "reason": "McCall MacBain is already in the catalogue, the candidates or an earlier test"
+  }
+ ]
+}
