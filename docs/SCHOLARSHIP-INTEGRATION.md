@@ -8,12 +8,11 @@ read from an official page, must pass the evidence gate, and then waits for an o
 
 | Outcome | Entries |
 |---|---|
-| Passed the gate, waiting for operator approval | 25 |
-| Passed the gate but wrong; do not approve (`beca-18`) | 1 |
-| Held by the gate | 30 |
+| Passed the gate, waiting for operator approval | 27 |
+| Passed the gate but wrong; do not approve (`beca-18`, `quad-fellowship`, `anid-becas-chile`) | 3 |
+| Held by the gate | 35 |
 | Already in the catalogue | 2 |
 | Possible duplicate of another entry in the list | 5 |
-| Registered from a readable official page, not yet extracted or checked | 9 |
 | Out of scope: not a bachelor's, master's or doctoral award | 55 |
 | Manual review: official page blocked, unreadable, or without the terms | 127 |
 
@@ -27,6 +26,8 @@ reviewed one by one: 9 registered, 14 out of scope, 25 for manual review.
   Skłodowska-Curie Doctoral Networks, PTDF Overseas, Beca Generación del Bicentenario, Doctorado Becas Chile, Beca
   Carlos Quijano and Quad Fellowship. The Quad page says study is in the United States, so it has one destination.
 - PTDF, Bicentenario and Becas Chile describe rounds that have closed.
+- All nine were extracted and checked for $0.20. Four passed: Erasmus Mundus and Doctoral Networks agree with their
+  pages; Quad and Becas Chile are misleading (see the ledger) and must not be approved. Five are held.
 - **A fixed list** is stored country by country and found under each country in the filter. The gate holds the record
   unless the page names every country.
 - **A destination that varies** is stored as `XX`, a code ISO reserves for private use. It is shown and filtered as
@@ -35,7 +36,7 @@ reviewed one by one: 9 registered, 14 out of scope, 25 for manual review.
 
 ## Before approving
 
-Each of the 26 passing records was read by an assistant; selected figures, dates and restrictions were compared
+Each of the first 26 passing records was read by an assistant; selected figures, dates and restrictions were compared
 with the retained page. That is not a full second check.
 
 - **States what the award provides (11):** A*STAR Graduate, Estonia, Eiffel doctorate, GKS graduate, Master Mind,
@@ -51,10 +52,19 @@ with the retained page. That is not a full second check.
 
 ## Held records
 
-24 of the 30 holds include the same fault: the extractor leaves a benefit's `coverage` blank although the page states
-it, and the checker refuses the blank. Affected: Chevening, three Commonwealth awards, Stipendium Hungaricum,
-Australia Awards and others. This is an extraction fault, not missing evidence. It was left alone because the
-pipeline is being changed on `b05-launch-catalogue`. Holds were not rerun in the hope of a different answer.
+Most holds are caused by our own code, not by the pages or the models. `tidy.py` withdraws an answer when the quoted
+line does not contain a phrase from a short list in `values.py` (`value_in_text`). The checker then reads the page, sees
+that the cost is covered, and refuses the blank. A repair is withdrawn the same way, so the record can never pass.
+
+| Page says | Phrases accepted |
+|---|---|
+| "Fully-funded tuition fees" (Queen Elizabeth) | "full tuition", "100% tuition", "all tuition" and similar |
+| "Economy class air travel" (World Bank), "Return flight tickets" (PTDF) | "airfare", "flights", "air ticket" |
+| "Transporte internacional", "Matrícula pagada", "subvención" (Peru, Uruguay) | almost only English |
+
+Measured on the last attempt of all 35 held records: 57 of 66 disputed blanks were made by the code and 9 by the model;
+30 records are affected, and for 22 it is the only reason. The coverage fix in `570e7dc` was already merged when the
+last five were held. The lists were left alone because that code belongs to the work on `b05-launch-catalogue`.
 
 ## Changes
 
