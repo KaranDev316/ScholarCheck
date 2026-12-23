@@ -7,7 +7,7 @@ import { readHashParams, replaceHashParams } from '../routing/hashParams'
 import { useDocumentTitle } from '../routing/useDocumentTitle'
 import { availableCountries, countriesOf, matchesQuery } from '../data/filters'
 import { countryFlag } from '../data/format'
-import { deadlineOrder, fundingTypeFor } from '../data/funding'
+import { deadlineOrder, fundingTypeOf } from '../data/funding'
 import {
   FUNDING_TYPES,
   type FundingType,
@@ -287,7 +287,7 @@ export function HomePage({ records, isDevelopment }: HomePageProps) {
     () =>
       queryMatches.filter((record) => {
         if (selectedFunding.length > 0) {
-          const ft = fundingTypeFor(record.coverage)
+          const ft = fundingTypeOf(record)
           if (!ft || !selectedFunding.includes(ft)) return false
         }
         if (selectedCountries.length > 0 && !countriesOf(record).some((c) => selectedCountries.includes(c))) {
@@ -319,7 +319,7 @@ export function HomePage({ records, isDevelopment }: HomePageProps) {
           return false
         }
         if (selectedFunding.length > 0) {
-          const ft = fundingTypeFor(record.coverage)
+          const ft = fundingTypeOf(record)
           if (!ft || !selectedFunding.includes(ft)) return false
         }
         return true
@@ -475,7 +475,7 @@ export function HomePage({ records, isDevelopment }: HomePageProps) {
               <div className="finder-filter-list">
                 {FUNDING_TYPES.map((funding) => {
                   const count = recordsForFundingCounts.filter(
-                    (r) => fundingTypeFor(r.coverage) === funding,
+                    (r) => fundingTypeOf(r) === funding,
                   ).length
                   const checked = selectedFunding.includes(funding)
                   const displayLabel = funding === 'Tuition' ? 'Tuition Only' : funding

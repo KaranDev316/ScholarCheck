@@ -32,8 +32,13 @@ export function fundingTypeFor(coverage: FundingCoverage): FundingType | null {
   return null
 }
 
+/** The class the server worked out; records without one fall back to their coverage. */
+export function fundingTypeOf(record: Scholarship): FundingType | null {
+  return record.fundingType === undefined ? fundingTypeFor(record.coverage) : record.fundingType
+}
+
 export function fundingTypeLabel(record: Scholarship): string {
-  return fundingTypeFor(record.coverage) ?? 'Funding type not established'
+  return fundingTypeOf(record) ?? 'Funding type not established'
 }
 
 /** A round can be marked passed by the source check or by its calendar date. */

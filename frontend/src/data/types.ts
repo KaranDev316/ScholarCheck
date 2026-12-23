@@ -14,8 +14,22 @@ export type FactState = 'stated' | 'partial' | 'unspecified' | 'conflicting'
 export const STUDY_LEVELS = ["Bachelor's", "Master's", 'PhD', 'Research degree'] as const
 export type StudyLevel = (typeof STUDY_LEVELS)[number]
 
-export const FUNDING_TYPES = ['Fully funded', 'Tuition + stipend', 'Tuition'] as const
+export const FUNDING_TYPES = [
+  'Fully funded',
+  'Tuition + stipend',
+  'Tuition',
+  'Stipend',
+  'Partial funding',
+  'Variable funding',
+] as const
 export type FundingType = (typeof FUNDING_TYPES)[number]
+
+/** Whether a student can apply now, worked out by the server from the checked pages. */
+export interface ApplicationStatus {
+  state: 'open' | 'closed' | 'upcoming' | 'next_round_not_announced' | 'unconfirmed' | 'discontinued'
+  note: string
+  opensOn?: string | null
+}
 
 /** The three coverage facts that decide the funding-type label. */
 export const COVERAGE_KEYS = ['tuition', 'livingCosts', 'flights'] as const
@@ -133,7 +147,10 @@ export interface Scholarship {
   headline: HeadlineAward | null
   /** Primary deadline summary shown on hero and list cards. */
   deadline?: ScholarshipDeadline | null
+  applicationStatus?: ApplicationStatus | null
   coverage: FundingCoverage
+  /** The server's funding class. It also reads the published limits, which coverage alone cannot show. */
+  fundingType?: FundingType | null
   components: readonly FundingComponentView[]
   eligibility: readonly EligibilityStatement[]
   rounds: readonly RoundView[]

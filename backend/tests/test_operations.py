@@ -633,7 +633,7 @@ def test_students_see_partial_support_and_a_tentative_date_in_the_providers_word
     aid = type(component).model_validate({**component.model_dump(mode='json'), 'kind': 'tuition', 'description': 'Up to $3,200 per year.'})
     shown = public_record(record.model_copy(update={'funding_components': (aid,)}), report, datetime.now(UTC))
     assert (shown.coverage.tuition.state, shown.coverage.tuition.detail) == ('partial', 'Up to $3,200 per year.')
-    assert shown.funding_type is None and shown.coverage.flights.state == 'unspecified'
+    assert shown.funding_type == 'Partial funding' and shown.coverage.flights.state == 'unspecified'
     tentative = shown.rounds[0].model_copy(update={'date_as_published': 'Likely in December 2026'})
     deadline = _derive_deadline(record, [tentative])
     assert deadline.date is None and 'Likely in December 2026' in deadline.note

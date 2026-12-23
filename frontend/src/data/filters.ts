@@ -1,4 +1,4 @@
-import { fundingTypeFor } from './funding'
+import { fundingTypeOf } from './funding'
 import {
   FUNDING_TYPES,
   STUDY_LEVELS,
@@ -110,7 +110,7 @@ export function filterScholarships(
   return records.filter((record) => {
     if (filters.country && !countriesOf(record).includes(filters.country)) return false
     if (filters.level && !record.levels.includes(filters.level)) return false
-    if (filters.funding && fundingTypeFor(record.coverage) !== filters.funding) return false
+    if (filters.funding && fundingTypeOf(record) !== filters.funding) return false
     return matchesQuery(record, filters.q)
   })
 }

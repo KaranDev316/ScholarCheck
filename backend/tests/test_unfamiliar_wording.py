@@ -130,5 +130,5 @@ def test_a_stipend_beside_money_for_the_institution_is_not_deleted():
 @pytest.mark.parametrize('label, later', [('Third Stage registration deadline', True), ('Final stage interviews', True),
                                           ('Stage 3', True), ('First stage registration', False), ('Registration deadline', False)])
 def test_every_stage_after_the_first_is_a_later_step(label, later):
-    from app.models.public import _is_later_step
+    from app.publication.meaning import is_later_step as _is_later_step
     assert _is_later_step(label, 'scholarship') is later

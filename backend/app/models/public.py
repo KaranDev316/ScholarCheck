@@ -1,11 +1,12 @@
 """Explicit public allowlist. No evidence, snapshots or revision metadata."""
-from datetime import datetime, timezone
+from datetime import date, datetime, timezone
 import re
 from typing import Literal
 from pydantic import Field
 from app.domain.models import VARIES, DomainModel, OfficialLinks as InternalLinks
 from app.publication.facts import MaterialFacts, FactState
-from app.publication.semantics import LATER_PAPERS, LATER_STAGE
+from app.publication import meaning
+from app.publication.meaning import plain
 
 class Coverage(DomainModel):
     # partial: the award helps with this cost, but its full cover is not stated.
@@ -69,6 +70,12 @@ class PublicDeadline(DomainModel):
     note: str | None = None
     source_url: str | None = None
 
+class ApplicationStatus(DomainModel):
+    # Whether a student can apply now; never a statement about the programme itself.
+    state: Literal['open', 'closed', 'upcoming', 'next_round_not_announced', 'unconfirmed', 'discontinued'] = 'unconfirmed'
+    note: str
+    opens_on: str | None = None
+
 class PublicOpportunity(DomainModel):
     id: str
     title: str
@@ -81,6 +88,7 @@ class PublicOpportunity(DomainModel):
     currency: str | None = None
     headline: Headline | None = None
     deadline: PublicDeadline | None = None
+    application_status: ApplicationStatus | None = None
     coverage: FundingCoverage
     funding_type: str | None = None
     components: tuple[Component, ...]
@@ -131,16 +139,7 @@ def _parse_iso_deadline(text: str | None) -> str | None:
     return found.pop() if len(found) == 1 else None
 
 
-# A date for a step after applying. It belongs in the list of rounds, never in the
-# one line a student reads as "apply by".
-LATER_STEP = re.compile(r'\b(?:nominations?|supporting documents)\b', re.I)
-
-
-CLOSED = re.compile(r'\(closed\)\s*$', re.I)
-
-
-def _is_later_step(label: str, stage: str | None) -> bool:
-    return stage == 'nomination' or any(p.search(label) for p in (LATER_STEP, LATER_STAGE, LATER_PAPERS))
+CLOSED = meaning.CLOSED_LABEL
 
 
 # "Fall 2026 entry": only terms whose start is the same everywhere this catalogue covers.
@@ -159,8 +158,62 @@ def _started_entry(text: str) -> str | None:
     return said if (today.year, today.month) > (year, month) else None
 
 
-def _derive_deadline(record, rounds: list[PublicRound]) -> PublicDeadline:
+YEAR = r'\b20\d\d\b'
+
+
+def _month_passed(shown: PublicRound, today: date) -> bool:
+    """Whether "mid-March" of a round labelled 2026 is over: a day cannot be later than its round's year."""
+
+    years = re.findall(YEAR, shown.round)
+    months = [i for i, m in enumerate(meaning.MONTHS, 1) if re.search(rf'\b{m}\b', shown.date_as_published, re.I)]
+    return bool(years and months) and (int(max(years)), max(months)) < (today.year, today.month)
+
+
+def _status(record, rounds: list[PublicRound], excerpts: dict[str, str], source_state: str) -> ApplicationStatus:
+    """Open, closed or not known, from what the pages print and today's date."""
+
+    own = [r for r in rounds if not r.later_step]
+    today = meaning.today()
+    if meaning.DISCONTINUED.search(record.summary):
+        return ApplicationStatus(state='discontinued', note='The official page says that this award is no longer offered.')
+    if source_state == 'changed':
+        return ApplicationStatus(state='unconfirmed', note='The official page changed since our last full check. Confirm the dates there.')
+    live = [r for r in own if r.status != 'Closed' and not (meaning.SAYS_CLOSED.search(excerpts.get(r.id, '')) and len(own) == 1)]
+    ahead = sorted((date.fromisoformat(r.closes_on), r) for r in live if r.closes_on and date.fromisoformat(r.closes_on) >= today) \
+        if any(r.closes_on for r in live) else []
+    upcoming = None
+    for closes, r in ahead:
+        opens = meaning.opening_day(excerpts.get(r.id, ''), closes)
+        if opens and opens > today:
+            upcoming = upcoming or ApplicationStatus(state='upcoming', opens_on=opens.isoformat(), note=f'Applications open on {opens:%-d %B %Y} and close on {closes:%-d %B %Y}.')
+        elif opens or meaning.SAYS_OPEN.search(f"{r.round} {excerpts.get(r.id, '')}"):
+            return ApplicationStatus(state='open', note=f'Applications close on {closes:%-d %B %Y}.', opens_on=opens.isoformat() if opens else None)
+    if upcoming:
+        return upcoming
+    if ahead:
+        return ApplicationStatus(state='unconfirmed', note=f'Applications close on {ahead[0][0]:%-d %B %Y}. The page does not say when they open.')
+    if own and not live:
+        return ApplicationStatus(state='closed', note='The official page says that applications are closed. The next round is not confirmed.')
+    undated = [r for r in live if not r.closes_on]
+    # "Open since August" says little in December: such a page is not proof that a student can still apply.
+    recent = lambda text: all((today - d).days < 90 for d in meaning.dates_in(text))
+    if any(meaning.SAYS_OPEN.search(t) and recent(t) for t in (f"{r.round} {excerpts.get(r.id, '')}" for r in undated)):
+        return ApplicationStatus(state='open', note='The official page says that applications are open. Confirm the closing date there.')
+    if undated and all(_month_passed(r, today) for r in undated):
+        return ApplicationStatus(state='next_round_not_announced', note=f'The last published date was {undated[0].date_as_published} ({re.search(YEAR, undated[0].round).group()} round). No later round is confirmed.')
+    if live and not undated:
+        last = max(r.closes_on for r in live)
+        return ApplicationStatus(state='next_round_not_announced', note=f'The last published deadline was {date.fromisoformat(last):%-d %B %Y}. No later round is confirmed.')
+    return ApplicationStatus(state='unconfirmed', note='The official page does not settle whether applications are open. Confirm with the provider.')
+
+
+def _derive_deadline(record, rounds: list[PublicRound], source_state: str = 'matches') -> PublicDeadline:
     source_url = str(record.links.requirements_url)
+    if source_state == 'changed':
+        # Keep what was last confirmed, but never as a date to rely on.
+        known = [r.date_as_published for r in rounds if not r.later_step and r.closes_on]
+        return PublicDeadline(type='unknown', source_url=source_url, note=(
+            'The official page changed since our last full check. ' + (f'The last confirmed date was {known[0]}. ' if known else '') + 'Confirm it with the provider.'))
     own = [r for r in rounds if not r.later_step]
     if own and all(r.status == 'Closed' for r in own):
         return PublicDeadline(type='varies', source_url=source_url, note=(
@@ -206,21 +259,37 @@ def _countries(destinations) -> tuple[str, tuple[str, ...]]:
     return (', '.join(names) if len(names) <= 3 else MULTIPLE), names
 
 
+def _current(rounds: list[PublicRound]) -> list[PublicRound]:
+    """Without rounds more than a year older than the newest: pages keep them by mistake."""
+
+    dated = [r.closes_on for r in rounds if r.closes_on]
+    if len(rounds) < 2:
+        return rounds
+    newest = max([meaning.today().isoformat(), *dated])
+    kept = [r for r in rounds if not r.closes_on or int(newest[:4]) - int(r.closes_on[:4]) <= 1]
+    return kept or rounds
+
+
 def public_record(record, report, checked_at, source_state='matches'):
     facts = report.facts
     def value(key):
         fact = facts.find(key)
         return fact.value if fact and fact.state is FactState.STATED else None
-    coverage = {}
+    def excerpt(key):
+        fact = facts.find(key)
+        return '\n'.join(r.excerpt for r in fact.readings) if fact else ''
+    # The whole record's words: a limit stated once ("only a contribution") applies to the benefit it names.
+    words = ' '.join([record.summary, *(meaning.benefit_text(c) for c in record.funding_components)])
+    coverage, varies, limited = {}, False, False
     for field, expected, kind in [('tuition', 'full tuition', 'tuition'), ('living_costs', 'living costs', 'living_support'), ('flights', 'flights', 'travel')]:
-        supported = any(c.kind.value == kind and c.status.value == 'specified' and value(f'component:{c.id}.coverage') == expected for c in record.funding_components)
-        helps = next((c for c in record.funding_components if c.kind.value == kind and c.status.value != 'unspecified' and c.description), None)
-        coverage[field] = (Coverage(state='stated') if supported else
-                           Coverage(state='partial', detail=helps.description) if helps else Coverage())
+        covered = {c.id for c in record.funding_components if value(f'component:{c.id}.coverage') == expected}
+        state, detail, changes, short = meaning.cover(record.funding_components, kind, covered, words)
+        coverage[field] = Coverage(state=state, detail=plain(detail))
+        varies = varies or changes
+        limited = limited or short
+    limited = limited or any(meaning.is_limited(c) for c in record.funding_components if c.kind.value == 'other' and 'full' in (c.description or ''))
     cov = FundingCoverage(**coverage)
-    funding_type = ('Fully funded' if all(v.state == 'stated' for v in coverage.values()) else
-                    'Tuition + stipend' if cov.tuition.state == cov.living_costs.state == 'stated' else
-                    'Tuition' if cov.tuition.state == 'stated' else None)
+    funding_type = meaning.funding_class({k: v.state for k, v in coverage.items()}, varies, limited)
     components = []
     for c in record.funding_components:
         year = value(f'component:{c.id}.rate_year')
@@ -229,7 +298,7 @@ def public_record(record, report, checked_at, source_state='matches'):
             amount=(f'{c.amount:,f}' if c.amount is not None else None),
             currency=c.currency,
             basis='; '.join(x for x in [c.period, f'{year} rate' if year else None] if x) or None,
-            note=c.description, conditions=c.conditions))
+            note=plain(c.description), conditions=tuple(plain(x) for x in c.conditions)))
     rounds = []
     for r in record.rounds:
         deadline = value(f'round:{r.id}.deadline')
@@ -239,19 +308,21 @@ def public_record(record, report, checked_at, source_state='matches'):
         rounds.append(PublicRound(id=r.id, round=r.label, date_as_published=deadline or 'Not stated',
             status='Closed' if CLOSED.search(r.label) else 'Deadline published' if closes_on else 'Confirm with provider',
             note='; '.join(x for x in [r.route, stage] if x),
-            closes_on=closes_on, later_step=_is_later_step(r.label, stage)))
+            closes_on=closes_on, later_step=meaning.is_later_step(r.label, stage, excerpt(f'round:{r.id}.deadline'))))
+    rounds = _current(rounds)
     # A small extra (a family allowance) must not stand in for a main benefit of
     # the same kind whose amount the source only gives as "up to".
     main = [c for i, c in enumerate(components) if c.amount and not any(
         earlier.label == c.label and not earlier.amount for earlier in components[:i])]
     headline = next((Headline(component=c.label, amount=c.amount, currency=c.currency, basis=c.basis or '') for c in main), None)
-    deadline_info = _derive_deadline(record, rounds)
+    deadline_info = _derive_deadline(record, rounds, source_state)
+    status = _status(record, rounds, {r.id: excerpt(f'round:{r.id}.deadline') or excerpt(f'round:{r.id}.label') for r in record.rounds}, source_state)
     country, countries = _countries(record.destinations)
     return PublicOpportunity(id=record.id, title=record.scheme_name, provider=record.funder,
         country=country, countries=countries,
         levels=tuple(dict.fromkeys(LEVELS[p.degree_level.value] for p in record.programmes)),
-        summary=record.summary, currency=headline.currency if headline else None, headline=headline, deadline=deadline_info, coverage=cov, funding_type=funding_type,
-        components=tuple(components), eligibility=tuple(Eligibility(id=r.id, statement=r.requirement) for r in record.eligibility_rules),
+        summary=plain(record.summary), currency=headline.currency if headline else None, headline=headline, deadline=deadline_info, application_status=status, coverage=cov, funding_type=funding_type,
+        components=tuple(components), eligibility=tuple(Eligibility(id=r.id, statement=plain(r.requirement)) for r in record.eligibility_rules),
         rounds=tuple(rounds), application=Application(note='Confirm the route and deadlines for your circumstances with the official provider.'),
         links=Links(summary=str(record.links.summary_url),requirements=str(record.links.requirements_url),portal=str(record.links.portal_url)),
         source_check=SourceCheck(checked_at=checked_at.isoformat(), result=source_state))

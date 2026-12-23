@@ -20,7 +20,7 @@ import {
   sourceResultText,
 } from '../data/format'
 import { countriesOf } from '../data/filters'
-import { fundingTypeFor, isOpenRound } from '../data/funding'
+import { fundingTypeOf, isOpenRound } from '../data/funding'
 import { COVERAGE_KEYS, COVERAGE_LABELS, type Scholarship } from '../data/types'
 import { readHashParams, replaceHashParams } from '../routing/hashParams'
 import { useDocumentTitle } from '../routing/useDocumentTitle'
@@ -231,7 +231,7 @@ export function ScholarshipPage({ record, isDevelopment }: ScholarshipPageProps)
   const [reportOpen, setReportOpen] = useState(false)
   const [toast, setToast] = useState('')
 
-  const fundingType = fundingTypeFor(record.coverage)
+  const fundingType = fundingTypeOf(record)
   const upcomingRound = record.rounds.find((round) => isOpenRound(round))
   const deadline = formatDeadline(record.deadline)
   const applyAction = applicationAction(record)
@@ -584,6 +584,9 @@ export function ScholarshipPage({ record, isDevelopment }: ScholarshipPageProps)
                     {deadline.badgeLabel}
                   </span>
                 </div>
+                {record.applicationStatus && record.applicationStatus.state !== 'unconfirmed' ? (
+                  <p className="small">{record.applicationStatus.note}</p>
+                ) : null}
                 {deadline.note ? <p className="small muted">{deadline.note}</p> : null}
               </div>
 

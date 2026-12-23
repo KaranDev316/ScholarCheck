@@ -1,5 +1,5 @@
 import { countryFlag, formatAward, formatDate, formatDeadline, sourceResultText } from '../data/format'
-import { fundingTypeFor } from '../data/funding'
+import { fundingTypeOf } from '../data/funding'
 import type { Scholarship } from '../data/types'
 import { scholarshipHref } from '../routing/routes'
 import { TagChip } from './Chips'
@@ -96,7 +96,7 @@ export function Card({
   isSaved = false,
   onToggleSave,
 }: CardProps) {
-  const fundingType = fundingTypeFor(record.coverage)
+  const fundingType = fundingTypeOf(record)
   const href = scholarshipHref(record.id)
   const deadline = formatDeadline(record.deadline)
   const award = record.headline
