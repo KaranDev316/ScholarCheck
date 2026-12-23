@@ -1,6 +1,8 @@
 /* Operator view. Tokens only; the public pages do not load this file. */
 .ops { padding-block: var(--space-8); }
 .ops section { padding: var(--space-6) 0; }
+.ops section > h2 { margin-bottom: var(--space-4); }
+.ops section > p { margin-top: var(--space-3); }
 .ops-head { display: flex; flex-wrap: wrap; gap: var(--space-4); justify-content: space-between; align-items: flex-start; }
 .ops-head p { max-width: var(--reading-max); margin: 0; }
 .ops-buttons { display: flex; gap: var(--space-2); }

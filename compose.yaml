@@ -22,11 +22,15 @@ services:
       CORS_ALLOWED_ORIGINS: ${PUBLIC_ORIGIN:?Set PUBLIC_ORIGIN}
       CONTACT_EMAIL: ${CONTACT_EMAIL:?Set CONTACT_EMAIL}
       REPORT_HASH_KEY: ${REPORT_HASH_KEY:?Set REPORT_HASH_KEY}
+      # Opens #operations. Empty keeps it closed; use at least 24 random characters.
+      OPERATOR_TOKEN: ${OPERATOR_TOKEN:-}
       # Optional: lets a live pipeline run through this service use a model
       # adapter. Empty values leave extraction/checking unconfigured.
       OPENAI_API_KEY: ${OPENAI_API_KEY:-}
       EXTRACT_MODEL: ${EXTRACT_MODEL:-}
       CHECK_MODEL: ${CHECK_MODEL:-}
+      EXTRACT_EFFORT: ${EXTRACT_EFFORT:-}
+      CHECK_EFFORT: ${CHECK_EFFORT:-}
       EXTRACT_COMMAND: ${EXTRACT_COMMAND:-}
       CHECK_COMMAND: ${CHECK_COMMAND:-}
     depends_on:
@@ -38,12 +42,34 @@ services:
     restart: unless-stopped
     profiles: [monitoring]
     build: .
-    command: [python, -m, app.monitoring.worker, cgsd-doctoral, --loop]
+    # Rechecks every published record when it is due; safe to start twice.
+    command: [python, -m, app.monitoring.worker, --loop]
     environment:
       DATABASE_URL: postgresql://scholarcheck:${POSTGRES_PASSWORD}@database/scholarcheck
       OPENAI_API_KEY: ${OPENAI_API_KEY:-}
       EXTRACT_MODEL: ${EXTRACT_MODEL:-}
       CHECK_MODEL: ${CHECK_MODEL:-}
+      EXTRACT_EFFORT: ${EXTRACT_EFFORT:-}
+      CHECK_EFFORT: ${CHECK_EFFORT:-}
+      EXTRACT_COMMAND: ${EXTRACT_COMMAND:-}
+      CHECK_COMMAND: ${CHECK_COMMAND:-}
+    depends_on:
+      database:
+        condition: service_healthy
+    volumes:
+      - audits:/srv/backend/var
+  ingest:
+    profiles: [ingest]
+    build: .
+    # Run on demand: docker compose run --rm ingest
+    command: [sh, -c, python -m app.ingest register && python -m app.ingest run]
+    environment:
+      DATABASE_URL: postgresql://scholarcheck:${POSTGRES_PASSWORD}@database/scholarcheck
+      OPENAI_API_KEY: ${OPENAI_API_KEY:-}
+      EXTRACT_MODEL: ${EXTRACT_MODEL:-}
+      CHECK_MODEL: ${CHECK_MODEL:-}
+      EXTRACT_EFFORT: ${EXTRACT_EFFORT:-}
+      CHECK_EFFORT: ${CHECK_EFFORT:-}
       EXTRACT_COMMAND: ${EXTRACT_COMMAND:-}
       CHECK_COMMAND: ${CHECK_COMMAND:-}
     depends_on:

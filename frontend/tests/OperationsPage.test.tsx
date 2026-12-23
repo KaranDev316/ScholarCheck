@@ -99,6 +99,16 @@ describe('operations page', () => {
     expect(screen.getByRole('row', { name: /held award/i })).toHaveTextContent('Claim not supported')
   })
 
+  it('shows why a waiting candidate cannot be read', async () => {
+    const blocked = { ...CANDIDATE, state: 'queued', failure_category: null, failure_reason: 'The site answered 403.' }
+    serve({ '/candidates': () => Response.json({ candidates: [blocked] }) })
+    render(<OperationsPage />)
+    await signIn()
+    const row = await screen.findByRole('row', { name: /held award/i })
+    expect(row).toHaveTextContent('Source check failed')
+    expect(row).toHaveTextContent('The site answered 403.')
+  })
+
   it('retries a held candidate and rechecks a record without offering to publish', async () => {
     const fetcher = serve()
     render(<OperationsPage />)

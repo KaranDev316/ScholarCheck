@@ -43,7 +43,7 @@ browser console before announcing.
 - [ ] B2. Domain and HTTPS → set `PUBLIC_ORIGIN` and `CORS_ALLOWED_ORIGINS`
 - [ ] B3. Real contact address → set `CONTACT_EMAIL` (the footer link stays hidden until it is set)
 - [ ] B4. `POSTGRES_PASSWORD` and a fresh `REPORT_HASH_KEY` for production (do not reuse the local one)
-- [ ] B5. Deploy, run `python -m app.manage init` and `publish-launch`, then
+- [ ] B5. Deploy, run `python -m app.manage init` and `publish-catalogue`, then
       `scripts/smoke.py https://<origin> --report --require-contact`
 - [ ] B6. Backups: schedule a `pg_dump` and test restoring it once
 
@@ -54,7 +54,7 @@ browser console before announcing.
    `DATABASE_URL`, `FRONTEND_DIST`, `CORS_ALLOWED_ORIGINS=https://<origin>`,
    `CONTACT_EMAIL`, a new random `REPORT_HASH_KEY` (`python -c "import secrets; print(secrets.token_hex(32))"`).
 3. `cd frontend && npm ci && npm run build`
-4. `cd backend && pip install -e . && python -m app.manage init && python -m app.manage publish-launch`
+4. `cd backend && pip install -e . && python -m app.manage init && python -m app.manage publish-catalogue`
 5. Start `uvicorn app.main:app --host 127.0.0.1 --port 8000 --no-proxy-headers` behind a
    TLS proxy (Caddy or nginx) for the origin.
 6. `python scripts/smoke.py https://<origin> --report --require-contact`

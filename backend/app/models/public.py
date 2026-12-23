@@ -92,15 +92,24 @@ COUNTRIES = {'CA': 'Canada', 'AU': 'Australia', 'DE': 'Germany'}
 LEVELS = {'doctoral': 'PhD', 'bachelor': "Bachelor's", 'research_master': "Master's", 'taught_master': "Master's"}
 
 
+FULL_DATE = re.compile(r'\b(?:(\d{1,2})(?:st|nd|rd|th)? ([A-Za-z]{3,9})\.?,? (\d{4})|([A-Za-z]{3,9})\.? (\d{1,2})(?:st|nd|rd|th)?,? (\d{4}))\b')
+TENTATIVE = re.compile(r'\b(?:likely|estimated?|approximate(?:ly)?|expected|tentative|tbc|usually)\b', re.I)
+
+
 def _parse_iso_deadline(text: str | None) -> str | None:
-    if not text or not re.fullmatch(r'\d{1,2} [A-Za-z]+ \d{4}', text.strip()):
+    """The one complete date a published deadline states; a tentative or partial one is not fixed."""
+    if not text or TENTATIVE.search(text):
         return None
-    for fmt in ('%d %B %Y', '%d %b %Y'):
-        try:
-            return datetime.strptime(text.strip(), fmt).date().isoformat()
-        except ValueError:
-            continue
-    return None
+    found = set()
+    for d1, m1, y1, m2, d2, y2 in FULL_DATE.findall(text):
+        for fmt in ('%d %b %Y', '%d %B %Y'):
+            try:
+                month = (m1 or m2)
+                month = 'Sep' if month.casefold() == 'sept' else month
+                found.add(datetime.strptime(f'{d1 or d2} {month} {y1 or y2}', fmt).date().isoformat())
+            except ValueError:
+                continue
+    return found.pop() if len(found) == 1 else None
 
 
 def _derive_deadline(record, rounds: list[PublicRound]) -> PublicDeadline:
@@ -115,7 +124,7 @@ def _derive_deadline(record, rounds: list[PublicRound]) -> PublicDeadline:
         return PublicDeadline(type='fixed', date=chosen, source_url=source_url)
 
     combined = ' '.join(f'{r.round} {r.note}' for r in rounds).casefold()
-    if 'institution' in combined or 'university' in combined:
+    if 'institution' in combined or re.search(r'(?:^|; )(?:university|nomination)(?: |$)', combined):
         return PublicDeadline(
             type='varies',
             note="Set by your institution. Confirm with your university's graduate office.",
@@ -157,7 +166,7 @@ def public_record(record, report, checked_at):
         deadline = value(f'round:{r.id}.deadline')
         stage = value(f'round:{r.id}.stage')
         # No year -> no inference of an open round. Client only ages complete dates.
-        dated = bool(deadline and re.fullmatch(r'\d{1,2} [A-Za-z]+ \d{4}', deadline))
+        dated = _parse_iso_deadline(deadline) is not None
         rounds.append(PublicRound(id=r.id, round=r.label, date_as_published=deadline or 'Not stated',
             status='Deadline published' if dated else 'Confirm with provider',
             note='; '.join(x for x in [r.route, stage] if x)))

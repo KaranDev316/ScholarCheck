@@ -38,8 +38,10 @@ def read_pack(path: Path):
 
 def load(conn, directory: Path = DIRECTORY) -> list[str]:
     """Publish records the database does not have; never replace a newer revision."""
-    names = []
-    for path in sorted(directory.glob('*.json')):
+    names, paths = [], sorted(directory.glob('*.json'))
+    if not paths:
+        raise SystemExit(f'No checked records in {directory}. Run export-catalogue where the records were published.')
+    for path in paths:
         record, report, snapshots = read_pack(path)
         if conn.execute("SELECT 1 FROM publication_state WHERE opportunity_id = %s AND assurance = 'source_checked'", (record.id,)).fetchone():
             continue

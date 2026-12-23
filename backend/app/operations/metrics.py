@@ -26,7 +26,7 @@ def pipeline_metrics(conn, cohort: str | None = None, now: datetime | None = Non
 
     discovered, fetched, proposed, published = one(f"""
         SELECT count(*),
-               count(*) FILTER (WHERE EXISTS (SELECT 1 FROM candidate_attempts a WHERE a.candidate_id = c.id AND a.fetched)),
+               count(*) FILTER (WHERE c.source_status = 'accessible' OR EXISTS (SELECT 1 FROM candidate_attempts a WHERE a.candidate_id = c.id AND a.fetched)),
                count(*) FILTER (WHERE EXISTS (SELECT 1 FROM candidate_attempts a WHERE a.candidate_id = c.id AND a.proposal IS NOT NULL)),
                count(*) FILTER (WHERE EXISTS (SELECT 1 FROM candidate_attempts a WHERE a.candidate_id = c.id AND a.outcome = 'published'))
         FROM candidates c WHERE {mine}""")

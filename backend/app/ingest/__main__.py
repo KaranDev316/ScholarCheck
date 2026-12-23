@@ -7,7 +7,7 @@ from pathlib import Path
 
 import psycopg
 
-from app.ingest.queue import DuplicateCandidate, claim, load_candidates, process, register
+from app.ingest.queue import DuplicateCandidate, check_source, claim, load_candidates, process, register
 from app.operations.actions import retry_candidate
 from app.publication.model_pass import configured_pass
 
@@ -41,6 +41,7 @@ def main():
     run.add_argument('--id')
     actions.add_parser('retry').add_argument('id', nargs='+')
     actions.add_parser('list')
+    actions.add_parser('check-sources', help='fetch every waiting candidate without using a model').add_argument('--file', type=Path, default=DEFAULT_FILE)
     args = parser.parse_args()
     dsn = os.environ['DATABASE_URL']
     if args.action == 'run':
@@ -57,6 +58,11 @@ def main():
                     print(candidate.id, 'registered' if register(conn, candidate) else 'already registered')
                 except DuplicateCandidate as error:
                     print('duplicate:', error)
+        elif args.action == 'check-sources':
+            waiting = {row[0] for row in conn.execute("SELECT id FROM candidates WHERE state IN ('discovered', 'queued')")}
+            for candidate in load_candidates(args.file):
+                if candidate.id in waiting:
+                    print(candidate.id, *(x for x in check_source(conn, candidate) if x), sep='\t', flush=True)
         elif args.action == 'retry':
             for name in args.id:
                 print(name, 'queued' if retry_candidate(conn, name, 'cli') else 'not waiting for a retry')

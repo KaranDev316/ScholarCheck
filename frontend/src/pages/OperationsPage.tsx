@@ -74,11 +74,11 @@ function OutcomeChip({ outcome }: { outcome: string | null }) {
 }
 
 function Problem({ category, detail }: { category: string | null; detail: string | null }) {
-  if (!category) return <span className="muted small">None</span>
-  const known = CATEGORIES[category]
+  if (!category && !detail) return <span className="muted small">None</span>
+  const known = category ? CATEGORIES[category] : undefined
   return (
     <div className="ops-problem">
-      <strong>{known?.label ?? category}</strong>
+      <strong>{known?.label ?? category ?? 'Source check failed'}</strong>
       {known && <p className="small">{known.action}</p>}
       {detail && <p className="small muted ops-reason">{detail}</p>}
     </div>

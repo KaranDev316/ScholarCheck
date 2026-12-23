@@ -226,6 +226,32 @@ def _state(conn, candidate_id: str, state: str, **changes) -> None:
         conn.execute(f'UPDATE candidates SET {names} WHERE id = %(id)s', {**fields, 'id': candidate_id})
 
 
+def check_source(conn: psycopg.Connection, candidate: Candidate, *, fetch=None,
+                 audit_root: Path = Path('var/ingest')) -> tuple[str, str | None]:
+    """Whether a waiting candidate's pages can be read and name the award. Uses no model."""
+
+    fetch = fetch or (lambda url: collect(url, allowed_hosts=APPROVED_SOURCE_HOSTS))
+    status, problem = 'accessible', None
+    try:
+        bodies = []
+        for url in candidate.urls:
+            artifact = fetch(url)
+            try:
+                write_artifact(artifact, audit_root / 'snapshots')
+            except SnapshotExists as exists:
+                if not exists.same_text:
+                    raise
+            bodies.append(page_names(artifact.snapshot.body))
+        if not any(page_names(candidate.source_name) in body for body in bodies):
+            status, problem = 'unreadable', f'the page does not name {candidate.source_name!r}'
+    except (FetchFailed, FetchRefused) as error:
+        status, problem = SOURCE_STATUS.get(classify(error), 'unknown'), str(error)
+    with conn.transaction():
+        conn.execute("""UPDATE candidates SET source_status = %s, failure_reason = %s, updated_at = now()
+                        WHERE id = %s AND state IN ('discovered', 'queued')""", (status, problem, candidate.id))
+    return status, problem
+
+
 class _Progress:
     """An adapter wrapper that records how far a candidate has got."""
 
@@ -342,5 +368,5 @@ def attempt_measures(audit: Path) -> dict:
             'tokens': (usage.get('totals') or {}).get('total_tokens')}
 
 
-__all__ = ['Candidate', 'DuplicateCandidate', 'claim', 'classify', 'hold_category', 'load_candidates',
+__all__ = ['Candidate', 'DuplicateCandidate', 'check_source', 'claim', 'classify', 'hold_category', 'load_candidates',
            'process', 'register', 'requeue', 'retained', 'text_key', 'url_key']

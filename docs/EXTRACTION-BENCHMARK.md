@@ -150,3 +150,31 @@ are in `results.jsonl` and `summary.md` of the run.
    wrong year, wrong award) and measure how many it rejects.
 3. Then remove the id slip and unused-evidence failures in code. Doing this
    first would raise the publish rate without making records more accurate.
+
+## Checker test on known mistakes (23 December 2026)
+
+A checker that approves everything looks perfect on correct records, so `checker_probe` damages the
+three verified references one way at a time (wrong stage, invented restriction, a stated deadline
+called "not stated", and so on) and counts how many the checker refuses.
+
+| Checker | First instructions (18 damaged) | Revised instructions (17 damaged) |
+|---|---|---|
+| gpt-4.1-2025-04-14 | 11 | not run |
+| gpt-5.4-mini-2026-03-17 | 17 | 17 |
+| gpt-5.4-2026-03-05 | 16 | 17 |
+
+Two damaged cases were invalid in the first round, because the altered claim was still true: one was
+removed and one corrected. The instructions were revised on these same records, so 17 of 17 is not an
+unseen result. gpt-5.4-mini also objected to 13 fields of the undamaged CGRS D record and gpt-5.4 to
+3, mostly correctly, so gpt-5.4 is the recommended checker. It showed that the first three
+published records have faults: UdeM's page states Canadian dollars, and the UdeM and Sydney awards are
+not limited to the doctoral study recorded.
+
+## New extraction protocol: not yet measured
+
+The model now writes each value once and code compiles the proposal, and policy
+`s01.publication.4` needs every "not stated" field confirmed. Eight development candidates were run
+once: none was published. The run exposed four defects, since fixed (French decimals, percentages
+given as amounts, over-long routes, a refused repair discarding the first decision). The rerun could
+not start because the model account ran out of credit. There is therefore no "after" figure, and the
+`unseen` cohort in `content/candidates.json` has not been extracted.

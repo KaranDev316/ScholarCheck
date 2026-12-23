@@ -10,7 +10,7 @@ from fastapi.testclient import TestClient
 from app.collect.snapshot import FetchFailed, FetchRefused, load_artifact, snapshot_id
 from app.config import Settings
 from app.ingest.queue import (
-    MAX_AUTOMATIC_RETRIES, Candidate, DuplicateCandidate, claim, load_candidates, process, register, requeue,
+    MAX_AUTOMATIC_RETRIES, Candidate, DuplicateCandidate, check_source, claim, load_candidates, process, register, requeue,
 )
 from app.main import create_app
 from app.monitoring.changes import is_material
@@ -198,6 +198,18 @@ def test_running_out_of_credit_is_named_and_not_retried(conn, tmp_path):
     assert row(conn, 'failure_category, next_attempt_at, source_status') == ('model_quota', None, 'accessible')
 
 
+def test_a_source_can_be_checked_without_a_model(conn, tmp_path):
+    register(conn, AWARD)
+    assert check_source(conn, AWARD, fetch=lambda _: page(), audit_root=tmp_path) == ('accessible', None)
+    assert check_source(conn, AWARD, fetch=lambda _: page('Moved. ' * 80), audit_root=tmp_path)[0] == 'unreadable'
+    def gone(_):
+        raise FetchFailed('404', kind='not_found')
+    assert check_source(conn, AWARD, fetch=gone, audit_root=tmp_path)[0] == 'not_found'
+    assert row(conn, 'state, attempts, source_status') == ('queued', 0, 'not_found')
+    check_source(conn, AWARD, fetch=lambda _: page(), audit_root=tmp_path)
+    assert [s['count'] for s in pipeline_metrics(conn)['funnel']] == [1, 1, 0, 0]
+
+
 # --------------------------------------------------------------- monitoring
 @pytest.fixture
 def live(conn, tmp_path):
@@ -291,6 +303,13 @@ def test_a_model_outage_during_a_change_is_a_retryable_failure(live, tmp_path):
     assert recheck(live, tmp_path, BODY.replace('$40,000', '$45,000'), extractor=Extractor(ModelUnavailable('down')),
                    checker=supported_checker) == 'failed'
     assert published(live)[0] == 1
+
+
+def test_new_rules_without_a_model_do_not_make_an_unchanged_source_look_stale(live, tmp_path):
+    live.execute("UPDATE publication_state SET validation_policy_version = 's01.publication.3'")
+    assert recheck(live, tmp_path, extractor=Extractor(ModelQuotaExhausted('no credit')), checker=supported_checker) == 'unchanged'
+    assert row(live, 'last_category, last_success_at IS NOT NULL', 'monitor_state', 'opportunity_id') == ('rules_changed', True)
+    assert published(live) == (1, 'source_checked', 'needs_recheck')
 
 
 def test_the_dispatcher_covers_every_record_once_and_cannot_overlap(live, test_dsn, tmp_path):
@@ -395,3 +414,18 @@ def test_the_schema_can_be_applied_again_without_losing_data(live):
     from app.storage.opportunities import create_schema
     create_schema(live)
     assert published(live)[0] == 1 and row(live, 'state')[0] == 'published'
+
+
+@pytest.mark.parametrize('text,expected', [
+    ('10 September 2027', '2027-09-10'), ('February 1, 2027', '2027-02-01'), ('Friday, 06 November 2026', '2026-11-06'),
+    ('1 December 2026 before 5:00 pm PT', '2026-12-01'), ('Likely in December 2026', None), ('31 August', None),
+    ('Likely 1 March 2027', None), ('1 March 2027 or 1 September 2027', None), (None, None)])
+def test_only_one_complete_firm_date_becomes_a_fixed_deadline(text, expected):
+    from app.models.public import _parse_iso_deadline
+    assert _parse_iso_deadline(text) == expected
+
+
+def test_loading_an_empty_catalogue_is_an_error_not_a_quiet_success(conn, tmp_path):
+    from app.publication.catalogue import load
+    with pytest.raises(SystemExit, match='No checked records'):
+        load(conn, tmp_path)

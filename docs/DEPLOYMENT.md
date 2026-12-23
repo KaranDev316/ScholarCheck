@@ -35,7 +35,7 @@ workspace, so this container build has not been executed here):
 docker compose build
 docker compose up -d database
 docker compose run --rm web python -m app.manage init
-docker compose run --rm web python -m app.manage publish-launch
+docker compose run --rm web python -m app.manage publish-catalogue
 docker compose up -d web
 ```
 
@@ -45,18 +45,20 @@ app.publication.pipeline ...` uses the same extraction/checking configuration as
 the worker. Empty values leave the adapters unconfigured, and a changed page is
 then retained and held rather than published.
 
-The launch command validates the recorded CGRS D proposal and separate
-adjudications, rebuilds the report with its actual recorded check time, runs
-policy `s01.publication.3`, and publishes atomically. It is idempotent for an
-identical record/report/snapshot set. It does not refresh a source or invent a
-new check date. RMIT's finding stays in the register and blocks publication.
-The launch inputs are retained in `content/publication/cgrs-d/complete-run/`.
+`publish-catalogue` loads `content/catalogue/*.json`, runs the current publication
+policy again on each record and its retained pages, and skips records the database
+already has. It does not refresh a source or invent a check date.
+
+**Not ready yet:** `content/catalogue` is empty, so this command currently stops with an
+error and a new deployment has no records. The first three records were approved under
+`s01.publication.3`, which the current policy (`s01.publication.4`) does not accept.
+Extract them again, then run `export-catalogue` and commit the files.
 
 For a native deployment, run `npm ci && npm run build` in `frontend`, install
 `backend` from `pyproject.toml`, set `DATABASE_URL`, `APP_ENV=production`,
 `FRONTEND_DIST` to the absolute `frontend/dist` path, `CONTACT_EMAIL`,
 `REPORT_HASH_KEY` and `CORS_ALLOWED_ORIGINS` to the actual origin. Run
-`python -m app.manage init`, then `python -m app.manage publish-launch` from
+`python -m app.manage init`, then `python -m app.manage publish-catalogue` from
 `backend`, and serve `app.main:app` with Uvicorn. Pass `--no-proxy-headers` as
 the image does: without it Uvicorn trusts `X-Forwarded-For` from loopback
 proxies, which changes what the report rate limit keys on.

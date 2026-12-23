@@ -66,7 +66,7 @@ The loader is repeatable and refuses to overwrite a source-checked record.
 Fixtures remain unpublished. Every public opportunity endpoint reads only
 published revisions, including in development. To publish the audited launch
 records (CGRS D, the UdeM doctoral exemption and the Sydney RTP stipend) in a
-configured database, run `.venv/bin/python -m app.manage publish-launch` from
+configured database, run `.venv/bin/python -m app.manage publish-catalogue` from
 `backend`. RMIT remains held. See [deployment and
 monitoring instructions](docs/DEPLOYMENT.md).
 
@@ -172,3 +172,7 @@ pg_ctl -D var/postgres-local -l var/postgres-local.log -o '-h 127.0.0.1 -p 55432
 
 This cluster uses trust authentication for local development only; do not expose
 it on a public interface or use that configuration for a production database.
+
+## Operations
+
+The candidate queue, monitoring, operator page and measures are described in `docs/OPERATIONS.md`.

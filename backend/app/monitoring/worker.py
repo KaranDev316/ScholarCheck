@@ -87,6 +87,8 @@ def monitor(conn, opportunity_id, *, fetch=None, extractor=None, checker=None,
         identifier = uuid4()
         audit = audit_root / str(identifier)
         outcome, category, reasons, detail, hashes, proposal = 'failed', None, [], '', {}, None
+        same_text = moved = False
+        rules_note = f'It was checked under {checked_policy} and still needs a full recheck under {POLICY_VERSION}.'
         try:
             snapshots, moved = [], {}
             for url in sorted(old):
@@ -113,7 +115,7 @@ def monitor(conn, opportunity_id, *, fetch=None, extractor=None, checker=None,
                 outcome, detail = 'unchanged', 'The source text is unchanged.'
                 if outdated:
                     category = 'rules_changed'
-                    detail += f' The record was checked under {checked_policy} and needs a full recheck under {POLICY_VERSION}.'
+                    detail += ' ' + rules_note
             elif not same_text and not material and not outdated:
                 outcome, detail = 'immaterial', 'The page changed, but not in anything the record relies on.'
             elif last_outcome == 'held' and hashes == previous_hashes and not force and held_attempts > HELD_RETRIES:
@@ -143,6 +145,11 @@ def monitor(conn, opportunity_id, *, fetch=None, extractor=None, checker=None,
             outcome = 'held' if category == 'extraction' else 'failed'
             reasons = list(getattr(exc, 'problems', None) or [describe(exc) if category != 'internal' else type(exc).__name__])
             detail = 'The published version is unchanged. ' + FAILURE_DETAIL.get(category, 'The recheck could not finish.')
+            if same_text and not moved and category in ('model_unavailable', 'model_quota'):
+                # The source was read and still says what was published. Only the
+                # recheck under newer rules could not run.
+                outcome, category = 'unchanged', 'rules_changed'
+                detail = f'The source text is unchanged. {rules_note} The model service was not available for it.'
             if category == 'internal':
                 log.exception('monitoring %s failed', opportunity_id)
         if outcome == 'held' and (audit / 'proposal.json').exists():
