@@ -1,0 +1,497 @@
+{
+ "what": "Unseen official pages, chosen at random before any model read them.",
+ "name": "release-20261223",
+ "seed": 20261223,
+ "chosen_at": "2026-12-23T17:38:23+00:00",
+ "cases": [
+  {
+   "id": "auckland-kool-family-nursing-award",
+   "name": "Kool Family Nursing Award",
+   "provider": "University of Auckland",
+   "country": "NZ",
+   "official_url": "https://www.auckland.ac.nz/en/study/scholarships-and-awards/find-a-scholarship/kool-family-nursing-award-953-fmhs.html",
+   "source_name": "Kool Family Nursing Award",
+   "target": "Kool Family Nursing Award (University of Auckland)",
+   "text_sha256": "d683cda414119769f13c11d8291521ee62c77f73d18e935b93f852836c3e3940",
+   "expected": "publish"
+  },
+  {
+   "id": "edinburgh-carnegie-education-fund-carnegie-masters-grant",
+   "name": "Carnegie Education Fund: Carnegie Masters Grant",
+   "provider": "University of Edinburgh",
+   "country": "GB",
+   "official_url": "https://registryservices.ed.ac.uk/scholarships-and-student-funding/prospective-postgraduates/funding-for-uk-students/uk-government",
+   "source_name": "Carnegie Education Fund: Carnegie Masters Grant",
+   "target": "Carnegie Education Fund: Carnegie Masters Grant (University of Edinburgh)",
+   "text_sha256": "366307eac33fbc4f85046ea0221a2fac2c49a3742c3b06b59395c316726f9cf6",
+   "expected": "publish"
+  },
+  {
+   "id": "auckland-murray-scholarship-in-mechanical-engineering",
+   "name": "Murray Scholarship in Mechanical Engineering",
+   "provider": "University of Auckland",
+   "country": "NZ",
+   "official_url": "https://www.auckland.ac.nz/en/study/scholarships-and-awards/find-a-scholarship/murray-scholarship-in-mechanical-engineering-605-eng.html",
+   "source_name": "Murray Scholarship in Mechanical Engineering",
+   "target": "Murray Scholarship in Mechanical Engineering (University of Auckland)",
+   "text_sha256": "296a78e8783d9f7510265a0a0c2449a75c61a5fa7e0bda0d330b52fd71bbeada",
+   "expected": "publish"
+  },
+  {
+   "id": "uq-a-b-walkom-scholarship",
+   "name": "A.B. Walkom Scholarship",
+   "provider": "The University of Queensland",
+   "country": "AU",
+   "official_url": "https://scholarships.uq.edu.au/scholarship/ab-walkom-scholarship",
+   "source_name": "A.B. Walkom Scholarship",
+   "target": "A.B. Walkom Scholarship (The University of Queensland)",
+   "text_sha256": "8fa4db7c807a9111c0e3106e5658dfcbd0cd7fc34f4c11145cc454bbb68cb48f",
+   "expected": "publish"
+  },
+  {
+   "id": "utoronto-autism-scholars-awards",
+   "name": "Autism Scholars Awards",
+   "provider": "University of Toronto",
+   "country": "CA",
+   "official_url": "https://www.sgs.utoronto.ca/awards/autism-scholars-awards/",
+   "source_name": "Autism Scholars Awards",
+   "target": "Autism Scholars Awards (University of Toronto)",
+   "text_sha256": "ee43bdcd33c10c0c8232d306820d77438b30a1670f77c307dd91fea4e13060f0",
+   "expected": "publish"
+  },
+  {
+   "id": "uq-the-archibald-scholarship",
+   "name": "The Archibald Scholarship",
+   "provider": "The University of Queensland",
+   "country": "AU",
+   "official_url": "https://scholarships.uq.edu.au/scholarship/archibald-scholarship",
+   "source_name": "The Archibald Scholarship",
+   "target": "The Archibald Scholarship (The University of Queensland)",
+   "text_sha256": "9a559d184161e15311ed26e10676c519cae64cf6e14453cd2b54652c5e564705",
+   "expected": "publish"
+  },
+  {
+   "id": "ubc-award-guidelines",
+   "name": "Award Guidelines",
+   "provider": "University of British Columbia",
+   "country": "CA",
+   "official_url": "https://www.grad.ubc.ca/awards/award-guidelines",
+   "source_name": "Award Guidelines",
+   "target": "Award Guidelines (University of British Columbia)",
+   "text_sha256": "2e92b860a79cc3458aba9ef5b9a97e8666f744f3df116295d6a37d225b5be12f",
+   "expected": "refuse",
+   "why": "instructions for award holders"
+  },
+  {
+   "id": "edinburgh-the-boloz-kulesza-trust-fund-scholarship",
+   "name": "The Boloz-Kulesza Trust Fund Scholarship",
+   "provider": "University of Edinburgh",
+   "country": "GB",
+   "official_url": "https://registryservices.ed.ac.uk/scholarships-and-student-funding/prospective-postgraduates/funding-for-international-students-0",
+   "source_name": "The Boloz-Kulesza Trust Fund Scholarship",
+   "target": "The Boloz-Kulesza Trust Fund Scholarship (University of Edinburgh)",
+   "text_sha256": "142901509c3221527d217dd8ce91a8058650f64db23d84f4a2a10e1daccbf17f",
+   "expected": "publish"
+  },
+  {
+   "id": "utoronto-presidents-impact-scholarship-program",
+   "name": "Presidents’ Impact Scholarship Program",
+   "provider": "University of Toronto",
+   "country": "CA",
+   "official_url": "https://www.sgs.utoronto.ca/awards/presidents-impact-scholarship-program/",
+   "source_name": "Presidents’ Impact Scholarship Program",
+   "target": "Presidents’ Impact Scholarship Program (University of Toronto)",
+   "text_sha256": "f8fa7e89233da4ebcb41039461b26a5a8f05ab28570d976ea05289ba1cd44485",
+   "expected": "publish"
+  },
+  {
+   "id": "uq-arc-centre-of-excellence-for-indigenous-futures-top-up-scholarship",
+   "name": "ARC Centre of Excellence for Indigenous Futures Top-Up Scholarship",
+   "provider": "The University of Queensland",
+   "country": "AU",
+   "official_url": "https://scholarships.uq.edu.au/scholarship/arc-centre-excellence-indigenous-futures-top-scholarship",
+   "source_name": "ARC Centre of Excellence for Indigenous Futures Top-Up Scholarship",
+   "target": "ARC Centre of Excellence for Indigenous Futures Top-Up Scholarship (The University of Queensland)",
+   "text_sha256": "29a6cb17361b37176a5ebccb98922bfa074780a359a4214d3b607bdebd1a326d",
+   "expected": "publish"
+  },
+  {
+   "id": "edinburgh-muriel-smith-award",
+   "name": "Muriel Smith Award",
+   "provider": "University of Edinburgh",
+   "country": "GB",
+   "official_url": "https://registryservices.ed.ac.uk/student-funding/postgraduate/uk-eu/humanities/literatures-languages-cultures/muriel-smith-scholarship",
+   "source_name": "Muriel Smith Award",
+   "target": "Muriel Smith Award (University of Edinburgh)",
+   "text_sha256": "f0b2f737130bbf3d568288799f409055a0cca871a408cceb9ef079288590c90e",
+   "expected": "publish"
+  },
+  {
+   "id": "auckland-wednesday-davis-award",
+   "name": "Wednesday Davis Award",
+   "provider": "University of Auckland",
+   "country": "NZ",
+   "official_url": "https://www.auckland.ac.nz/en/study/scholarships-and-awards/find-a-scholarship/wednesday-davis-award-1221-sci.html",
+   "source_name": "Wednesday Davis Award",
+   "target": "Wednesday Davis Award (University of Auckland)",
+   "text_sha256": "c8901fe8250066c46d0daea9008f3e509323ccfedb034fd60a2df4c7b2ae0d52",
+   "expected": "publish"
+  },
+  {
+   "id": "uq-macoun-family-scholarship-in-finance",
+   "name": "Macoun Family Scholarship in Finance",
+   "provider": "The University of Queensland",
+   "country": "AU",
+   "official_url": "https://scholarships.uq.edu.au/scholarship/macoun-family-scholarship-finance",
+   "source_name": "Macoun Family Scholarship in Finance",
+   "target": "Macoun Family Scholarship in Finance (The University of Queensland)",
+   "text_sha256": "7107d8eabf3256bb3b0a27fad235737b5cd2f3755eb8b0892b085078f9a61300",
+   "expected": "publish"
+  },
+  {
+   "id": "auckland-gavin-and-susan-walker-postgraduate-scholarship-in-dance-studies",
+   "name": "Gavin and Susan Walker Postgraduate Scholarship in Dance Studies",
+   "provider": "University of Auckland",
+   "country": "NZ",
+   "official_url": "https://www.auckland.ac.nz/en/study/scholarships-and-awards/find-a-scholarship/gavin-and-susan-walker-postgraduate-scholarship-in-dance-studies-770-art.html",
+   "source_name": "Gavin and Susan Walker Postgraduate Scholarship in Dance Studies",
+   "target": "Gavin and Susan Walker Postgraduate Scholarship in Dance Studies (University of Auckland)",
+   "text_sha256": "e0e16473b3df5357569a12b37507dd5722d4375fd910dceb94ade23c18c2df24",
+   "expected": "publish"
+  },
+  {
+   "id": "cscuk-commonwealth-fellowships",
+   "name": "Commonwealth Fellowships",
+   "provider": "Commonwealth Scholarship Commission in the UK",
+   "country": "GB",
+   "official_url": "https://cscuk.fcdo.gov.uk/scholarships/commonwealth-fellowships-information-for-candidates/",
+   "source_name": "Commonwealth Fellowships",
+   "target": "Commonwealth Fellowships (Commonwealth Scholarship Commission in the UK)",
+   "text_sha256": "336867b890daf5bc67877432595e9040f2c0fe43e9c3e2785d4e69432a440cba",
+   "expected": "refuse",
+   "why": "professional and academic stays, no degree"
+  },
+  {
+   "id": "manchester-women-in-stem-scholarships",
+   "name": "Women in STEM Scholarships",
+   "provider": "The University of Manchester",
+   "country": "GB",
+   "official_url": "https://www.manchester.ac.uk/study/international/finance-and-scholarships/funding/women-in-stem-scholarships/",
+   "source_name": "Women in STEM Scholarships",
+   "target": "Women in STEM Scholarships (The University of Manchester)",
+   "text_sha256": "003dc77a97cfa56e4da0a3a8563bbed0745391aebe6b7c45da124cd800bb3180",
+   "expected": "publish"
+  },
+  {
+   "id": "anu-a-l-hales-honours-year-scholarship",
+   "name": "A L Hales Honours Year Scholarship",
+   "provider": "Australian National University",
+   "country": "AU",
+   "official_url": "https://study.anu.edu.au/scholarships/find-scholarship/l-hales-honours-year-scholarship",
+   "source_name": "A L Hales Honours Year Scholarship",
+   "target": "A L Hales Honours Year Scholarship (Australian National University)",
+   "text_sha256": "155ed7e7c1e19fb3d5a8193a2a55377dccfee2189253f001705b59a040ad80d9",
+   "expected": "publish"
+  },
+  {
+   "id": "ubc-award-name",
+   "name": "Award Name",
+   "provider": "University of British Columbia",
+   "country": "CA",
+   "official_url": "https://www.grad.ubc.ca/scholarships-awards-funding/award-opportunities?order=title&sort=asc",
+   "source_name": "Award Name",
+   "target": "Award Name (University of British Columbia)",
+   "text_sha256": "e17fbaec8f555927dbe4ef434066a44e05299a610ac330fb4e9dbc4c764f8522",
+   "expected": "refuse",
+   "why": "a sorted list of awards"
+  },
+  {
+   "id": "edinburgh-kathleen-meek-phd-scholarship",
+   "name": "Kathleen Meek PhD Scholarship",
+   "provider": "University of Edinburgh",
+   "country": "GB",
+   "official_url": "https://registryservices.ed.ac.uk/scholarships-and-student-funding/prospective-postgraduates/funding-for-uk-students/college-of-13",
+   "source_name": "Kathleen Meek PhD Scholarship",
+   "target": "Kathleen Meek PhD Scholarship (University of Edinburgh)",
+   "text_sha256": "66e8858e0bbf40f6f5af295aa4ed6599f2dbd11ab2d42d9a26ad677c887d23e9",
+   "expected": "publish"
+  },
+  {
+   "id": "manchester-humanitarian-scholarship",
+   "name": "Humanitarian Scholarship",
+   "provider": "The University of Manchester",
+   "country": "GB",
+   "official_url": "https://www.manchester.ac.uk/study/international/finance-and-scholarships/funding/humanitarian-scholarship/",
+   "source_name": "Humanitarian Scholarship",
+   "target": "Humanitarian Scholarship (The University of Manchester)",
+   "text_sha256": "0688506329bf2f5a5d86e8d9fd872ccba65971b449b593957d007f5892a347db",
+   "expected": "publish"
+  },
+  {
+   "id": "cscuk-csc-research-impact-awards",
+   "name": "CSC Research Impact Awards",
+   "provider": "Commonwealth Scholarship Commission in the UK",
+   "country": "GB",
+   "official_url": "https://cscuk.fcdo.gov.uk/csc-research-impact-awards-2/",
+   "source_name": "CSC Research Impact Awards",
+   "target": "CSC Research Impact Awards (Commonwealth Scholarship Commission in the UK)",
+   "text_sha256": "12512ba77411b1cb97c8dcccb57db04d2f9853bc0818f14639217091bc1085e1",
+   "expected": "refuse",
+   "why": "a prize for published research"
+  },
+  {
+   "id": "manchester-global-futures-scholarship",
+   "name": "Global Futures Scholarship",
+   "provider": "The University of Manchester",
+   "country": "GB",
+   "official_url": "https://www.manchester.ac.uk/study/international/finance-and-scholarships/funding/global-futures-scholarship/",
+   "source_name": "Global Futures Scholarship",
+   "target": "Global Futures Scholarship (The University of Manchester)",
+   "text_sha256": "7d3028d50a1f373e4eb221859aac443374658bf7cd57327a51fe0118f3ee7c24",
+   "expected": "publish"
+  },
+  {
+   "id": "auckland-clyde-mclean-scholarship-in-classics-and-ancient-history",
+   "name": "Clyde McLean Scholarship in Classics and Ancient History",
+   "provider": "University of Auckland",
+   "country": "NZ",
+   "official_url": "https://www.auckland.ac.nz/en/study/scholarships-and-awards/find-a-scholarship/clyde-mclean-scholarship-1065-art.html",
+   "source_name": "Clyde McLean Scholarship in Classics and Ancient History",
+   "target": "Clyde McLean Scholarship in Classics and Ancient History (University of Auckland)",
+   "text_sha256": "e0d40660b3394c0953fbcb51e2b27f8d546d3415f36faf2a23614ad6505364bd",
+   "expected": "publish"
+  },
+  {
+   "id": "ubc-canada-impact-research-training-awards",
+   "name": "Canada Impact+ Research Training Awards",
+   "provider": "University of British Columbia",
+   "country": "CA",
+   "official_url": "https://www.grad.ubc.ca/awards/canada-impact-research-training-awards",
+   "source_name": "Canada Impact+ Research Training Awards",
+   "target": "Canada Impact+ Research Training Awards (University of British Columbia)",
+   "text_sha256": "bd71e1061f544e11d19e960877d6c70491f08d4b58883f5d22339e939204fb69",
+   "expected": "publish"
+  },
+  {
+   "id": "utoronto-sgs-parental-grant",
+   "name": "SGS Parental Grant",
+   "provider": "University of Toronto",
+   "country": "CA",
+   "official_url": "https://www.sgs.utoronto.ca/awards/sgs-parental-grant/",
+   "source_name": "SGS Parental Grant",
+   "target": "SGS Parental Grant (University of Toronto)",
+   "text_sha256": "225ff79680ea12417cd4e7dc68e71fa2c059d0c65bba4b23b19b295a1c0d8096",
+   "expected": "refuse",
+   "why": "income support during parental leave"
+  },
+  {
+   "id": "campusfrance-france-excellence-europa-scholarship-program",
+   "name": "“France Excellence Europa” scholarship program",
+   "provider": "Campus France",
+   "country": "FR",
+   "official_url": "https://www.campusfrance.org/en/france-excellence-europa-scholarship-program",
+   "source_name": "“France Excellence Europa” scholarship program",
+   "target": "“France Excellence Europa” scholarship program (Campus France)",
+   "text_sha256": "1708077a18d9349d5d482aee2ad94f8751c940d91229c81d143a49d2f04725bb",
+   "expected": "publish"
+  },
+  {
+   "id": "manchester-sport-scholarships",
+   "name": "Sport Scholarships",
+   "provider": "The University of Manchester",
+   "country": "GB",
+   "official_url": "https://www.sport.manchester.ac.uk/sport-and-activity/scholarships/",
+   "source_name": "Sport Scholarships",
+   "target": "Sport Scholarships (The University of Manchester)",
+   "text_sha256": "eb0d2b6b0cb39cb19e0644b2cf50ef6856fee9d7f80058a46b1a372d18d07d9a",
+   "expected": "publish"
+  },
+  {
+   "id": "manchester-great-scholarships",
+   "name": "GREAT scholarships",
+   "provider": "The University of Manchester",
+   "country": "GB",
+   "official_url": "https://www.manchester.ac.uk/study/international/finance-and-scholarships/funding/great-scholarships/",
+   "source_name": "GREAT scholarships",
+   "target": "GREAT scholarships (The University of Manchester)",
+   "text_sha256": "00d0d30d85b6cb74b913915b8cbbdaddcae3129d92d2c5bf2c2d02698f6cc9b5",
+   "expected": "publish"
+  },
+  {
+   "id": "utoronto-schmidt-science-fellows-award",
+   "name": "Schmidt Science Fellows Award",
+   "provider": "University of Toronto",
+   "country": "CA",
+   "official_url": "https://www.sgs.utoronto.ca/awards/schmidt-science-fellows-award/",
+   "source_name": "Schmidt Science Fellows Award",
+   "target": "Schmidt Science Fellows Award (University of Toronto)",
+   "text_sha256": "05a437db6a32b3b29db98cd51e6e647adb3a569de54e69b549dba29c04604bad",
+   "expected": "refuse",
+   "why": "postdoctoral"
+  },
+  {
+   "id": "utoronto-swaac-graduate-student-award-of-merit",
+   "name": "SWAAC Graduate Student Award of Merit",
+   "provider": "University of Toronto",
+   "country": "CA",
+   "official_url": "https://www.sgs.utoronto.ca/awards/swaac-graduate-student-award-of-merit/",
+   "source_name": "SWAAC Graduate Student Award of Merit",
+   "target": "SWAAC Graduate Student Award of Merit (University of Toronto)",
+   "text_sha256": "d494965fe1a61d42283afd72da1678538935291b502557a1c5bcb1fcac8b36ba",
+   "expected": "publish"
+  },
+  {
+   "id": "ubc-mitacs-globalink-research-award",
+   "name": "Mitacs Globalink Research Award",
+   "provider": "University of British Columbia",
+   "country": "CA",
+   "official_url": "https://www.grad.ubc.ca/awards/mitacs-globalink-research-award",
+   "source_name": "Mitacs Globalink Research Award",
+   "target": "Mitacs Globalink Research Award (University of British Columbia)",
+   "text_sha256": "a261f45a87095554b09c64f3b05bcf7ed54ff73034366fd1221ca93f77b6b2f1",
+   "expected": "refuse",
+   "why": "a research stay of 12 to 24 weeks"
+  },
+  {
+   "id": "edinburgh-msc-energy-geoscience-bursaries-2026",
+   "name": "MSc Energy Geoscience Bursaries 2026",
+   "provider": "University of Edinburgh",
+   "country": "GB",
+   "official_url": "https://registryservices.ed.ac.uk/scholarships-and-student-funding/prospective-postgraduates/funding-for-uk-students/college-of-1",
+   "source_name": "MSc Energy Geoscience Bursaries 2026",
+   "target": "MSc Energy Geoscience Bursaries 2026 (University of Edinburgh)",
+   "text_sha256": "8a929c1f5296480704b346b3b8bd0a65aef10279ce0b85bb89caf0b8cec726c8",
+   "expected": "publish"
+  },
+  {
+   "id": "uq-aboriginal-and-torres-strait-islander-research-scholarships",
+   "name": "Aboriginal and Torres Strait Islander Research Scholarships",
+   "provider": "The University of Queensland",
+   "country": "AU",
+   "official_url": "https://scholarships.uq.edu.au/scholarship/aboriginal-and-torres-strait-islander-research-scholarships",
+   "source_name": "Aboriginal and Torres Strait Islander Research Scholarships",
+   "target": "Aboriginal and Torres Strait Islander Research Scholarships (The University of Queensland)",
+   "text_sha256": "b4c5571a14a5872ca4daf986bd2f330ee889cc1bb1378569201065f3bd98c92d",
+   "expected": "publish"
+  }
+ ],
+ "passed_over": [
+  {
+   "id": "nawa-the-lukasiewicz-scholarship-programme",
+   "reason": "the page does not name 'The Lukasiewicz Scholarship Programme'"
+  },
+  {
+   "id": "nawa-nawa-urgency-grants",
+   "reason": "the pages held do not say a study level or what the award pays"
+  },
+  {
+   "id": "campusfrance-france-excellence-eiffel-scholarship-program",
+   "reason": "the pages held do not say what the award pays"
+  },
+  {
+   "id": "campusfrance-scholarships-for-french-students-or-students-living-in-france",
+   "reason": "the page does not name 'Scholarships for French students or students living in France'"
+  },
+  {
+   "id": "anu-acspri-fellowship-program",
+   "reason": "redirect or source host is not registered for collection"
+  },
+  {
+   "id": "anu-agrifutures-horizon-scholarship",
+   "reason": "redirect or source host is not registered for collection"
+  },
+  {
+   "id": "anu-action-trust-scholarship",
+   "reason": "the pages held do not say a study level"
+  },
+  {
+   "id": "ubc-indigenous-graduate-fellowships-igf-5th-year-award",
+   "reason": "the page does not name 'Indigenous Graduate Fellowships (IGF) 5th Year Award'"
+  },
+  {
+   "id": "ubc-john-peters-humphrey-fellowship",
+   "reason": "the page does not name 'John Peters Humphrey Fellowship'"
+  },
+  {
+   "id": "ubc-indigenous-graduate-fellowships-igf-research-engagement-award",
+   "reason": "the page does not name 'Indigenous Graduate Fellowships (IGF) Research & Engagement Award'"
+  },
+  {
+   "id": "ubc-department-awards",
+   "reason": "the page does not name 'Department Awards'"
+  },
+  {
+   "id": "ubc-killam-awards-fellowships",
+   "reason": "the page does not name 'Killam Awards & Fellowships'"
+  },
+  {
+   "id": "ubc-soroptimist-foundation-of-canada-grants-for-women-graduate-students",
+   "reason": "the page does not name 'Soroptimist Foundation of Canada Grants for Women Graduate Students'"
+  },
+  {
+   "id": "ubc-graduate-support-initiative-gsi-awards",
+   "reason": "the page does not name 'Graduate Support Initiative (GSI) Awards'"
+  },
+  {
+   "id": "ubc-indigenous-graduate-fellowships",
+   "reason": "the page does not name 'Indigenous Graduate Fellowships'"
+  },
+  {
+   "id": "ubc-strengthening-mothers-through-perinatal-research-award",
+   "reason": "the page does not name 'Strengthening Mothers through Perinatal Research Award'"
+  },
+  {
+   "id": "ubc-canada-graduate-research-scholarships-doctoral-cgrs-d-program",
+   "reason": "the page does not name 'Canada Graduate Research Scholarships Doctoral (CGRS D) Program'"
+  },
+  {
+   "id": "ubc-worksafebc-research-training-awards",
+   "reason": "the page does not name 'WorkSafeBC Research Training Awards'"
+  },
+  {
+   "id": "utoronto-university-wide-awards",
+   "reason": "the pages held do not say what the award pays"
+  },
+  {
+   "id": "https://www.ox.ac.uk/admissions/graduate/fees-and-funding/fees-funding-and-scholarship-search/scholarships-a-z-listing",
+   "reason": "https://www.ox.ac.uk/admissions/graduate/fees-and-funding/fees-funding-and-scholarship-search/scholarships-a-z-listing may not be fetched: robots.txt answered 403"
+  },
+  {
+   "id": "edinburgh-multi-regional-awards",
+   "reason": "the pages held do not say what the award pays"
+  },
+  {
+   "id": "edinburgh-unite-foundation-scholarship",
+   "reason": "the pages held do not say what the award pays"
+  },
+  {
+   "id": "edinburgh-cross-disciplinary-awards",
+   "reason": "the pages held do not say what the award pays"
+  },
+  {
+   "id": "lse-anniversary-scholarships",
+   "reason": "only 0 characters of page text were readable; a snapshot that thin cannot support a claim"
+  },
+  {
+   "id": "lse-lse-excellence-scholarship",
+   "reason": "only 0 characters of page text were readable; a snapshot that thin cannot support a claim"
+  },
+  {
+   "id": "lse-lse-master-s-awards",
+   "reason": "only 0 characters of page text were readable; a snapshot that thin cannot support a claim"
+  },
+  {
+   "id": "lse-lse-access-to-education-graduate-scholarship",
+   "reason": "only 0 characters of page text were readable; a snapshot that thin cannot support a claim"
+  },
+  {
+   "id": "auckland-kendrick-smithyman-scholarship-in-poetry",
+   "reason": "the pages held do not say a study level"
+  },
+  {
+   "id": "auckland-seth-and-flavia-rankin-mbchb-first-in-family-scholarship",
+   "reason": "the pages held do not say a study level"
+  }
+ ],
+ "expected_set": "By reading each saved page on 23 December 2026, before any model read it."
+}

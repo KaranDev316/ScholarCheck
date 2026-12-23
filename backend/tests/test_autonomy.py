@@ -340,3 +340,18 @@ def test_a_fault_in_one_step_does_not_stop_the_round(conn, test_dsn, tmp_path, r
     passes = {'EXTRACT': Extractor(), 'CHECK': supported_checker}.get
     done = run_round(test_dsn, passes=passes, fetch=lambda *_: page(), listing_fetch=broken, audit_root=tmp_path)
     assert done['ingested'] == {AWARD.id: 'published'}
+
+
+def test_the_release_file_is_counted_from_grades_and_opens_only_on_enough_accurate_pages(tmp_path):
+    from app.evaluation.release_check import score
+    cohort = {'name': 'x', 'cases': [{'id': f'a{i}', 'expected': 'publish'} for i in range(20)] + [{'id': 'prize', 'expected': 'refuse'}]}
+    good = {**{f'a{i}': 'accurate' for i in range(16)}, **{f'a{i}': 'held' for i in range(16, 20)}, 'prize': 'held'}
+    def opened(grades):
+        (tmp_path / 'r.json').write_text(json.dumps(score(cohort, grades)))
+        return reliability(tmp_path / 'r.json')[0]
+    assert opened(good)
+    assert not opened({**good, 'a0': 'minor'})  # 15 of 20
+    assert not opened({**good, 'a16': 'critical'})
+    assert not opened({**good, 'prize': 'accurate'})  # published although it is no degree award
+    with pytest.raises(ValueError):
+        score(cohort, {k: g for k, g in good.items() if k != 'a3'})
