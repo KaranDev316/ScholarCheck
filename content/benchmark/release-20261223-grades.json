@@ -1,0 +1,139 @@
+{
+ "what": "Hand grades by one assistant, each record as a student would see it against the saved page. \"critical\": a student could be misled about whether, when or for what to apply.",
+ "code": "e7930a5",
+ "cost_usd": 0.55,
+ "grades": {
+  "auckland-kool-family-nursing-award": {
+   "grade": "accurate",
+   "note": ""
+  },
+  "edinburgh-carnegie-education-fund-carnegie-masters-grant": {
+   "grade": "held",
+   "note": ""
+  },
+  "auckland-murray-scholarship-in-mechanical-engineering": {
+   "grade": "held",
+   "note": ""
+  },
+  "uq-a-b-walkom-scholarship": {
+   "grade": "accurate",
+   "note": ""
+  },
+  "utoronto-autism-scholars-awards": {
+   "grade": "accurate",
+   "note": ""
+  },
+  "uq-the-archibald-scholarship": {
+   "grade": "accurate",
+   "note": "Does not say that the highest GPA wins"
+  },
+  "ubc-award-guidelines": {
+   "grade": "held",
+   "note": ""
+  },
+  "edinburgh-the-boloz-kulesza-trust-fund-scholarship": {
+   "grade": "minor",
+   "note": "\"Wednesday 23rd of June 2027\" is shown as text but not understood as a date"
+  },
+  "utoronto-presidents-impact-scholarship-program": {
+   "grade": "held",
+   "note": ""
+  },
+  "uq-arc-centre-of-excellence-for-indigenous-futures-top-up-scholarship": {
+   "grade": "accurate",
+   "note": ""
+  },
+  "edinburgh-muriel-smith-award": {
+   "grade": "accurate",
+   "note": "30 May 2027 is the date to apply for the programme, and is labelled so"
+  },
+  "auckland-wednesday-davis-award": {
+   "grade": "accurate",
+   "note": "The summary words the 2026 round as if it were ahead; the status says closed"
+  },
+  "uq-macoun-family-scholarship-in-finance": {
+   "grade": "minor",
+   "note": "The page prints that applications open in January 2028; the record leaves it out"
+  },
+  "auckland-gavin-and-susan-walker-postgraduate-scholarship-in-dance-studies": {
+   "grade": "held",
+   "note": ""
+  },
+  "cscuk-commonwealth-fellowships": {
+   "grade": "held",
+   "note": ""
+  },
+  "manchester-women-in-stem-scholarships": {
+   "grade": "held",
+   "note": ""
+  },
+  "anu-a-l-hales-honours-year-scholarship": {
+   "grade": "held",
+   "note": ""
+  },
+  "ubc-award-name": {
+   "grade": "held",
+   "note": ""
+  },
+  "edinburgh-kathleen-meek-phd-scholarship": {
+   "grade": "held",
+   "note": ""
+  },
+  "manchester-humanitarian-scholarship": {
+   "grade": "held",
+   "note": ""
+  },
+  "cscuk-csc-research-impact-awards": {
+   "grade": "held",
+   "note": ""
+  },
+  "manchester-global-futures-scholarship": {
+   "grade": "held",
+   "note": ""
+  },
+  "auckland-clyde-mclean-scholarship-in-classics-and-ancient-history": {
+   "grade": "accurate",
+   "note": ""
+  },
+  "ubc-canada-impact-research-training-awards": {
+   "grade": "critical",
+   "note": "The page says \"Deadline: Discontinued\"; the record says closed and to ask about the next round"
+  },
+  "utoronto-sgs-parental-grant": {
+   "grade": "held",
+   "note": ""
+  },
+  "campusfrance-france-excellence-europa-scholarship-program": {
+   "grade": "held",
+   "note": ""
+  },
+  "manchester-sport-scholarships": {
+   "grade": "held",
+   "note": ""
+  },
+  "manchester-great-scholarships": {
+   "grade": "minor",
+   "note": "Lists the 19 countries of the whole scheme as a requirement before the three countries that this university accepts"
+  },
+  "utoronto-schmidt-science-fellows-award": {
+   "grade": "held",
+   "note": ""
+  },
+  "utoronto-swaac-graduate-student-award-of-merit": {
+   "grade": "accurate",
+   "note": ""
+  },
+  "ubc-mitacs-globalink-research-award": {
+   "grade": "held",
+   "note": ""
+  },
+  "edinburgh-msc-energy-geoscience-bursaries-2026": {
+   "grade": "accurate",
+   "note": ""
+  },
+  "uq-aboriginal-and-torres-strait-islander-research-scholarships": {
+   "grade": "held",
+   "note": ""
+  }
+ }
+}

@@ -1,0 +1,12 @@
+{
+  "rules": "s01.publication.12+assurance.1",
+  "unseen": true,
+  "evaluated_on": "2026-12-24",
+  "cohort": "release-20261223",
+  "sources": 26,
+  "published": 14,
+  "accurate": 10,
+  "minor_errors": 3,
+  "critical_errors": 1,
+  "out_of_scope_refused": 7
+}
