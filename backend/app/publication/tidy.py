@@ -190,6 +190,10 @@ def _funding(page: _Page, item: DraftFunding) -> None:
             if contradiction('funding_relationship', stated.value, page.text(stated.first_line, stated.last_line)):
                 _withdraw(stated, 'The source says that this money is repaid.')
     if item.coverage.value:
+        # Each kind of benefit has one cover value; a paraphrase of it is not a different claim.
+        only = COVERAGE.get(item.kind.value)
+        if only and (item.coverage.value.casefold() == only or item.kind.value != 'tuition' and not LIMITED.search(item.coverage.value)):
+            item.coverage.value = only
         lines = page.text(item.coverage.first_line, item.coverage.last_line)
         against = contradiction('coverage', item.coverage.value, lines)
         if item.coverage.value != COVERAGE.get(item.kind.value) or item.funding_relationship.value in ('loan', 'employment'):

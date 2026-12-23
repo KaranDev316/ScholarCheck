@@ -287,7 +287,8 @@ def required_fact_keys(record: Opportunity) -> tuple[str, ...]:
 
 
 
-def not_applicable(subject: str, kind: str, stated: set[str], partial_living: set[str] = frozenset()) -> bool:
+def not_applicable(subject: str, kind: str, stated: set[str], partial_living: set[str] = frozenset(),
+                   student_pays: set[str] = frozenset()) -> bool:
     """A field that only describes another field which is itself not stated.
 
     The currency, year and period of an amount mean nothing without the amount,
@@ -299,10 +300,15 @@ def not_applicable(subject: str, kind: str, stated: set[str], partial_living: se
     to call that "living costs covered" and the site shows it as partial, in the
     page's own terms; asking whether coverage is stated had no answer that could
     pass. With an amount stated the question still stands.
+
+    ``student_pays`` names costs that the award does not pay (upfront_cost): they
+    give no money, so how it is given and what it covers are not questions.
     """
 
     if subject.startswith('component:') and kind in ('currency', 'rate_year', 'period'):
         return f'{subject}.amount' not in stated
+    if subject in student_pays and kind in ('coverage', 'funding_relationship'):
+        return True
     if subject in partial_living and kind == 'coverage':
         return f'{subject}.amount' not in stated
     return subject.startswith('round:') and kind == 'stage' and f'{subject}.deadline' not in stated

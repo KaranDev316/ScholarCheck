@@ -96,3 +96,20 @@ def test_a_printed_currency_is_kept_and_never_swapped_or_guessed(line, amount, c
     part = {**funding(1, 'Monthly stipend.'), 'amount': stated(amount, 1),
             'currency': stated(claimed, 1) if claimed else silent()}
     assert settle([line], funding=[part])[0].funding[0].currency.value == expected
+
+
+@pytest.mark.parametrize('kind, relation, said, line, expected', [
+    ('living_support', 'grant', 'living allowance', 'A living allowance', 'living costs'), ('travel', 'grant', 'Airfare', 'Return air travel', 'flights'),
+    ('tuition', 'tuition_reduction', 'Full tuition', 'Full tuition fees', 'full tuition'), ('tuition', 'tuition_reduction', 'partial tuition', 'Tuition support', None),
+    ('travel', 'grant', 'partial airfare', 'Air travel', None), ('insurance', 'grant', 'insurance', 'Insurance', None)])
+def test_a_paraphrased_cover_value_is_normalised_not_removed(kind, relation, said, line, expected):
+    part = {**funding(1, line, kind=kind, relationship=relation), 'coverage': stated(said, 1)}
+    assert settle([line], funding=[part])[0].funding[0].coverage.value == expected
+
+
+def test_a_cost_the_student_pays_is_not_asked_how_its_money_is_given():
+    from app.publication.facts import not_applicable
+    costs = {'component:tuition-not-covered'}
+    assert not_applicable('component:tuition-not-covered', 'funding_relationship', set(), set(), costs)
+    assert not not_applicable('component:tuition-not-covered', 'amount', set(), set(), costs)
+    assert not not_applicable('component:stipend', 'funding_relationship', set(), set(), costs)

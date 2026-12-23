@@ -515,10 +515,11 @@ def _silence_problems(record: Opportunity, report: ValidationReport) -> list[str
     held: list[str] = []
     answers = {entry.fact: entry for entry in report.omissions if entry.fact is not None}
     stated = {fact.key for fact in report.facts.facts if fact.state is FactState.STATED}
+    costs = {f"component:{c.id}" for c in record.funding_components if c.kind.value == 'upfront_cost'}
     partial = {f"component:{c.id}" for c in record.funding_components
                if c.kind.value == "living_support" and c.status.value == "partial"}
     for fact in report.facts.unspecified:
-        if not_applicable(fact.subject, fact.kind.value, stated, partial):
+        if not_applicable(fact.subject, fact.kind.value, stated, partial, costs):
             continue
         answer = answers.get(fact.key)
         if answer is None:
