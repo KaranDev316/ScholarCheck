@@ -901,7 +901,7 @@
   "facts_hash": "2efcdc82d3fd66b37199f1883895cd669ec608a1a1083e352d15f538a1b9b41e",
   "content_hash": "efc427a713f0ab52c3bd8251c665e25b5a84034613f7094353ad139c4a8879a0",
   "opportunity_id": "anu-vc-international-achievement",
-  "policy_version": "s01.publication.10",
+  "policy_version": "s01.publication.11",
   "snapshot_hashes": {
    "study-anu-edu-au-anu-vice-chancellors-international-achievement-award-0171d193": "576437988033d89fb28ade5e9af39200bcdc33e4cfa16c33505001a3202648f1"
   }

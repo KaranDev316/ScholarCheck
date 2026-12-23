@@ -2243,7 +2243,7 @@
   "facts_hash": "0017a76d8159bd00a4630ace917040e99347e0a4592adb288dbed1a26de7ff26",
   "content_hash": "77975c70ec2342683e93b37b46b5a387aef5b45b262392fbc68a38722f7b372c",
   "opportunity_id": "usyd-rtp-stipend",
-  "policy_version": "s01.publication.10",
+  "policy_version": "s01.publication.11",
   "snapshot_hashes": {
    "www-sydney-edu-au-rtp-international-html-ce111642": "e0e61ce8ebfc34738c4dfba5d3f44e321da8fa3433880843d6eec3f196ba5acf",
    "www-sydney-edu-au-australian-government-research-training-program-html-af4a71ec": "3013efd4cf44b0e7670fa51e4eaac9efbc83e5050f37a50724fad2c6035ca220"

@@ -877,7 +877,7 @@
   "facts_hash": "5ebc63f01f53ae027f79610944e943b08309341e73854637ddcfc9a9a56256b1",
   "content_hash": "2aa68ae89b151a4ab7c5ace5abd92857072c4c642eced471c302d900dc4c31e1",
   "opportunity_id": "boell-international-scholarship",
-  "policy_version": "s01.publication.10",
+  "policy_version": "s01.publication.11",
   "snapshot_hashes": {
    "www-boell-de-en-application-3e8717dc": "0b2191c01322b0bd68f799003660448443c94ae2a800e61ef94c41b43eee9f09"
   }

@@ -1,0 +1,125 @@
+{
+ "what": "Hand grades of the rerun of the 24 held-out pages after the coverage fix, read against the saved official pages. Not made by the checker. One grader, one run per page. These pages shaped the fixes: development evidence only.",
+ "code": "570e7dc",
+ "policy": "s01.publication.11",
+ "publish": {
+  "anu-agrifutures": {
+   "grade": "accurate",
+   "extractions": 2,
+   "note": "Minor: does not give October 2027 as when the 2028 round opens"
+  },
+  "anu-beck-phd": {
+   "grade": "accurate",
+   "extractions": 2,
+   "note": "Minor: leaves out possible extensions"
+  },
+  "dal-medicine-studentship": {
+   "grade": "accurate",
+   "extractions": 2,
+   "note": ""
+  },
+  "fnf-student": {
+   "grade": "accurate",
+   "extractions": 1,
+   "note": "The page gives almost no detail and the record says so"
+  },
+  "queens-ogs": {
+   "grade": "accurate",
+   "extractions": 1,
+   "note": ""
+  },
+  "ubc-bene": {
+   "grade": "accurate",
+   "extractions": 2,
+   "note": ""
+  },
+  "ubc-doctoral-recruitment": {
+   "grade": "accurate",
+   "extractions": 2,
+   "note": ""
+  },
+  "ubc-mackenzie-king": {
+   "grade": "accurate",
+   "extractions": 2,
+   "note": "Previously wrong; the recent value is now worded as recent and subject to change"
+  },
+  "ubc-mcdonald-northern": {
+   "grade": "accurate",
+   "extractions": 2,
+   "note": ""
+  },
+  "ubc-trudeau": {
+   "grade": "accurate",
+   "extractions": 1,
+   "note": ""
+  },
+  "umanitoba-umgf": {
+   "grade": "accurate",
+   "extractions": 1,
+   "note": ""
+  },
+  "uoft-iranian-memorial": {
+   "grade": "accurate",
+   "extractions": 1,
+   "note": ""
+  },
+  "uoft-naylor": {
+   "grade": "accurate",
+   "extractions": 3,
+   "note": "Accurate, but needed two extra extractions; professional master's now present"
+  },
+  "uoft-sumner": {
+   "grade": "accurate",
+   "extractions": 1,
+   "note": ""
+  },
+  "uow-csc": {
+   "grade": "accurate",
+   "extractions": 1,
+   "note": "Living allowance and top-up shown as partial, airfare and tuition as covered"
+  },
+  "uq-international-student": {
+   "grade": "accurate",
+   "extractions": 1,
+   "note": ""
+  },
+  "usyd-student-award": {
+   "grade": "accurate",
+   "extractions": 2,
+   "note": "All 144 listed countries present"
+  },
+  "usyd-undergrad-excellence": {
+   "grade": "accurate",
+   "extractions": 1,
+   "note": ""
+  },
+  "usyd-vc-international": {
+   "grade": "accurate",
+   "extractions": 1,
+   "note": "Minor: \"Round 3*\" keeps its asterisk without the note about extra offers for IB and UAC students"
+  },
+  "wsu-uac": {
+   "grade": "accurate",
+   "extractions": 1,
+   "note": ""
+  }
+ },
+ "hold": {
+  "uoft-ogs": {
+   "grade": "right_to_hold",
+   "note": "The draft gave the date award offers are issued as a deadline. The page itself could be published"
+  },
+  "uoft-csc": {
+   "grade": "should_have_published",
+   "note": "Coverage now passes. Held because the type of a possible assistantship was left unanswered"
+  },
+  "fnf-doctoral": {
+   "grade": "should_have_published",
+   "note": "The checker counted eligibility requirements, already recorded, as missing payment conditions"
+  },
+  "daad-study-masters": {
+   "grade": "right_to_hold",
+   "note": "Not a scholarship page; the extractor refused it"
+  }
+ }
+}

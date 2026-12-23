@@ -403,6 +403,24 @@ def test_newer_rules_are_applied_to_saved_evidence_without_renewing_its_date(liv
     assert row(live, 'validation_policy_version, source_checked_at', 'publication_state', 'opportunity_id') == (POLICY_VERSION, checked)
 
 
+@pytest.mark.parametrize('refused', [False, True])
+def test_newer_rules_never_push_a_waiting_proposal_aside(live, tmp_path, monkeypatch, refused):
+    import app.publication.gates as gates
+    from app.publication.revalidate import revalidate
+    changed = draft(rounds=[{**draft()['rounds'][0], 'deadline': stated('12 March 2027', 3)}])
+    body = BODY.replace('5 February 2027', '12 March 2027')
+    assert recheck(live, tmp_path, body, extractor=Extractor(changed), checker=supported_checker) == 'held'
+    waiting = row(live, 'id', 'pending_revisions', 'status', 'awaiting_approval')[0]
+    live.execute("UPDATE pending_revisions SET report = jsonb_set(report, '{policy_version}', '\"s01.publication.6\"')")
+    live.execute("UPDATE publication_state SET validation_policy_version = 's01.publication.6'")
+    if refused:
+        monkeypatch.setattr(gates, 'semantic_problems', lambda *_: ['the loan is conditional'])
+    assert revalidate(live) == {} and published(live)[0] == 1
+    assert live.execute("SELECT id, status FROM pending_revisions WHERE status <> 'approved'").fetchall() == [(waiting, 'held' if refused else 'awaiting_approval')]
+    if not refused:
+        assert approve(live) == 2
+
+
 def test_a_published_record_that_newer_rules_refuse_stays_public_and_is_queued(live, monkeypatch):
     import app.publication.gates as gates
     from app.publication.revalidate import revalidate

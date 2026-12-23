@@ -1363,7 +1363,7 @@
   "facts_hash": "7435c19c15f68a139c9402989803f094558daedfd0f537f70dd3f8edd1bb7134",
   "content_hash": "7271338bf1e5da31b50ffe9dca32299d222d5bf624f15c29a09831dc43c6ce3c",
   "opportunity_id": "udem-exemption-bachelor",
-  "policy_version": "s01.publication.10",
+  "policy_version": "s01.publication.11",
   "snapshot_hashes": {
    "registraire-umontreal-ca-droits-de-scolarite-bourse-exemption-3fdd91e3": "66967d7b0c483fd1a1b55a045808efab0bad392151f293b7e8c7faa5d11f65e8"
   }

@@ -1904,7 +1904,7 @@
   "facts_hash": "37347b10d5e858d3477f80d2432595713b67dadd1f0bf9734aa6cb270ded2c9c",
   "content_hash": "d9f8ba7db434dd5e8563928b6c184f92a48310ecdf2b22cf8c9184427cd65555",
   "opportunity_id": "cgsd-doctoral",
-  "policy_version": "s01.publication.10",
+  "policy_version": "s01.publication.11",
   "snapshot_hashes": {
    "nserc-crsng-canada-ca-canada-graduate-research-scholarship-doctoral-pr-ebf2dc18": "21f9df9fa628795ea34f15641567b451ee1a30447f46d8e456fbb12dbca14933"
   }
