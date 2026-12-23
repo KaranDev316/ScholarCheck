@@ -43,6 +43,10 @@ CountryCode = Annotated[
     Field(description="ISO 3166-1 alpha-2 country code, upper case (e.g. 'MW')."),
 ]
 
+# The destination differs by programme or applicant, or spans countries the source does not
+# list in full. ISO 3166-1 reserves XA to XZ for private use, so no country can have this code.
+VARIES = 'XX'
+
 CurrencyCode = Annotated[
     str,
     StringConstraints(pattern=r"^[A-Z]{3}$"),
@@ -217,7 +221,10 @@ class Opportunity(DomainModel):
     id: Identifier
     scheme_name: str = Field(min_length=1)
     funder: str = Field(min_length=1)
-    destinations: tuple[CountryCode, ...] = Field(min_length=1)
+    destinations: tuple[CountryCode, ...] = Field(
+        min_length=1,
+        description="Countries where the degree is studied, or only VARIES when the source gives no fixed list.",
+    )
     summary: str = Field(
         min_length=1,
         description="Our own short description. Never a copy of source text.",

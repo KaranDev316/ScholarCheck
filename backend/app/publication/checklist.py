@@ -20,6 +20,7 @@ from typing import Literal
 
 from pydantic import BaseModel, ConfigDict
 
+from app.domain.models import VARIES
 from app.publication.contracts import SourceSnapshot
 from app.publication.draft import numbered_lines, source_view
 from app.publication.facts import not_applicable
@@ -92,7 +93,8 @@ def _statement(fact: dict, record: dict) -> str:
         weight = 'Requirement' if rule['blocking'] else 'Non-excluding condition or preference'
         return f'{weight}: {value}'
     if group == 'programme':
-        return f'Funded programme: {value}'
+        varies = ' (country XX: studied in more than one country, or in a country that depends on the programme or applicant)'
+        return f'Funded programme: {value}' + (varies if f'"country":"{VARIES}"' in value else '')
     if group == 'component':
         part = next(c for c in record['funding_components'] if c['id'] == name)
         return f"Benefit '{name}' ({part['kind']}, {part['status']}): its {kind} is: {value}"

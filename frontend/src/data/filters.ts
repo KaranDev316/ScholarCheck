@@ -30,8 +30,13 @@ export function parseFundingType(value: string): FundingType | '' {
   return (FUNDING_TYPES as readonly string[]).includes(value) ? (value as FundingType) : ''
 }
 
+/** The names a record is listed under in the country filter. */
+export function countriesOf(record: Scholarship): readonly string[] {
+  return record.countries?.length ? record.countries : [record.country]
+}
+
 export function availableCountries(records: readonly Scholarship[]): string[] {
-  return [...new Set(records.map((record) => record.country))].sort((a, b) => a.localeCompare(b))
+  return [...new Set(records.flatMap(countriesOf))].sort((a, b) => a.localeCompare(b))
 }
 
 /** Case-, accent- and apostrophe-insensitive form used by search. */
@@ -54,6 +59,7 @@ function searchText(record: Scholarship): string {
       record.title,
       record.provider,
       record.country,
+      countriesOf(record).join(' '),
       record.summary,
       record.levels.join(' '),
       record.tags.join(' '),
@@ -102,7 +108,7 @@ export function filterScholarships(
   filters: ScholarshipFilters,
 ): Scholarship[] {
   return records.filter((record) => {
-    if (filters.country && record.country !== filters.country) return false
+    if (filters.country && !countriesOf(record).includes(filters.country)) return false
     if (filters.level && !record.levels.includes(filters.level)) return false
     if (filters.funding && fundingTypeFor(record.coverage) !== filters.funding) return false
     return matchesQuery(record, filters.q)

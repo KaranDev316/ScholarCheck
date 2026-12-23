@@ -50,7 +50,7 @@ def catalogue(request: Request, q: str = Query('', max_length=200), country: str
     except psycopg.Error as exc:
         raise unavailable(exc) from exc
     records = [r for r in records if (not q or q.casefold() in f'{r.title} {r.provider} {r.summary}'.casefold())
-               and (not country or country.casefold() == r.country.casefold())
+               and (not country or country.casefold() in {name.casefold() for name in r.countries})
                and (not level or level in r.levels) and (not funding or funding == r.funding_type)]
     return CatalogueResponse(records=tuple(records[offset:offset+limit]), total=len(records), offset=offset, limit=limit)
 

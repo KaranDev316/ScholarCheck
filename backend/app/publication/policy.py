@@ -120,6 +120,13 @@ APPROVED_SOURCE_HOSTS: tuple[str, ...] = (
     "www.a-star.edu.sg",
     "www.nrf.ac.za",
     "www.sbfi.admin.ch",
+    "erasmus-plus.ec.europa.eu",
+    "marie-sklodowska-curie-actions.ec.europa.eu",
+    "www.worldbank.org",
+    "www.acu.ac.uk",
+    "anid.cl",
+    "www.gub.uy",
+    "www.quadfellowship.org",
 )
 
 

@@ -33,6 +33,8 @@ from app.collect.safety import UnsafeAddress, check_url
 from app.collect.snapshot import (
     FetchFailed, FetchRefused, SnapshotExists, collect, write_artifact,
 )
+from app.domain.models import VARIES
+from app.models.public import COUNTRIES
 from app.publication.approval import ApprovalRequired, close_pending, current_revision, save_pending
 from app.publication.contracts import DecisionType
 from app.publication.draft import DraftRefused
@@ -72,6 +74,7 @@ class Candidate:
     study_levels: tuple[str, ...] = ()
     target: str | None = None
     cohort: str = 'catalogue'
+    destinations: tuple[str, ...] = ()  # a fixed list of several countries; ``country`` is then VARIES
 
     @property
     def urls(self) -> list[str]:
@@ -80,7 +83,7 @@ class Candidate:
     @property
     def identity(self) -> dict:
         return {'id': self.id, 'scheme_name': self.name, 'funder': self.provider,
-                'destinations': [self.country],
+                'destinations': list(self.destinations) or [self.country],
                 'links': {'summary_url': self.official_url, 'requirements_url': self.official_url,
                           'portal_url': self.apply_url or self.official_url}}
 
@@ -114,6 +117,9 @@ def register(conn: psycopg.Connection, candidate: Candidate) -> bool:
         raise ValueError(f'{candidate.id!r} is not a usable id')
     if not set(candidate.study_levels) <= LEVELS:
         raise ValueError(f'{candidate.id}: unknown study level')
+    if candidate.destinations and (candidate.country != VARIES or len(set(candidate.destinations)) < 2
+                                   or not set(candidate.destinations) <= COUNTRIES.keys()):
+        raise ValueError(f'{candidate.id}: destinations lists two or more known countries, with country {VARIES}')
     for url in [*candidate.urls, *([candidate.apply_url] if candidate.apply_url else [])]:
         try:
             check_url(url)
@@ -135,18 +141,19 @@ def register(conn: psycopg.Connection, candidate: Candidate) -> bool:
             raise DuplicateCandidate(f'{candidate.id} duplicates {twin[0]}')
         conn.execute(
             '''INSERT INTO candidates (id, name, provider, country, official_url, supporting_urls, apply_url,
-                   study_levels, target, source_name, cohort, url_key, name_key, provider_key)
-               VALUES (%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s)''',
+                   study_levels, target, source_name, cohort, destinations, url_key, name_key, provider_key)
+               VALUES (%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s)''',
             (candidate.id, candidate.name, candidate.provider, candidate.country, candidate.official_url,
              Jsonb(list(candidate.supporting_urls)), candidate.apply_url, list(candidate.study_levels),
-             candidate.target, candidate.source_name, candidate.cohort, *keys))
+             candidate.target, candidate.source_name, candidate.cohort, list(candidate.destinations), *keys))
     return True
 
 
 def load_candidates(path: Path) -> list[Candidate]:
     rows = json.loads(path.read_text(encoding='utf-8'))['candidates']
     return [Candidate(**{**row, 'supporting_urls': tuple(row.get('supporting_urls', ())),
-                         'study_levels': tuple(row.get('study_levels', ()))}) for row in rows]
+                         'study_levels': tuple(row.get('study_levels', ())),
+                         'destinations': tuple(row.get('destinations', ()))}) for row in rows]
 
 
 def claim(conn: psycopg.Connection, candidate_id: str | None = None, *, now: datetime | None = None) -> Candidate | None:
@@ -156,7 +163,7 @@ def claim(conn: psycopg.Connection, candidate_id: str | None = None, *, now: dat
     with conn.transaction():
         row = conn.execute(
             '''SELECT id, name, provider, country, official_url, source_name, supporting_urls, apply_url,
-                      study_levels, target, cohort
+                      study_levels, target, cohort, destinations
                FROM candidates
                WHERE (%(id)s::text IS NULL OR id = %(id)s)
                  AND (lease_until IS NULL OR lease_until < %(now)s)
@@ -169,7 +176,8 @@ def claim(conn: psycopg.Connection, candidate_id: str | None = None, *, now: dat
             return None
         conn.execute('UPDATE candidates SET lease_until = %s, last_attempt_at = %s, updated_at = %s WHERE id = %s',
                      (now + LEASE, now, now, row[0]))
-    return Candidate(row[0], row[1], row[2], row[3], row[4], row[5], tuple(row[6]), row[7], tuple(row[8]), row[9], row[10])
+    return Candidate(row[0], row[1], row[2], row[3], row[4], row[5], tuple(row[6]), row[7], tuple(row[8]), row[9], row[10],
+                     tuple(row[11]))
 
 
 def requeue(conn: psycopg.Connection, candidate_id: str) -> bool:

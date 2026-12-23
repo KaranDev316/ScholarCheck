@@ -19,6 +19,7 @@ from urllib.request import Request, urlopen
 
 from pydantic import ValidationError
 
+from app.domain.models import VARIES
 from app.publication.checklist import (
     CHECK_INSTRUCTIONS, CheckerAnswers, build_checklist, read_answers,
 )
@@ -29,6 +30,11 @@ from app.publication.draft import (
 
 MAX_OUTPUT_TOKENS = 32_000
 MAX_RESPONSE_BYTES = 4_000_000
+SEVERAL_COUNTRIES = (
+    f'This award may be studied in more than one country. Give one programme per degree level, not one per country, with country '
+    f'"{VARIES}" when the lines you cite say that it is studied in several countries, or that the country depends on the programme, '
+    'university or applicant. If the source shows a single country of study, give that country instead. The citizenship or home '
+    'country of applicants is not a country of study.')
 CALL_ATTEMPTS = 7
 REPLY_ATTEMPTS = 3  # for an answer that is not usable JSON or skips a question
 RETRY_STATUSES = frozenset({408, 409, 429, 500, 502, 503, 504})
@@ -116,6 +122,8 @@ class ModelPass:
                           'exact_target': payload.get('target_award')},
                 'study_levels': payload.get('study_levels') or 'every level the award funds',
                 'source': source_view(snapshots)}
+        if len(identity['destinations']) > 1 or VARIES in identity['destinations']:
+            body['destination_note'] = SEVERAL_COUNTRIES
         previous = payload.get('previous_record')
         if previous:
             body['previous_record'] = {k: v for k, v in previous.items() if k != 'evidence'}

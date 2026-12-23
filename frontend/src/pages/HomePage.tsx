@@ -5,7 +5,7 @@ import { Card } from '../components/Card'
 import { UnknownBadge } from '../components/UnknownBadge'
 import { readHashParams, replaceHashParams } from '../routing/hashParams'
 import { useDocumentTitle } from '../routing/useDocumentTitle'
-import { availableCountries, matchesQuery } from '../data/filters'
+import { availableCountries, countriesOf, matchesQuery } from '../data/filters'
 import { countryFlag } from '../data/format'
 import { deadlineOrder, fundingTypeFor } from '../data/funding'
 import {
@@ -290,7 +290,7 @@ export function HomePage({ records, isDevelopment }: HomePageProps) {
           const ft = fundingTypeFor(record.coverage)
           if (!ft || !selectedFunding.includes(ft)) return false
         }
-        if (selectedCountries.length > 0 && !selectedCountries.includes(record.country)) {
+        if (selectedCountries.length > 0 && !countriesOf(record).some((c) => selectedCountries.includes(c))) {
           return false
         }
         return true
@@ -304,7 +304,7 @@ export function HomePage({ records, isDevelopment }: HomePageProps) {
         if (selectedLevels.length > 0 && !selectedLevels.some((l) => record.levels.includes(l))) {
           return false
         }
-        if (selectedCountries.length > 0 && !selectedCountries.includes(record.country)) {
+        if (selectedCountries.length > 0 && !countriesOf(record).some((c) => selectedCountries.includes(c))) {
           return false
         }
         return true
@@ -329,7 +329,7 @@ export function HomePage({ records, isDevelopment }: HomePageProps) {
 
   const filteredRecords = useMemo(() => {
     const base = recordsForCountryCounts.filter((record) => {
-      if (selectedCountries.length > 0 && !selectedCountries.includes(record.country)) {
+      if (selectedCountries.length > 0 && !countriesOf(record).some((c) => selectedCountries.includes(c))) {
         return false
       }
       return true
@@ -521,7 +521,7 @@ export function HomePage({ records, isDevelopment }: HomePageProps) {
                 </div>
                 <div className="finder-filter-list">
                   {visibleCountries.map((country) => {
-                    const count = recordsForCountryCounts.filter((r) => r.country === country).length
+                    const count = recordsForCountryCounts.filter((r) => countriesOf(r).includes(country)).length
                     const checked = selectedCountries.includes(country)
                     return (
                       <label

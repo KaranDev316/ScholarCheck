@@ -119,7 +119,10 @@ export interface Scholarship {
   id: string
   title: string
   provider: string
+  /** Short label for a card: up to three countries, otherwise "Multiple countries". */
   country: string
+  /** Every country of study, or only "Multiple countries" when it varies. Absent on older data. */
+  countries?: readonly string[]
   levels: readonly StudyLevel[]
   summary: string
   /** Extra descriptive tags; level, country and funding type are derived. */

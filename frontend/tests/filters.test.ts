@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest'
 
-import { filterScholarships, matchesQuery, EMPTY_FILTERS } from '../src/data/filters'
+import { availableCountries, filterScholarships, matchesQuery, EMPTY_FILTERS } from '../src/data/filters'
 import { makeRecord } from './fixtures'
 
 const canadian = makeRecord({
@@ -102,5 +102,21 @@ describe('scholarship filters', () => {
 
   it('returns an empty list when nothing matches', () => {
     expect(filterScholarships(records, { ...EMPTY_FILTERS, country: 'Germany' })).toEqual([])
+  })
+})
+
+describe('awards studied in several countries', () => {
+  const joint = makeRecord({ id: 'joint', country: 'Canada, Germany', countries: ['Canada', 'Germany'] })
+  const varies = makeRecord({ id: 'varies', country: 'Multiple countries', countries: ['Multiple countries'] })
+  const all = [canadian, joint, varies]
+
+  it('lists each country once and finds the award under each', () => {
+    expect(availableCountries(all)).toEqual(['Canada', 'Germany', 'Multiple countries'])
+    expect(ids(filterScholarships(all, { ...EMPTY_FILTERS, country: 'Canada' }))).toEqual(['canada-doctoral', 'joint'])
+    expect(ids(filterScholarships(all, { ...EMPTY_FILTERS, country: 'Germany' }))).toEqual(['joint'])
+  })
+
+  it('does not claim a country for an award whose destination varies', () => {
+    expect(ids(filterScholarships(all, { ...EMPTY_FILTERS, country: 'Multiple countries' }))).toEqual(['varies'])
   })
 })

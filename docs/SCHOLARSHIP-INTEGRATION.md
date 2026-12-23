@@ -13,8 +13,25 @@ read from an official page, must pass the evidence gate, and then waits for an o
 | Held by the gate | 30 |
 | Already in the catalogue | 2 |
 | Possible duplicate of another entry in the list | 5 |
-| Cannot be represented (not degree study, or no single destination country) | 89 |
-| Manual review: official page blocked, unreadable, or without the terms | 102 |
+| Registered from a readable official page, not yet extracted or checked | 9 |
+| Out of scope: not a bachelor's, master's or doctoral award | 55 |
+| Manual review: official page blocked, unreadable, or without the terms | 127 |
+
+## Awards studied in several countries
+
+Decided on 23 December 2026: bachelor's, master's and doctoral awards with several or variable destinations are in
+scope. Exchange-only and other non-degree awards are not. The 48 entries without one destination country were then
+reviewed one by one: 9 registered, 14 out of scope, 25 for manual review.
+
+- Registered: Erasmus Mundus Joint Masters, Joint Japan/World Bank, Queen Elizabeth Commonwealth, Marie
+  Skłodowska-Curie Doctoral Networks, PTDF Overseas, Beca Generación del Bicentenario, Doctorado Becas Chile, Beca
+  Carlos Quijano and Quad Fellowship. The Quad page says study is in the United States, so it has one destination.
+- PTDF, Bicentenario and Becas Chile describe rounds that have closed.
+- **A fixed list** is stored country by country and found under each country in the filter. The gate holds the record
+  unless the page names every country.
+- **A destination that varies** is stored as `XX`, a code ISO reserves for private use. It is shown and filtered as
+  "Multiple countries"; no country is guessed. The checker must find support for it on the page.
+- Records with one country are checked, and the models asked, exactly as before, so the policy version is unchanged.
 
 ## Before approving
 
@@ -43,9 +60,12 @@ pipeline is being changed on `b05-launch-catalogue`. Holds were not rerun in the
 
 | File | Change |
 |---|---|
-| `content/candidates.json` | 56 candidates added |
+| `content/candidates.json` | 65 candidates added |
 | `backend/app/publication/policy.py` | their official hosts approved; no gate rule changed |
 | `backend/app/models/public.py` | country names for the new destinations |
+| `backend/app/ingest/queue.py`, `storage/schema.sql` | a candidate may list several countries (new column, empty by default) |
+| `backend/app/publication/gates.py`, `checklist.py`, `model_pass.py` | the page must support several or varying destinations |
+| `backend/app/api/opportunities.py`, `frontend/src/` | an award is found under each of its countries |
 | `docs/` | this report and the ledger |
 
 DAAD (11 entries) redirects to an interim site after a cyberattack. That site belongs to the held-out evaluation

@@ -19,6 +19,7 @@ import {
   formatScholarshipSummary,
   sourceResultText,
 } from '../data/format'
+import { countriesOf } from '../data/filters'
 import { fundingTypeFor, isOpenRound } from '../data/funding'
 import { COVERAGE_KEYS, COVERAGE_LABELS, type Scholarship } from '../data/types'
 import { readHashParams, replaceHashParams } from '../routing/hashParams'
@@ -477,8 +478,10 @@ export function ScholarshipPage({ record, isDevelopment }: ScholarshipPageProps)
                       <PinIcon />
                     </span>
                     <div>
-                      <div className="detail-key-label">Country</div>
-                      <div className="detail-key-value">{record.country}</div>
+                      <div className="detail-key-label">
+                        {countriesOf(record).length > 1 ? 'Countries' : 'Country'}
+                      </div>
+                      <div className="detail-key-value">{countriesOf(record).join(', ')}</div>
                     </div>
                   </div>
                 </div>

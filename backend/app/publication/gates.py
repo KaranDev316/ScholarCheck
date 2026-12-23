@@ -35,7 +35,8 @@ from app.publication.values import amount_in_text, same_amount, value_in_text
 
 from app.domain.enums import FundingRelationship, PublicationAssurance
 from app.domain.hashing import content_hash
-from app.domain.models import Evidence, Opportunity
+from app.domain.models import VARIES, Evidence, Opportunity
+from app.models.public import COUNTRIES
 from app.publication.contracts import (
     CheckResult,
     ClaimCheck,
@@ -90,6 +91,32 @@ def digits_only(text: str) -> str:
     return "".join(character for character in text if character.isdigit())
 
 
+def _destination_problems(record: Opportunity, snapshots: Mapping[str, SourceSnapshot]) -> list[str]:
+    """An award studied in several countries: the pages, not our list, must say so.
+
+    ``programme`` claims carry the country to the evidence checker. A fixed list
+    is also looked for by name, because one programme does not cite every country.
+    """
+
+    if len(record.destinations) == 1 and VARIES not in record.destinations:
+        return []
+    if VARIES in record.destinations and len(record.destinations) > 1:
+        return ["destinations: list the countries or say that they vary, not both"]
+    allowed = {*record.destinations, VARIES}
+    problems = [
+        f"programme:{p.id}: the source gives {COUNTRIES.get(p.country, p.country)} as the country of study, "
+        "which the registered destinations do not"
+        for p in record.programmes if p.country not in allowed
+    ]
+    text = " ".join(snapshot.body for snapshot in snapshots.values()).casefold()
+    problems += [
+        f"destinations: the source does not name {COUNTRIES.get(code, code)}"
+        for code in record.destinations
+        if code != VARIES and not re.search(rf"\b{re.escape(COUNTRIES.get(code, code).casefold())}\b", text)
+    ]
+    return problems
+
+
 def evaluate(
     record: Opportunity,
     report: ValidationReport,
@@ -108,6 +135,7 @@ def evaluate(
 
     rejected: list[str] = []
     held: list[str] = list(register.holds(record))
+    held.extend(_destination_problems(record, snapshots))
 
     if report.opportunity_id != record.id:
         rejected.append(f"report is for {report.opportunity_id}, not {record.id}")

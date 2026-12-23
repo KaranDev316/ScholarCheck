@@ -56,7 +56,7 @@ def _view(record: Opportunity, report: ValidationReport) -> dict[str, list[str]]
         'eligibility': [line('Required' if rule.blocking else 'Preferred', rule.requirement) for rule in record.eligibility_rules],
         'study levels': sorted(shown.levels) + [line(p.name, p.institution, p.country) for p in record.programmes],
         'summary': [shown.summary],
-        'identity': [shown.title, shown.provider, shown.country, *shown.links.model_dump().values()],
+        'identity': [shown.title, shown.provider, ', '.join(shown.countries), *shown.links.model_dump().values()],
     }
 
 

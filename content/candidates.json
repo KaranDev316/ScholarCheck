@@ -1202,6 +1202,136 @@
     "research_master",
     "doctoral"
    ]
+  },
+  {
+   "id": "erasmus-mundus-joint-masters-emjm",
+   "name": "Erasmus Mundus Joint Masters",
+   "provider": "European Commission, Erasmus+",
+   "country": "XX",
+   "official_url": "https://erasmus-plus.ec.europa.eu/opportunities/individuals/students/erasmus-mundus-joint-masters",
+   "source_name": "Erasmus Mundus Joint Masters",
+   "study_levels": [
+    "taught_master"
+   ]
+  },
+  {
+   "id": "joint-japan-world-bank-graduate-scholarship",
+   "name": "Joint Japan/World Bank Graduate Scholarship Program",
+   "provider": "World Bank and Government of Japan",
+   "country": "XX",
+   "official_url": "https://www.worldbank.org/en/programs/scholarships/jj-wbgsp",
+   "source_name": "Joint Japan/World Bank Graduate Scholarship Program",
+   "study_levels": [
+    "taught_master"
+   ],
+   "target": "The scholarship for developing country nationals. The page also mentions a separate application for Japanese nationals."
+  },
+  {
+   "id": "queen-elizabeth-commonwealth-scholarships",
+   "name": "Queen Elizabeth Commonwealth Scholarships",
+   "provider": "Association of Commonwealth Universities",
+   "country": "XX",
+   "destinations": [
+    "SZ",
+    "GH",
+    "JM",
+    "KE",
+    "LS",
+    "LK",
+    "UG"
+   ],
+   "official_url": "https://www.acu.ac.uk/funding-opportunities/for-students/scholarships/queen-elizabeth-commonwealth-scholarships/",
+   "source_name": "Queen Elizabeth Commonwealth Scholarships",
+   "study_levels": [
+    "taught_master",
+    "research_master"
+   ]
+  },
+  {
+   "id": "marie-skodowska-curie-doctoral-networks",
+   "name": "Marie Skłodowska-Curie Actions Doctoral Networks",
+   "provider": "European Commission",
+   "country": "XX",
+   "official_url": "https://marie-sklodowska-curie-actions.ec.europa.eu/actions/doctoral-networks",
+   "source_name": "Doctoral Networks",
+   "study_levels": [
+    "doctoral"
+   ],
+   "target": "What a doctoral candidate recruited by a funded network receives and must meet, not what applicant organisations need."
+  },
+  {
+   "id": "ptdf-overseas-scholarship",
+   "name": "PTDF Overseas Postgraduate Scholarship Scheme",
+   "provider": "Petroleum Technology Development Fund, Nigeria",
+   "country": "XX",
+   "destinations": [
+    "GB",
+    "DE",
+    "FR",
+    "MY"
+   ],
+   "official_url": "https://scholarship.ptdf.gov.ng/news/13/2026-overseas-postgraduate-scholarship-scheme-for-universities-in-the-united-kingdom--germany--france--and-malaysia",
+   "source_name": "Overseas Postgraduate Scholarship Scheme",
+   "study_levels": [
+    "taught_master",
+    "doctoral"
+   ]
+  },
+  {
+   "id": "beca-generacion-del-bicentenario",
+   "name": "Beca Generación del Bicentenario",
+   "provider": "PRONABEC, Government of Peru",
+   "country": "XX",
+   "official_url": "https://www.gob.pe/1037-concurso-beca-generacion-del-bicentenario",
+   "source_name": "Beca Generación del Bicentenario",
+   "study_levels": [
+    "taught_master",
+    "research_master",
+    "doctoral"
+   ]
+  },
+  {
+   "id": "anid-becas-chile",
+   "name": "Doctorado Becas Chile",
+   "provider": "ANID, Government of Chile",
+   "country": "XX",
+   "official_url": "https://anid.cl/concursos/doctorado-becas-chile-2026/",
+   "source_name": "Doctorado Becas Chile",
+   "study_levels": [
+    "doctoral"
+   ]
+  },
+  {
+   "id": "carlos-quijano-scholarship",
+   "name": "Beca Carlos Quijano",
+   "provider": "Ministry of Education and Culture, Uruguay",
+   "country": "XX",
+   "official_url": "https://www.gub.uy/ministerio-educacion-cultura/BCQ",
+   "source_name": "Beca Carlos Quijano",
+   "study_levels": [
+    "taught_master",
+    "research_master",
+    "doctoral"
+   ],
+   "supporting_urls": [
+    "https://www.gub.uy/ministerio-educacion-cultura/BCQ-FAQ"
+   ]
+  },
+  {
+   "id": "quad-fellowship",
+   "name": "Quad Fellowship",
+   "provider": "Institute of International Education",
+   "country": "US",
+   "official_url": "https://www.quadfellowship.org/apply",
+   "source_name": "Quad Fellowship",
+   "study_levels": [
+    "taught_master",
+    "research_master",
+    "doctoral"
+   ],
+   "supporting_urls": [
+    "https://www.quadfellowship.org/faq"
+   ]
   }
  ]
 }

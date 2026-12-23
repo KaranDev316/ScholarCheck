@@ -265,6 +265,8 @@ CREATE TABLE IF NOT EXISTS operator_actions (
  channel text NOT NULL CHECK (channel IN ('api','cli')),
  created_at timestamptz NOT NULL DEFAULT now()
 );
+-- Named countries of an award studied in several; country is then XX.
+ALTER TABLE candidates ADD COLUMN IF NOT EXISTS destinations text[] NOT NULL DEFAULT '{}';
 ALTER TABLE candidates ADD COLUMN IF NOT EXISTS next_trigger text NOT NULL DEFAULT 'queue';
 
 -- Proposals and detected source changes that wait for something: the model

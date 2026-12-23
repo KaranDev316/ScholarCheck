@@ -3,7 +3,7 @@ from datetime import datetime, timezone
 import re
 from typing import Literal
 from pydantic import Field
-from app.domain.models import DomainModel, OfficialLinks as InternalLinks
+from app.domain.models import VARIES, DomainModel, OfficialLinks as InternalLinks
 from app.publication.facts import MaterialFacts, FactState
 from app.publication.semantics import LATER_PAPERS, LATER_STAGE
 
@@ -73,7 +73,8 @@ class PublicOpportunity(DomainModel):
     id: str
     title: str
     provider: str
-    country: str
+    country: str  # one line for a card
+    countries: tuple[str, ...]  # what the country filter matches
     levels: tuple[str, ...]
     summary: str
     tags: tuple[str, ...] = ()
@@ -104,7 +105,9 @@ COUNTRIES = {
     'NL': 'Netherlands', 'NZ': 'New Zealand', 'PE': 'Peru', 'PL': 'Poland', 'PT': 'Portugal',
     'QA': 'Qatar', 'RS': 'Serbia', 'RU': 'Russia', 'SA': 'Saudi Arabia', 'SG': 'Singapore',
     'TH': 'Thailand', 'TR': 'Türkiye', 'US': 'United States', 'ZA': 'South Africa',
+    'GH': 'Ghana', 'JM': 'Jamaica', 'KE': 'Kenya', 'LK': 'Sri Lanka', 'LS': 'Lesotho', 'SZ': 'Eswatini', 'UG': 'Uganda',
 }
+MULTIPLE = 'Multiple countries'
 LEVELS = {'doctoral': 'PhD', 'bachelor': "Bachelor's", 'research_master': "Master's", 'taught_master': "Master's"}
 
 
@@ -191,6 +194,12 @@ def _derive_deadline(record, rounds: list[PublicRound]) -> PublicDeadline:
     )
 
 
+def _countries(destinations) -> tuple[str, tuple[str, ...]]:
+    """The short label and the filter names; a varying destination never claims a country."""
+    names = tuple(MULTIPLE if code == VARIES else COUNTRIES.get(code, code) for code in destinations)
+    return (', '.join(names) if len(names) <= 3 else MULTIPLE), names
+
+
 def public_record(record, report, checked_at, source_state='matches'):
     facts = report.facts
     def value(key):
@@ -231,8 +240,9 @@ def public_record(record, report, checked_at, source_state='matches'):
         earlier.label == c.label and not earlier.amount for earlier in components[:i])]
     headline = next((Headline(component=c.label, amount=c.amount, currency=c.currency, basis=c.basis or '') for c in main), None)
     deadline_info = _derive_deadline(record, rounds)
+    country, countries = _countries(record.destinations)
     return PublicOpportunity(id=record.id, title=record.scheme_name, provider=record.funder,
-        country=', '.join(COUNTRIES.get(c,c) for c in record.destinations),
+        country=country, countries=countries,
         levels=tuple(dict.fromkeys(LEVELS[p.degree_level.value] for p in record.programmes)),
         summary=record.summary, currency=headline.currency if headline else None, headline=headline, deadline=deadline_info, coverage=cov, funding_type=funding_type,
         components=tuple(components), eligibility=tuple(Eligibility(id=r.id, statement=r.requirement) for r in record.eligibility_rules),
