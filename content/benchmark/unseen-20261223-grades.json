@@ -1,0 +1,33 @@
+{
+  "what": "Hand grades of the first, held-out evaluation of 23 December 2026, read against the saved official pages. Not made by the checker.",
+  "code": "6f75ad8; the eight sources marked host_approved ran at 2598b35, which differs only in letting a run approve a provider",
+  "policy": "s01.publication.8",
+  "publish": {
+    "ubc-doctoral-recruitment": ["accurate", "Minor: the date is for a supervisor's nomination; the label only says Deadline, the route says who submits"],
+    "ubc-mcdonald-northern": ["accurate", ""],
+    "ubc-mackenzie-king": ["wrong", "Shows $20,750 'annually' as a yearly payment. The page says awards of that size were recently made annually"],
+    "ubc-trudeau": ["accurate", ""],
+    "uoft-ogs": ["accurate", ""],
+    "uoft-naylor": ["wrong", "Leaves out professional master's degrees; records the application season (Winter) as the intake"],
+    "usyd-undergrad-excellence": ["accurate", ""],
+    "usyd-student-award": ["accurate", "All 144 listed countries present"],
+    "uq-international-student": ["accurate", ""],
+    "anu-beck-phd": ["accurate", ""],
+    "umanitoba-umgf": ["accurate", "host_approved"],
+    "queens-ogs": ["accurate", "host_approved"],
+    "dal-medicine-studentship": ["accurate", "host_approved"],
+    "wsu-uac": ["accurate", "host_approved. Minor: does not say places are first come, first served"],
+    "anu-agrifutures": ["accurate", "host_approved. Minor: a bursary is filed under living support"],
+    "fnf-doctoral": ["accurate", "host_approved. The page gives almost no detail and the record says so"],
+    "fnf-student": ["accurate", "host_approved. The page gives almost no detail and the record says so"]
+  },
+  "hold": {
+    "ubc-bene": ["should_have_published", "Asked for the currency of an amount that is only a maximum"],
+    "uoft-iranian-memorial": ["should_have_published", "Requirement and preference in one line; the gate forced it to a preference"],
+    "uoft-sumner": ["should_have_published", "Same cause. Could not have passed unchanged: Winter was recorded as the intake"],
+    "usyd-vc-international": ["should_have_published", "Checker insisted on a rate year for one of five amounts"],
+    "uow-csc": ["should_have_published", "host_approved. Living allowance and airfare not marked as covered costs"],
+    "uoft-csc": ["right_to_hold", "Use of office space and equipment was recorded as a grant"],
+    "daad-study-masters": ["right_to_hold", "The page is a notice about a cyberattack, not a scholarship"]
+  }
+}
