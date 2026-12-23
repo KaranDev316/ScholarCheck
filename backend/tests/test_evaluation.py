@@ -150,3 +150,12 @@ def test_a_good_first_attempt_is_not_retried(tmp_path):
     result = harness.run_case(CASES['cgrs-d'], harness.SelfCorrecting(reference_extractor('cgrs-d')),
                               supported_checker, tmp_path / 'run')
     assert result['decision'] == 'publish' and result['attempts'] == 1
+
+
+@pytest.mark.parametrize('case_id', sorted(CASES))
+def test_both_renderings_cover_the_same_pages(case_id):
+    old = harness.case_snapshots(CASES[case_id], 'html-text/1')
+    new = harness.case_snapshots(CASES[case_id], 'html-text/2')
+    assert [s.url for s in old] == [s.url for s in new]
+    assert {s.parser_version for s in old} == {'html-text/1'}
+    assert {s.parser_version for s in new} == {'html-text/2'}

@@ -3,15 +3,25 @@
   "cases": [
     {
       "id": "cgrs-d",
-      "snapshots": ["nserc-crsng-canada-ca-canada-graduate-research-scholarship-doctoral-pr-dcfbf661.json"],
+      "snapshots": [
+        "nserc-crsng-canada-ca-canada-graduate-research-scholarship-doctoral-pr-dcfbf661.json"
+      ],
       "expected": "publish",
-      "reference": "content/publication/cgrs-d/proposal.json"
+      "reference": "content/publication/cgrs-d/proposal.json",
+      "snapshots_v2": [
+        "nserc-crsng-canada-ca-canada-graduate-research-scholarship-doctoral-pr-ebf2dc18.json"
+      ]
     },
     {
       "id": "udem-exemption-doctoral",
-      "snapshots": ["registraire-umontreal-ca-droits-de-scolarite-bourse-exemption-e6432bae.json"],
+      "snapshots": [
+        "registraire-umontreal-ca-droits-de-scolarite-bourse-exemption-e6432bae.json"
+      ],
       "expected": "publish",
-      "reference": "content/publication/udem-exemption-doctoral/proposal.json"
+      "reference": "content/publication/udem-exemption-doctoral/proposal.json",
+      "snapshots_v2": [
+        "registraire-umontreal-ca-droits-de-scolarite-bourse-exemption-3fdd91e3.json"
+      ]
     },
     {
       "id": "usyd-rtp-stipend",
@@ -20,7 +30,11 @@
         "www-sydney-edu-au-australian-government-research-training-program-html-838a7bab.json"
       ],
       "expected": "publish",
-      "reference": "content/publication/usyd-rtp-stipend/proposal.json"
+      "reference": "content/publication/usyd-rtp-stipend/proposal.json",
+      "snapshots_v2": [
+        "www-sydney-edu-au-rtp-international-html-ce111642.json",
+        "www-sydney-edu-au-australian-government-research-training-program-html-af4a71ec.json"
+      ]
     },
     {
       "id": "rmit-research-stipend",
@@ -30,7 +44,12 @@
         "www-rmit-edu-au-research-research-degrees-terms-and-conditions-6f2984f9.json"
       ],
       "expected": "hold",
-      "reference": null
+      "reference": null,
+      "snapshots_v2": [
+        "www-rmit-edu-au-scholarships-research-research-stipend-c2192fe2.json",
+        "www-rmit-edu-au-research-research-degrees-scholarships-dac668ab.json",
+        "www-rmit-edu-au-research-research-degrees-terms-and-conditions-775244d3.json"
+      ]
     }
   ]
 }

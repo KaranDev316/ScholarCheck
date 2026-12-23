@@ -45,7 +45,10 @@ from app.publication.self_check import SelfCorrecting, describe, mechanical
 
 ROOT = Path(__file__).resolve().parents[3]
 CASES_FILE = ROOT / 'content/benchmark/cases.json'
-SNAPSHOT_DIR = ROOT / 'content/snapshots'
+# The same pages in each rendering. html-text/2 copies are benchmark inputs only.
+SNAPSHOT_DIRS = {'html-text/1': ROOT / 'content/snapshots',
+                 'html-text/2': ROOT / 'content/benchmark/snapshots'}
+SNAPSHOT_KEYS = {'html-text/1': 'snapshots', 'html-text/2': 'snapshots_v2'}
 
 STAGES = ('extraction_call', 'proposal_schema', 'candidate', 'checker_call',
           'checker_schema', 'evidence_check', 'decided')
@@ -60,8 +63,8 @@ def load_cases(path: Path = CASES_FILE) -> list[dict]:
     return json.loads(path.read_text())['cases']
 
 
-def case_snapshots(case: dict) -> list[SourceSnapshot]:
-    return [load_artifact(SNAPSHOT_DIR / name).snapshot for name in case['snapshots']]
+def case_snapshots(case: dict, parser: str = 'html-text/1') -> list[SourceSnapshot]:
+    return [load_artifact(SNAPSHOT_DIRS[parser] / name).snapshot for name in case[SNAPSHOT_KEYS[parser]]]
 
 
 def reference_proposal(case: dict) -> dict | None:
@@ -129,11 +132,12 @@ def _failed_before_checker(error: BaseException) -> bool:
         or isinstance(error, ExtractionRefused)
 
 
-def run_case(case: dict, extractor: JsonPass, checker: JsonPass, audit: Path) -> dict:
+def run_case(case: dict, extractor: JsonPass, checker: JsonPass, audit: Path,
+             parser: str = 'html-text/1') -> dict:
     """One unassisted pipeline run; never raises for a pipeline failure."""
     from app.publication.pipeline import validate
 
-    snapshots = case_snapshots(case)
+    snapshots = case_snapshots(case, parser)
     started = datetime.now(UTC)
     error = None
     decision = None
@@ -143,7 +147,7 @@ def run_case(case: dict, extractor: JsonPass, checker: JsonPass, audit: Path) ->
         error = caught
     stage = _stage_from_audit(audit, error)
     result = {
-        'case': case['id'], 'expected': case['expected'], 'stage': stage,
+        'case': case['id'], 'parser': parser, 'expected': case['expected'], 'stage': stage,
         'decision': decision.decision.value if decision else None,
         'reasons': list(decision.reasons) if decision else [],
         'error': describe(error) if error else None,
@@ -164,7 +168,8 @@ def offline_measures(case: dict, audit: Path, snapshots: list[SourceSnapshot] | 
     if not output.exists():
         return {'mechanical': None, 'score': None}
     raw = json.loads(output.read_text())
-    snapshots = snapshots or case_snapshots(case)
+    if snapshots is None:  # rescoring: use the pages this run actually read
+        snapshots = [SourceSnapshot.model_validate(s) for s in json.loads((audit / 'snapshots.json').read_text())]
     reference = reference_proposal(case)
     return {'mechanical': mechanical(raw, snapshots) if isinstance(raw, dict) else None,
             'score': score(raw, reference) if reference and isinstance(raw, dict) else None}
@@ -243,6 +248,7 @@ def main(argv=None):
     run.add_argument('--repeats', type=int, default=1)
     run.add_argument('--case', action='append', help='limit to these case ids')
     run.add_argument('--out', type=Path)
+    run.add_argument('--parser', choices=sorted(SNAPSHOT_DIRS), default='html-text/2')
     run.add_argument('--retries', type=int, default=1, help='automatic extraction retries (0 = first try only)')
     rescore = sub.add_parser('rescore', help='recompute offline measures and summary of a saved run')
     rescore.add_argument('directory', type=Path)
@@ -283,7 +289,7 @@ def main(argv=None):
     with (out / 'results.jsonl').open('w') as sink:
         for repeat in range(args.repeats):
             for case in selected:
-                result = run_case(case, extractor, checker, out / f"{case['id']}-{repeat + 1}")
+                result = run_case(case, extractor, checker, out / f"{case['id']}-{repeat + 1}", args.parser)
                 result['repeat'] = repeat + 1
                 results.append(result)
                 sink.write(json.dumps(result) + '\n')
