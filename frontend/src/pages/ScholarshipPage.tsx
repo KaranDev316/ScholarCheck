@@ -17,6 +17,7 @@ import {
   formatDate,
   formatDeadline,
   formatScholarshipSummary,
+  sourceResultText,
 } from '../data/format'
 import { fundingTypeFor, isOpenRound } from '../data/funding'
 import { COVERAGE_KEYS, COVERAGE_LABELS, type Scholarship } from '../data/types'
@@ -615,7 +616,7 @@ export function ScholarshipPage({ record, isDevelopment }: ScholarshipPageProps)
                     <dt>Verification</dt>
                     <dd>
                       {record.sourceCheck ? (
-                        'Matches the official page'
+                        sourceResultText(record.sourceCheck.result)
                       ) : (
                         <UnknownBadge label="Development preview" />
                       )}

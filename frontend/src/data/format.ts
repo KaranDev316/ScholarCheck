@@ -334,3 +334,10 @@ const COUNTRY_FLAGS: Record<string, string> = {
 export function countryFlag(country: string): string {
   return COUNTRY_FLAGS[country.trim().toLowerCase()] ?? '🌍'
 }
+
+/** Never says "matches" about a page known to have changed or that could not be read. */
+export function sourceResultText(result: 'matches' | 'changed' | 'unconfirmed'): string {
+  if (result === 'changed') return 'The official page has changed since. Confirm the details there.'
+  if (result === 'unconfirmed') return 'We could not recheck the official page. Confirm the details there.'
+  return 'Matches the official page'
+}

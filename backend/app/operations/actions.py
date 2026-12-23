@@ -80,7 +80,7 @@ def approve_revision(conn, pending_id: UUID, channel: str = 'api') -> int:
         conn.execute("UPDATE pending_revisions SET status = 'approved', decided_at = now(), updated_at = now() WHERE id = %s", (pending_id,))
         conn.execute("""UPDATE candidates SET state = 'published', failure_category = NULL, failure_reason = NULL, updated_at = now()
                         WHERE id = %s AND state = 'awaiting_approval'""", (name,))
-        conn.execute("UPDATE monitor_state SET last_success_at = now(), last_outcome = 'published', last_category = NULL, held_attempts = 0, "
+        conn.execute("UPDATE monitor_state SET last_success_at = coalesce(last_run_at, now()), last_outcome = 'published', last_category = NULL, held_attempts = 0, "
                      "last_detail = 'An operator approved the revision.' WHERE opportunity_id = %s", (name,))
     return done.revision
 

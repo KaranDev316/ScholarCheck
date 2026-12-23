@@ -88,7 +88,8 @@ export interface EvidenceEntry {
 export interface SourceCheck {
   /** When the record was last checked, as an ISO 8601 timestamp. */
   checkedAt: string
-  result: 'matches'
+  /** changed: the page differs now. unconfirmed: the page could not be read lately. */
+  result: 'matches' | 'changed' | 'unconfirmed'
 }
 
 export interface OfficialLinks {

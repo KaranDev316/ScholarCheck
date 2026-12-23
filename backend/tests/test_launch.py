@@ -90,7 +90,7 @@ def test_real_candidate_publication_rejection_and_public_contract(test_dsn):
     settings=Settings('production',('https://scholarcheck.test',),test_dsn,report_hash_key='test-secret')
     with TestClient(create_app(settings)) as client:
         body=client.get('/api/v1/opportunities/cgsd-doctoral').json()
-        assert body['sourceCheck']['result']=='matches'
+        assert body['sourceCheck']['result']=='unconfirmed'  # last read weeks ago
         assert body['fundingType'] is None
         assert all(x['status']=='Confirm with provider' for x in body['rounds'])
         text=json.dumps(body)

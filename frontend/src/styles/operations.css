@@ -45,3 +45,13 @@
   .ops-funnel li { flex: none; grid-template-columns: 4ch 1fr; align-items: baseline; }
   .ops-funnel li + li { border-left: 0; border-top: 1px solid var(--surface-border); }
 }
+
+.ops-health { padding: var(--space-4); margin: var(--space-4) 0 0; background: var(--surface); border: 1px solid var(--surface-border); border-radius: var(--radius-card); }
+.ops-health ul { margin: var(--space-2) 0 0; }
+.ops-pending-list { display: grid; gap: var(--space-4); padding: 0; margin: var(--space-3) 0; list-style: none; }
+.ops-pending { padding: var(--space-4); overflow-wrap: anywhere; background: var(--surface); border: 1px solid var(--surface-border); border-radius: var(--radius-card); }
+.ops-pending h4, .ops-change h5 { margin: 0; }
+.ops-change { margin-top: var(--space-3); }
+.ops-change h5 { text-transform: capitalize; }
+.ops-decide { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-3); margin-top: var(--space-3); }
+.ops-decide input:not([type='checkbox']) { flex: 1 1 240px; min-height: 40px; }

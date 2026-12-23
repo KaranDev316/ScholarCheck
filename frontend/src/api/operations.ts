@@ -33,6 +33,22 @@ export interface Overview {
     next_run_at: string | null
   }
   manual_interventions: number
+  pending: { awaiting_approval: number; held: number; waiting_for_model: number; oldest_at: string | null }
+  health: { scheduler_running: boolean; scheduler_seen_at: string | null; model_status: string; problems: string[] }
+}
+
+export interface PendingRevision {
+  id: string
+  opportunity_id: string
+  name: string | null
+  provider: string | null
+  kind: 'new' | 'change'
+  status: 'awaiting_approval' | 'held' | 'detected'
+  changes: { field: string; before: string[]; after: string[] }[]
+  changed_lines: string[]
+  reasons: string[]
+  sources: string[]
+  created_at: string
 }
 
 export interface MonitoredRecord {
@@ -85,7 +101,7 @@ export class OperatorError extends Error {
 async function call<T>(token: string, path: string, init: RequestInit = {}): Promise<T> {
   const response = await fetch(`/api/v1/operations${path}`, {
     ...init,
-    headers: { Authorization: `Bearer ${token}` },
+    headers: { Authorization: `Bearer ${token}`, ...(init.body ? { 'Content-Type': 'application/json' } : {}) },
   })
   const body: unknown = await response.json().catch(() => null)
   if (!response.ok) {
@@ -100,15 +116,17 @@ export interface OperationsData {
   overview: Overview
   records: MonitoredRecord[]
   candidates: QueuedCandidate[]
+  pending: PendingRevision[]
 }
 
 export async function loadOperations(token: string, signal?: AbortSignal): Promise<OperationsData> {
-  const [overview, records, candidates] = await Promise.all([
+  const [overview, records, candidates, pending] = await Promise.all([
     call<Overview>(token, '/overview', { signal }),
     call<{ records: MonitoredRecord[] }>(token, '/records', { signal }),
     call<{ candidates: QueuedCandidate[] }>(token, '/candidates', { signal }),
+    call<{ pending: PendingRevision[] }>(token, '/pending', { signal }),
   ])
-  return { overview, records: records.records, candidates: candidates.candidates }
+  return { overview, records: records.records, candidates: candidates.candidates, pending: pending.pending }
 }
 
 export async function loadHistory(
@@ -145,4 +163,12 @@ export async function requestAttempt(
 ): Promise<void> {
   const action = kind === 'records' ? 'recheck' : 'retry'
   await call(token, `/${kind}/${encodeURIComponent(id)}/${action}`, { method: 'POST' })
+}
+
+export async function approvePending(token: string, id: string): Promise<void> {
+  await call(token, `/pending/${encodeURIComponent(id)}/approve`, { method: 'POST' })
+}
+
+export async function rejectPending(token: string, id: string, note: string): Promise<void> {
+  await call(token, `/pending/${encodeURIComponent(id)}/reject`, { method: 'POST', body: JSON.stringify({ note }) })
 }

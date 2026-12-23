@@ -1,9 +1,12 @@
 import { useCallback, useEffect, useState, type FormEvent, type ReactNode } from 'react'
 
+import { PendingRevisions } from '../components/PendingRevisions'
 import {
+  approvePending,
   loadHistory,
   loadOperations,
   OperatorError,
+  rejectPending,
   requestAttempt,
   type HistoryEntry,
   type MonitoredRecord,
@@ -33,6 +36,9 @@ const CATEGORIES: Record<string, { label: string; action: string }> = {
   review_finding: { label: 'Open review finding', action: 'Resolve the recorded finding first.' },
   gate_rule: { label: 'Publication rule', action: 'Read the reasons, then retry.' },
   awaiting_review: { label: 'Waiting for you', action: 'Automatic retries are finished. Review the proposal, then recheck.' },
+  awaiting_approval: { label: 'Needs your approval', action: 'Read it under “Waiting for a decision”.' },
+  change_rejected: { label: 'Change rejected', action: 'Read again when the page changes. Recheck to reconsider now.' },
+  operator_rejected: { label: 'Rejected by an operator', action: 'Retry to extract it again.' },
   rules_changed: { label: 'Needs full recheck', action: 'Checked under older rules. Recheck when the models are available.' },
   internal: { label: 'Internal fault', action: 'See the worker log.' },
 }
@@ -41,6 +47,7 @@ const OUTCOMES: Record<string, { label: string; tone: string }> = {
   unchanged: { label: 'No change', tone: 'stated' },
   immaterial: { label: 'Minor page change', tone: 'stated' },
   published: { label: 'Published', tone: 'stated' },
+  awaiting_approval: { label: 'Needs approval', tone: 'deadline-closing-soon' },
   held: { label: 'On hold', tone: 'deadline-closing-soon' },
   on_hold: { label: 'On hold', tone: 'deadline-closing-soon' },
   failed: { label: 'Failed', tone: 'conflict' },
@@ -341,6 +348,18 @@ export function OperationsPage() {
       .finally(() => setBusy(null))
   }
 
+  function decide(id: string, decision: Promise<void>, done: string) {
+    setBusy(id)
+    setNotice('')
+    decision
+      .then(() => {
+        setNotice(done)
+        setReload((count) => count + 1)
+      })
+      .catch((err: unknown) => setNotice(err instanceof Error ? err.message : 'The request failed.'))
+      .finally(() => setBusy(null))
+  }
+
   const rows = { token, busy, onRequest: request }
   const unfinished = data?.candidates.filter((item) => item.state !== 'published') ?? []
 
@@ -350,8 +369,8 @@ export function OperationsPage() {
         <div>
           <h1>Operations</h1>
           <p className="muted">
-            What the pipeline did, what it could not do, and why. Retrying asks for a new attempt. It never publishes a
-            record directly.
+            What the pipeline did, what it could not do, and why. Retrying asks for a new attempt. Only your
+            approval makes a new scholarship or a changed detail public.
           </p>
         </div>
         {data && (
@@ -382,6 +401,29 @@ export function OperationsPage() {
 
       {data && (
         <>
+          {data.overview.health.problems.length > 0 && (
+            <div className="ops-health" role="alert">
+              <strong>Monitoring needs attention</strong>
+              <ul>
+                {data.overview.health.problems.map((problem) => (
+                  <li key={problem}>{problem}</li>
+                ))}
+              </ul>
+            </div>
+          )}
+
+          <section aria-labelledby="ops-pending">
+            <h2 id="ops-pending">Waiting for a decision</h2>
+            <PendingRevisions
+              items={data.pending}
+              busy={busy}
+              onApprove={(item) => decide(item.id, approvePending(token, item.id), `${item.name} is published.`)}
+              onReject={(item, note) =>
+                decide(item.id, rejectPending(token, item.id, note), `Rejected. ${item.name} is unchanged.`)
+              }
+            />
+          </section>
+
           <section aria-labelledby="ops-funnel">
             <h2 id="ops-funnel">From candidate to catalogue</h2>
             <ol className="ops-funnel">
@@ -405,8 +447,8 @@ export function OperationsPage() {
           <section aria-labelledby="ops-measures">
             <h2 id="ops-measures">Measures</h2>
             <Table caption="Rates with the counts behind them" headings={['Measure', 'Rate', 'Count']}>
-              <Measure label="Published on the first attempt" rate={data.overview.extraction.first_publication} />
-              <Measure label="Published after automatic retry" rate={data.overview.extraction.publication_after_retry} />
+              <Measure label="Passed the evidence checks on the first attempt" rate={data.overview.extraction.first_publication} />
+              <Measure label="Passed after automatic retry" rate={data.overview.extraction.publication_after_retry} />
               <Measure label="Refused by evidence checks" rate={data.overview.extraction.validation_refused} />
               <Measure label="Failed fetches" rate={data.overview.extraction.fetch_failed} />
               <Measure label="On the monitoring schedule" rate={data.overview.catalogue.scheduled} />

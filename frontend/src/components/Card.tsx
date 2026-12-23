@@ -1,4 +1,4 @@
-import { countryFlag, formatAward, formatDate, formatDeadline } from '../data/format'
+import { countryFlag, formatAward, formatDate, formatDeadline, sourceResultText } from '../data/format'
 import { fundingTypeFor } from '../data/funding'
 import type { Scholarship } from '../data/types'
 import { scholarshipHref } from '../routing/routes'
@@ -150,6 +150,11 @@ export function Card({
         </div>
 
         <p className="finder-card-summary small muted">{record.summary}</p>
+        {record.sourceCheck && record.sourceCheck.result !== 'matches' && (
+          <p className="small">
+            <strong>{sourceResultText(record.sourceCheck.result)}</strong>
+          </p>
+        )}
       </div>
 
       <div className="finder-card-right">

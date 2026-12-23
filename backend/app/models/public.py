@@ -51,8 +51,10 @@ class Links(DomainModel):
     portal: str
 
 class SourceCheck(DomainModel):
+    # changed: the page differs now and the new text is not confirmed yet.
+    # unconfirmed: the page could not be read lately.
     checked_at: str
-    result: Literal['matches'] = 'matches'
+    result: Literal['matches', 'changed', 'unconfirmed'] = 'matches'
 
 class Headline(DomainModel):
     component: str
@@ -157,7 +159,7 @@ def _derive_deadline(record, rounds: list[PublicRound]) -> PublicDeadline:
     )
 
 
-def public_record(record, report, checked_at):
+def public_record(record, report, checked_at, source_state='matches'):
     facts = report.facts
     def value(key):
         fact = facts.find(key)
@@ -204,4 +206,4 @@ def public_record(record, report, checked_at):
         components=tuple(components), eligibility=tuple(Eligibility(id=r.id, statement=r.requirement) for r in record.eligibility_rules),
         rounds=tuple(rounds), application=Application(note='Confirm the route and deadlines for your circumstances with the official provider.'),
         links=Links(summary=str(record.links.summary_url),requirements=str(record.links.requirements_url),portal=str(record.links.portal_url)),
-        source_check=SourceCheck(checked_at=checked_at.isoformat()))
+        source_check=SourceCheck(checked_at=checked_at.isoformat(), result=source_state))

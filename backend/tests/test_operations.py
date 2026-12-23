@@ -394,6 +394,50 @@ def test_renewed_evidence_for_the_same_facts_needs_no_approval(live, tmp_path):
     assert row(live, 'origin', 'revision_provenance', 'revision', 2)[0] == 'automatic'
 
 
+def test_newer_rules_are_applied_to_saved_evidence_without_renewing_its_date(live):
+    from app.publication.policy import POLICY_VERSION
+    from app.publication.revalidate import revalidate
+    checked = row(live, 'source_checked_at', 'publication_state', 'opportunity_id')[0]
+    live.execute("UPDATE publication_state SET validation_policy_version = 's01.publication.6'")
+    assert revalidate(live) == {AWARD.id: []} and revalidate(live) == {}
+    assert row(live, 'validation_policy_version, source_checked_at', 'publication_state', 'opportunity_id') == (POLICY_VERSION, checked)
+
+
+def test_a_published_record_that_newer_rules_refuse_stays_public_and_is_queued(live, monkeypatch):
+    import app.publication.gates as gates
+    from app.publication.revalidate import revalidate
+    live.execute("UPDATE publication_state SET validation_policy_version = 's01.publication.6'")
+    monkeypatch.setattr(gates, 'semantic_problems', lambda *_: ['the loan is conditional'])
+    assert revalidate(live) == {AWARD.id: ['the loan is conditional']}
+    assert published(live) == (1, 'source_checked', 'needs_recheck')
+    assert row(live, 'reasons', 'pending_revisions', 'status', 'held')[0] == ['the loan is conditional']
+
+
+def test_students_are_told_when_the_page_changed_or_could_not_be_read(live, client, tmp_path):
+    shown = lambda: client.get(f'/api/v1/opportunities/{AWARD.id}').json()['sourceCheck']['result']
+    assert shown() == 'matches'
+    recheck(live, tmp_path, CHANGED)
+    assert shown() == 'changed'
+    def fail(_):
+        raise FetchFailed('no page', kind='blocked')
+    monitor(live, AWARD.id, fetch=fail, audit_root=tmp_path / 'm', force=True)
+    assert shown() == 'unconfirmed'
+    recheck(live, tmp_path)
+    assert shown() == 'matches'
+
+
+def test_an_operator_decides_through_the_api(live, client, tmp_path):
+    recheck(live, tmp_path, CHANGED, extractor=Extractor(CHANGED_DRAFT), checker=supported_checker)
+    assert client.get('/api/v1/operations/pending').status_code == 401
+    item = client.get('/api/v1/operations/pending', headers=HEADERS).json()['pending'][0]
+    assert item['status'] == 'awaiting_approval' and item['sources'] == [URL]
+    path = f"/api/v1/operations/pending/{item['id']}"
+    assert client.post(path + '/approve').status_code == 401
+    assert client.post(path + '/reject', headers=HEADERS, json={'note': ''}).status_code == 422
+    assert client.post(path + '/approve', headers=HEADERS).json()['revision'] == 2
+    assert client.post(path + '/approve', headers=HEADERS).status_code == 409
+
+
 def test_health_says_when_nothing_is_being_checked_or_read(live, tmp_path):
     from app.monitoring.worker import heartbeat
     problems = lambda: ' '.join(pipeline_metrics(live)['health']['problems'])

@@ -28,6 +28,13 @@ const OVERVIEW = {
   failures: [],
   monitoring: { runs: 21, successful_runs: rate(20, 21), last_run_at: null, next_run_at: null },
   manual_interventions: 2,
+  pending: { awaiting_approval: 1, held: 0, waiting_for_model: 1, oldest_at: null },
+  health: { scheduler_running: true, scheduler_seen_at: null, model_status: 'not_configured', problems: ['No model key is set for the scheduler.'] },
+}
+const PENDING = {
+  id: 'p1', opportunity_id: 'live-award', name: 'Live Award', provider: 'Example University', kind: 'change', status: 'awaiting_approval',
+  changes: [{ field: 'deadlines', before: ['Applications | 5 February 2027'], after: ['Applications | 12 March 2027'] }],
+  changed_lines: ['+ Apply by 12 March 2027'], reasons: [], sources: ['https://example.org/award'], created_at: '2026-11-20T09:00:00Z',
 }
 const RECORD = {
   id: 'live-award', name: 'Live Award', provider: 'Example University', revision: 2, freshness: 'stale',
@@ -49,6 +56,7 @@ function serve(overrides: Record<string, () => Response> = {}) {
     }
     if (path === '/overview') return Response.json(OVERVIEW)
     if (path === '/records') return Response.json({ records: [RECORD] })
+    if (path === '/pending') return Response.json({ pending: [PENDING] })
     if (path === '/candidates') return Response.json({ candidates: [CANDIDATE] })
     if (path === '/candidates/held-award') {
       return Response.json({
@@ -90,7 +98,7 @@ describe('operations page', () => {
       '37Candidates discovered', '30Sources fetched', '28Proposals generated',
       '21Passed validation and published', '20Published records rechecked',
     ])
-    expect(screen.getByRole('row', { name: /published on the first attempt 32.1% 9 of 28/i })).toBeInTheDocument()
+    expect(screen.getByRole('row', { name: /first attempt 32.1% 9 of 28/i })).toBeInTheDocument()
     expect(screen.getByRole('row', { name: /failed fetches no data 0 of 0/i })).toBeInTheDocument()
     const record = screen.getByRole('row', { name: /live award/i })
     expect(record).toHaveTextContent('Page not found')
@@ -109,7 +117,7 @@ describe('operations page', () => {
     expect(row).toHaveTextContent('The site answered 403.')
   })
 
-  it('retries a held candidate and rechecks a record without offering to publish', async () => {
+  it('retries a held candidate and rechecks a record without publishing', async () => {
     const fetcher = serve()
     render(<OperationsPage />)
     await signIn()
@@ -122,7 +130,37 @@ describe('operations page', () => {
       '/api/v1/operations/candidates/held-award/retry',
       '/api/v1/operations/records/live-award/recheck',
     ])
-    expect(screen.queryByRole('button', { name: /publish|approve/i })).not.toBeInTheDocument()
+  })
+
+  it('shows what would change and publishes only after the operator has compared it', async () => {
+    const fetcher = serve()
+    render(<OperationsPage />)
+    await signIn()
+    const waiting = await screen.findByRole('region', { name: 'Waiting for a decision' })
+    expect(waiting).toHaveTextContent('5 February 2027')
+    expect(waiting).toHaveTextContent('12 March 2027')
+    expect(screen.getByRole('alert')).toHaveTextContent('No model key is set')
+    const approve = within(waiting).getByRole('button', { name: 'Approve and publish Live Award' })
+    expect(approve).toBeDisabled()
+    await userEvent.click(within(waiting).getByRole('checkbox'))
+    await userEvent.click(approve)
+    expect(await screen.findByText('Live Award is published.')).toBeInTheDocument()
+    expect(fetcher.mock.calls.map(([url]) => url)).toContain('/api/v1/operations/pending/p1/approve')
+  })
+
+  it('offers no approval for a held change and needs a reason to reject it', async () => {
+    const held = { ...PENDING, status: 'held', reasons: ['The page does not say this.'] }
+    const fetcher = serve({ '/pending': () => Response.json({ pending: [held] }) })
+    render(<OperationsPage />)
+    await signIn()
+    const reject = await screen.findByRole('button', { name: 'Reject Live Award' })
+    expect(screen.queryByRole('button', { name: /approve/i })).not.toBeInTheDocument()
+    expect(reject).toBeDisabled()
+    await userEvent.type(screen.getByLabelText('Reason for rejecting'), 'Another award')
+    await userEvent.click(reject)
+    expect(await screen.findByText('Rejected. Live Award is unchanged.')).toBeInTheDocument()
+    const sent = fetcher.mock.calls.find(([url]) => url.endsWith('/reject'))?.[1]
+    expect(sent?.body).toBe(JSON.stringify({ note: 'Another award' }))
   })
 
   it('reports a refused retry and a server fault', async () => {

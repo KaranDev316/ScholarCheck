@@ -137,7 +137,7 @@ def test_a_published_record_is_served_with_its_check_date(test_dsn: str) -> None
 
     assert response.status_code == 200
     body = response.json()
-    assert body["sourceCheck"]["result"] == "matches"
+    assert body["sourceCheck"]["result"] == "unconfirmed"
     assert body["sourceCheck"]["checkedAt"] is not None
     assert "publication" not in body
     assert "evidence" not in body

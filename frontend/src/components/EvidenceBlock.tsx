@@ -1,5 +1,10 @@
-import { displayUrl, formatDate } from '../data/format'
+import { displayUrl, formatDate, sourceResultText } from '../data/format'
 import type { EvidenceEntry, SourceCheck } from '../data/types'
+
+function SourceResult({ result }: { result: SourceCheck['result'] }) {
+  if (result === 'matches') return <span className="result">{sourceResultText(result)}</span>
+  return <strong>{sourceResultText(result)}</strong>
+}
 
 interface EvidenceBlockProps {
   recordId?: string
@@ -26,7 +31,7 @@ export function EvidenceBlock({
             <>
               {' '}
               · Saved {formatDate(sourceCheck.checkedAt)} ·{' '}
-              <span className="result">Matches the official page</span>
+              <SourceResult result={sourceCheck.result} />
             </>
           ) : null}
         </div>
@@ -52,7 +57,7 @@ export function EvidenceBlock({
               {displayUrl(entry.url)}
             </a>{' '}
             · Saved {formatDate(entry.savedAt)} ·{' '}
-            <span className="result">Matches the official page</span>
+            <SourceResult result={sourceCheck?.result ?? 'matches'} />
           </div>
         </div>
       ))}
