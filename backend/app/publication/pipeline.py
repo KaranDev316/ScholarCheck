@@ -18,12 +18,13 @@ import psycopg
 from pydantic import TypeAdapter
 
 from app.collect.snapshot import load_artifact
+from app.publication.approval import ApprovalRequired, current_revision, save_pending
 from app.publication.candidate import ExtractionProposal, extract_candidate
 from app.publication.contracts import DecisionType, OmissionCheck
 from app.publication.evidence_check import Adjudication, check_candidate
 from app.publication.gates import evaluate, PublicationBlocked
 from app.publication.register import load_register
-from app.publication.store import publish
+from app.publication.store import publish, retain_all
 
 JsonPass = Callable[[dict], object]
 
@@ -151,7 +152,14 @@ def main():
     print(decision.model_dump_json(indent=2))
     if args.publish:
         with psycopg.connect(os.environ['DATABASE_URL']) as conn:
-            publish(conn, candidate.opportunity, report, snapshots)
+            try:
+                publish(conn, candidate.opportunity, report, snapshots)
+            except ApprovalRequired as needed:
+                known = current_revision(conn, candidate.opportunity.id)
+                save_pending(conn, candidate.opportunity.id, kind='change' if known else 'new', status='awaiting_approval',
+                             base_revision=known[0] if known else None, record=candidate.opportunity, report=report,
+                             snapshot_ids=retain_all(conn, snapshots), changes=needed.changes, waiting_for='operator')
+                print('waiting for operator approval')
 
 
 if __name__ == '__main__':

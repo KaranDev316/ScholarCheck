@@ -13,6 +13,7 @@ from app.main import create_app
 from app.publication.contracts import CheckResult, DecisionType
 from app.publication.gates import PublicationBlocked
 from app.publication.register import FindingsRegister
+from app.publication.approval import IMPORTED
 from app.publication.store import SnapshotConflict, publish, read_snapshot, store_snapshot
 from app.storage.opportunities import CONTENT_DIR, read_seed
 from tests.publication_helpers import (
@@ -82,7 +83,7 @@ def test_publish_records_the_revision_its_report_and_its_snapshots(test_dsn: str
     report = build_report(candidate, snapshots)
 
     with psycopg.connect(test_dsn) as conn:
-        revision = publish(conn, candidate, report, snapshots, approved_hosts=APPROVED)
+        revision = publish(conn, candidate, report, snapshots, authority=IMPORTED, approved_hosts=APPROVED)
 
         assert revision.revision == 1
         assert revision.content_hash == report.content_hash
@@ -127,6 +128,7 @@ def test_a_published_record_is_served_with_its_check_date(test_dsn: str) -> None
             candidate,
             build_report(candidate, snapshots),
             snapshots,
+            authority=IMPORTED,
             approved_hosts=APPROVED,
         )
 
@@ -147,7 +149,7 @@ def test_publishing_the_same_facts_twice_keeps_one_revision(test_dsn: str) -> No
     report = build_report(candidate, snapshots)
 
     with psycopg.connect(test_dsn) as conn:
-        first = publish(conn, candidate, report, snapshots, approved_hosts=APPROVED)
+        first = publish(conn, candidate, report, snapshots, authority=IMPORTED, approved_hosts=APPROVED)
         second = publish(conn, candidate, report, snapshots, approved_hosts=APPROVED)
 
         assert first.revision == second.revision == 1
@@ -248,7 +250,7 @@ def test_a_failure_half_way_through_rolls_every_write_back(
 
     with psycopg.connect(test_dsn) as conn:
         with pytest.raises(RuntimeError):
-            publish(conn, candidate, report, snapshots, approved_hosts=APPROVED)
+            publish(conn, candidate, report, snapshots, authority=IMPORTED, approved_hosts=APPROVED)
 
         assert _count(conn, "source_snapshots") == 0
         assert _count(conn, "opportunity_revisions") == 0
@@ -283,6 +285,7 @@ def test_the_database_refuses_a_source_check_without_a_revision(test_dsn: str) -
             candidate,
             build_report(candidate, snapshots),
             snapshots,
+            authority=IMPORTED,
             approved_hosts=APPROVED,
         )
         with pytest.raises(psycopg.errors.RaiseException, match="immutable"):
@@ -302,6 +305,7 @@ def test_human_verified_is_not_a_storable_assurance(test_dsn: str) -> None:
             candidate,
             build_report(candidate, snapshots),
             snapshots,
+            authority=IMPORTED,
             approved_hosts=APPROVED,
         )
 

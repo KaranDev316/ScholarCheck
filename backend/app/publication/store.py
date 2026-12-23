@@ -23,6 +23,7 @@ from psycopg.types.json import Jsonb
 
 from app.domain.hashing import content_hash
 from app.domain.models import Opportunity
+from app.publication.approval import AUTOMATIC, ApprovalRequired, Authority, current_revision, student_changes
 from app.publication.contracts import (
     DecisionType,
     PublicationDecision,
@@ -77,6 +78,14 @@ def _store_snapshot(conn: psycopg.Connection, snapshot: SourceSnapshot) -> bool:
     return True
 
 
+def retain_all(conn: psycopg.Connection, snapshots: Sequence[SourceSnapshot]) -> list[str]:
+    """Keep the pages of a proposal that is not public yet."""
+
+    for snapshot in snapshots:
+        store_snapshot(conn, snapshot)
+    return [snapshot.id for snapshot in snapshots]
+
+
 def read_snapshot(conn: psycopg.Connection, snapshot_id: str) -> SourceSnapshot | None:
     """Read a retained snapshot back, or None when it was never stored."""
 
@@ -106,13 +115,17 @@ def publish(
     report: ValidationReport,
     snapshots: Sequence[SourceSnapshot],
     *,
+    authority: Authority = AUTOMATIC,
     policy_version: str = POLICY_VERSION,
     approved_hosts: Sequence[str] = APPROVED_SOURCE_HOSTS,
 ) -> PublishedRevision:
     """Publish one revision or raise ``PublicationBlocked`` without writing.
 
     The review findings are loaded from their register here, so the decision
-    always accounts for a recorded discrepancy.
+    always accounts for a recorded discrepancy. After the gate, ``authority``
+    decides whether this may go public now: without an operator's approval only
+    a revision that changes nothing a student sees may, and anything else raises
+    ``ApprovalRequired``, again without writing.
     """
 
     by_id: dict[str, SourceSnapshot] = {}
@@ -135,11 +148,17 @@ def publish(
     digest = content_hash(record)
     with conn.transaction():
         conn.execute("SELECT pg_advisory_xact_lock(hashtext(%s))", (record.id,))
+        _require_authority(conn, record, report, authority)
         for snapshot in snapshots:
             _store_snapshot(conn, snapshot)
         _require_retained_content(conn, decision, by_id)
         write_payload(conn, record)
         revision = _write_revision(conn, record, report, decision, digest)
+        conn.execute(
+            "INSERT INTO revision_provenance (opportunity_id, revision, origin, action_id, note) "
+            "VALUES (%s, %s, %s, %s, %s) ON CONFLICT DO NOTHING",
+            (record.id, revision, authority.origin, authority.action_id, authority.note),
+        )
         conn.execute(
             """
             UPDATE publication_state
@@ -166,6 +185,33 @@ def publish(
         content_hash=digest,
         decision=decision,
     )
+
+
+def _require_authority(
+    conn: psycopg.Connection, record: Opportunity, report: ValidationReport, authority: Authority
+) -> None:
+    """Refuse to publish what a student would notice without the right authority."""
+
+    current = current_revision(conn, record.id)
+    if authority.origin == "imported":
+        if current is not None:
+            raise ValueError("an import never replaces a published revision")
+        return
+    if authority.origin in ("operator_approved", "operator_assisted"):
+        action = conn.execute(
+            "SELECT 1 FROM operator_actions WHERE id = %s AND action = 'approve_revision' AND target = %s",
+            (authority.action_id, record.id),
+        ).fetchone()
+        if action is None:
+            raise ValueError("no recorded operator approval stands behind this revision")
+        return
+    if authority.origin == "rules_revalidated":
+        if current is None or content_hash(current[1]) != content_hash(record):
+            raise ValueError("revalidation may not change the record")
+        return
+    changes = student_changes(current[1:] if current else None, record, report)
+    if changes:
+        raise ApprovalRequired(changes)
 
 
 def _require_retained_content(

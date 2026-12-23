@@ -2,20 +2,23 @@
 
 Closed unless ``OPERATOR_TOKEN`` is configured, and every request must carry it.
 Unlike the public API these answers include reasons, evidence quotes and
-proposals. The two actions only ask for another attempt; nothing here publishes.
+proposals. Two actions ask for another attempt; two decide a waiting proposal.
+An approval still runs the evidence gate and cannot override it.
 """
 import hmac
 import threading
 import time
 from collections import deque
+from uuid import UUID
 
 import psycopg
 from fastapi import APIRouter, Depends, Query, Request
+from pydantic import BaseModel, ConfigDict, Field
 
 from app.api.errors import ApiError, ErrorCode
 from app.api.opportunities import connect, unavailable
 from app.monitoring.worker import STALE_AFTER
-from app.operations.actions import recheck_record, retry_candidate
+from app.operations.actions import DecisionRefused, approve_revision, recheck_record, reject_revision, retry_candidate
 from app.operations.metrics import pipeline_metrics
 
 MIN_TOKEN_LENGTH = 24
@@ -96,8 +99,9 @@ def record_history(opportunity_id: str, request: Request):
         with connect(request) as conn:
             runs = rows(conn, """SELECT id, attempted_at, outcome, category, detail, reasons, seconds, trigger, revision, proposal
                                  FROM monitor_runs WHERE opportunity_id = %s ORDER BY attempted_at DESC LIMIT 50""", (opportunity_id,))
-            revisions = rows(conn, """SELECT revision, checked_at, policy_version FROM opportunity_revisions
-                                      WHERE opportunity_id = %s ORDER BY revision DESC""", (opportunity_id,))
+            revisions = rows(conn, """SELECT r.revision, r.checked_at, r.policy_version, p.origin, p.note FROM opportunity_revisions r
+                                      LEFT JOIN revision_provenance p USING (opportunity_id, revision)
+                                      WHERE r.opportunity_id = %s ORDER BY r.revision DESC""", (opportunity_id,))
     except psycopg.Error as exc:
         raise unavailable(exc) from exc
     if not revisions:
@@ -112,7 +116,7 @@ def candidates(request: Request):
             return {'candidates': rows(conn, """
                 SELECT id, name, provider, country, official_url, study_levels, state, source_status, evidence_status,
                        failure_category, failure_reason, attempts, retries, last_attempt_at, next_attempt_at
-                FROM candidates ORDER BY array_position(ARRAY['failed','on_hold','validating','extracted','fetched','queued',
+                FROM candidates ORDER BY array_position(ARRAY['awaiting_approval','failed','on_hold','validating','extracted','fetched','queued',
                     'discovered','published'], state), id""")}
     except psycopg.Error as exc:
         raise unavailable(exc) from exc
@@ -131,6 +135,51 @@ def candidate_history(candidate_id: str, request: Request):
     if not known:
         raise ApiError(404, ErrorCode.NOT_FOUND, 'We could not find that candidate.')
     return {'id': candidate_id, 'attempts': attempts}
+
+
+PENDING = """SELECT q.id, q.opportunity_id, coalesce(q.record->>'scheme_name', o.payload->>'scheme_name') AS name,
+                    coalesce(q.record->>'funder', o.payload->>'funder') AS provider, q.kind, q.status, q.waiting_for, q.changes,
+                    q.changed_lines, q.reasons, q.created_at, q.updated_at,
+                    coalesce((SELECT jsonb_agg(DISTINCT s.url) FROM source_snapshots s WHERE q.snapshot_ids ? s.id), '[]') AS sources
+             FROM pending_revisions q LEFT JOIN opportunities o ON o.id = q.opportunity_id
+             WHERE q.status IN ('awaiting_approval','held','detected')
+             ORDER BY array_position(ARRAY['awaiting_approval','held','detected'], q.status), q.created_at LIMIT 200"""
+
+
+@router.get('/pending')
+def pending(request: Request):
+    """Everything that waits for a person or for the model service."""
+    try:
+        with connect(request) as conn:
+            return {'pending': rows(conn, PENDING)}
+    except psycopg.Error as exc:
+        raise unavailable(exc) from exc
+
+
+class Rejection(BaseModel):
+    model_config = ConfigDict(extra='forbid')
+    note: str = Field(min_length=1, max_length=1000)
+
+
+def _decide(request, decision, *args):
+    try:
+        with connect(request) as conn:
+            return decision(conn, *args)
+    except DecisionRefused as refused:
+        raise ApiError(409, ErrorCode.CONFLICT, str(refused)) from refused
+    except psycopg.Error as exc:
+        raise unavailable(exc) from exc
+
+
+@router.post('/pending/{pending_id}/approve')
+def approve(pending_id: UUID, request: Request):
+    return {'id': pending_id, 'revision': _decide(request, approve_revision, pending_id)}
+
+
+@router.post('/pending/{pending_id}/reject')
+def reject(pending_id: UUID, body: Rejection, request: Request):
+    _decide(request, reject_revision, pending_id, body.note)
+    return {'id': pending_id, 'rejected': True}
 
 
 def _act(request, action, target, refusal):

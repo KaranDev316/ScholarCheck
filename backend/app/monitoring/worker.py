@@ -4,11 +4,13 @@
 one at a time, and is safe to start twice. ``monitor`` rechecks one record:
 
 * ``unchanged`` / ``immaterial`` — the source still says what was published;
-* ``published`` — a material change passed extraction, checking and the gate;
-* ``held`` — a change that is unsupported, conflicting or unclear;
+* ``published`` — the changed page supports the same facts, so its evidence was renewed;
+* ``held`` — a change waits: for an operator's approval, for the model service, or
+  for better evidence. It is kept in ``pending_revisions`` and never dropped;
 * ``failed`` — the source or the model could not be reached.
 
-Only ``published`` alters what students see. A failed fetch never closes,
+Nothing here alters what students see; ``operations.actions`` does that when an
+operator approves. A failed fetch never closes,
 removes or rewrites a record: it is recorded, retried with backoff, and shown to
 the operator. Only addresses already backing the record are fetched.
 """
@@ -27,7 +29,8 @@ from psycopg.types.json import Jsonb
 from app.collect.extract import PARSER_VERSIONS
 from app.collect.snapshot import PARSER_VERSION, SnapshotExists, collect, write_artifact
 from app.ingest.queue import classify, hold_category, retained
-from app.monitoring.changes import is_material
+from app.monitoring.changes import changed_lines, is_material
+from app.publication.approval import OPEN, ApprovalRequired, close_pending, save_pending
 from app.publication.contracts import DecisionType
 from app.publication.draft import identity_of
 from app.publication.pipeline import validate
@@ -42,6 +45,9 @@ MAX_BACKOFF_HOURS = 24
 # A held change is tried again on this many later days, then waits for the
 # source to change or for an operator.
 HELD_RETRIES = 2
+# A change found while the model service is away is tried again soon after.
+OUTAGE_RETRY = timedelta(hours=2)
+MODEL_OUTAGE = ('model_unavailable', 'model_quota', 'model_not_configured')
 STALE_AFTER = timedelta(hours=72)
 DISPATCH_LOCK = 'scholarcheck-monitor-dispatch'
 SUCCESS = ('unchanged', 'immaterial', 'published')
@@ -87,7 +93,7 @@ def monitor(conn, opportunity_id, *, fetch=None, extractor=None, checker=None,
         identifier = uuid4()
         audit = audit_root / str(identifier)
         outcome, category, reasons, detail, hashes, proposal = 'failed', None, [], '', {}, None
-        same_text = moved = False
+        same_text = moved = changed = outage = False
         rules_note = f'It was checked under {checked_policy} and still needs a full recheck under {POLICY_VERSION}.'
         try:
             snapshots, moved = [], {}
@@ -111,18 +117,39 @@ def monitor(conn, opportunity_id, *, fetch=None, extractor=None, checker=None,
             passages = [e['passage'] for e in payload.get('evidence', [])]
             outdated = checked_policy != POLICY_VERSION
             material = moved or any(is_material(old[url], snapshot, passages) for url, snapshot in snapshots)
-            if same_text and not moved and not (outdated and extractor and checker):
+            changed = bool(material) and not (same_text and not moved)
+            waiting = conn.execute('SELECT status, source_hashes FROM pending_revisions WHERE opportunity_id=%s AND status=ANY(%s)',
+                                   (opportunity_id, list(OPEN))).fetchone()
+            rejected = conn.execute("""SELECT 1 FROM pending_revisions WHERE opportunity_id=%s AND status='rejected' AND source_hashes=%s""",
+                                    (opportunity_id, Jsonb(hashes))).fetchone()
+            if changed and not (waiting and waiting[1] == hashes) and not (rejected and not force):
+                # Keep the detection itself first: whatever fails next, the change is not forgotten.
+                save_pending(conn, opportunity_id, kind='change', status='detected', base_revision=revision, hashes=hashes,
+                             lines=[line for url, s in snapshots for line in changed_lines(old[url].body, s.body)],
+                             snapshot_ids=[s.id for _, s in snapshots], waiting_for='extraction')
+            if waiting and waiting[0] == 'awaiting_approval' and waiting[1] == hashes and not force:
+                outcome, category = 'held', 'awaiting_approval'
+                detail = 'A checked revision for this source waits for operator approval; the published version is unchanged.'
+            elif changed and rejected and not force:
+                outcome, category = 'held', 'change_rejected'
+                detail = 'An operator rejected the revision proposed for this source text. It is read again when the page changes or a recheck is requested.'
+            elif same_text and not moved and not (outdated and extractor and checker):
                 outcome, detail = 'unchanged', 'The source text is unchanged.'
+                if waiting:  # the page went back to what was published
+                    close_pending(conn, opportunity_id, 'resolved', 'The source returned to the published text.')
                 if outdated:
                     category = 'rules_changed'
                     detail += ' ' + rules_note
             elif not same_text and not material and not outdated:
                 outcome, detail = 'immaterial', 'The page changed, but not in anything the record relies on.'
+                if waiting:
+                    close_pending(conn, opportunity_id, 'resolved', 'The page no longer differs in anything the record relies on.')
             elif last_outcome == 'held' and hashes == previous_hashes and not force and held_attempts > HELD_RETRIES:
                 outcome, category = 'held', 'awaiting_review'
                 detail = 'The same changed source is still held; it waits for a source change or an operator retry.'
             elif extractor is None or checker is None:
-                outcome, category, detail = 'held', 'model_not_configured', 'The source changed, but extraction and checking are not configured.'
+                outcome, category, detail = 'held', 'model_not_configured', 'The source changed. The change is saved and waits until extraction and checking are configured.'
+                outage = True
             else:
                 identity = _links_at_new_addresses(identity_of(payload), moved)
                 levels = sorted({p['degree_level'] for p in payload.get('programmes', [])})
@@ -132,12 +159,27 @@ def monitor(conn, opportunity_id, *, fetch=None, extractor=None, checker=None,
                 if candidate.opportunity.id != opportunity_id:
                     raise ValueError('Extraction changed the registered opportunity identity')
                 if decision.decision is DecisionType.PUBLISH:
-                    with conn.transaction():
-                        publish(conn, candidate.opportunity, report, [s for _, s in snapshots])
-                    outcome, detail = 'published', 'A revision supported by the current source was published.'
+                    pages = [s for _, s in snapshots]
+                    try:
+                        with conn.transaction():
+                            publish(conn, candidate.opportunity, report, pages)
+                        outcome, detail = 'published', 'The current source supports the same facts; the evidence was renewed.'
+                        close_pending(conn, opportunity_id, 'resolved', 'Nothing a student sees changed.')
+                    except ApprovalRequired as needed:
+                        save_pending(conn, opportunity_id, kind='change', status='awaiting_approval', base_revision=revision, hashes=hashes,
+                                     lines=[line for url, s in snapshots for line in changed_lines(old[url].body, s.body)],
+                                     record=candidate.opportunity, report=report, snapshot_ids=[s.id for s in pages],
+                                     changes=needed.changes, waiting_for='operator')
+                        outcome, category = 'held', 'awaiting_approval'
+                        fields = ', '.join(dict.fromkeys(c['field'] for c in needed.changes))
+                        detail = f'A checked revision changes {fields} and waits for operator approval; the published version is unchanged.'
                 else:
                     outcome, reasons = 'held', list(decision.reasons)
                     category, detail = hold_category(reasons), 'The proposed revision is not fully supported; the published version is unchanged.'
+                    save_pending(conn, opportunity_id, kind='change', status='held', base_revision=revision, hashes=hashes,
+                                 lines=[line for url, s in snapshots for line in changed_lines(old[url].body, s.body)],
+                                 record=candidate.opportunity, report=report, snapshot_ids=[s.id for _, s in snapshots],
+                                 reasons=reasons, waiting_for='operator')
         except Exception as exc:
             category = classify(exc)
             # A page that was read but could not be turned into a record is held;
@@ -145,18 +187,31 @@ def monitor(conn, opportunity_id, *, fetch=None, extractor=None, checker=None,
             outcome = 'held' if category == 'extraction' else 'failed'
             reasons = list(getattr(exc, 'problems', None) or [describe(exc) if category != 'internal' else type(exc).__name__])
             detail = 'The published version is unchanged. ' + FAILURE_DETAIL.get(category, 'The recheck could not finish.')
-            if same_text and not moved and category in ('model_unavailable', 'model_quota', 'model_not_configured'):
+            if same_text and not moved and category in MODEL_OUTAGE:
                 # The source was read and still says what was published. Only the
                 # recheck under newer rules could not run.
                 outcome, category = 'unchanged', 'rules_changed'
                 detail = f'The source text is unchanged. {rules_note} The model service was not available for it.'
+            elif category in MODEL_OUTAGE and hashes.keys() == old.keys():
+                # The page was read and its change is saved. The model, not the source, is missing.
+                outcome, outage = 'held', True
+                detail = 'The source changed. The change is saved and waits for the model service; the published version is unchanged. ' + FAILURE_DETAIL[category]
+            elif outcome == 'held' and changed:
+                save_pending(conn, opportunity_id, kind='change', status='held', base_revision=revision, hashes=hashes,
+                             lines=[line for url, s in snapshots for line in changed_lines(old[url].body, s.body)],
+                             snapshot_ids=[s.id for _, s in snapshots], reasons=reasons, waiting_for='operator')
             if category == 'internal':
                 log.exception('monitoring %s failed', opportunity_id)
         if outcome == 'held' and (audit / 'proposal.json').exists():
             proposal = json.loads((audit / 'proposal.json').read_text())
         failures = failures + 1 if outcome == 'failed' else 0
-        held_attempts = (held_attempts + 1 if hashes == previous_hashes else 1) if outcome == 'held' else 0
-        wait = timedelta(hours=min(MAX_BACKOFF_HOURS, 2 ** min(failures, 5))) if failures else CADENCE
+        # An outage is not an attempt: it must not use up the retries of a real refusal.
+        if outage:
+            held_attempts = held_attempts if hashes == previous_hashes else 0
+        else:
+            held_attempts = (held_attempts + 1 if hashes == previous_hashes else 1) if outcome == 'held' else 0
+        wait = (timedelta(hours=min(MAX_BACKOFF_HOURS, 2 ** min(failures, 5))) if failures else
+                OUTAGE_RETRY if outage else CADENCE)
         success = outcome in SUCCESS
         conn.execute(
             '''UPDATE monitor_state SET next_run_at=%s, failures=%s, last_hashes=%s, held_attempts=%s, last_run_at=%s,
@@ -174,6 +229,15 @@ def monitor(conn, opportunity_id, *, fetch=None, extractor=None, checker=None,
              round(time.monotonic() - clock, 1), trigger, Jsonb(proposal) if proposal else None, final))
     log.info('record=%s outcome=%s category=%s', opportunity_id, outcome, category)
     return outcome
+
+
+def heartbeat(conn, started: datetime, interval: int, model_status: str) -> None:
+    """Shows that the scheduler is alive and whether it can process changes."""
+
+    conn.execute("""INSERT INTO worker_heartbeats (name, started_at, seen_at, interval_seconds, model_status)
+                    VALUES ('monitoring', %s, now(), %s, %s) ON CONFLICT (name) DO UPDATE SET started_at = EXCLUDED.started_at,
+                    seen_at = EXCLUDED.seen_at, interval_seconds = EXCLUDED.interval_seconds, model_status = EXCLUDED.model_status""",
+                 (started, interval, model_status))
 
 
 FAILURE_DETAIL = {
@@ -228,9 +292,13 @@ def main():
     args = parser.parse_args()
     from app.publication.model_pass import configured_pass
     dsn = os.environ['DATABASE_URL']
+    started = datetime.now(UTC)
     while True:
         extractor, checker = configured_pass('EXTRACT'), configured_pass('CHECK')
         try:
+            if args.loop:
+                with psycopg.connect(dsn, autocommit=True) as conn:
+                    heartbeat(conn, started, args.interval, 'configured' if extractor and checker else 'not_configured')
             if args.opportunity_id:
                 with psycopg.connect(dsn) as conn:
                     print(args.opportunity_id, monitor(conn, args.opportunity_id, force=args.force, extractor=extractor,

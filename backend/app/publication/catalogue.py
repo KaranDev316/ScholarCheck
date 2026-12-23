@@ -9,6 +9,7 @@ import json
 from pathlib import Path
 
 from app.domain.models import Opportunity
+from app.publication.approval import IMPORTED
 from app.publication.contracts import SourceSnapshot, ValidationReport
 from app.publication.store import publish, read_snapshot
 
@@ -45,6 +46,6 @@ def load(conn, directory: Path = DIRECTORY) -> list[str]:
         record, report, snapshots = read_pack(path)
         if conn.execute("SELECT 1 FROM publication_state WHERE opportunity_id = %s AND assurance = 'source_checked'", (record.id,)).fetchone():
             continue
-        publish(conn, record, report, snapshots)
+        publish(conn, record, report, snapshots, authority=IMPORTED)
         names.append(record.id)
     return names

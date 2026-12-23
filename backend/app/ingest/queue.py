@@ -33,6 +33,7 @@ from app.collect.safety import UnsafeAddress, check_url
 from app.collect.snapshot import (
     FetchFailed, FetchRefused, SnapshotExists, collect, write_artifact,
 )
+from app.publication.approval import ApprovalRequired, close_pending, current_revision, save_pending
 from app.publication.contracts import DecisionType
 from app.publication.draft import DraftRefused
 from app.publication.model_pass import ModelNotConfigured, ModelQuotaExhausted, ModelUnavailable
@@ -322,8 +323,18 @@ def process(conn: psycopg.Connection, candidate: Candidate, extractor, checker, 
         record, report, decision = result[0].opportunity, result[1], result[2]
         _state(conn, candidate.id, 'extracted')
         if decision.decision is DecisionType.PUBLISH:
-            publish(conn, record, report, snapshots)
-            outcome = 'published'
+            try:
+                publish(conn, record, report, snapshots)
+                outcome = 'published'
+                close_pending(conn, record.id, 'resolved')
+            except ApprovalRequired as needed:
+                known = current_revision(conn, record.id)
+                save_pending(conn, record.id, kind='change' if known else 'new', status='awaiting_approval',
+                             base_revision=known[0] if known else None, hashes={str(s.url): s.content_hash for s in snapshots},
+                             record=record, report=report, snapshot_ids=[s.id for s in snapshots], changes=needed.changes,
+                             waiting_for='operator')
+                outcome, category = 'awaiting_approval', 'awaiting_approval'
+                reasons = ['The evidence checks passed. An operator has to approve it before students can see it.']
         else:
             outcome, reasons = 'on_hold', list(decision.reasons)
             category = hold_category(reasons)
@@ -354,7 +365,7 @@ def process(conn: psycopg.Connection, candidate: Candidate, extractor, checker, 
              measures['tokens'], str(audit)))
         _state(conn, candidate.id, outcome, attempts=number, retries=retries, next_attempt_at=retry_at, lease_until=None, next_trigger='queue',
                failure_category=category, failure_reason='; '.join(reasons)[:2000] or None,
-               evidence_status={'published': 'sufficient', 'on_hold': 'insufficient'}.get(outcome, 'unknown'),
+               evidence_status={'published': 'sufficient', 'awaiting_approval': 'sufficient', 'on_hold': 'insufficient'}.get(outcome, 'unknown'),
                source_status='accessible' if fetched else SOURCE_STATUS.get(category, 'unknown'))
     log.info('candidate=%s attempt=%s outcome=%s category=%s', candidate.id, number, outcome, category)
     return outcome

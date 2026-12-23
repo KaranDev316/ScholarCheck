@@ -17,6 +17,8 @@ from app.publication.contracts import ValidationReport, DecisionType, CheckResul
 from app.publication.facts import MaterialFacts, MaterialFact, FactReading
 from app.publication.gates import evaluate, PublicationBlocked
 from app.publication.register import load_register
+from app.operations.actions import approve_revision
+from app.publication.approval import IMPORTED
 from app.publication.store import publish
 from app.publication.values import amount_in_text, value_in_text
 from app.monitoring.worker import monitor
@@ -79,7 +81,7 @@ def test_currency_period_and_wrong_scholarship_do_not_publish():
 def test_real_candidate_publication_rejection_and_public_contract(test_dsn):
     r,p,a=launch()
     with psycopg.connect(test_dsn) as conn:
-        first=publish(conn,r,p,[a.snapshot])
+        first=publish(conn,r,p,[a.snapshot],authority=IMPORTED)
         assert first.revision==1
         # A rejected claim must preserve the published version and checked date.
         bad=p.model_copy(update={'checks':tuple(c.model_copy(update={'result':CheckResult.UNSUPPORTED,'reason':'Wrong claim'}) for c in p.checks)})
@@ -116,7 +118,7 @@ def answer(payload, verdicts):
 def test_monitor_unchanged_hold_retry_preserves_published_revision(test_dsn,tmp_path):
     r,p,a=launch()
     with psycopg.connect(test_dsn) as conn:
-        publish(conn,r,p,[a.snapshot])
+        publish(conn,r,p,[a.snapshot],authority=IMPORTED)
         assert monitor(conn,r.id,fetch=lambda _:a,audit_root=tmp_path,force=True)=='unchanged'
         changed=a.model_copy(update={'snapshot':a.snapshot.model_copy(update={'id':'changed-source','body':a.snapshot.body+' Changed eligibility.'})})
         assert monitor(conn,r.id,fetch=lambda _:changed,audit_root=tmp_path,force=True)=='held'
@@ -129,7 +131,7 @@ def test_monitor_unchanged_hold_retry_preserves_published_revision(test_dsn,tmp_
         assert conn.execute('SELECT count(*) FROM monitor_runs').fetchone()[0]==3
 
 
-def test_monitor_validates_changed_amount_and_publishes_or_holds(test_dsn,tmp_path):
+def test_monitor_validates_a_changed_amount_and_publishes_it_only_when_approved(test_dsn,tmp_path):
     r,p,a=launch()
     from app.collect.snapshot import snapshot_id
     from datetime import UTC, datetime
@@ -152,14 +154,17 @@ def test_monitor_validates_changed_amount_and_publishes_or_holds(test_dsn,tmp_pa
     verdicts=json.loads((LAUNCH/'adjudications.json').read_text())
     for verdict in verdicts: verdict['snapshot_id']=snapshot.id
     with psycopg.connect(test_dsn) as conn:
-        publish(conn,r,p,[a.snapshot])
+        publish(conn,r,p,[a.snapshot],authority=IMPORTED)
         def reject(_):
             failed=[dict(v) for v in verdicts]
             failed[0].update(result='unsupported',reason='Unconfirmed amount',applies_to=None)
             return answer(_, failed)
         assert monitor(conn,r.id,fetch=lambda _:changed,extractor=lambda _:proposal,checker=reject,audit_root=tmp_path,force=True)=='held'
         assert conn.execute('SELECT revision FROM publication_state').fetchone()[0]==1
-        assert monitor(conn,r.id,fetch=lambda _:changed,extractor=lambda _:proposal,checker=lambda p:answer(p,verdicts),audit_root=tmp_path,force=True)=='published'
+        assert monitor(conn,r.id,fetch=lambda _:changed,extractor=lambda _:proposal,checker=lambda p:answer(p,verdicts),audit_root=tmp_path,force=True)=='held'
+        waiting=conn.execute("SELECT id FROM pending_revisions WHERE status='awaiting_approval'").fetchone()[0]
+        assert conn.execute('SELECT revision FROM publication_state').fetchone()[0]==1
+        assert approve_revision(conn,waiting)==2
         assert conn.execute('SELECT revision FROM publication_state').fetchone()[0]==2
         stored=conn.execute('SELECT payload FROM opportunity_revisions WHERE revision=2').fetchone()[0]
         assert stored['funding_components'][0]['amount']=='41000'
@@ -205,7 +210,7 @@ def test_public_record_exposes_structured_currency_without_inline_placeholder():
 def test_monitor_respects_the_publication_lock(test_dsn, tmp_path):
     r,p,a=launch()
     with psycopg.connect(test_dsn) as setup:
-        publish(setup,r,p,[a.snapshot])
+        publish(setup,r,p,[a.snapshot],authority=IMPORTED)
     with psycopg.connect(test_dsn) as publisher, psycopg.connect(test_dsn) as worker:
         publisher.execute('SELECT pg_advisory_xact_lock(hashtext(%s))', (r.id,))
         def never_fetch(_):
@@ -239,6 +244,6 @@ def test_monitor_recollects_with_the_parser_version_of_the_published_snapshot(te
         return a
     monkeypatch.setattr(worker, 'collect', fake_collect)
     with psycopg.connect(test_dsn) as conn:
-        publish(conn, r, p, [a.snapshot])
+        publish(conn,r,p,[a.snapshot],authority=IMPORTED)
         assert monitor(conn, r.id, audit_root=tmp_path, force=True) == 'unchanged'
     assert seen == ['html-text/1']

@@ -10,6 +10,7 @@ from fastapi.testclient import TestClient
 
 from app.config import Settings
 from app.main import create_app
+from app.publication.approval import IMPORTED
 from app.publication.store import publish
 from app.storage.opportunities import (
     CONTENT_DIR,
@@ -59,6 +60,7 @@ def test_t04_loader_refuses_to_overwrite_a_published_record(test_dsn: str) -> No
             candidate,
             build_report(candidate, snapshots),
             snapshots,
+            authority=IMPORTED,
             approved_hosts=("nserc-crsng.canada.ca",),
         )
         with pytest.raises(ValueError, match="cannot overwrite"):

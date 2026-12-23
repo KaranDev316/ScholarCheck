@@ -266,3 +266,60 @@ CREATE TABLE IF NOT EXISTS operator_actions (
  created_at timestamptz NOT NULL DEFAULT now()
 );
 ALTER TABLE candidates ADD COLUMN IF NOT EXISTS next_trigger text NOT NULL DEFAULT 'queue';
+
+-- Proposals and detected source changes that wait for something: the model
+-- service, a person's decision, or better evidence. Nothing here is public.
+CREATE TABLE IF NOT EXISTS pending_revisions (
+ id uuid PRIMARY KEY,
+ opportunity_id text NOT NULL,
+ kind text NOT NULL CHECK (kind IN ('new','change')),
+ status text NOT NULL CHECK (status IN ('detected','awaiting_approval','held','approved','rejected','superseded','resolved')),
+ base_revision integer,
+ source_hashes jsonb NOT NULL DEFAULT '{}',
+ changed_lines jsonb NOT NULL DEFAULT '[]',
+ record jsonb,
+ report jsonb,
+ snapshot_ids jsonb NOT NULL DEFAULT '[]',
+ changes jsonb NOT NULL DEFAULT '[]',
+ reasons jsonb NOT NULL DEFAULT '[]',
+ waiting_for text,
+ created_at timestamptz NOT NULL DEFAULT now(),
+ updated_at timestamptz NOT NULL DEFAULT now(),
+ decided_at timestamptz,
+ decision_note text,
+ CHECK (status NOT IN ('awaiting_approval','approved') OR (record IS NOT NULL AND report IS NOT NULL))
+);
+CREATE UNIQUE INDEX IF NOT EXISTS pending_revisions_open ON pending_revisions(opportunity_id)
+ WHERE status IN ('detected','awaiting_approval','held');
+
+-- How each published revision came to be. Kept beside the immutable revision.
+CREATE TABLE IF NOT EXISTS revision_provenance (
+ opportunity_id text NOT NULL,
+ revision integer NOT NULL,
+ origin text NOT NULL CHECK (origin IN ('automatic','operator_approved','operator_assisted','rules_revalidated','imported')),
+ action_id uuid,
+ note text,
+ recorded_at timestamptz NOT NULL DEFAULT now(),
+ PRIMARY KEY (opportunity_id, revision),
+ FOREIGN KEY (opportunity_id, revision) REFERENCES opportunity_revisions(opportunity_id, revision) ON DELETE CASCADE
+);
+
+CREATE TABLE IF NOT EXISTS worker_heartbeats (
+ name text PRIMARY KEY,
+ started_at timestamptz NOT NULL,
+ seen_at timestamptz NOT NULL,
+ interval_seconds integer NOT NULL,
+ model_status text NOT NULL,
+ model_checked_at timestamptz
+);
+
+ALTER TABLE candidates DROP CONSTRAINT IF EXISTS candidates_state_check;
+ALTER TABLE candidates ADD CONSTRAINT candidates_state_check CHECK (state IN
+ ('discovered','queued','fetched','extracted','validating','awaiting_approval','published','on_hold','failed'));
+ALTER TABLE candidate_attempts DROP CONSTRAINT IF EXISTS candidate_attempts_outcome_check;
+ALTER TABLE candidate_attempts ADD CONSTRAINT candidate_attempts_outcome_check
+ CHECK (outcome IN ('published','awaiting_approval','on_hold','failed'));
+ALTER TABLE operator_actions DROP CONSTRAINT IF EXISTS operator_actions_action_check;
+ALTER TABLE operator_actions ADD CONSTRAINT operator_actions_action_check
+ CHECK (action IN ('retry_candidate','recheck_record','approve_revision','reject_revision'));
+ALTER TABLE operator_actions ADD COLUMN IF NOT EXISTS detail jsonb NOT NULL DEFAULT '{}';
