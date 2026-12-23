@@ -158,8 +158,8 @@ def test_retained_snapshots_keep_their_provenance() -> None:
         assert provenance["httpStatus"] == snapshot["responseStatus"] == 200
         assert len(provenance["rawSha256"]) == 64
         assert provenance["parserVersion"] == snapshot["parserVersion"]
-        assert snapshot["body"] == extract_text(snapshot["body"]), (
-            f"{name} is not stable under the current parser; re-collect it"
+        assert snapshot["body"] == extract_text(snapshot["body"], snapshot["parserVersion"]), (
+            f"{name} is not stable under its own parser version; re-collect it"
         )
 
 

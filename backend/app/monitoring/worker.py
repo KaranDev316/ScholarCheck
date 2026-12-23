@@ -14,18 +14,20 @@ from uuid import uuid4
 import psycopg
 from psycopg.types.json import Jsonb
 
-from app.collect.snapshot import collect, write_artifact, SnapshotExists
+from app.collect.extract import PARSER_VERSIONS
+from app.collect.snapshot import PARSER_VERSION, collect, write_artifact, SnapshotExists
 from app.publication.contracts import DecisionType
 from app.publication.pipeline import validate, command_pass
 from app.publication.policy import is_approved_source, APPROVED_SOURCE_HOSTS
 from app.publication.store import publish, read_snapshot
 
 
-def monitored_fetch(url):
-    return collect(url, allowed_hosts=APPROVED_SOURCE_HOSTS)
+def monitored_fetch(url, parser_version=PARSER_VERSION):
+    """Collect with the rendering the baseline used, so a parser upgrade is not a source change."""
+    return collect(url, allowed_hosts=APPROVED_SOURCE_HOSTS, parser_version=parser_version)
 
 
-def monitor(conn, opportunity_id, *, fetch=monitored_fetch, extractor=None, checker=None,
+def monitor(conn, opportunity_id, *, fetch=None, extractor=None, checker=None,
             audit_root=Path('var/monitoring'), force=False, now=None):
     now = now or datetime.now(UTC)
     # A transaction lock covers fetch, validation and publication; a second worker
@@ -43,6 +45,10 @@ def monitor(conn, opportunity_id, *, fetch=monitored_fetch, extractor=None, chec
         old = [read_snapshot(conn, row[0]) for row in conn.execute('SELECT snapshot_id FROM revision_snapshots WHERE opportunity_id=%s AND revision=%s', (opportunity_id,current[0]))]
         urls = sorted({str(s.url) for s in old})
         baseline = {str(s.url): s.content_hash for s in old}
+        renderings = {str(s.url): s.parser_version if s.parser_version in PARSER_VERSIONS else PARSER_VERSION
+                      for s in old}
+        if fetch is None:
+            fetch = lambda url: monitored_fetch(url, renderings[url])
         identifier = uuid4()
         outcome, detail, hashes = 'failed', '', {}
         try:

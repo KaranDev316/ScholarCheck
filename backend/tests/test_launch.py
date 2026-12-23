@@ -218,3 +218,19 @@ def test_every_launch_record_replays_to_a_publish_decision(name):
 def test_rmit_stays_out_of_the_launch_set():
     from app.manage import LAUNCH_RECORDS
     assert not any('rmit' in name for name in LAUNCH_RECORDS)
+
+
+def test_monitor_recollects_with_the_parser_version_of_the_published_snapshot(test_dsn, tmp_path, monkeypatch):
+    """A parser upgrade must not look like a source change to the monitor."""
+    import app.monitoring.worker as worker
+    r, p, a = launch()
+    assert a.snapshot.parser_version == 'html-text/1'
+    seen = []
+    def fake_collect(url, *, allowed_hosts=None, parser_version=None):
+        seen.append(parser_version)
+        return a
+    monkeypatch.setattr(worker, 'collect', fake_collect)
+    with psycopg.connect(test_dsn) as conn:
+        publish(conn, r, p, [a.snapshot])
+        assert monitor(conn, r.id, audit_root=tmp_path, force=True) == 'unchanged'
+    assert seen == ['html-text/1']

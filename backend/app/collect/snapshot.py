@@ -35,12 +35,14 @@ from urllib.parse import urljoin, urlsplit
 
 from pydantic import Field, HttpUrl
 
-from app.collect.extract import extract_text
+from app.collect.extract import PARSER_V2, PARSER_VERSIONS, extract_text
 from app.collect.robots import RobotsRules
 from app.domain.models import DomainModel
 from app.publication.contracts import SourceSnapshot
 
-PARSER_VERSION = "html-text/1"
+# New collections use the current rendering; the monitor re-collects a page with
+# the version its published snapshot was rendered by (see extract.py).
+PARSER_VERSION = PARSER_V2
 USER_AGENT = "ScholarCheck/0.1 (evidence collection; +https://github.com/scholarcheck)"
 ROBOTS_AGENT = "ScholarCheck"
 TIMEOUT_SECONDS = 30
@@ -156,7 +158,7 @@ def snapshot_id(url: str, body: str) -> str:
     return f"{slug}-{digest}"
 
 
-def snapshot_from(fetched: Fetched) -> SourceSnapshot:
+def snapshot_from(fetched: Fetched, parser_version: str = PARSER_VERSION) -> SourceSnapshot:
     """Build the retained snapshot, refusing pages with no usable text."""
 
     if fetched.is_redirect:
@@ -166,7 +168,7 @@ def snapshot_from(fetched: Fetched) -> SourceSnapshot:
     if fetched.status >= 400:
         raise FetchFailed(f"the source answered {fetched.status}")
 
-    body = extract_text(fetched.text())
+    body = extract_text(fetched.text(), parser_version)
     if len(body) < 200:
         raise FetchFailed(
             f"only {len(body)} characters of page text were readable; "
@@ -179,7 +181,7 @@ def snapshot_from(fetched: Fetched) -> SourceSnapshot:
         body=body,
         response_status=fetched.status,
         retrieved_at=fetched.retrieved_at,
-        parser_version=PARSER_VERSION,
+        parser_version=parser_version,
     )
 
 
@@ -270,6 +272,7 @@ def collect(
     robots: Callable[[str], RobotsDecision] | None = None,
     user_agent: str = USER_AGENT,
     allowed_hosts: Sequence[str] | None = None,
+    parser_version: str = PARSER_VERSION,
 ) -> SnapshotArtifact:
     """Check the access rules at every hop, fetch, and retain what answered.
 
@@ -313,7 +316,9 @@ def collect(
             "each redirect hop must be reported so its access rules are checked"
         )
 
-    snapshot = snapshot_from(fetched)
+    if parser_version not in PARSER_VERSIONS:
+        raise ValueError(f"unknown parser version {parser_version!r}")
+    snapshot = snapshot_from(fetched, parser_version)
     return SnapshotArtifact(
         snapshot=snapshot,
         provenance=SnapshotProvenance(
@@ -325,7 +330,7 @@ def collect(
             raw_sha256=fetched.raw_sha256,
             raw_bytes=len(fetched.payload),
             user_agent=user_agent,
-            parser_version=PARSER_VERSION,
+            parser_version=parser_version,
             robots_url=decision.robots_url,
             robots_allowed=decision.allowed,
             robots_detail=decision.detail,
