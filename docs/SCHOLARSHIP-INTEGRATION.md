@@ -34,6 +34,23 @@ All 61 proposals that it passed were compared with their pages. Verdicts and tod
   1 (Danish Government Scholarships) names its level only indirectly and may be held without need.
 - These pages shaped the rules, so this table says nothing about pages the system has not seen.
 
+## Final check before publication, 24 December 2026
+
+The 14 records whose first version was misleading were read in full against their saved pages. The other 24 waiting
+records were read for the same faults, without a new comparison with their pages. For all 38, and for the 31 catalogue
+records, it was checked that the record says who may apply. Nothing was published and no model was used.
+
+| Record | Decision | Reason |
+|---|---|---|
+| `nsf-graduate-research-fellowship-program` | Do not publish | Only US citizens, nationals and permanent residents may apply ([NSF 26-526](https://www.nsf.gov/funding/opportunities/grfp-nsf-graduate-research-fellowship-program/nsf26-526/solicitation)); the pages held do not say so. The record also asks for a graduate student, while final-year undergraduates may apply. |
+| `commonwealth-distance-learning-scholarships` | Do not publish | The main amount is £1,378 per month, which is paid only during a residential stay in the UK. The page held is written for universities. |
+| `queen-elizabeth-commonwealth-scholarships` | Do not publish | The provider's FAQ asks for citizenship of, or refugee status in, a Commonwealth country, and study outside the home country. The page held does not say so. Found by a search; the FAQ itself was not read. |
+| `adelaide-research-scholarships`, `boell-international-scholarship`, `kaad-programme-2` | Fix first | Findings of the current rules, see the catalogue. |
+| The other 35 waiting and 28 catalogue records | Can be published once approved | |
+
+**Gap in the checks:** two of the three passed every rule because the page that was read leaves out who may apply, and
+nothing asks whether that is missing. A rule for it is still to be written.
+
 ## The 127 sources that could not be used
 
 `content/backlog.json` holds them, with five entries first marked as possible duplicates. None of the five is one:
