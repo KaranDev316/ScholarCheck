@@ -35,7 +35,7 @@ from app.collect.snapshot import (
 )
 from app.publication.contracts import DecisionType
 from app.publication.draft import DraftRefused
-from app.publication.model_pass import ModelQuotaExhausted, ModelUnavailable
+from app.publication.model_pass import ModelNotConfigured, ModelQuotaExhausted, ModelUnavailable
 from app.publication.pipeline import validate
 from app.publication.policy import APPROVED_SOURCE_HOSTS, is_approved_source
 from app.publication.self_check import SelfCorrecting, describe
@@ -191,6 +191,8 @@ def classify(error: BaseException) -> str:
         return 'source_refused'
     if isinstance(error, ModelQuotaExhausted):
         return 'model_quota'
+    if isinstance(error, ModelNotConfigured):
+        return 'model_not_configured'
     if isinstance(error, ModelUnavailable):
         return 'model_unavailable'
     if isinstance(error, DraftRefused):

@@ -1,9 +1,14 @@
-"""Stateless OpenAI Responses API adapter for the two model passes.
+"""Stateless model adapters for the two passes: DeepSeek and OpenAI.
+
+The model name picks the service: ``deepseek-*`` uses DeepSeek's Chat
+Completions API with ``DEEPSEEK_API_KEY``, anything else OpenAI's Responses API
+with ``OPENAI_API_KEY``. The two passes may use different services.
 
 The extraction pass writes a compact draft that code compiles (``draft.py``);
 the checking pass answers a checklist that code turns into verdicts
-(``checklist.py``). Both use strict structured output, and both results are
-validated again locally. No conversation state, tools, source instructions or
+(``checklist.py``). OpenAI enforces the answer's schema; DeepSeek only promises
+valid JSON, so its schema goes in the instructions. Both results are validated
+locally, and an unreadable or incomplete answer is asked for again. No conversation state, tools, source instructions or
 model confidence can publish.
 """
 import json
@@ -25,6 +30,7 @@ from app.publication.draft import (
 MAX_OUTPUT_TOKENS = 32_000
 MAX_RESPONSE_BYTES = 4_000_000
 CALL_ATTEMPTS = 7
+REPLY_ATTEMPTS = 3  # for an answer that is not usable JSON or skips a question
 RETRY_STATUSES = frozenset({408, 409, 429, 500, 502, 503, 504})
 _STRICT_DROP_KEYS = {
     'default', 'exclusiveMinimum', 'exclusiveMaximum', 'format',
@@ -41,7 +47,19 @@ class ModelQuotaExhausted(ModelUnavailable):
     """The account has no credit left: only an operator can fix it, so nothing retries."""
 
 
+class ModelNotConfigured(ModelUnavailable):
+    """The service refused the key: only an operator can fix it, so nothing retries."""
+
+
+class UnusableReply(ValueError):
+    """The service answered, but not with a complete JSON object."""
+
+
 def _out_of_credit(error: HTTPError) -> bool:
+    if error.code == 402:
+        return True
+    if error.code != 429:
+        return False
     try:
         detail = json.loads(error.read(20_000)).get('error') or {}
     except (OSError, ValueError, AttributeError):
@@ -49,9 +67,9 @@ def _out_of_credit(error: HTTPError) -> bool:
     return 'insufficient_quota' in (detail.get('type'), detail.get('code'))
 
 
-def _strictify(node):
+def _strictify(node, drop=frozenset(_STRICT_DROP_KEYS)):
     if isinstance(node, list):
-        return [_strictify(item) for item in node]
+        return [_strictify(item, drop) for item in node]
     if not isinstance(node, dict):
         return node
     if '$ref' in node:
@@ -59,9 +77,9 @@ def _strictify(node):
     out = {}
     for key, value in node.items():
         if key in ('properties', '$defs') and isinstance(value, dict):
-            out[key] = {name: _strictify(item) for name, item in value.items()}
-        elif key not in _STRICT_DROP_KEYS:
-            out[key] = _strictify(value)
+            out[key] = {name: _strictify(item, drop) for name, item in value.items()}
+        elif key not in drop:
+            out[key] = _strictify(value, drop)
     if out.get('type') == 'object' and 'properties' in out:
         out['additionalProperties'] = False
         out['required'] = list(out['properties'])
@@ -69,6 +87,9 @@ def _strictify(node):
 
 
 class ModelPass:
+    url = 'https://api.openai.com/v1/responses'
+    key_name = 'OPENAI_API_KEY'
+
     def __init__(self, model: str, api_key: str, *, effort: str | None = None,
                  transport=urlopen, sleep=time.sleep):
         if not model or not api_key:
@@ -114,43 +135,80 @@ class ModelPass:
 
     def _check(self, payload: dict, snapshots: list[SourceSnapshot]) -> dict:
         body, claims, silences = build_checklist(payload['candidate'], snapshots)
-        raw = self._call('scholarcheck_check', CHECK_INSTRUCTIONS, body, CheckerAnswers.model_json_schema())
-        return read_answers(CheckerAnswers.model_validate(raw), payload['candidate'], snapshots, claims, silences)
+        instructions = CHECK_INSTRUCTIONS
+        for attempt in range(1, REPLY_ATTEMPTS + 1):
+            raw = self._call('scholarcheck_check', instructions, body, CheckerAnswers.model_json_schema())
+            try:
+                return read_answers(CheckerAnswers.model_validate(raw), payload['candidate'], snapshots, claims, silences)
+            except ValueError as error:
+                # Only the form is asked for again, never a different verdict.
+                if attempt == REPLY_ATTEMPTS:
+                    raise
+                instructions = CHECK_INSTRUCTIONS + (
+                    '\nAn earlier answer was incomplete or did not follow the schema. Answer every claim_id and question_id '
+                    'exactly once, with every field. The problem was: ' + _form_problem(error))
+        raise AssertionError('unreachable')
 
     def _call(self, name: str, instructions: str, body: dict, schema: dict) -> dict:
-        request_body = {
-            'model': self.model, 'instructions': instructions,
-            'input': 'Task data as JSON:\n' + json.dumps(body, ensure_ascii=False, separators=(',', ':')),
+        text = 'Task data as JSON:\n' + json.dumps(body, ensure_ascii=False, separators=(',', ':'))
+        data = json.dumps(self._request(name, instructions, text, schema), ensure_ascii=False).encode()
+        for attempt in range(1, REPLY_ATTEMPTS + 1):
+            raw = self._send(data)
+            if len(raw) > MAX_RESPONSE_BYTES:
+                raise ValueError('Model response exceeded audit size limit')
+            try:
+                result = json.loads(raw)
+                self._record(result)
+                parsed = json.loads(self._text(result))
+                if not isinstance(parsed, dict):
+                    raise UnusableReply('Model output must be one JSON object')
+                return parsed
+            except (json.JSONDecodeError, UnusableReply) as error:
+                if attempt == REPLY_ATTEMPTS:
+                    raise UnusableReply(f'Model gave no usable JSON in {attempt} replies') from error
+        raise AssertionError('unreachable')
+
+    def _request(self, name: str, instructions: str, text: str, schema: dict) -> dict:
+        request = {
+            'model': self.model, 'instructions': instructions, 'input': text,
             'store': False, 'max_output_tokens': MAX_OUTPUT_TOKENS,
             'text': {'format': {'type': 'json_schema', 'name': name, 'strict': True, 'schema': _strictify(schema)}}}
         if self.effort:
-            request_body['reasoning'] = {'effort': self.effort}
-        raw = self._send(json.dumps(request_body, ensure_ascii=False).encode())
-        if len(raw) > MAX_RESPONSE_BYTES:
-            raise ValueError('Model response exceeded audit size limit')
-        result = json.loads(raw)
-        self.last_metadata = {k: result.get(k) for k in ('id', 'model', 'status', 'usage')}
+            request['reasoning'] = {'effort': self.effort}
+        return request
+
+    def _text(self, result: dict) -> str:
         if result.get('status') != 'completed':
             raise ValueError('Model response did not complete')
         content = [part for item in result.get('output', []) if item.get('type') == 'message'
                    for part in item.get('content', [])]
         if any(part.get('type') == 'refusal' for part in content):
             raise ValueError('Model declined the task')
-        parsed = json.loads(''.join(p['text'] for p in content if p.get('type') == 'output_text'))
-        if not isinstance(parsed, dict):
-            raise ValueError('Model output must be one JSON object')
-        return parsed
+        return ''.join(p['text'] for p in content if p.get('type') == 'output_text')
+
+    def _usage(self, result: dict) -> dict | None:
+        return result.get('usage')
+
+    def _record(self, result: dict) -> None:
+        """Keep what was used, summed over every reply this pass paid for."""
+        spent, usage = self.last_metadata.get('usage') or {}, self._usage(result)
+        if usage:
+            usage = {**usage, **{k: spent.get(k, 0) + usage.get(k, 0) for k in ('input_tokens', 'output_tokens', 'total_tokens')}}
+        self.last_metadata = {'id': result.get('id'), 'model': result.get('model'), 'status': result.get('status'),
+                              'usage': usage or spent or None, 'replies': self.last_metadata.get('replies', 0) + 1}
 
     def _send(self, data: bytes) -> bytes:
         """Bounded retries for faults of the service, never for its answers."""
         for attempt in range(1, CALL_ATTEMPTS + 1):
-            request = Request('https://api.openai.com/v1/responses', data=data, headers={
+            request = Request(self.url, data=data, headers={
                 'Authorization': 'Bearer ' + self.api_key, 'Content-Type': 'application/json'})
             try:
                 with self.transport(request, timeout=300) as response:
                     return response.read(MAX_RESPONSE_BYTES + 1)
             except HTTPError as error:
-                if error.code == 429 and _out_of_credit(error):
+                if error.code == 401:
+                    raise ModelNotConfigured(f'the model service refused the key; check {self.key_name}') from None
+                if _out_of_credit(error):
                     raise ModelQuotaExhausted('the model account has no credit left; add credit, then retry') from None
                 if error.code not in RETRY_STATUSES or attempt == CALL_ATTEMPTS:
                     raise ModelUnavailable(f'model service answered {error.code}') from None
@@ -163,11 +221,57 @@ class ModelPass:
         raise AssertionError('unreachable')
 
 
+class DeepSeekPass(ModelPass):
+    """https://api-docs.deepseek.com/api/create-chat-completion"""
+
+    url = 'https://api.deepseek.com/chat/completions'
+    key_name = 'DEEPSEEK_API_KEY'
+    # Thinking counts towards the limit, so it is higher than OpenAI's.
+    max_tokens = 64_000
+
+    def _request(self, name: str, instructions: str, text: str, schema: dict) -> dict:
+        shape = json.dumps(_strictify(schema, frozenset({'title', 'default'})), ensure_ascii=False, separators=(',', ':'))
+        return {
+            'model': self.model, 'max_tokens': self.max_tokens, 'stream': False,
+            'reasoning_effort': self.effort or 'high', 'response_format': {'type': 'json_object'},
+            'messages': [
+                {'role': 'system', 'content': instructions + (
+                    '\n\nAnswer with one JSON object and nothing else. It must be an instance of this JSON Schema: include every '
+                    'property, use null where a value is absent, add no other property, and do not repeat the schema.\n' + shape)},
+                {'role': 'user', 'content': text}]}
+
+    def _text(self, result: dict) -> str:
+        choice = (result.get('choices') or [{}])[0]
+        reason = choice.get('finish_reason')
+        if reason == 'insufficient_system_resource':
+            raise ModelUnavailable('model service ran out of capacity')
+        if reason == 'content_filter':
+            raise ValueError('Model declined the task')
+        if reason != 'stop':
+            raise ValueError('Model response did not complete')
+        return (choice.get('message') or {}).get('content') or ''
+
+    def _usage(self, result: dict) -> dict | None:
+        usage = result.get('usage')
+        return usage and {'input_tokens': usage.get('prompt_tokens', 0), 'output_tokens': usage.get('completion_tokens', 0),
+                          'total_tokens': usage.get('total_tokens', 0), 'cached_tokens': usage.get('prompt_cache_hit_tokens', 0)}
+
+
+def _form_problem(error: ValueError) -> str:
+    if isinstance(error, ValidationError):
+        return '; '.join(f"{'.'.join(map(str, e['loc']))}: {e['msg']}" for e in error.errors()[:8])
+    return str(error)
+
+
 def _retry_after(error: HTTPError) -> float | None:
     try:
         return float(error.headers.get('Retry-After')) if error.headers else None
     except (TypeError, ValueError):
         return None
+
+
+def _service(model: str) -> type[ModelPass]:
+    return DeepSeekPass if model.startswith('deepseek') else ModelPass
 
 
 def configured_pass(stage):
@@ -176,8 +280,32 @@ def configured_pass(stage):
     command = os.getenv(stage + '_COMMAND')
     if command:
         return command_pass(command)
-    model, key = os.getenv(stage + '_MODEL'), os.getenv('OPENAI_API_KEY')
-    return ModelPass(model, key, effort=os.getenv(stage + '_EFFORT') or None) if model and key else None
+    model = os.getenv(stage + '_MODEL')
+    if not model:
+        return None
+    service = _service(model)
+    key = (os.getenv(service.key_name) or '').strip()
+    return service(model, key, effort=os.getenv(stage + '_EFFORT') or None) if key else None
 
 
-__all__ = ['ModelPass', 'ModelQuotaExhausted', 'ModelUnavailable', 'configured_pass']
+def missing_configuration() -> list[str]:
+    """What an operator still has to set, by variable name; never a value."""
+    missing = []
+    for stage in ('EXTRACT', 'CHECK'):
+        if configured_pass(stage) is None:
+            model = os.getenv(stage + '_MODEL')
+            missing.append(_service(model).key_name if model else stage + '_MODEL')
+    return list(dict.fromkeys(missing))
+
+
+def check_connection(passing: ModelPass) -> str:
+    """One tiny request: proves the key, the credit and the model name."""
+    answer = passing._call('connection_check', 'Set ready to true.', {'question': 'Are you ready?'},
+                           {'type': 'object', 'properties': {'ready': {'type': 'boolean'}}})
+    if answer.get('ready') is not True:
+        raise UnusableReply('Model did not follow the requested form')
+    return passing.last_metadata.get('model') or passing.model
+
+
+__all__ = ['DeepSeekPass', 'ModelNotConfigured', 'ModelPass', 'ModelQuotaExhausted', 'ModelUnavailable', 'UnusableReply',
+           'check_connection', 'configured_pass', 'missing_configuration']

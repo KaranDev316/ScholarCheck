@@ -139,7 +139,7 @@ def main():
         from app.publication.model_pass import configured_pass
         result = configured_pass(variable.removesuffix('_COMMAND'))
         if result is None:
-            raise ValueError(f"Configure {variable} or its model and OPENAI_API_KEY")
+            raise ValueError(f"Configure {variable} or its model and that service's API key")
         return result
     snapshots = [load_artifact(p).snapshot for p in args.snapshot]
     extractor = adapter(args.proposal, 'EXTRACT_COMMAND')

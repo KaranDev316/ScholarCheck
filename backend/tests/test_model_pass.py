@@ -10,7 +10,10 @@ import pytest
 from app.publication.candidate import ExtractionProposal, extract_candidate
 from app.publication.contracts import SourceSnapshot
 from app.publication.draft import DraftRefused, plain_amount
-from app.publication.model_pass import ModelPass, ModelQuotaExhausted, ModelUnavailable
+from app.publication.model_pass import (
+    DeepSeekPass, ModelNotConfigured, ModelPass, ModelQuotaExhausted, ModelUnavailable, check_connection, configured_pass,
+    missing_configuration,
+)
 
 BODY = """Example Doctoral Award – program
 Value
@@ -250,3 +253,98 @@ def test_pipeline_retains_usage_even_when_extraction_fails(tmp_path):
     usage = json.loads((audit / 'usage.json').read_text())
     assert usage['totals']['total_tokens'] == 11
     assert usage['passes']['extraction']['input_tokens'] == 8
+
+
+# --------------------------------------------------------------------- DeepSeek
+def chat(content, reason='stop'):
+    text = content if isinstance(content, str) else json.dumps(content)
+    return json.dumps({'id': 'c1', 'model': 'deepseek-v4-pro', 'choices': [
+        {'index': 0, 'finish_reason': reason, 'message': {'role': 'assistant', 'reasoning_content': '...', 'content': text}}],
+        'usage': {'prompt_tokens': 20, 'completion_tokens': 10, 'total_tokens': 30, 'prompt_cache_hit_tokens': 5}}).encode()
+
+
+def deepseek(*replies):
+    seen = []
+    def transport(request, timeout):
+        seen.append(request)
+        answer = replies[min(len(seen), len(replies)) - 1]
+        if isinstance(answer, int):
+            raise HTTPError('u', answer, 'x', Message(), io.BytesIO(b'{}'))
+        return io.BytesIO(answer)
+    return DeepSeekPass('deepseek-v4-pro', 'test-key', transport=transport, sleep=lambda _: None), seen
+
+
+def test_deepseek_gets_the_schema_in_its_instructions_and_compiles_the_same_record():
+    passing, seen = deepseek(b'\n\n' + chat(draft()))
+    assert run(passing) == extract(draft())
+    assert seen[0].full_url == 'https://api.deepseek.com/chat/completions'
+    assert seen[0].get_header('Authorization') == 'Bearer test-key'
+    body = json.loads(seen[0].data)
+    system, user = body['messages']
+    assert body['response_format'] == {'type': 'json_object'} and 'tools' not in body
+    assert 'JSON Schema' in system['content'] and '"award_described"' in system['content']
+    assert '2: $40,000 per year for up to three years' in user['content'] and 'given to first-year students' not in system['content']
+    assert passing.last_metadata['usage'] == {'input_tokens': 20, 'output_tokens': 10, 'total_tokens': 30, 'cached_tokens': 5}
+
+
+def test_a_blank_deepseek_answer_is_asked_for_again_and_its_tokens_are_counted():
+    passing, seen = deepseek(chat('   '), chat('not json'), chat(draft()))
+    run(passing)
+    assert len(seen) == 3 and passing.last_metadata['usage']['total_tokens'] == 90
+    passing, seen = deepseek(chat('  '))
+    with pytest.raises(ValueError, match='no usable JSON'):
+        run(passing)
+    assert len(seen) == 3
+
+
+def test_deepseek_output_of_the_wrong_shape_is_refused():
+    with pytest.raises(DraftRefused):
+        run(deepseek(chat({'publish': True}))[0])
+
+
+@pytest.mark.parametrize('answer,error,calls', [
+    (402, ModelQuotaExhausted, 1), (401, ModelNotConfigured, 1), (422, ModelUnavailable, 1), (503, ModelUnavailable, 7),
+    (chat(draft(), 'length'), ValueError, 1), (chat(draft(), 'content_filter'), ValueError, 1),
+    (chat('', 'insufficient_system_resource'), ModelUnavailable, 1)])
+def test_deepseek_faults_are_told_apart(answer, error, calls):
+    passing, seen = deepseek(answer)
+    with pytest.raises(error):
+        run(passing)
+    assert len(seen) == calls
+
+
+def test_an_incomplete_deepseek_checklist_is_asked_for_again_without_changing_a_verdict():
+    from app.publication.checklist import build_checklist
+    candidate = extract_candidate(ExtractionProposal.model_validate(extract(draft())), {SNAPSHOT.id: SNAPSHOT}).model_dump(mode='json')
+    _, claims, silences = build_checklist(candidate, [SNAPSHOT])
+    full = {'claims': [{'claim_id': k, 'lines_say': 'x', 'difference': None, 'about_this_award': True, 'result': 'supported'} for k in claims],
+            'silences': [{'question_id': k, 'stated_in_source': False, 'line': None, 'what_it_says': None} for k in silences], 'missing': []}
+    full['claims'][0]['result'] = 'unsupported'
+    task = {'task': 'check', 'candidate': candidate, 'snapshots': [SNAPSHOT.model_dump(mode='json')]}
+    passing, seen = deepseek(chat({**full, 'claims': full['claims'][1:]}), chat({'claims': []}), chat(full))
+    answers = passing(task)
+    assert len(seen) == 3 and answers['adjudications'][0]['result'] == 'unsupported'
+    assert 'exactly once' in json.loads(seen[1].data)['messages'][0]['content']
+    passing, seen = deepseek(chat(full))
+    passing(task)
+    assert len(seen) == 1
+
+
+def test_the_model_name_picks_the_service_and_its_own_key(monkeypatch):
+    for name in ('EXTRACT_COMMAND', 'CHECK_COMMAND', 'DEEPSEEK_API_KEY', 'OPENAI_API_KEY', 'EXTRACT_EFFORT', 'CHECK_EFFORT'):
+        monkeypatch.delenv(name, raising=False)
+    monkeypatch.setenv('EXTRACT_MODEL', 'deepseek-v4-pro')
+    monkeypatch.setenv('CHECK_MODEL', 'gpt-5.4')
+    monkeypatch.setenv('OPENAI_API_KEY', 'openai-key')
+    assert configured_pass('EXTRACT') is None and missing_configuration() == ['DEEPSEEK_API_KEY']
+    monkeypatch.setenv('DEEPSEEK_API_KEY', ' deepseek-key ')
+    assert missing_configuration() == []
+    extractor, checker = configured_pass('EXTRACT'), configured_pass('CHECK')
+    assert isinstance(extractor, DeepSeekPass) and extractor.api_key == 'deepseek-key'
+    assert type(checker) is ModelPass and checker.api_key == 'openai-key'
+
+
+def test_the_connection_check_reports_the_model_or_the_fault():
+    assert check_connection(deepseek(chat({'ready': True}))[0]) == 'deepseek-v4-pro'
+    with pytest.raises(ModelNotConfigured, match='DEEPSEEK_API_KEY'):
+        check_connection(deepseek(401)[0])

@@ -1,4 +1,4 @@
-"""``python -m app.ingest register|run|retry|list`` — operate the candidate queue."""
+"""``python -m app.ingest register|run|retry|list|check-sources|check-models`` — operate the candidate queue."""
 import argparse
 import logging
 import os
@@ -9,7 +9,7 @@ import psycopg
 
 from app.ingest.queue import DuplicateCandidate, check_source, claim, load_candidates, process, register
 from app.operations.actions import retry_candidate
-from app.publication.model_pass import configured_pass
+from app.publication.model_pass import ModelUnavailable, check_connection, configured_pass, missing_configuration
 
 DEFAULT_FILE = Path(__file__).resolve().parents[3] / 'content/candidates.json'
 
@@ -25,10 +25,29 @@ def work(dsn: str, only: str | None = None) -> list[tuple[str, str]]:
             if only:
                 break
             stopped = conn.execute('SELECT failure_category FROM candidates WHERE id = %s', (candidate.id,)).fetchone()[0]
-            if stopped == 'model_quota':
-                print('stopped: the model account has no credit left; remaining candidates stay queued', flush=True)
+            if stopped in ('model_quota', 'model_not_configured'):
+                why = 'has no credit left' if stopped == 'model_quota' else 'refused the key'
+                print(f'stopped: the model account {why}; remaining candidates stay queued', flush=True)
                 break
     return done
+
+
+def check_models() -> None:
+    if missing := missing_configuration():
+        raise SystemExit(f"Set {', '.join(missing)} first.")
+    failed = False
+    for stage in ('EXTRACT', 'CHECK'):
+        passing = configured_pass(stage)
+        if not hasattr(passing, 'model'):
+            print(f'{stage}: uses a command, not tested')
+            continue
+        try:
+            print(f'{stage}: {check_connection(passing)} is ready')
+        except (ModelUnavailable, ValueError) as error:
+            failed = True
+            print(f'{stage}: {passing.model} failed: {error}')
+    if failed:
+        raise SystemExit(1)
 
 
 def main():
@@ -42,11 +61,14 @@ def main():
     actions.add_parser('retry').add_argument('id', nargs='+')
     actions.add_parser('list')
     actions.add_parser('check-sources', help='fetch every waiting candidate without using a model').add_argument('--file', type=Path, default=DEFAULT_FILE)
+    actions.add_parser('check-models', help='test the model keys with one tiny request each')
     args = parser.parse_args()
+    if args.action == 'check-models':
+        return check_models()
     dsn = os.environ['DATABASE_URL']
     if args.action == 'run':
-        if configured_pass('EXTRACT') is None or configured_pass('CHECK') is None:
-            raise SystemExit('Configure EXTRACT_MODEL, CHECK_MODEL and OPENAI_API_KEY first.')
+        if missing := missing_configuration():
+            raise SystemExit(f"Set {', '.join(missing)} first.")
         with ThreadPoolExecutor(max(1, args.workers)) as pool:
             for future in [pool.submit(work, dsn, args.id) for _ in range(1 if args.id else args.workers)]:
                 future.result()

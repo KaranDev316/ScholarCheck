@@ -1,13 +1,16 @@
 # Running the pipeline
 
 All commands run from `backend` with `DATABASE_URL` set. Extraction and checking also need
-`OPENAI_API_KEY`, `EXTRACT_MODEL` and `CHECK_MODEL` (optionally `EXTRACT_EFFORT`, `CHECK_EFFORT`).
+`EXTRACT_MODEL`, `CHECK_MODEL` and an API key (optionally `EXTRACT_EFFORT`, `CHECK_EFFORT`).
+The model name picks the service: `deepseek-*` uses `DEEPSEEK_API_KEY`, anything else `OPENAI_API_KEY`.
+To load them from `.env`: `set -a; source ../.env; set +a`.
 
 | Task | Command |
 |---|---|
 | Create or update the database (safe to repeat) | `python -m app.manage init` |
 | Add candidates from `content/candidates.json` | `python -m app.ingest register` |
 | Check candidate sources without a model | `python -m app.ingest check-sources` |
+| Test the model keys (one tiny request each) | `python -m app.ingest check-models` |
 | Process the queue | `python -m app.ingest run --workers 3` |
 | Retry a held or failed candidate | `python -m app.ingest retry ID` |
 | Recheck records that are due / all now | `python -m app.monitoring.worker` / `--force` |

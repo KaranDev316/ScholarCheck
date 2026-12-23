@@ -145,7 +145,7 @@ def monitor(conn, opportunity_id, *, fetch=None, extractor=None, checker=None,
             outcome = 'held' if category == 'extraction' else 'failed'
             reasons = list(getattr(exc, 'problems', None) or [describe(exc) if category != 'internal' else type(exc).__name__])
             detail = 'The published version is unchanged. ' + FAILURE_DETAIL.get(category, 'The recheck could not finish.')
-            if same_text and not moved and category in ('model_unavailable', 'model_quota'):
+            if same_text and not moved and category in ('model_unavailable', 'model_quota', 'model_not_configured'):
                 # The source was read and still says what was published. Only the
                 # recheck under newer rules could not run.
                 outcome, category = 'unchanged', 'rules_changed'
@@ -185,6 +185,7 @@ FAILURE_DETAIL = {
     'source_unreadable': 'The page was fetched but holds too little readable text.',
     'model_unavailable': 'The model service could not be reached; the check is retried.',
     'model_quota': 'The model account has no credit left. Add credit, then retry.',
+    'model_not_configured': 'The model service refused the key. Correct it, then retry.',
     'extraction': 'The changed page could not be turned into a complete record.',
 }
 

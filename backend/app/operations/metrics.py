@@ -10,7 +10,7 @@ from datetime import UTC, datetime
 from app.monitoring.worker import STALE_AFTER
 
 INFRASTRUCTURE = ('source_unavailable', 'source_rate_limited', 'source_not_found', 'source_blocked', 'source_refused',
-                  'source_unreadable', 'model_unavailable', 'model_quota', 'internal')
+                  'source_unreadable', 'model_unavailable', 'model_quota', 'model_not_configured', 'internal')
 LEVELS = {'bachelor': "Bachelor's", 'taught_master': "Master's", 'research_master': "Master's", 'doctoral': 'PhD'}
 
 

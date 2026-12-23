@@ -178,3 +178,10 @@ once: none was published. The run exposed four defects, since fixed (French deci
 given as amounts, over-long routes, a refused repair discarding the first decision). The rerun could
 not start because the model account ran out of credit. There is therefore no "after" figure, and the
 `unseen` cohort in `content/candidates.json` has not been extracted.
+
+## DeepSeek (23 December 2026)
+
+`deepseek-v4-pro` is now the configured extractor and checker. It has **not** been measured yet.
+Before it may process the queue it must be run through `checker_probe`, as every checker above was.
+DeepSeek promises valid JSON but does not enforce our schema, so replies are validated locally and
+asked for again, at most three times, when they are blank, malformed or skip a question.

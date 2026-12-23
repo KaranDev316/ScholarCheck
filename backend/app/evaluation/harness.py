@@ -300,10 +300,10 @@ def write_summary(results: list[dict], out: Path, label: str) -> dict:
 
 # ----------------------------------------------------------------------- CLI
 def _live_adapters():
-    from app.publication.model_pass import configured_pass
+    from app.publication.model_pass import configured_pass, missing_configuration
     extractor, checker = configured_pass('EXTRACT'), configured_pass('CHECK')
     if extractor is None or checker is None:
-        raise SystemExit('Configure EXTRACT_/CHECK_ commands or models and OPENAI_API_KEY first.')
+        raise SystemExit(f"Set {', '.join(missing_configuration())} first.")
     return extractor, checker
 
 

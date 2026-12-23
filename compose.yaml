@@ -26,6 +26,7 @@ services:
       OPERATOR_TOKEN: ${OPERATOR_TOKEN:-}
       # Optional: lets a live pipeline run through this service use a model
       # adapter. Empty values leave extraction/checking unconfigured.
+      DEEPSEEK_API_KEY: ${DEEPSEEK_API_KEY:-}
       OPENAI_API_KEY: ${OPENAI_API_KEY:-}
       EXTRACT_MODEL: ${EXTRACT_MODEL:-}
       CHECK_MODEL: ${CHECK_MODEL:-}
@@ -46,6 +47,7 @@ services:
     command: [python, -m, app.monitoring.worker, --loop]
     environment:
       DATABASE_URL: postgresql://scholarcheck:${POSTGRES_PASSWORD}@database/scholarcheck
+      DEEPSEEK_API_KEY: ${DEEPSEEK_API_KEY:-}
       OPENAI_API_KEY: ${OPENAI_API_KEY:-}
       EXTRACT_MODEL: ${EXTRACT_MODEL:-}
       CHECK_MODEL: ${CHECK_MODEL:-}
@@ -65,6 +67,7 @@ services:
     command: [sh, -c, python -m app.ingest register && python -m app.ingest run]
     environment:
       DATABASE_URL: postgresql://scholarcheck:${POSTGRES_PASSWORD}@database/scholarcheck
+      DEEPSEEK_API_KEY: ${DEEPSEEK_API_KEY:-}
       OPENAI_API_KEY: ${OPENAI_API_KEY:-}
       EXTRACT_MODEL: ${EXTRACT_MODEL:-}
       CHECK_MODEL: ${CHECK_MODEL:-}

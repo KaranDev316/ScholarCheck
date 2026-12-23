@@ -149,7 +149,7 @@ def main():
     parser.add_argument('--out', type=Path, required=True)
     args = parser.parse_args()
     if configured_pass('CHECK') is None:
-        raise SystemExit('Configure CHECK_MODEL and OPENAI_API_KEY first.')
+        raise SystemExit('Set CHECK_MODEL and the key for its service first.')
     print(json.dumps(run(lambda: configured_pass('CHECK'), args.out), indent=2, ensure_ascii=False))
 
 

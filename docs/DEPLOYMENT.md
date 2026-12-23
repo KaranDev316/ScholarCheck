@@ -21,7 +21,7 @@ ScholarCheck remains the product name. No contact address has been invented.
 | `REPORT_HASH_KEY` | Compose and native | Random secret, for example `python3 -c 'import secrets;print(secrets.token_urlsafe(32))'`; rotating it only resets existing rate-limit hashes |
 | `DATABASE_URL` | Native only | Compose builds it from the password |
 | `FRONTEND_DIST` | Native only | Absolute path to the built `frontend/dist` |
-| `OPENAI_API_KEY`, `EXTRACT_MODEL`, `CHECK_MODEL` | Optional live model pass | Model IDs must exist for that account; without them a changed page is retained and held |
+| `DEEPSEEK_API_KEY` or `OPENAI_API_KEY`, `EXTRACT_MODEL`, `CHECK_MODEL` | Optional live model pass | Model IDs must exist for that account; without them a changed page is retained and held |
 | `EXTRACT_COMMAND`, `CHECK_COMMAND` | Alternative to model IDs | Executables reading JSON on stdin and writing JSON on stdout, run without a shell |
 
 Not supplied by this repository, and not to be invented: the hosting target and
@@ -147,9 +147,9 @@ endpoint exposing reports or caller hashes.
 
 ## Model configuration
 
-The two passes are stateless, separate calls. Set `OPENAI_API_KEY`,
-`EXTRACT_MODEL` and `CHECK_MODEL` in the runtime environment to use the built-in
-Responses API adapter; choose model IDs available to your project. Do not put
+The two passes are stateless, separate calls. Set `EXTRACT_MODEL`,
+`CHECK_MODEL` and an API key in the runtime environment: `deepseek-*` models use
+`DEEPSEEK_API_KEY`, any other model uses OpenAI and `OPENAI_API_KEY`. Do not put
 credentials in chat, source control, commands or audit files. API calls use
 JSON mode with mandatory local Pydantic validation; JSON syntax is not evidence
 of factual support. Incomplete responses, refusals and invalid proposals never

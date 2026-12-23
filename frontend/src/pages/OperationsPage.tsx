@@ -25,7 +25,7 @@ const CATEGORIES: Record<string, { label: string; action: string }> = {
   source_unreadable: { label: 'No readable text', action: 'The page may need a browser to load. Use another official page.' },
   model_unavailable: { label: 'Model service down', action: 'Retried automatically.' },
   model_quota: { label: 'Model credit used up', action: 'Add credit to the model account, then retry.' },
-  model_not_configured: { label: 'Model not configured', action: 'Set the extraction and checking models for the worker.' },
+  model_not_configured: { label: 'Model not configured', action: 'Set the models and a valid API key for the worker, then retry.' },
   extraction: { label: 'Extraction failed', action: 'Read the reasons, then retry.' },
   unsupported_claim: { label: 'Claim not supported', action: 'Compare the proposal with the source, then retry.' },
   omission: { label: 'Something left out', action: 'The source states more than the proposal. Retry.' },
