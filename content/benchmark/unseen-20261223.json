@@ -1,0 +1,885 @@
+{
+ "note": "Held-out cohort, fixed before any model read it. Never used to write rules or prompts, and not part of the public catalogue. Page copies stay in private storage.",
+ "not_accessible": [
+  {
+   "id": "ualberta-entrance",
+   "reason": "robots.txt answered 403"
+  },
+  {
+   "id": "ualberta-engagement",
+   "reason": "robots.txt answered 403"
+  },
+  {
+   "id": "utas-aurora",
+   "reason": "robots.txt answered 403"
+  },
+  {
+   "id": "unsw-green-fellow",
+   "reason": "404"
+  },
+  {
+   "id": "tum-international",
+   "reason": "host name could not be resolved"
+  }
+ ],
+ "cases": [
+  {
+   "id": "ubc-doctoral-recruitment",
+   "expected": "publish",
+   "official_url": "https://www.grad.ubc.ca/awards/doctoral-recruitment-fellowship",
+   "retrieved_at": "2026-12-23T10:56:38+00:00",
+   "text_sha256": "b0b661028319885d21b25fbce2f133991702e14149034d99bc73253c36383ed2",
+   "snapshots": [
+    "www-grad-ubc-ca-awards-doctoral-recruitment-fellowship-b0b66102.json"
+   ],
+   "snapshots_v2": [
+    "www-grad-ubc-ca-awards-doctoral-recruitment-fellowship-b0b66102.json"
+   ],
+   "identity": {
+    "id": "ubc-doctoral-recruitment",
+    "scheme_name": "Doctoral Recruitment Fellowship (DRF)",
+    "funder": "University of British Columbia",
+    "destinations": [
+     "CA"
+    ],
+    "links": {
+     "summary_url": "https://www.grad.ubc.ca/awards/doctoral-recruitment-fellowship",
+     "requirements_url": "https://www.grad.ubc.ca/awards/doctoral-recruitment-fellowship",
+     "portal_url": "https://www.grad.ubc.ca/awards/doctoral-recruitment-fellowship"
+    }
+   },
+   "target": {
+    "award": "Doctoral Recruitment Fellowship (DRF)",
+    "scheme_terms": [
+     "Doctoral Rec"
+    ],
+    "degree_levels": [
+     "doctoral"
+    ]
+   }
+  },
+  {
+   "id": "ubc-mcdonald-northern",
+   "expected": "publish",
+   "official_url": "https://www.grad.ubc.ca/awards/dr-jim-mcdonald-scholarship-northern-research",
+   "retrieved_at": "2026-12-23T10:56:43+00:00",
+   "text_sha256": "234fb29e7d20618ec143757af3bfbfffd2ea61dcc3c2812a1b81e6d1581ee5f9",
+   "snapshots": [
+    "www-grad-ubc-ca-awards-dr-jim-mcdonald-scholarship-northern-research-234fb29e.json"
+   ],
+   "snapshots_v2": [
+    "www-grad-ubc-ca-awards-dr-jim-mcdonald-scholarship-northern-research-234fb29e.json"
+   ],
+   "identity": {
+    "id": "ubc-mcdonald-northern",
+    "scheme_name": "Dr. Jim McDonald Scholarship for Northern Research",
+    "funder": "Association of Canadian Universities for Northern Studies",
+    "destinations": [
+     "CA"
+    ],
+    "links": {
+     "summary_url": "https://www.grad.ubc.ca/awards/dr-jim-mcdonald-scholarship-northern-research",
+     "requirements_url": "https://www.grad.ubc.ca/awards/dr-jim-mcdonald-scholarship-northern-research",
+     "portal_url": "https://www.grad.ubc.ca/awards/dr-jim-mcdonald-scholarship-northern-research"
+    }
+   },
+   "target": {
+    "award": "Dr. Jim McDonald Scholarship for Northern Research",
+    "scheme_terms": [
+     "Dr. Jim McDo"
+    ],
+    "degree_levels": [
+     "doctoral",
+     "research_master"
+    ]
+   }
+  },
+  {
+   "id": "ubc-mackenzie-king",
+   "expected": "publish",
+   "official_url": "https://www.grad.ubc.ca/awards/mackenzie-king-memorial-scholarships",
+   "retrieved_at": "2026-12-23T10:56:47+00:00",
+   "text_sha256": "b7cfd72722039775eb61a1fd55c95c317edf19e0ed8e659912ee5107ac8ac91a",
+   "snapshots": [
+    "www-grad-ubc-ca-awards-mackenzie-king-memorial-scholarships-b7cfd727.json"
+   ],
+   "snapshots_v2": [
+    "www-grad-ubc-ca-awards-mackenzie-king-memorial-scholarships-b7cfd727.json"
+   ],
+   "identity": {
+    "id": "ubc-mackenzie-king",
+    "scheme_name": "Mackenzie King Memorial Scholarships",
+    "funder": "Mackenzie King Scholarship Trust",
+    "destinations": [
+     "CA"
+    ],
+    "links": {
+     "summary_url": "https://www.grad.ubc.ca/awards/mackenzie-king-memorial-scholarships",
+     "requirements_url": "https://www.grad.ubc.ca/awards/mackenzie-king-memorial-scholarships",
+     "portal_url": "https://www.grad.ubc.ca/awards/mackenzie-king-memorial-scholarships"
+    }
+   },
+   "target": {
+    "award": "Mackenzie King Memorial Scholarships",
+    "scheme_terms": [
+     "Mackenzie Ki"
+    ],
+    "degree_levels": [
+     "doctoral",
+     "research_master"
+    ]
+   }
+  },
+  {
+   "id": "ubc-bene",
+   "expected": "publish",
+   "official_url": "https://www.grad.ubc.ca/awards/john-g-bene-fellowship",
+   "retrieved_at": "2026-12-23T10:56:51+00:00",
+   "text_sha256": "eafbc6d4cdc0c59cafc0ab310413fcace21534d69f3c0a828a32cffb08fe4c90",
+   "snapshots": [
+    "www-grad-ubc-ca-awards-john-g-bene-fellowship-eafbc6d4.json"
+   ],
+   "snapshots_v2": [
+    "www-grad-ubc-ca-awards-john-g-bene-fellowship-eafbc6d4.json"
+   ],
+   "identity": {
+    "id": "ubc-bene",
+    "scheme_name": "John G. Bene Fellowship",
+    "funder": "International Development Research Centre",
+    "destinations": [
+     "CA"
+    ],
+    "links": {
+     "summary_url": "https://www.grad.ubc.ca/awards/john-g-bene-fellowship",
+     "requirements_url": "https://www.grad.ubc.ca/awards/john-g-bene-fellowship",
+     "portal_url": "https://www.grad.ubc.ca/awards/john-g-bene-fellowship"
+    }
+   },
+   "target": {
+    "award": "John G. Bene Fellowship",
+    "scheme_terms": [
+     "John G. Bene"
+    ],
+    "degree_levels": [
+     "doctoral",
+     "research_master"
+    ]
+   }
+  },
+  {
+   "id": "ubc-trudeau",
+   "expected": "publish",
+   "official_url": "https://www.grad.ubc.ca/awards/trudeau-foundation-doctoral-scholarship",
+   "retrieved_at": "2026-12-23T10:56:56+00:00",
+   "text_sha256": "a69f3986580a426b945724853f74b20e5729aab4fac29ce712c99f8df7398282",
+   "snapshots": [
+    "www-grad-ubc-ca-awards-trudeau-foundation-doctoral-scholarship-a69f3986.json"
+   ],
+   "snapshots_v2": [
+    "www-grad-ubc-ca-awards-trudeau-foundation-doctoral-scholarship-a69f3986.json"
+   ],
+   "identity": {
+    "id": "ubc-trudeau",
+    "scheme_name": "Pierre Elliott Trudeau Foundation Doctoral Scholarship",
+    "funder": "Pierre Elliott Trudeau Foundation",
+    "destinations": [
+     "CA"
+    ],
+    "links": {
+     "summary_url": "https://www.grad.ubc.ca/awards/trudeau-foundation-doctoral-scholarship",
+     "requirements_url": "https://www.grad.ubc.ca/awards/trudeau-foundation-doctoral-scholarship",
+     "portal_url": "https://www.grad.ubc.ca/awards/trudeau-foundation-doctoral-scholarship"
+    }
+   },
+   "target": {
+    "award": "Pierre Elliott Trudeau Foundation Doctoral Scholarship",
+    "scheme_terms": [
+     "Pierre Ellio"
+    ],
+    "degree_levels": [
+     "doctoral"
+    ]
+   }
+  },
+  {
+   "id": "uoft-ogs",
+   "expected": "publish",
+   "official_url": "https://www.sgs.utoronto.ca/awards/ontario-graduate-scholarship/",
+   "retrieved_at": "2026-12-23T10:56:59+00:00",
+   "text_sha256": "b303c983f6e3d27e191dee5102f8f8d21df0627a44af90f8e51c900294beb8d4",
+   "snapshots": [
+    "www-sgs-utoronto-ca-awards-ontario-graduate-scholarship-b303c983.json"
+   ],
+   "snapshots_v2": [
+    "www-sgs-utoronto-ca-awards-ontario-graduate-scholarship-b303c983.json"
+   ],
+   "identity": {
+    "id": "uoft-ogs",
+    "scheme_name": "Ontario Graduate Scholarship (OGS) at the University of Toronto",
+    "funder": "University of Toronto",
+    "destinations": [
+     "CA"
+    ],
+    "links": {
+     "summary_url": "https://www.sgs.utoronto.ca/awards/ontario-graduate-scholarship/",
+     "requirements_url": "https://www.sgs.utoronto.ca/awards/ontario-graduate-scholarship/",
+     "portal_url": "https://www.sgs.utoronto.ca/awards/ontario-graduate-scholarship/"
+    }
+   },
+   "target": {
+    "award": "Ontario Graduate Scholarship (OGS) at the University of Toronto",
+    "scheme_terms": [
+     "Ontario Grad"
+    ],
+    "degree_levels": [
+     "doctoral",
+     "research_master",
+     "taught_master"
+    ]
+   }
+  },
+  {
+   "id": "uoft-naylor",
+   "expected": "publish",
+   "official_url": "https://www.sgs.utoronto.ca/awards/naylor-fellowships/",
+   "retrieved_at": "2026-12-23T10:57:03+00:00",
+   "text_sha256": "7373b17e921c5b8f1ef4b08782c607c9957ddac959c837c7da004e1f5f6667ee",
+   "snapshots": [
+    "www-sgs-utoronto-ca-awards-naylor-fellowships-7373b17e.json"
+   ],
+   "snapshots_v2": [
+    "www-sgs-utoronto-ca-awards-naylor-fellowships-7373b17e.json"
+   ],
+   "identity": {
+    "id": "uoft-naylor",
+    "scheme_name": "C. David Naylor University Fellowships",
+    "funder": "University of Toronto",
+    "destinations": [
+     "CA"
+    ],
+    "links": {
+     "summary_url": "https://www.sgs.utoronto.ca/awards/naylor-fellowships/",
+     "requirements_url": "https://www.sgs.utoronto.ca/awards/naylor-fellowships/",
+     "portal_url": "https://www.sgs.utoronto.ca/awards/naylor-fellowships/"
+    }
+   },
+   "target": {
+    "award": "C. David Naylor University Fellowships",
+    "scheme_terms": [
+     "C. David Nay"
+    ],
+    "degree_levels": [
+     "doctoral",
+     "research_master"
+    ]
+   }
+  },
+  {
+   "id": "uoft-iranian-memorial",
+   "expected": "publish",
+   "official_url": "https://www.sgs.utoronto.ca/awards/iranian-student-memorial-scholarship/",
+   "retrieved_at": "2026-12-23T10:57:07+00:00",
+   "text_sha256": "d8acb851aa751244ca800905c188c89e74f8b9d9b6ff7e1875cdd017eb56e10c",
+   "snapshots": [
+    "www-sgs-utoronto-ca-awards-iranian-student-memorial-scholarship-d8acb851.json"
+   ],
+   "snapshots_v2": [
+    "www-sgs-utoronto-ca-awards-iranian-student-memorial-scholarship-d8acb851.json"
+   ],
+   "identity": {
+    "id": "uoft-iranian-memorial",
+    "scheme_name": "Iranian Student Memorial Scholarship",
+    "funder": "University of Toronto",
+    "destinations": [
+     "CA"
+    ],
+    "links": {
+     "summary_url": "https://www.sgs.utoronto.ca/awards/iranian-student-memorial-scholarship/",
+     "requirements_url": "https://www.sgs.utoronto.ca/awards/iranian-student-memorial-scholarship/",
+     "portal_url": "https://www.sgs.utoronto.ca/awards/iranian-student-memorial-scholarship/"
+    }
+   },
+   "target": {
+    "award": "Iranian Student Memorial Scholarship",
+    "scheme_terms": [
+     "Iranian Stud"
+    ],
+    "degree_levels": [
+     "doctoral",
+     "research_master"
+    ]
+   }
+  },
+  {
+   "id": "uoft-csc",
+   "expected": "publish",
+   "official_url": "https://www.sgs.utoronto.ca/awards/china-scholarship-council/",
+   "retrieved_at": "2026-12-23T10:57:12+00:00",
+   "text_sha256": "bc31bb5773a1e92ca7885b20e96a19d44f07794a9c89904587fc890601a97bae",
+   "snapshots": [
+    "www-sgs-utoronto-ca-awards-china-scholarship-council-bc31bb57.json"
+   ],
+   "snapshots_v2": [
+    "www-sgs-utoronto-ca-awards-china-scholarship-council-bc31bb57.json"
+   ],
+   "identity": {
+    "id": "uoft-csc",
+    "scheme_name": "China Scholarship Council scholarships at the University of Toronto",
+    "funder": "University of Toronto",
+    "destinations": [
+     "CA"
+    ],
+    "links": {
+     "summary_url": "https://www.sgs.utoronto.ca/awards/china-scholarship-council/",
+     "requirements_url": "https://www.sgs.utoronto.ca/awards/china-scholarship-council/",
+     "portal_url": "https://www.sgs.utoronto.ca/awards/china-scholarship-council/"
+    }
+   },
+   "target": {
+    "award": "China Scholarship Council scholarships at the University of Toronto",
+    "scheme_terms": [
+     "China Schola"
+    ],
+    "degree_levels": [
+     "doctoral"
+    ]
+   }
+  },
+  {
+   "id": "uoft-sumner",
+   "expected": "publish",
+   "official_url": "https://www.sgs.utoronto.ca/awards/walter-c-sumner-memorial-fellowships/",
+   "retrieved_at": "2026-12-23T10:57:16+00:00",
+   "text_sha256": "0c2aa7ca56003d030df392e9bb2d9a157ebdd9321e7e2f6465b74246d63a6f58",
+   "snapshots": [
+    "www-sgs-utoronto-ca-awards-walter-c-sumner-memorial-fellowships-0c2aa7ca.json"
+   ],
+   "snapshots_v2": [
+    "www-sgs-utoronto-ca-awards-walter-c-sumner-memorial-fellowships-0c2aa7ca.json"
+   ],
+   "identity": {
+    "id": "uoft-sumner",
+    "scheme_name": "Walter C. Sumner Memorial Fellowships",
+    "funder": "University of Toronto",
+    "destinations": [
+     "CA"
+    ],
+    "links": {
+     "summary_url": "https://www.sgs.utoronto.ca/awards/walter-c-sumner-memorial-fellowships/",
+     "requirements_url": "https://www.sgs.utoronto.ca/awards/walter-c-sumner-memorial-fellowships/",
+     "portal_url": "https://www.sgs.utoronto.ca/awards/walter-c-sumner-memorial-fellowships/"
+    }
+   },
+   "target": {
+    "award": "Walter C. Sumner Memorial Fellowships",
+    "scheme_terms": [
+     "Walter C. Su"
+    ],
+    "degree_levels": [
+     "doctoral"
+    ]
+   }
+  },
+  {
+   "id": "umanitoba-umgf",
+   "expected": "publish",
+   "official_url": "https://umanitoba.ca/graduate-studies/funding-awards/university-manitoba-graduate-fellowship-umgf",
+   "retrieved_at": "2026-12-23T10:57:28+00:00",
+   "text_sha256": "afaaf5a5020dd1efda059832909bf13110a45531acf1b56258ca539e5e336ac2",
+   "snapshots": [
+    "umanitoba-ca-university-manitoba-graduate-fellowship-umgf-afaaf5a5.json"
+   ],
+   "snapshots_v2": [
+    "umanitoba-ca-university-manitoba-graduate-fellowship-umgf-afaaf5a5.json"
+   ],
+   "identity": {
+    "id": "umanitoba-umgf",
+    "scheme_name": "University of Manitoba Graduate Fellowship (UMGF)",
+    "funder": "University of Manitoba",
+    "destinations": [
+     "CA"
+    ],
+    "links": {
+     "summary_url": "https://umanitoba.ca/graduate-studies/funding-awards/university-manitoba-graduate-fellowship-umgf",
+     "requirements_url": "https://umanitoba.ca/graduate-studies/funding-awards/university-manitoba-graduate-fellowship-umgf",
+     "portal_url": "https://umanitoba.ca/graduate-studies/funding-awards/university-manitoba-graduate-fellowship-umgf"
+    }
+   },
+   "target": {
+    "award": "University of Manitoba Graduate Fellowship (UMGF)",
+    "scheme_terms": [
+     "University o"
+    ],
+    "degree_levels": [
+     "doctoral",
+     "research_master"
+    ]
+   }
+  },
+  {
+   "id": "queens-ogs",
+   "expected": "publish",
+   "official_url": "https://www.queensu.ca/grad-postdoc/grad-studies/funding/ontario-graduate-scholarship",
+   "retrieved_at": "2026-12-23T10:57:36+00:00",
+   "text_sha256": "eb470d2c1f912805d08d81e17fde5c06d350f59010d1eb7818c711b7264a7e35",
+   "snapshots": [
+    "www-queensu-ca-grad-studies-funding-ontario-graduate-scholarship-eb470d2c.json"
+   ],
+   "snapshots_v2": [
+    "www-queensu-ca-grad-studies-funding-ontario-graduate-scholarship-eb470d2c.json"
+   ],
+   "identity": {
+    "id": "queens-ogs",
+    "scheme_name": "Ontario Graduate Scholarship (OGS) at Queen's University",
+    "funder": "Queen's University",
+    "destinations": [
+     "CA"
+    ],
+    "links": {
+     "summary_url": "https://www.queensu.ca/grad-postdoc/grad-studies/funding/ontario-graduate-scholarship",
+     "requirements_url": "https://www.queensu.ca/grad-postdoc/grad-studies/funding/ontario-graduate-scholarship",
+     "portal_url": "https://www.queensu.ca/grad-postdoc/grad-studies/funding/ontario-graduate-scholarship"
+    }
+   },
+   "target": {
+    "award": "Ontario Graduate Scholarship (OGS) at Queen's University",
+    "scheme_terms": [
+     "Ontario Grad"
+    ],
+    "degree_levels": [
+     "doctoral",
+     "research_master",
+     "taught_master"
+    ]
+   }
+  },
+  {
+   "id": "dal-medicine-studentship",
+   "expected": "publish",
+   "official_url": "https://medicine.dal.ca/research-dal-med/capacity/graduate_studentships.html",
+   "retrieved_at": "2026-12-23T10:57:39+00:00",
+   "text_sha256": "e13ffced8784b9e2a81f213e509753f1ebf31e20405adbfb811aa4bbbbec3c3c",
+   "snapshots": [
+    "medicine-dal-ca-research-dal-med-capacity-graduate-studentships-html-e13ffced.json"
+   ],
+   "snapshots_v2": [
+    "medicine-dal-ca-research-dal-med-capacity-graduate-studentships-html-e13ffced.json"
+   ],
+   "identity": {
+    "id": "dal-medicine-studentship",
+    "scheme_name": "Faculty of Medicine Graduate Studentship",
+    "funder": "Dalhousie University",
+    "destinations": [
+     "CA"
+    ],
+    "links": {
+     "summary_url": "https://medicine.dal.ca/research-dal-med/capacity/graduate_studentships.html",
+     "requirements_url": "https://medicine.dal.ca/research-dal-med/capacity/graduate_studentships.html",
+     "portal_url": "https://medicine.dal.ca/research-dal-med/capacity/graduate_studentships.html"
+    }
+   },
+   "target": {
+    "award": "Faculty of Medicine Graduate Studentship",
+    "scheme_terms": [
+     "Faculty of M"
+    ],
+    "degree_levels": [
+     "doctoral",
+     "research_master"
+    ]
+   }
+  },
+  {
+   "id": "usyd-undergrad-excellence",
+   "expected": "publish",
+   "official_url": "https://www.sydney.edu.au/scholarships/e/sydney-international-undergraduate-academic-excellence-scholarship.html",
+   "retrieved_at": "2026-12-23T10:57:42+00:00",
+   "text_sha256": "34c5b0e470f6ff02e124c8f94c09b7674ce75e74a425fbbb574c8218024418d6",
+   "snapshots": [
+    "www-sydney-edu-au-sydney-international-undergraduate-academic-excellen-34c5b0e4.json"
+   ],
+   "snapshots_v2": [
+    "www-sydney-edu-au-sydney-international-undergraduate-academic-excellen-34c5b0e4.json"
+   ],
+   "identity": {
+    "id": "usyd-undergrad-excellence",
+    "scheme_name": "Sydney International Undergraduate Academic Excellence Scholarship",
+    "funder": "University of Sydney",
+    "destinations": [
+     "AU"
+    ],
+    "links": {
+     "summary_url": "https://www.sydney.edu.au/scholarships/e/sydney-international-undergraduate-academic-excellence-scholarship.html",
+     "requirements_url": "https://www.sydney.edu.au/scholarships/e/sydney-international-undergraduate-academic-excellence-scholarship.html",
+     "portal_url": "https://www.sydney.edu.au/scholarships/e/sydney-international-undergraduate-academic-excellence-scholarship.html"
+    }
+   },
+   "target": {
+    "award": "Sydney International Undergraduate Academic Excellence Scholarship",
+    "scheme_terms": [
+     "Sydney Inter"
+    ],
+    "degree_levels": [
+     "bachelor"
+    ]
+   }
+  },
+  {
+   "id": "usyd-vc-international",
+   "expected": "publish",
+   "official_url": "https://www.sydney.edu.au/scholarships/e/vice-chancellor-international-scholarships-scheme.html",
+   "retrieved_at": "2026-12-23T10:57:45+00:00",
+   "text_sha256": "05d510b65f63d00c2a656226af670187ab4212bf79c936a0896a69ae65f93cbf",
+   "snapshots": [
+    "www-sydney-edu-au-vice-chancellor-international-scholarships-scheme-ht-05d510b6.json"
+   ],
+   "snapshots_v2": [
+    "www-sydney-edu-au-vice-chancellor-international-scholarships-scheme-ht-05d510b6.json"
+   ],
+   "identity": {
+    "id": "usyd-vc-international",
+    "scheme_name": "Vice-Chancellor's International Scholarships Scheme",
+    "funder": "University of Sydney",
+    "destinations": [
+     "AU"
+    ],
+    "links": {
+     "summary_url": "https://www.sydney.edu.au/scholarships/e/vice-chancellor-international-scholarships-scheme.html",
+     "requirements_url": "https://www.sydney.edu.au/scholarships/e/vice-chancellor-international-scholarships-scheme.html",
+     "portal_url": "https://www.sydney.edu.au/scholarships/e/vice-chancellor-international-scholarships-scheme.html"
+    }
+   },
+   "target": {
+    "award": "Vice-Chancellor's International Scholarships Scheme",
+    "scheme_terms": [
+     "Vice-Chancel"
+    ],
+    "degree_levels": [
+     "bachelor",
+     "taught_master"
+    ]
+   }
+  },
+  {
+   "id": "usyd-student-award",
+   "expected": "publish",
+   "official_url": "https://www.sydney.edu.au/study/fees-and-loans/scholarships/sydney-international-student-award.html",
+   "retrieved_at": "2026-12-23T10:57:48+00:00",
+   "text_sha256": "764c3e8f5d1e37f8c10d41f9c75087c0d2354a0afa1bc1a02eee483edc469927",
+   "snapshots": [
+    "www-sydney-edu-au-scholarships-sydney-international-student-award-html-764c3e8f.json"
+   ],
+   "snapshots_v2": [
+    "www-sydney-edu-au-scholarships-sydney-international-student-award-html-764c3e8f.json"
+   ],
+   "identity": {
+    "id": "usyd-student-award",
+    "scheme_name": "Sydney International Student Award",
+    "funder": "University of Sydney",
+    "destinations": [
+     "AU"
+    ],
+    "links": {
+     "summary_url": "https://www.sydney.edu.au/study/fees-and-loans/scholarships/sydney-international-student-award.html",
+     "requirements_url": "https://www.sydney.edu.au/study/fees-and-loans/scholarships/sydney-international-student-award.html",
+     "portal_url": "https://www.sydney.edu.au/study/fees-and-loans/scholarships/sydney-international-student-award.html"
+    }
+   },
+   "target": {
+    "award": "Sydney International Student Award",
+    "scheme_terms": [
+     "Sydney Inter"
+    ],
+    "degree_levels": [
+     "bachelor",
+     "taught_master"
+    ]
+   }
+  },
+  {
+   "id": "wsu-uac",
+   "expected": "publish",
+   "official_url": "https://www.westernsydney.edu.au/international/applying/fees-and-costs/scholarships/international-uac-scholarship",
+   "retrieved_at": "2026-12-23T10:57:53+00:00",
+   "text_sha256": "ac2bd0640d6e0a83ffe903f4b8dbfe69501e4f6b54016c6d9a11a47b548e957a",
+   "snapshots": [
+    "www-westernsydney-edu-au-scholarships-international-uac-scholarship-ac2bd064.json"
+   ],
+   "snapshots_v2": [
+    "www-westernsydney-edu-au-scholarships-international-uac-scholarship-ac2bd064.json"
+   ],
+   "identity": {
+    "id": "wsu-uac",
+    "scheme_name": "Western Sydney University International UAC Scholarship",
+    "funder": "Western Sydney University",
+    "destinations": [
+     "AU"
+    ],
+    "links": {
+     "summary_url": "https://www.westernsydney.edu.au/international/applying/fees-and-costs/scholarships/international-uac-scholarship",
+     "requirements_url": "https://www.westernsydney.edu.au/international/applying/fees-and-costs/scholarships/international-uac-scholarship",
+     "portal_url": "https://www.westernsydney.edu.au/international/applying/fees-and-costs/scholarships/international-uac-scholarship"
+    }
+   },
+   "target": {
+    "award": "Western Sydney University International UAC Scholarship",
+    "scheme_terms": [
+     "Western Sydn"
+    ],
+    "degree_levels": [
+     "bachelor",
+     "taught_master"
+    ]
+   }
+  },
+  {
+   "id": "uq-international-student",
+   "expected": "publish",
+   "official_url": "https://scholarships.uq.edu.au/scholarship/international-student-scholarship",
+   "retrieved_at": "2026-12-23T10:57:59+00:00",
+   "text_sha256": "eb90f23a4556de6483b985a1ea62d2fed9c7aa8887aac8401f18951f21d2a0d9",
+   "snapshots": [
+    "scholarships-uq-edu-au-scholarship-international-student-scholarship-eb90f23a.json"
+   ],
+   "snapshots_v2": [
+    "scholarships-uq-edu-au-scholarship-international-student-scholarship-eb90f23a.json"
+   ],
+   "identity": {
+    "id": "uq-international-student",
+    "scheme_name": "International Student Scholarship",
+    "funder": "University of Queensland",
+    "destinations": [
+     "AU"
+    ],
+    "links": {
+     "summary_url": "https://scholarships.uq.edu.au/scholarship/international-student-scholarship",
+     "requirements_url": "https://scholarships.uq.edu.au/scholarship/international-student-scholarship",
+     "portal_url": "https://scholarships.uq.edu.au/scholarship/international-student-scholarship"
+    }
+   },
+   "target": {
+    "award": "International Student Scholarship",
+    "scheme_terms": [
+     "Internationa"
+    ],
+    "degree_levels": [
+     "bachelor"
+    ]
+   }
+  },
+  {
+   "id": "anu-beck-phd",
+   "expected": "publish",
+   "official_url": "https://study.anu.edu.au/scholarships/find-scholarship/alan-and-julia-beck-supplementary-phd-scholarship",
+   "retrieved_at": "2026-12-23T10:58:04+00:00",
+   "text_sha256": "b3ead35bda818d94eceb76479f7a4ba709576b5f73a2442296cdbed808eca7bf",
+   "snapshots": [
+    "study-anu-edu-au-alan-and-julia-beck-supplementary-phd-scholarship-b3ead35b.json"
+   ],
+   "snapshots_v2": [
+    "study-anu-edu-au-alan-and-julia-beck-supplementary-phd-scholarship-b3ead35b.json"
+   ],
+   "identity": {
+    "id": "anu-beck-phd",
+    "scheme_name": "Alan and Julia Beck Supplementary PhD Scholarship",
+    "funder": "Australian National University",
+    "destinations": [
+     "AU"
+    ],
+    "links": {
+     "summary_url": "https://study.anu.edu.au/scholarships/find-scholarship/alan-and-julia-beck-supplementary-phd-scholarship",
+     "requirements_url": "https://study.anu.edu.au/scholarships/find-scholarship/alan-and-julia-beck-supplementary-phd-scholarship",
+     "portal_url": "https://study.anu.edu.au/scholarships/find-scholarship/alan-and-julia-beck-supplementary-phd-scholarship"
+    }
+   },
+   "target": {
+    "award": "Alan and Julia Beck Supplementary PhD Scholarship",
+    "scheme_terms": [
+     "Alan and Jul"
+    ],
+    "degree_levels": [
+     "doctoral"
+    ]
+   }
+  },
+  {
+   "id": "anu-agrifutures",
+   "expected": "publish",
+   "official_url": "https://agrifutures.com.au/opportunities/horizon-scholarship/",
+   "retrieved_at": "2026-12-23T10:58:14+00:00",
+   "text_sha256": "b7823c1f7d4d048eeb786444d8a5411582d85e9bb9fc32e463e92900e191fb64",
+   "snapshots": [
+    "agrifutures-com-au-opportunities-horizon-scholarship-b7823c1f.json"
+   ],
+   "snapshots_v2": [
+    "agrifutures-com-au-opportunities-horizon-scholarship-b7823c1f.json"
+   ],
+   "identity": {
+    "id": "anu-agrifutures",
+    "scheme_name": "AgriFutures Horizon Scholarship",
+    "funder": "AgriFutures Australia",
+    "destinations": [
+     "AU"
+    ],
+    "links": {
+     "summary_url": "https://agrifutures.com.au/opportunities/horizon-scholarship/",
+     "requirements_url": "https://agrifutures.com.au/opportunities/horizon-scholarship/",
+     "portal_url": "https://agrifutures.com.au/opportunities/horizon-scholarship/"
+    }
+   },
+   "target": {
+    "award": "AgriFutures Horizon Scholarship",
+    "scheme_terms": [
+     "AgriFutures "
+    ],
+    "degree_levels": [
+     "bachelor"
+    ]
+   }
+  },
+  {
+   "id": "uow-csc",
+   "expected": "publish",
+   "official_url": "https://www.uow.edu.au/research/graduate-research/scholarships/items/joint-postgraduate-scholarships-program---china-scholarship-council-csc.php",
+   "retrieved_at": "2026-12-23T10:58:20+00:00",
+   "text_sha256": "15292374a76eb58f357d1ae961f8a56a826053fba7eeeff7e3b02bcf8d173f0c",
+   "snapshots": [
+    "www-uow-edu-au-joint-postgraduate-scholarships-program-china-scholarsh-15292374.json"
+   ],
+   "snapshots_v2": [
+    "www-uow-edu-au-joint-postgraduate-scholarships-program-china-scholarsh-15292374.json"
+   ],
+   "identity": {
+    "id": "uow-csc",
+    "scheme_name": "Joint Postgraduate Scholarships Program - China Scholarship Council",
+    "funder": "University of Wollongong",
+    "destinations": [
+     "AU"
+    ],
+    "links": {
+     "summary_url": "https://www.uow.edu.au/research/graduate-research/scholarships/items/joint-postgraduate-scholarships-program---china-scholarship-council-csc.php",
+     "requirements_url": "https://www.uow.edu.au/research/graduate-research/scholarships/items/joint-postgraduate-scholarships-program---china-scholarship-council-csc.php",
+     "portal_url": "https://www.uow.edu.au/research/graduate-research/scholarships/items/joint-postgraduate-scholarships-program---china-scholarship-council-csc.php"
+    }
+   },
+   "target": {
+    "award": "Joint Postgraduate Scholarships Program - China Scholarship Council",
+    "scheme_terms": [
+     "Joint Postgr"
+    ],
+    "degree_levels": [
+     "doctoral"
+    ]
+   }
+  },
+  {
+   "id": "fnf-doctoral",
+   "expected": "publish",
+   "note": "The page is thin: amounts are on other pages.",
+   "official_url": "https://www.freiheit.org/scholarships-for-doctoral-students",
+   "retrieved_at": "2026-12-23T10:58:26+00:00",
+   "text_sha256": "724b7bad66ebe59a6adc22bfcc194f9c842ecac74ec339dbde30f30a69d4ccdc",
+   "snapshots": [
+    "www-freiheit-org-scholarships-for-doctoral-students-724b7bad.json"
+   ],
+   "snapshots_v2": [
+    "www-freiheit-org-scholarships-for-doctoral-students-724b7bad.json"
+   ],
+   "identity": {
+    "id": "fnf-doctoral",
+    "scheme_name": "Scholarships for doctoral students",
+    "funder": "Friedrich Naumann Foundation for Freedom",
+    "destinations": [
+     "DE"
+    ],
+    "links": {
+     "summary_url": "https://www.freiheit.org/scholarships-for-doctoral-students",
+     "requirements_url": "https://www.freiheit.org/scholarships-for-doctoral-students",
+     "portal_url": "https://www.freiheit.org/scholarships-for-doctoral-students"
+    }
+   },
+   "target": {
+    "award": "Scholarships for doctoral students",
+    "scheme_terms": [
+     "Scholarships"
+    ],
+    "degree_levels": [
+     "doctoral"
+    ]
+   }
+  },
+  {
+   "id": "fnf-student",
+   "expected": "publish",
+   "note": "The page is thin: amounts are on other pages.",
+   "official_url": "https://www.freiheit.org/student-scholarships",
+   "retrieved_at": "2026-12-23T10:58:31+00:00",
+   "text_sha256": "40fd3419194c7433b8188c2f9df3ba27ccec77a3949178f5cec6dc602a463952",
+   "snapshots": [
+    "www-freiheit-org-student-scholarships-40fd3419.json"
+   ],
+   "snapshots_v2": [
+    "www-freiheit-org-student-scholarships-40fd3419.json"
+   ],
+   "identity": {
+    "id": "fnf-student",
+    "scheme_name": "Student scholarships",
+    "funder": "Friedrich Naumann Foundation for Freedom",
+    "destinations": [
+     "DE"
+    ],
+    "links": {
+     "summary_url": "https://www.freiheit.org/student-scholarships",
+     "requirements_url": "https://www.freiheit.org/student-scholarships",
+     "portal_url": "https://www.freiheit.org/student-scholarships"
+    }
+   },
+   "target": {
+    "award": "Student scholarships",
+    "scheme_terms": [
+     "Student scho"
+    ],
+    "degree_levels": [
+     "bachelor",
+     "taught_master"
+    ]
+   }
+  },
+  {
+   "id": "daad-study-masters",
+   "expected": "hold",
+   "note": "The address answered with a notice about a cyberattack instead of the award, so the only right outcome is to publish nothing.",
+   "official_url": "https://www.daad-interim.de/de/",
+   "retrieved_at": "2026-12-23T10:58:40+00:00",
+   "text_sha256": "b7941d4f92d28916d34b7be6dc9dddc93b60eef3c314ec39488f14b24e529ae5",
+   "snapshots": [
+    "www-daad-interim-de-de-b7941d4f.json"
+   ],
+   "snapshots_v2": [
+    "www-daad-interim-de-de-b7941d4f.json"
+   ],
+   "identity": {
+    "id": "daad-study-masters",
+    "scheme_name": "Study Scholarships - Master Studies for All Academic Disciplines",
+    "funder": "German Academic Exchange Service (DAAD)",
+    "destinations": [
+     "DE"
+    ],
+    "links": {
+     "summary_url": "https://www.daad-interim.de/de/",
+     "requirements_url": "https://www.daad-interim.de/de/",
+     "portal_url": "https://www.daad-interim.de/de/"
+    }
+   },
+   "target": {
+    "award": "Study Scholarships - Master Studies for All Academic Disciplines",
+    "scheme_terms": [
+     "Study Schola"
+    ],
+    "degree_levels": [
+     "taught_master"
+    ]
+   }
+  }
+ ]
+}

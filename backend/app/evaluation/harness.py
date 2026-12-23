@@ -167,6 +167,13 @@ def run_case(case: dict, extractor: JsonPass, checker: JsonPass, audit: Path,
         'seconds': round((datetime.now(UTC) - started).total_seconds(), 1),
         'audit': str(audit),
     }
+    tried = audit / 'attempts.json'
+    result['checked_attempts'] = json.loads(tried.read_text()) if tried.exists() else []
+    # Every extra extraction counts as a retry, whether code or the checker asked for it.
+    calls = [json.loads(p.read_text()) for p in audit.glob('*-call.json')]
+    result['extractions'] = sum(c.get('attempts', 1) for c in calls if 'attempts' in c)
+    result['first_try'] = result['decision'] == 'publish' and result['extractions'] == 1
+    result['within_one_retry'] = result['decision'] == 'publish' and result['extractions'] <= 2
     usage = audit / 'usage.json'
     result['tokens'] = json.loads(usage.read_text()).get('totals', {}).get('total_tokens') if usage.exists() else None
     result['targeted'] = targeted
@@ -311,6 +318,9 @@ def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__.split('\n\n')[0])
     sub = parser.add_subparsers(dest='command', required=True)
     run = sub.add_parser('run', help='live unassisted runs (spends model tokens)')
+    run.add_argument('--cases', type=Path, default=CASES_FILE, help='another case file, for example a held-out cohort')
+    run.add_argument('--pages', type=Path, help='where that file\'s retained pages are kept')
+    run.add_argument('--repairs', type=int, default=1, help='repairs after a refusal, as in production (0 = none)')
     run.add_argument('--repeats', type=int, default=1)
     run.add_argument('--case', action='append', help='limit to these case ids')
     run.add_argument('--out', type=Path)
@@ -322,7 +332,9 @@ def main(argv=None):
     sub.add_parser('offline', help='mechanical check and self-score of every reference proposal')
     args = parser.parse_args(argv)
 
-    cases = load_cases()
+    cases = load_cases(getattr(args, 'cases', CASES_FILE))
+    if getattr(args, 'pages', None):
+        SNAPSHOT_DIRS[args.parser] = args.pages
     if args.command == 'offline':
         for case in cases:
             reference = reference_proposal(case)
@@ -354,7 +366,7 @@ def main(argv=None):
     out = args.out or ROOT / 'var/eval' / label
     out.mkdir(parents=True, exist_ok=False)
     (out / 'config.json').write_text(json.dumps({
-        'parser': args.parser, 'retries': args.retries, 'targeted': not args.untargeted, 'repeats': args.repeats,
+        'parser': args.parser, 'retries': args.retries, 'repairs': args.repairs, 'cases': str(args.cases), 'targeted': not args.untargeted, 'repeats': args.repeats,
         'extract_model': os.getenv('EXTRACT_MODEL'), 'check_model': os.getenv('CHECK_MODEL'),
         'commit': subprocess.run(['git', 'rev-parse', 'HEAD'], cwd=ROOT, capture_output=True, text=True).stdout.strip(),
     }, indent=2) + '\n')
@@ -363,7 +375,7 @@ def main(argv=None):
         for repeat in range(args.repeats):
             for case in selected:
                 result = run_case(case, extractor, checker, out / f"{case['id']}-{repeat + 1}", args.parser,
-                                  targeted=not args.untargeted)
+                                  targeted=not args.untargeted, repairs=args.repairs)
                 result['repeat'] = repeat + 1
                 results.append(result)
                 sink.write(json.dumps(result) + '\n')
