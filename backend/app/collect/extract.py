@@ -11,10 +11,10 @@ the retained text; when a page has no usable main region the whole body is kept,
 because a noisy snapshot still quotes real text while a truncated one invents
 silence.
 
-Two renderings exist, named by parser version, because a snapshot's body is
+Three renderings exist, named by parser version, because a snapshot's body is
 matched against excerpts and compared by the monitor: changing the rendering of
 an already-retained page would look like a source change. ``html-text/1`` is
-kept byte-for-byte. ``html-text/2`` (the default for new collections) also:
+kept byte-for-byte. ``html-text/2`` also:
 
 * renders each table row as one line, cells joined by `` | `` (empty cells
   dropped, line breaks inside a cell become spaces), so a row's label, amount,
@@ -25,7 +25,13 @@ kept byte-for-byte. ``html-text/2`` (the default for new collections) also:
 * removes template debug text (``ispopup: false``) and icon-tile scaffolding
   (``Link URL:``, ``Icon: /path.svg``, the ``Title :``/``Description :`` labels).
 
-Nothing in ``html-text/2`` rewrites page wording: it only removes non-content
+``html-text/3`` (the default for new collections) corrects one fault in version
+2: accordions and tabs keep their closed panels in the page with ``hidden`` or
+``aria-hidden``, and version 2 dropped them, losing whole eligibility sections.
+Version 3 keeps a hidden block of content and still drops hidden inline
+decoration and navigation.
+
+Nothing in ``html-text/2`` or ``html-text/3`` rewrites page wording: it only removes non-content
 and joins table cells that the page lays out side by side.
 """
 
@@ -101,7 +107,8 @@ MAIN = frozenset({"article", "main"})
 
 PARSER_V1 = "html-text/1"
 PARSER_V2 = "html-text/2"
-PARSER_VERSIONS = (PARSER_V1, PARSER_V2)
+PARSER_V3 = "html-text/3"
+PARSER_VERSIONS = (PARSER_V1, PARSER_V2, PARSER_V3)
 
 # html-text/2: component configuration slots (not page content).
 CONFIG_SLOT = re.compile(
@@ -183,8 +190,7 @@ class _RendererV2(_Renderer):
         self._rows: list[list[list[str]]] = []  # open rows -> cells -> chunks
         self._cell_depth: list[int] = []
 
-    @staticmethod
-    def _is_hidden(attrs: list[tuple[str, str | None]]) -> bool:
+    def _is_hidden(self, tag: str, attrs: list[tuple[str, str | None]]) -> bool:
         values = dict(attrs)
         if values.get("aria-hidden") == "true" or "hidden" in values:
             return True
@@ -196,7 +202,7 @@ class _RendererV2(_Renderer):
             if tag not in self.VOID:
                 self._hidden.append(tag)
             return
-        if tag not in self.VOID and self._is_hidden(attrs) and not self._dropped:
+        if tag not in self.VOID and self._is_hidden(tag, attrs) and not self._dropped:
             self._hidden.append(tag)
             return
         if not self._dropped and self._rows is not None:
@@ -252,7 +258,23 @@ class _RendererV2(_Renderer):
             self.chunks.append(text)
 
 
-def extract_text(markup: str, parser_version: str = PARSER_V2) -> str:
+class _RendererV3(_RendererV2):
+    """html-text/3: a collapsed panel is page content; hidden decoration is not."""
+
+    PANELS = frozenset({"article", "dd", "div", "dl", "li", "ol", "p", "section",
+                        "table", "tbody", "td", "tr", "ul"})
+
+    def _is_hidden(self, tag, attrs):
+        slot = dict(attrs).get("data-slot")
+        if slot and CONFIG_SLOT.search(slot):
+            return True
+        return tag not in self.PANELS and super()._is_hidden(tag, attrs)
+
+
+_RENDERERS = {PARSER_V1: _Renderer, PARSER_V2: _RendererV2, PARSER_V3: _RendererV3}
+
+
+def extract_text(markup: str, parser_version: str = PARSER_V3) -> str:
     """Return the readable text of ``markup``, or ``""`` when there is none."""
 
     if parser_version not in PARSER_VERSIONS:
@@ -264,7 +286,7 @@ def extract_text(markup: str, parser_version: str = PARSER_V2) -> str:
 
 
 def _render(markup: str, *, only_main: bool, version: str = PARSER_V1) -> str:
-    renderer = (_RendererV2 if version == PARSER_V2 else _Renderer)(only_main=only_main)
+    renderer = _RENDERERS[version](only_main=only_main)
     renderer.feed(markup)
     renderer.close()
 
@@ -276,7 +298,7 @@ def _render(markup: str, *, only_main: bool, version: str = PARSER_V1) -> str:
 
     text = text.replace("\u00a0", " ").replace("\u2009", " ").replace("\r", "\n")
     lines = (SPACE.sub(" ", line).strip() for line in text.split("\n"))
-    if version == PARSER_V2:
+    if version != PARSER_V1:
         lines = (_clean_line(line) for line in lines)
     return BLANK_LINES.sub("\n", "\n".join(line for line in lines if line)).strip()
 
@@ -292,4 +314,4 @@ def _clean_line(line: str) -> str:
     return TILE_LABEL.sub("", line)
 
 
-__all__ = ["PARSER_V1", "PARSER_V2", "PARSER_VERSIONS", "extract_text"]
+__all__ = ["PARSER_V1", "PARSER_V2", "PARSER_V3", "PARSER_VERSIONS", "extract_text"]

@@ -1,7 +1,7 @@
 """html-text/2: table rows stay whole and template residue is removed; v1 is unchanged."""
 import pytest
 
-from app.collect.extract import PARSER_V1, PARSER_V2, extract_text
+from app.collect.extract import PARSER_V1, PARSER_V2, PARSER_V3, extract_text
 
 FILLER = "<p>" + "Official scholarship page text. " * 20 + "</p>"
 
@@ -53,13 +53,24 @@ def test_v1_rendering_is_unchanged():
     assert "Research Period 1, 2028\n10 September 2027" in text
 
 
-@pytest.mark.parametrize("version", [PARSER_V1, PARSER_V2])
+@pytest.mark.parametrize("version", [PARSER_V1, PARSER_V2, PARSER_V3])
 def test_a_rendering_is_stable_when_rendered_again(version):
     text = extract_text(PAGE, version)
     assert extract_text(text, version) == text
 
 
-def test_v2_is_the_default_and_unknown_versions_are_refused():
-    assert extract_text(PAGE) == extract_text(PAGE, PARSER_V2)
+def test_v3_keeps_collapsed_panels_and_still_drops_hidden_decoration():
+    page = PAGE.replace("<table>", """<h2>Eligibility</h2>
+<div class="accordion" hidden><p>You must be enrolled full-time.</p></div>
+<section aria-hidden="true"><ul><li>Awards are paid in three instalments.</li></ul></section><table>""", 1)
+    old, new = extract_text(page, PARSER_V2), extract_text(page, PARSER_V3)
+    for text in ("You must be enrolled full-time.", "Awards are paid in three instalments."):
+        assert text not in old and text in new.splitlines()
+    for residue in ("m-hero--simple", "1280w", "_self", "globe.svg", "Courses", "ispopup"):
+        assert residue not in new, residue
+
+
+def test_v3_is_the_default_and_unknown_versions_are_refused():
+    assert extract_text(PAGE) == extract_text(PAGE, PARSER_V3)
     with pytest.raises(ValueError):
         extract_text(PAGE, "html-text/9")

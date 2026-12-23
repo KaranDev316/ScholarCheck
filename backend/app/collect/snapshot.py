@@ -20,6 +20,7 @@ Three consequences are deliberate:
 """
 
 import hashlib
+import http.client
 import json
 import re
 import sys
@@ -35,14 +36,15 @@ from urllib.parse import urljoin, urlsplit
 
 from pydantic import Field, HttpUrl
 
-from app.collect.extract import PARSER_V2, PARSER_VERSIONS, extract_text
+from app.collect.extract import PARSER_V3, PARSER_VERSIONS, extract_text
 from app.collect.robots import RobotsRules
+from app.collect.safety import HostPacer, UnsafeAddress, check_url, safe_opener
 from app.domain.models import DomainModel
 from app.publication.contracts import SourceSnapshot
 
 # New collections use the current rendering; the monitor re-collects a page with
 # the version its published snapshot was rendered by (see extract.py).
-PARSER_VERSION = PARSER_V2
+PARSER_VERSION = PARSER_V3
 USER_AGENT = "ScholarCheck/0.1 (evidence collection; +https://github.com/scholarcheck)"
 ROBOTS_AGENT = "ScholarCheck"
 TIMEOUT_SECONDS = 30
@@ -58,7 +60,26 @@ class FetchRefused(Exception):
 
 
 class FetchFailed(Exception):
-    """Raised when the page could not be fetched or read as page text."""
+    """Raised when the page could not be fetched or read as page text.
+
+    ``kind`` names the failure for the operator: ``not_found`` (the page was
+    removed or moved), ``blocked`` (the site refused us), ``rate_limited``,
+    ``unavailable`` (a server or network fault that may pass) or ``unreadable``.
+    """
+
+    def __init__(self, message: str, *, kind: str = "unreadable") -> None:
+        super().__init__(message)
+        self.kind = kind
+
+
+def _status_kind(status: int) -> str:
+    if status in (404, 410):
+        return "not_found"
+    if status in (401, 403, 451):
+        return "blocked"
+    if status == 429:
+        return "rate_limited"
+    return "unavailable"
 
 
 class SnapshotExists(Exception):
@@ -202,12 +223,19 @@ class NoRedirects(urllib.request.HTTPRedirectHandler):
         return None
 
 
-_OPENER = urllib.request.build_opener(NoRedirects())
+_OPENER = safe_opener(NoRedirects())
+_PACER = HostPacer(1.0)
+
 
 
 def fetch_page(url: str, *, user_agent: str = USER_AGENT) -> Fetched:
     """Fetch exactly one URL, without following a redirect, and keep its bytes."""
 
+    try:
+        check_url(url)
+    except UnsafeAddress as error:
+        raise FetchRefused(str(error)) from error
+    _PACER.wait(url)
     request = urllib.request.Request(url, headers={"User-Agent": user_agent})
     try:
         with _OPENER.open(request, timeout=TIMEOUT_SECONDS) as response:
@@ -236,9 +264,13 @@ def fetch_page(url: str, *, user_agent: str = USER_AGENT) -> Fetched:
                 retrieved_at=datetime.now(tz=UTC).replace(microsecond=0),
                 location=urljoin(url, location),
             )
-        raise FetchFailed(f"{url} answered {error.code}") from error
+        raise FetchFailed(f"{url} answered {error.code}", kind=_status_kind(error.code)) from error
+    except UnsafeAddress as error:
+        raise FetchRefused(str(error)) from error
     except urllib.error.URLError as error:
-        raise FetchFailed(f"{url} could not be reached: {error.reason}") from error
+        raise FetchFailed(f"{url} could not be reached: {error.reason}", kind="unavailable") from error
+    except (OSError, http.client.HTTPException) as error:
+        raise FetchFailed(f"{url} could not be read: {type(error).__name__}", kind="unavailable") from error
 
 
 
@@ -248,17 +280,25 @@ def read_robots(url: str, *, user_agent: str = USER_AGENT) -> RobotsDecision:
 
     split = urlsplit(url)
     robots_url = f"{split.scheme}://{split.netloc}/robots.txt"
-    request = urllib.request.Request(robots_url, headers={"User-Agent": user_agent})
-    try:
-        with urllib.request.urlopen(request, timeout=TIMEOUT_SECONDS) as response:
-            rules = RobotsRules.parse(response.read().decode("utf-8", errors="replace"))
-    except urllib.error.HTTPError as error:
-        # An absent rules file states no restriction; a denied one does.
-        if error.code in (401, 403):
-            return RobotsDecision(robots_url, False, f"robots.txt answered {error.code}")
-        return RobotsDecision(robots_url, True, f"robots.txt answered {error.code}")
-    except urllib.error.URLError as error:
-        return RobotsDecision(robots_url, True, f"robots.txt unreachable: {error.reason}")
+    target = robots_url
+    for _ in range(MAX_REDIRECTS + 1):
+        try:
+            fetched = fetch_page(target, user_agent=user_agent)
+        except FetchFailed as error:
+            status = getattr(error.__cause__, "code", None)
+            # An absent rules file states no restriction; a denied one does.
+            if status in (401, 403):
+                return RobotsDecision(robots_url, False, f"robots.txt answered {status}")
+            if status is not None and 400 <= status < 500 and status != 429:
+                return RobotsDecision(robots_url, True, f"robots.txt answered {status}")
+            # The rules exist but could not be read just now, so nothing is fetched.
+            raise FetchFailed(f"access rules could not be read: {error}", kind="unavailable") from error
+        if not fetched.is_redirect:
+            break
+        target = fetched.location or ""
+    else:
+        raise FetchFailed(f"{robots_url} redirects too many times", kind="unavailable")
+    rules = RobotsRules.parse(fetched.text())
 
     allowed = rules.allows(url, user_agent=ROBOTS_AGENT)
     detail = "no matching rule" if allowed else "a matching disallow rule"
