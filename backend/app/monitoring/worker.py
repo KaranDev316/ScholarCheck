@@ -34,9 +34,11 @@ from app.collect.extract import PARSER_VERSIONS
 from app.collect.snapshot import PARSER_VERSION, SnapshotExists, collect, write_artifact
 from app.ingest.queue import classify, hold_category, retained
 from app.monitoring.changes import changed_lines, is_material
+from app.domain.models import Opportunity
 from app.publication import meaning
 from app.publication.approval import OPEN, NotReleased, close_pending, current_revision, save_pending, student_changes
-from app.publication.contracts import DecisionType
+from app.publication.assurance import SOURCE_CODES, findings
+from app.publication.contracts import DecisionType, ValidationReport
 from app.publication.draft import identity_of
 from app.publication.gates import excerpt_in_text
 from app.publication.pipeline import validate
@@ -102,7 +104,8 @@ def monitor(conn, opportunity_id, *, fetch=None, extractor=None, checker=None,
         audit = audit_root / str(identifier)
         outcome, category, reasons, detail, hashes, proposal = 'failed', None, [], '', {}, None
         same_text = moved = changed = outage = False
-        rules_note = f'It was checked under {checked_policy} and still needs a full recheck under {POLICY_VERSION}.'
+        rules_note = f'It was checked under older rules than {POLICY_VERSION} and still needs a full recheck.'
+        flaws = []
         try:
             snapshots, moved = [], {}
             for url in sorted(old):
@@ -123,7 +126,8 @@ def monitor(conn, opportunity_id, *, fetch=None, extractor=None, checker=None,
                 hashes[url] = artifact.snapshot.content_hash
             same_text = all(hashes[url] == old[url].content_hash for url in old)
             passages = [e['passage'] for e in payload.get('evidence', [])]
-            outdated = checked_policy != POLICY_VERSION
+            flaws = published_flaws(conn, opportunity_id, revision, old)
+            outdated = checked_policy != POLICY_VERSION or bool(flaws)
             material = moved or any(is_material(old[url], snapshot, passages) for url, snapshot in snapshots)
             changed = bool(material) and not (same_text and not moved)
             waiting = conn.execute('SELECT status, source_hashes FROM pending_revisions WHERE opportunity_id=%s AND status=ANY(%s)',
@@ -231,6 +235,8 @@ def monitor(conn, opportunity_id, *, fetch=None, extractor=None, checker=None,
         success = outcome in SUCCESS
         tokens = json.loads((audit / 'usage.json').read_text())['totals']['total_tokens'] if (audit / 'usage.json').exists() else None
         doubtful = _uncertain(conn, opportunity_id, revision, old, snapshots) if outcome == 'held' and hashes.keys() == old.keys() else []
+        if outcome != 'published' and any(f.field.startswith('round') for f in flaws):
+            doubtful = sorted({*doubtful, 'round:*'})  # a date we know to be wrong is not shown as confirmed
         conn.execute(
             '''UPDATE monitor_state SET next_run_at=%s, failures=%s, last_hashes=%s, held_attempts=%s, last_run_at=%s,
                    last_success_at=CASE WHEN %s THEN %s ELSE last_success_at END, last_outcome=%s, last_category=%s, last_detail=%s,
@@ -248,6 +254,17 @@ def monitor(conn, opportunity_id, *, fetch=None, extractor=None, checker=None,
              round(time.monotonic() - clock, 1), trigger, Jsonb(proposal) if proposal else None, final, tokens))
     log.info('record=%s outcome=%s category=%s', opportunity_id, outcome, category)
     return outcome
+
+
+def published_flaws(conn, opportunity_id: str, revision: int, old) -> list:
+    """Mistakes the independent reading finds in what is public: found once a rule is added after publication.
+
+    Left out is what reading the same page again cannot settle, so an unchanged page does not cost a model call for it.
+    """
+
+    record, report = conn.execute('SELECT payload, report FROM opportunity_revisions WHERE opportunity_id=%s AND revision=%s', (opportunity_id, revision)).fetchone()
+    found = findings(Opportunity.model_validate(record), ValidationReport.model_validate(report), {s.id: s for s in old.values()})
+    return [f for f in found if f.code not in SOURCE_CODES]
 
 
 def _uncertain(conn, opportunity_id: str, revision: int, old, snapshots) -> list[str]:

@@ -233,6 +233,26 @@ def test_a_source_that_stays_away_leaves_the_catalogue_and_comes_back(live, tmp_
     assert recheck(live, tmp_path, BODY) == 'unchanged' and len(shown(live)) == 1
 
 
+def test_a_published_mistake_that_a_newer_rule_finds_is_corrected_on_an_unchanged_page(conn, tmp_path, released, monkeypatch):
+    """As with the Adelaide record, published without a deadline that its page prints."""
+
+    from app.publication import store
+    without = draft(rounds=[{**draft()['rounds'][0], 'label': stated('Applications', 0), 'deadline': silent(), 'stage': silent()}])
+    register(conn, AWARD)
+    with monkeypatch.context() as before_the_rule:
+        before_the_rule.setattr(store, 'findings', lambda *_, **__: ())
+        before_the_rule.setattr('app.publication.pipeline.findings', lambda *_, **__: ())
+        assert ingest(conn, tmp_path, extractor=Extractor(without)) == 'published'
+    assert shown(conn)[0].deadline.type != 'fixed'
+    recheck(conn, tmp_path, BODY)  # no model today: the date is at least not shown as settled
+    assert row(conn, 'uncertain', 'monitor_state', 'opportunity_id')[0] == ['round:*']
+    assert recheck(conn, tmp_path, BODY, extractor=Extractor(), checker=supported_checker) == 'published'
+    assert shown(conn)[0].deadline.date == '2027-02-05'
+    extractor = Extractor()
+    assert recheck(conn, tmp_path, BODY, extractor=extractor, checker=supported_checker) == 'unchanged'
+    assert row(conn, 'uncertain', 'monitor_state', 'opportunity_id')[0] == []
+
+
 # ----------------------------------------------------------- sources, discovery
 def test_links_that_may_hold_the_answer_are_found_and_ranked():
     html = '''<a href="/a/benefits">What the award covers</a> <a href="guide.pdf">Call for applications 2027</a> <a href="https://other.example/benefits">Benefits</a>
