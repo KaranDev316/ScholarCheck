@@ -44,13 +44,16 @@ from typing import Callable
 from app.collect.snapshot import load_artifact
 from app.publication.candidate import ExtractionRefused
 from app.publication.contracts import SourceSnapshot
+from app.publication.evidence_files import directory as evidence_directory
 from app.publication.self_check import SelfCorrecting, describe, mechanical
 
 ROOT = Path(__file__).resolve().parents[3]
+# Full pages and earlier model output are kept in controlled storage, not in the repository.
+EVIDENCE = evidence_directory()
 CASES_FILE = ROOT / 'content/benchmark/cases.json'
 # The same pages in each rendering. html-text/2 copies are benchmark inputs only.
-SNAPSHOT_DIRS = {'html-text/1': ROOT / 'content/snapshots',
-                 'html-text/2': ROOT / 'content/benchmark/snapshots'}
+SNAPSHOT_DIRS = {'html-text/1': EVIDENCE / 'retained',
+                 'html-text/2': EVIDENCE / 'benchmark-pages'}
 SNAPSHOT_KEYS = {'html-text/1': 'snapshots', 'html-text/2': 'snapshots_v2'}
 
 STAGES = ('extraction_call', 'proposal_schema', 'candidate', 'checker_call',
@@ -77,7 +80,7 @@ def case_identity(case: dict) -> dict:
 
 
 def reference_proposal(case: dict) -> dict | None:
-    return json.loads((ROOT / case['reference']).read_text()) if case.get('reference') else None
+    return json.loads((EVIDENCE / case['reference']).read_text()) if case.get('reference') else None
 
 
 # ------------------------------------------------------------ offline checks

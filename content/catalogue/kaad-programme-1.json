@@ -1304,19 +1304,20 @@
   "facts_hash": "62f20603a91b682472be3c3efdcab10e6e59fc5f98448696ce885797a8fae449",
   "content_hash": "a3d850cbdae36c8f0979cc0dcbcc8c97262fcb0ae133dc9f88e44157d446068c",
   "opportunity_id": "kaad-programme-1",
-  "policy_version": "s01.publication.6",
+  "policy_version": "s01.publication.8",
   "snapshot_hashes": {
    "www-kaad-de-en-stipendien-stipendienprogramm-1-c1a0da5a": "0ead91d6239379d483c7da19c6578224940b46e3cfa5cf486c2ce5ded04262d0"
   }
  },
- "snapshots": [
+ "sources": [
   {
    "id": "www-kaad-de-en-stipendien-stipendienprogramm-1-c1a0da5a",
    "url": "https://www.kaad.de/en/stipendien/stipendienprogramm-1",
-   "body": "You can apply for KAAD Scholarship Programme 1 if you:\ncome from and currently reside in a developing or emerging country in Africa, Asia, the Middle East or Latin America,\nhave a university degree and professional experience in your home country\nwould like to pursue a Master's degree, a PhD or other postgraduate studies, or are planning a post-doc or a research stay (2-6 months for academics) at a German university\nare of Catholic denomination (or generally belong to a Christian denomination, especially for applicants from the Near and Middle East). Applicants of another religion can be funded if they are proposed by Catholic partners in view of a documentable willingness to engage in interreligious dialogue.\nhave German language skills prior to entry (KAAD can provide for a German language course of max. 6 months in Germany).\nan above-average performance potential for studies or research,\norientation of studies or research towards a permanent reintegration into the respective home region (otherwise the scholarship is considered a loan),\nreligious and social commitment or willingness to engage in inter-religious dialogue\nGerman language skills of at least level B1 (or at least A2 in the case of English-language degree programmes) for participation in our compulsory educational programme. Preparatory German courses in the home country are expected. In addition, there is the possibility to apply for a language course (full-time or during studies).\nKAAD works with focus and partner countries in your region. Applications are proceeded via our partner committees. Applications from other countries can only be considered in exceptional cases.\nOnline Application\nFunded by",
    "response_status": 200,
    "retrieved_at": "2026-12-23T04:21:39Z",
-   "parser_version": "html-text/3"
+   "parser_version": "html-text/3",
+   "text_sha256": "c1a0da5a0829c4c16068e10cb58e506b3b904bf2fbf0236430d3f7458de467b0",
+   "fingerprint": "0ead91d6239379d483c7da19c6578224940b46e3cfa5cf486c2ce5ded04262d0"
   }
  ]
 }

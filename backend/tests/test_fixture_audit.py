@@ -29,6 +29,7 @@ from app.publication.contracts import (
 from app.publication.gates import evaluate
 from app.publication.policy import POLICY_VERSION
 from app.publication.register import load_register
+from app.publication.evidence_files import directory as evidence_directory
 from app.storage.opportunities import CONTENT_DIR, read_seed
 from tests.publication_helpers import (
     build_facts,
@@ -41,7 +42,8 @@ from tests.publication_helpers import (
 
 FINDINGS = load_findings()
 SEED_FILES = sorted(CONTENT_DIR.glob("*.yaml"))
-SNAPSHOT_DIR = CONTENT_DIR.parent / "snapshots"
+SNAPSHOT_DIR = evidence_directory() / "retained"
+pytestmark = pytest.mark.skipif(not SNAPSHOT_DIR.exists(), reason="needs the retained pages in var/evidence, which are not in the repository")
 FINDING_CASES = [
     (opportunity_id, finding)
     for opportunity_id, findings in FINDINGS["findings"].items()
@@ -284,7 +286,7 @@ def _retained_snapshots_by_url() -> dict[str, SourceSnapshot]:
 def _supported_report(record: Opportunity) -> ValidationReport:
     """A report claiming support for every entry and every stated fact.
 
-    The snapshots are the ones retained under ``content/snapshots``, so the
+    The snapshots are the ones retained under ``var/evidence/retained``, so the
     deterministic checks run against real pages. The verdicts are synthetic: this
     proves the gate, not that the claims are true.
     """

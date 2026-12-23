@@ -863,19 +863,20 @@
   "facts_hash": "fea1d6d14dc90459c664c07a30752891412716a1050f5bb49d930a8ac40b6b76",
   "content_hash": "631e918de7c51489c66697174ec58d9487e7a93939cd0e119bcf34685f766f30",
   "opportunity_id": "utoronto-doctoral-excellence",
-  "policy_version": "s01.publication.6",
+  "policy_version": "s01.publication.8",
   "snapshot_hashes": {
    "www-sgs-utoronto-ca-awards-university-doctoral-excellence-award-352a20aa": "9e5ccaafc24513e7faf00950f743e657837885e63514bc11f176c06f9e6222be"
   }
  },
- "snapshots": [
+ "sources": [
   {
    "id": "www-sgs-utoronto-ca-awards-university-doctoral-excellence-award-352a20aa",
    "url": "https://www.sgs.utoronto.ca/awards/university-doctoral-excellence-award/",
-   "body": "University Doctoral Excellence Award (UDEA)\nAward Overview\nAward Category: Completion Awards, Doctoral Awards, Graduating Awards, In-Course Awards, International Awards\nStudent Deadline: Determined by academic division\nApplication Dates: Dates may vary across academic divisions\nValue & Duration: $10,000 for up to one year, to be held in addition to other graduate funding or awards\nLevel of Study: Doctoral\nRequired Legal Status: Domestic / International\nResults: Determined by academic division\nPurpose\nPurpose\nThe University Doctoral Excellence Award (UDEA) is a Provostial scholarship initiative supported by the University Fund through the School of Graduate Studies. The award is designed to recognize outstanding doctoral achievement by celebrating excellence at a critical stage of the PhD journey, and provide meaningful financial support, ensuring recipients are well supported as they advance their research. Each year, 50 new awards of $10,000 will be available across all academic divisions.\nEligibility\nIn addition to any additional divisional-level criteria applicants will:\nBe registered in a research-stream doctoral program (PhD or SJD)\nHave achieved candidacy and within the time limit for their degree\nExpect to register in the next academic year, i.e. fall 2026 to take up the award\nDemonstrate exceptional performance by consistently exceeding established benchmarks within the discipline\nApplication Process\nAcademic divisions will establish their own timelines, application, eligibility criteria, adjudication to best align with local award processes and initiatives.\nResults\nResults will be communicated to applicants by each division prior to the fall academic session.\nPayment will be issued by the School of Graduate Studies to award recipients in one installment, in the fall session following the release of results.\nContacts & Resources\nStudent Inquiries:\nContact your graduate unit or Registrars Office directly about local deadlines and application requirements within each division.\nAcademic Divisions:\nQuestions can be directed to the School of Graduate Studies:\nGraduate Awards Office\nSGS Help Center",
    "response_status": 200,
    "retrieved_at": "2026-12-23T04:37:48Z",
-   "parser_version": "html-text/3"
+   "parser_version": "html-text/3",
+   "text_sha256": "352a20aa80892ed5a3380ab53e16b1bae88aadc7cb679a15f5e01f5772ac4e73",
+   "fingerprint": "9e5ccaafc24513e7faf00950f743e657837885e63514bc11f176c06f9e6222be"
   }
  ]
 }

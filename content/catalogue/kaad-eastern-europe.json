@@ -1199,19 +1199,20 @@
   "facts_hash": "436e289ebbad49f6df3946c4ff355cd8911801f2ee8a12110046d194b880b8f1",
   "content_hash": "259434379fb736abb288b26a03f37528dc9f699d7f0bc26fff4a138fd338a147",
   "opportunity_id": "kaad-eastern-europe",
-  "policy_version": "s01.publication.6",
+  "policy_version": "s01.publication.8",
   "snapshot_hashes": {
    "www-kaad-de-en-stipendien-osteuropaprogramm-edae8aa3": "161485d0453381ffda070e19585cad6b323d9f727c4841d7b20820560888b89f"
   }
  },
- "snapshots": [
+ "sources": [
   {
    "id": "www-kaad-de-en-stipendien-osteuropaprogramm-edae8aa3",
    "url": "https://www.kaad.de/en/stipendien/osteuropaprogramm",
-   "body": "Applicants from all countries of Central, Eastern and South-Eastern Europe, Central Asia and the Caucasus and of Catholic denomination (in exceptional cases also of another Christian denomination, provided they are proposed by Catholic partners).\nPostgraduates with a Bachelor's degree who wish to pursue a Master's degree at a German university (max. 24 months). Tuition fees for fee-based Master's degree programmes can be funded in justified exceptional cases.\nYoung academics who are working towards a PhD degree in Germany (max. 36 months)\nYoung academics who are working on a doctorate or habilitation in their home country and are planning a research stay in Germany (up to 12 months)\nPostgraduates who are planning a research stay or a deepening of existing scientific knowledge in Germany after having completed their examination in their home country or who are planning a non-consecutive postgraduate or supplementary course of study (this also applies to further training for licensed medical practitioners).\nUniversity teachers who are planning a research stay (up to 6 months) in Germany.\nStudents in Master's programmes in their home country who are planning a study visit (up to 6 months) to collect material at a university in Germany.\nScholarships are awarded for all disciplines (with the exception of theological courses, for this please contact Renovabis).\nEastern Europe Department\nKAAD has a two-step application procedure. Please fill in the application form.\nOnline Application\nIf you are eligible for the second stage of the application process, the necessary application documents will be sent to you. The application deadlines for the second stage are 15 January (March scholarship award) and 30 June (September scholarship award) each year.\nSo please apply in time!\nFunded by",
    "response_status": 200,
    "retrieved_at": "2026-12-23T04:31:59Z",
-   "parser_version": "html-text/3"
+   "parser_version": "html-text/3",
+   "text_sha256": "edae8aa3caca9a490c0aee6a8196c19734d008b0d8498d9018183a865c1a01fd",
+   "fingerprint": "161485d0453381ffda070e19585cad6b323d9f727c4841d7b20820560888b89f"
   }
  ]
 }

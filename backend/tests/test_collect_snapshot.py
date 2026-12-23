@@ -12,6 +12,7 @@ from urllib.request import Request
 
 import pytest
 
+from app.publication.evidence_files import directory as evidence_directory
 from app.collect.extract import extract_text
 from app.collect.robots import RobotsRules
 from app.collect.snapshot import (
@@ -30,7 +31,7 @@ from app.collect.snapshot import (
 
 RETRIEVED = datetime(2026, 11, 2, 9, 30, tzinfo=UTC)
 URL = "https://www.example.edu/scholarships/doctoral-award"
-SNAPSHOT_DIR = Path(__file__).resolve().parents[2] / "content" / "snapshots"
+SNAPSHOT_DIR = evidence_directory() / "retained"
 
 PAGE = """
 <html><head><title>ignored</title><style>.x{color:red}</style></head>
@@ -329,6 +330,7 @@ def test_an_id_collision_never_replaces_a_different_page(tmp_path: Path) -> None
     assert load_artifact(path) == artifact
 
 
+@pytest.mark.skipif(not SNAPSHOT_DIR.exists(), reason="needs the retained pages in var/evidence, which are not in the repository")
 def test_retained_evidence_still_round_trips_through_the_writer(tmp_path: Path) -> None:
     """Every artifact kept in the repository must still load and still write once."""
 

@@ -1,0 +1,23 @@
+{
+ "snapshot": {
+  "id": "nserc-crsng-canada-ca-canada-graduate-research-scholarship-doctoral-pr-dcfbf661",
+  "url": "https://nserc-crsng.canada.ca/en/funding-opportunity/canada-graduate-research-scholarship-doctoral-program",
+  "body": "Replaced by each test.",
+  "responseStatus": 200,
+  "retrievedAt": "2026-11-02T14:32:25Z",
+  "parserVersion": "html-text/1"
+ },
+ "provenance": {
+  "requestUrl": "https://nserc-crsng.canada.ca/en/funding-opportunity/canada-graduate-research-scholarship-doctoral-program",
+  "finalUrl": "https://nserc-crsng.canada.ca/en/funding-opportunity/canada-graduate-research-scholarship-doctoral-program",
+  "httpStatus": 200,
+  "contentType": "text/html; charset=utf-8",
+  "rawSha256": "cda51a41074146e9ed0ffe857e8f811d409f6c452119d449212cc237c535fe66",
+  "rawBytes": 55734,
+  "userAgent": "ScholarCheck/0.1 (evidence collection; +https://github.com/scholarcheck)",
+  "parserVersion": "html-text/1",
+  "robotsUrl": "https://nserc-crsng.canada.ca/robots.txt",
+  "robotsAllowed": true,
+  "robotsDetail": "no matching rule"
+ }
+}

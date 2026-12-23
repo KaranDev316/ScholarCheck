@@ -1,0 +1,122 @@
+[
+ {
+  "file": "retained/nserc-crsng-canada-ca-canada-graduate-research-scholarship-doctoral-pr-dcfbf661.json",
+  "url": "https://nserc-crsng.canada.ca/en/funding-opportunity/canada-graduate-research-scholarship-doctoral-program",
+  "retrieved_at": "2026-11-02T14:32:25Z",
+  "parser_version": "html-text/1",
+  "text_sha256": "dcfbf661b0e980cc7a7425bfe9d5177e385f9b4073c90f1ed3fc4c533e26e90b",
+  "file_sha256": "3f276bae32f9f9cc21fc839a664c95170e74f3ed7f0fdda1e36b2945ef831182"
+ },
+ {
+  "file": "retained/registraire-umontreal-ca-droits-de-scolarite-bourse-exemption-e6432bae.json",
+  "url": "https://registraire.umontreal.ca/droits-de-scolarite/bourse-exemption/",
+  "retrieved_at": "2026-11-02T14:32:37Z",
+  "parser_version": "html-text/1",
+  "text_sha256": "e6432baeb5979d57fac069e2579806beb20de8750cbc6ba9b81caaa491ca81bf",
+  "file_sha256": "9f69793b1c7c5e13ae7a06e2958c7f7a6d4109dca45ac229efb1d469f3758e4f"
+ },
+ {
+  "file": "retained/www-rmit-edu-au-research-research-degrees-scholarships-767947e3.json",
+  "url": "https://www.rmit.edu.au/research/research-degrees/scholarships",
+  "retrieved_at": "2026-11-02T14:32:34Z",
+  "parser_version": "html-text/1",
+  "text_sha256": "767947e331fbe973a775896a174c7ba32ab9fb8f83c60b1b63473f3c0b6e42bf",
+  "file_sha256": "91073096e00abda7968e3a4272115b0b9229beaa9cd179cf28197f31a12408f0"
+ },
+ {
+  "file": "retained/www-rmit-edu-au-research-research-degrees-terms-and-conditions-6f2984f9.json",
+  "url": "https://www.rmit.edu.au/research/research-degrees/terms-and-conditions",
+  "retrieved_at": "2026-11-02T14:33:32Z",
+  "parser_version": "html-text/1",
+  "text_sha256": "6f2984f9f9d5472fcd94b828f5d50c2ada4e87330ea7a6cb756b86d08765afd8",
+  "file_sha256": "55561626504d1085d74e66e52a534312079b99807171de36f161f96e29b734ce"
+ },
+ {
+  "file": "retained/www-rmit-edu-au-scholarships-research-research-stipend-af97a809.json",
+  "url": "https://www.rmit.edu.au/scholarships/research/research-stipend",
+  "retrieved_at": "2026-11-02T14:32:30Z",
+  "parser_version": "html-text/1",
+  "text_sha256": "af97a80910a060c3d7b58bc2bd6be177d127c188e988d62b2688d39acab76645",
+  "file_sha256": "ebc10cb4f9e40645bb76ffed19f9025c4703c22ebf03d2f9b2c195cdbfa6dd6b"
+ },
+ {
+  "file": "retained/www-sydney-edu-au-australian-government-research-training-program-html-838a7bab.json",
+  "url": "https://www.sydney.edu.au/scholarships/australian-government-research-training-program.html",
+  "retrieved_at": "2026-11-02T14:32:38Z",
+  "parser_version": "html-text/1",
+  "text_sha256": "838a7babf5e5666b4272a2b48db28e44ad24ce8649285b82c14194ba869daf9d",
+  "file_sha256": "9614e054b8b198784708319ee4ae0927b82e5e1ed1dabf4d65406fa9a8a8d3d8"
+ },
+ {
+  "file": "retained/www-sydney-edu-au-rtp-international-html-17c1ffba.json",
+  "url": "https://www.sydney.edu.au/scholarships/australian-government-research-training-program/rtp-international.html",
+  "retrieved_at": "2026-11-02T14:32:37Z",
+  "parser_version": "html-text/1",
+  "text_sha256": "17c1ffba8bc77950ebdc33a244e6e26b9277eb044d9849b9cdc50ae69897e886",
+  "file_sha256": "5d2504a4f8e3b0d75eeb676956b848d407a6a4521b66904ba901a760b7eef01e"
+ },
+ {
+  "file": "retained/www-sydney-edu-au-rtp-international-html-ab82b518.json",
+  "url": "https://www.sydney.edu.au/scholarships/australian-government-research-training-program/rtp-international.html",
+  "retrieved_at": "2026-12-23T01:53:55Z",
+  "parser_version": "html-text/1",
+  "text_sha256": "ab82b51821e93f327e7c1307c45cb0c99067904c7425299184de0bff4620d0b4",
+  "file_sha256": "9bcdfd0a6ef1611d4cc05efe741510b08027f6b1b7c629924d99d4b914d75333"
+ },
+ {
+  "file": "benchmark-pages/nserc-crsng-canada-ca-canada-graduate-research-scholarship-doctoral-pr-ebf2dc18.json",
+  "url": "https://nserc-crsng.canada.ca/en/funding-opportunity/canada-graduate-research-scholarship-doctoral-program",
+  "retrieved_at": "2026-12-23T02:23:09Z",
+  "parser_version": "html-text/2",
+  "text_sha256": "ebf2dc1806e5bec1bdf268114d0a1b355663e7c130a8508aa998bd2f4a926c08",
+  "file_sha256": "58ce3cf65a6e9bbbda18fd70b1464d257cd98422f18ad0291fec56ef2707e7e9"
+ },
+ {
+  "file": "benchmark-pages/registraire-umontreal-ca-droits-de-scolarite-bourse-exemption-3fdd91e3.json",
+  "url": "https://registraire.umontreal.ca/droits-de-scolarite/bourse-exemption/",
+  "retrieved_at": "2026-12-23T02:23:22Z",
+  "parser_version": "html-text/2",
+  "text_sha256": "3fdd91e3009edce15f3fc0e56d10112df0335795a47b9d97f73e4157a2688ac5",
+  "file_sha256": "f885ce3cfab23f6072895a8a8bfb11e0f319a8f7132345b15da5fb9f93732ded"
+ },
+ {
+  "file": "benchmark-pages/www-rmit-edu-au-research-research-degrees-scholarships-dac668ab.json",
+  "url": "https://www.rmit.edu.au/research/research-degrees/scholarships",
+  "retrieved_at": "2026-12-23T02:23:24Z",
+  "parser_version": "html-text/2",
+  "text_sha256": "dac668abb8914de581b28cd092b442316b83e94f468a72920c90b7cb015a7b40",
+  "file_sha256": "c8e8e85a2fffcd4e46f66325bc4327290f1f609e95ad631df1eef8a949e842cc"
+ },
+ {
+  "file": "benchmark-pages/www-rmit-edu-au-research-research-degrees-terms-and-conditions-775244d3.json",
+  "url": "https://www.rmit.edu.au/research/research-degrees/terms-and-conditions",
+  "retrieved_at": "2026-12-23T02:23:26Z",
+  "parser_version": "html-text/2",
+  "text_sha256": "775244d343ea3b2fa949fdab5a42e79b81f47e775da46f43e3779fceb9913744",
+  "file_sha256": "23a1ce34ca5f6887f37b6b43961f9e24bd19e25c8fa3c3a3ee6dcf24060ae37e"
+ },
+ {
+  "file": "benchmark-pages/www-rmit-edu-au-scholarships-research-research-stipend-c2192fe2.json",
+  "url": "https://www.rmit.edu.au/scholarships/research/research-stipend",
+  "retrieved_at": "2026-12-23T02:23:28Z",
+  "parser_version": "html-text/2",
+  "text_sha256": "c2192fe2aa8eccd234032dc0a5e73cbde57d1657a1890b37fae7c82939059913",
+  "file_sha256": "7f97e3d6bc618f01e0c8f2ef2a2f5b13b2dcbcea34e3197e02d1a1a419e01c2d"
+ },
+ {
+  "file": "benchmark-pages/www-sydney-edu-au-australian-government-research-training-program-html-af4a71ec.json",
+  "url": "https://www.sydney.edu.au/scholarships/australian-government-research-training-program.html",
+  "retrieved_at": "2026-12-23T02:23:29Z",
+  "parser_version": "html-text/2",
+  "text_sha256": "af4a71ec09b9c9ae70da2a57d97ace6f9bad3d51daf63aa139a332f517d77d0e",
+  "file_sha256": "2827e4d15b168e6b9c15159b31077e33ad7bb633e0876b70a8bf37b24f71638d"
+ },
+ {
+  "file": "benchmark-pages/www-sydney-edu-au-rtp-international-html-ce111642.json",
+  "url": "https://www.sydney.edu.au/scholarships/australian-government-research-training-program/rtp-international.html",
+  "retrieved_at": "2026-12-23T02:23:29Z",
+  "parser_version": "html-text/2",
+  "text_sha256": "ce111642fdd7c1f4c4123db9b733319a3aff1af40bf9ac7d616e5e7e95712480",
+  "file_sha256": "b599a7c1e85bda5c81f14e90427b67522baa5b9abd9b0310180f3e6728155708"
+ }
+]

@@ -633,19 +633,20 @@
   "facts_hash": "995e1d415c63fbccca46dff8829155f27ad42d1289f455cca9dcdad510907f45",
   "content_hash": "babb2189706b538d4c66887bce553e2e4e1ce70116025c00c39c62b93da86b50",
   "opportunity_id": "waterloo-imae",
-  "policy_version": "s01.publication.6",
+  "policy_version": "s01.publication.8",
   "snapshot_hashes": {
    "uwaterloo-ca-awards-and-funding-international-student-funding-658d3016": "5d67e013b9b54f51ca5014f0e6ff3b19db5d3ec5f3e9243c2f31fc3f034da918"
   }
  },
- "snapshots": [
+ "sources": [
   {
    "id": "uwaterloo-ca-awards-and-funding-international-student-funding-658d3016",
    "url": "https://uwaterloo.ca/current-graduate-students/awards-and-funding/international-student-funding",
-   "body": "International student funding\nWe have a variety of great funding opportunities available to our international students.\nInternational student funding opportunities include both those that are included in your funding package and listed in your offer letter, as well as external awards that you are encouraged to apply for.\nJump to: International Doctoral Student Award | International Master's Award of Excellence | Canada Graduate Research Scholarships - Doctoral (CIHR, NSERC, SSHRC) | Ontario Graduate Scholarship | Bursaries\nInternational Doctoral Student Award (IDSA)\nAn IDSA will be provided automatically to eligible international students registered full-time in a doctoral program at the University of Waterloo. Students must meet the eligibility requirements as outlined in the IDSA award details.\nInternational Master’s Award of Excellence (IMAE)\nThe International Master’s Award of Excellence (IMAE) is awarded to eligible international master’s students normally entering a research-based graduate program at the University of Waterloo. The award will be valued at $2,500 per term for a maximum of five terms. Faculties will nominate eligible students based on their award allocation and select recipients based on academic excellence as demonstrated through their application for admission to the graduate program and other criteria as identified by the faculties.\nRefer to the IMAE award details for detailed eligibility criteria.\nCanada Graduate Research Scholarship - Doctoral (CIHR, NSERC, SSHRC)\nThe Canada Graduate Research Scholarship - Doctoral (CGRSD) program recognizes and supports the next generation of outstanding innovators, knowledge workers, creative thinkers and researchers. Funded by the three federal granting agencies (CIHR, NSERC, SSHRC), this scholarship supports domestic and international doctoral students with up to $40,000 per year for three years.\nOntario Graduate Scholarship (OGS)\nThe OGS program is funded by the provincial government to encourage excellence in graduate studies at the master’s and doctoral levels. It is a merit-based scholarship and awards are available to students in all disciplines of academic study. A small number of these awards are available to international students. Interested students can refer to our OGS web page for eligibility criteria and Waterloo’s internal application process.\nTrudeau Foundation Scholarships\nThe Trudeau Scholars Program grants up to fifteen new scholarships every year to outstanding doctoral candidates in the social sciences and humanities. The Foundation supports doctoral candidates pursuing research of compelling present-day concern, touching upon one or more of the four themes of the Foundation: human rights and dignity, responsible citizenship, Canada in the world, and people and their natural environment. Trudeau Scholars are actively engaged in their fields, in which they are expected to become leading national and international figures.\nTrudeau Scholars are selected through a process that involves nomination by a university, an application supported by references and transcripts, internal and external review and selection panels, an interview, and the formal approval of the Board of Directors.\nInterested students can refer to the Pierre Elliott Trudeau Scholarship website for more information.\nBursaries\nFor additional scholarship resources, please visit our financial need funding web page.",
    "response_status": 200,
    "retrieved_at": "2026-12-23T04:38:39Z",
-   "parser_version": "html-text/3"
+   "parser_version": "html-text/3",
+   "text_sha256": "658d301680ad0074c373fe378efdb417d3851f2fe124cbd6598756ef277637fc",
+   "fingerprint": "5d67e013b9b54f51ca5014f0e6ff3b19db5d3ec5f3e9243c2f31fc3f034da918"
   }
  ]
 }

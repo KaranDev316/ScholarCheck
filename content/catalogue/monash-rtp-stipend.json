@@ -2045,19 +2045,20 @@
   "facts_hash": "40bd479b22811598b4a7a9d9e2e8e72d81821cc882e8f23e583c3154e61d95c6",
   "content_hash": "fb6498f0b5b6bb3519b80b7a19f069ae2a5c6ae78770ecc8c987c06c6d20b713",
   "opportunity_id": "monash-rtp-stipend",
-  "policy_version": "s01.publication.6",
+  "policy_version": "s01.publication.8",
   "snapshot_hashes": {
    "www-monash-edu-research-training-program-scholarship-d1473f3c": "4b4476a8c6ee7ff042f0b16c44d4e3e559020573ab146531b8ff3a864f9aee9a"
   }
  },
- "snapshots": [
+ "sources": [
   {
    "id": "www-monash-edu-research-training-program-scholarship-d1473f3c",
    "url": "https://www.monash.edu/study/fees-scholarships/scholarships/find-a-scholarship/research-training-program-scholarship",
-   "body": "Research Training Program (RTP) Stipend\nResearch Training Program (RTP) Stipend\nResearch Training Program (RTP) Scholarships, funded by the Australian Government, support both domestic and international students undertaking Research Doctorate and Research Masters degrees at Australian universities.\nAs part of this program, a RTP Stipend (living allowance) is available to help support students with living costs whilst studying at a Monash Australia campus.\nAdditionally, the RTP Stipend – Indigenous is specifically available to support Indigenous Australian students. For more details, refer to Monash Indigenous Research Scholarships.\nApplications\nFour rounds per year\nTotal scholarship value\n$41,100 p.a (2027 rate)\nNumber offered\nVaries\nSee details\nBachelor of Engineering (Honours)\nAgnelle\nMy future seemed uncertain, with no hope of ever going on to higher education before this scholarship. It has changed my life. I'm now able to envision and work towards a better life for me and my family. I've been able to grow my skills from professional development activities such as Engineers without Borders, and am now working towards my goal to use engineering to give back to the less privileged communities.\nAm I eligible?\nYou must be one of the following:\nAn Australian citizen\nA New Zealand citizen\nAustralian permanent resident\nAustralian humanitarian visa holder\nAn International student\nYou must meet the following criteria:\nmeet Monash's competitive scholarship selection process requirements; and\nmeet Monash English language proficiency requirements.\nThis scholarship is also available to students undertaking Joint Research Awards when Monash University is the home institution.\nBenefits\nThe RTP Stipend provides:\na living allowance (stipend), and\na relocation allowance, if eligible.\nThere are a number of tuition scholarships available for our international students that can be packaged with this stipend.\nDomestic students will automatically be provided with a RTP Fees Offset.\nSelection criteria\nMonash scholarships are highly competitive and are awarded based on academic excellence, research outputs and prior research experience.\nIf you are awarded a RTP Stipend, it's important to familiarise yourself with the associated conditions and benefits as outlined in the policy and procedures.\nHow to apply\nGraduate research scholarships applications are submitted at the same time as your course application, unless you are already enrolled. Whether you are a new applicant or a current student, the myApp Portal is used for both course admission and scholarship applications. You do not need to select specific scholarships, eligible applicants are automatically considered for all available graduate research scholarships.\nINTERNATIONAL (Round 1)\ncloses 28 February (Note: R1 Closing date for 2027 has been brought forward).\nDOMESTIC (Round 2)\ncloses 31 May\nINTERNATIONAL (Round 3)\ncloses 31 August\nDOMESTIC (Round 4)\ncloses 31 October\nDifferent scholarships may have varying application requirements, so it's important to carefully review the details and ensure your application is submitted by the specified deadline.\nFor more information visit our website or contact our Graduate Research Admissions team on E: mgro-apply@monash.edu or T: +61 3 99051538",
    "response_status": 200,
    "retrieved_at": "2026-12-23T04:21:40Z",
-   "parser_version": "html-text/3"
+   "parser_version": "html-text/3",
+   "text_sha256": "d1473f3c885dc1eadd205e325ee68cd900c4fbf37059d1c3186956a4db0ca54f",
+   "fingerprint": "4b4476a8c6ee7ff042f0b16c44d4e3e559020573ab146531b8ff3a864f9aee9a"
   }
  ]
 }

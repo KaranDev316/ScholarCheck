@@ -877,19 +877,20 @@
   "facts_hash": "5ebc63f01f53ae027f79610944e943b08309341e73854637ddcfc9a9a56256b1",
   "content_hash": "2aa68ae89b151a4ab7c5ace5abd92857072c4c642eced471c302d900dc4c31e1",
   "opportunity_id": "boell-international-scholarship",
-  "policy_version": "s01.publication.6",
+  "policy_version": "s01.publication.8",
   "snapshot_hashes": {
    "www-boell-de-en-application-3e8717dc": "0b2191c01322b0bd68f799003660448443c94ae2a800e61ef94c41b43eee9f09"
   }
  },
- "snapshots": [
+ "sources": [
   {
    "id": "www-boell-de-en-application-3e8717dc",
    "url": "https://www.boell.de/en/application",
-   "body": "Scholarship application\nThe Heinrich Böll Foundation's scholarship program awards study and doctoral scholarships to German and international students and doctoral candidates.\nApplications are accepted twice a year.\nThe application deadlines are March 1 and September 1.\nThe scholarship department of the Heinrich Böll Foundation grants scholarships to graduates, and doctoral students from outside Germany. An application for a scholarship for an undergraduate degree is not possible.\nThe application deadline is March 1st and September 1st. Please note: We only accept online applications. The application portal will be opened about 6 weeks before the application deadline.\nInternational applicants have to prove their proficiency in German. Good or very good knowledge of the German language is required (at least B2 Level or DSH1).\nYou can find all the information sheets for download below.\nFor a step-by-step guide, visit our german website\nContact\nStudienwerk der Heinrich-Böll-Stiftung\nFon: +49 - 30 - 28 534 - 400\noffice hours: Mo, Tu, Thu, Fr 10-13 Uhr\nE-Mail: studienwerk@boell.de\n» Info-Flyer\nFunded by the Federal Ministry of Education and Research and the Federal Foreign Office\nApplication Process\nPlease note: We accept only online applications\n1. Gather information on the application process and the requested documents\n2. Register for the online application portal\n3. Provide the requested information in the Online Application Portal\n4. After uploading all of your documents, submit your application before the end of the application deadline\nMission Statement: Fostering Young Talent\nWe promote those studying and graduating who have a positive attitude towards the goals of the Green project, share the fundamental ideals of the Heinrich Böll Foundation – democracy, ecology, solidarity and non-violence – and who take an active socio-political role.\nInformation Sheets\nStudent scholarship\nInfo Sheet A1-1b (PDF)\nApplication Form A1-2 (in German, PDF)\nForm Expert report A1-3b (PDF)\nForm Reference on Social Commitment A1-4b (Ref)\nPlease use Adobe Acrobat Reader to fill in the form\nDoctoral scholarship\nInfo Sheet A2-1b (PDF)\nApplication Form A2-2 (in German, PDF)\nForm Expert Report A2-3b(PDF)\nForm Reference on Social Commitment A1-4b (Ref)\nPlease use Adobe Acrobat Reader to fill in the form\nSuccessfully added to cart!\nContinue shoppingGo to cart\n© Heinrich-Böll-Stiftung e.V.\nSchumannstraße 8\n10117 Berlin\nT +49 (30) 285 34-0\nF +49 (30) 285 34-109\nwww.boell.de\ninfo@boell.de",
    "response_status": 200,
    "retrieved_at": "2026-12-23T04:32:00Z",
-   "parser_version": "html-text/3"
+   "parser_version": "html-text/3",
+   "text_sha256": "3e8717dc33c9bc249e64372d26a446043c1d0cbc4074121aab829872cdd21b5b",
+   "fingerprint": "0b2191c01322b0bd68f799003660448443c94ae2a800e61ef94c41b43eee9f09"
   }
  ]
 }

@@ -5,6 +5,7 @@ import pytest
 
 from app.evaluation import harness
 
+pytestmark = pytest.mark.skipif(not (harness.EVIDENCE / 'publication').exists(), reason='needs the retained pages in var/evidence, which are not in the repository')
 CASES = {case['id']: case for case in harness.load_cases()}
 
 

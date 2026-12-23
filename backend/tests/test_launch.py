@@ -24,8 +24,12 @@ from app.publication.values import amount_in_text, value_in_text
 from app.monitoring.worker import monitor
 from tests.publication_helpers import sample_record, build_report, build_snapshots, no_findings
 
+from app.publication.evidence_files import directory as evidence_directory
+
 ROOT = Path(__file__).resolve().parents[2]
-LAUNCH = ROOT/'content/publication/cgrs-d'
+EVIDENCE = evidence_directory()
+LAUNCH = EVIDENCE/'publication/cgrs-d'
+pytestmark = pytest.mark.skipif(not LAUNCH.exists(), reason='needs the retained pages in var/evidence, which are not in the repository')
 
 
 def silent(candidate):
@@ -35,7 +39,7 @@ def silent(candidate):
 
 def launch():
     proposal = ExtractionProposal.model_validate_json((LAUNCH/'proposal.json').read_text())
-    artifact = load_artifact(next((ROOT/'content/snapshots').glob('nserc*.json')))
+    artifact = load_artifact(next((EVIDENCE/'retained').glob('nserc*.json')))
     candidate = extract_candidate(proposal,{artifact.snapshot.id: artifact.snapshot})
     adjudications = [Adjudication.model_validate(v) for v in json.loads((LAUNCH/'adjudications.json').read_text())]
     original = ValidationReport.model_validate_json((LAUNCH/'complete-run/report.json').read_text())
@@ -221,10 +225,10 @@ def test_monitor_respects_the_publication_lock(test_dsn, tmp_path):
 @pytest.mark.parametrize('name', ['cgrs-d', 'udem-exemption-doctoral', 'usyd-rtp-stipend'])
 def test_approvals_from_before_silence_checks_cannot_be_republished(name):
     """The first three records passed policy 3; policy 4 needs every "not stated" confirmed."""
-    directory = ROOT/'content/publication'/name
+    directory = EVIDENCE/'publication'/name
     proposal = ExtractionProposal.model_validate_json((directory/'proposal.json').read_text())
     wanted = {r.snapshot_id for f in proposal.facts for r in f.readings}
-    snapshots = {a.snapshot.id: a.snapshot for a in map(load_artifact, (ROOT/'content/snapshots').glob('*.json')) if a.snapshot.id in wanted}
+    snapshots = {a.snapshot.id: a.snapshot for a in map(load_artifact, (EVIDENCE/'retained').glob('*.json')) if a.snapshot.id in wanted}
     verdicts = [Adjudication.model_validate(v) for v in json.loads((directory/'adjudications.json').read_text())]
     candidate = extract_candidate(proposal, snapshots)
     report = check_candidate(candidate, verdicts, checked_at=max(s.retrieved_at for s in snapshots.values()))

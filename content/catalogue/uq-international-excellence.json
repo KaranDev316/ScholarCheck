@@ -1035,19 +1035,20 @@
   "facts_hash": "137bb931d8e6ede0fc3c9e507f04449266e1d19145d1756f696d323c9df99a3b",
   "content_hash": "a4a6f42667d91690bf13e04d57c0befb7abaaf11e7cd7a906da8fcb77dc178b5",
   "opportunity_id": "uq-international-excellence",
-  "policy_version": "s01.publication.6",
+  "policy_version": "s01.publication.8",
   "snapshot_hashes": {
    "scholarships-uq-edu-au-uq-international-excellence-scholarship-4d0bba1d": "67e69ae2d4ee08163f6257b7dd4bf2a1d3346af8de700af43b897e6c594e4312"
   }
  },
- "snapshots": [
+ "sources": [
   {
    "id": "scholarships-uq-edu-au-uq-international-excellence-scholarship-4d0bba1d",
    "url": "https://scholarships.uq.edu.au/scholarship/uq-international-excellence-scholarship",
-   "body": "UQ International Excellence Scholarship\nEnrolment status\nFuture UQ student\nStudent type\nInternational\nStudy level\nUndergraduate,\nPostgraduate coursework\nStudy area\nAll study areas\nScholarship focus\nAcademic excellence\nScholarship value\n25% reduction in tuition fees per semester\nScholarship duration\nFor the duration of the program\nNumber awarded\nMay vary\nEligibility\nYou're eligible if you:\nare an international student.\nAnd you:\nhave applied to study full-time at UQ commencing in 2027 in an eligible program. Check the scholarship terms and conditions (PDF, 125 KB).\nhave satisfied all the conditions of the program offer.\nhave satisfied the program entry rank and English language proficiency requirements.\nhave achieved a competitive score as determined by the University among the pool of offer holders for programs in their commencement semester.\nAnd you have not:\nreceived another scholarship, tuition fee reduction or rebate from UQ (excluding the UQ English Language Scholarship).\nreceived a full scholarship/sponsorship from another organisation (applicants with partial scholarships/sponsorships may be considered).\nHow to apply\nYou don't need to apply for this scholarship. When you apply to study a program at UQ, you're automatically assessed for this scholarship.\nWhat happens next\nIf you are eligible, we will notify you that you're offered this scholarship together with your unconditional letter of offer to study at UQ or once you have satisfied all the conditions of your conditional letter of offer. We will let you know the deadline for accepting your scholarship offer.\nIf you're awarded the scholarship, the 25% tuition fee reduction will be applied prior to the tuition fees due date each semester.\nRules\nUQ International Excellence Scholarship TCs 2027.pdf (PDF, 125KB)\nUQ International Excellence Scholarship TCs 2026.pdf (PDF, 187KB)\nContact\nFuture Students and Admissions\niasscholarships@uq.edu.au",
    "response_status": 200,
    "retrieved_at": "2026-12-23T04:36:22Z",
-   "parser_version": "html-text/3"
+   "parser_version": "html-text/3",
+   "text_sha256": "4d0bba1d5f1f1d0d4f71550ae1ad56d74cd11983515681872d1a4b8ee75bf4f4",
+   "fingerprint": "67e69ae2d4ee08163f6257b7dd4bf2a1d3346af8de700af43b897e6c594e4312"
   }
  ]
 }

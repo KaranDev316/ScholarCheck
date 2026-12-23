@@ -1129,19 +1129,20 @@
   "facts_hash": "5ab2c5e356889ae4113d282081f5924e32cbc67f196b142746afb4403e9714b4",
   "content_hash": "727d0e615e6a8133c9a9d0888557e54063657af9263807e32a56725461ca361f",
   "opportunity_id": "kaad-programme-2",
-  "policy_version": "s01.publication.6",
+  "policy_version": "s01.publication.8",
   "snapshot_hashes": {
    "www-kaad-de-en-stipendien-stipendienprogramm-2-91a042f9": "4eccf1ba3e188bbdb5f35c64fce20347953296537fc30693896110daa2bf26ca"
   }
  },
- "snapshots": [
+ "sources": [
   {
    "id": "www-kaad-de-en-stipendien-stipendienprogramm-2-91a042f9",
    "url": "https://www.kaad.de/en/stipendien/stipendienprogramm-2",
-   "body": "Applications for scholarships must be submitted exclusively through the Catholic University Community (KHG) or the Catholic Student Community (KSG) at your university.\nIt is not possible to apply directly to the KAAD.\ncome from a country in Africa, Asia, the Near and Middle East, or Latin America,\nhave not been in Germany for more than 15 months\nhold a residence permit for study purposes\nare already studying in Germany and have at least six months remaining in your program,\nwish to pursue a master’s degree program (applications for which are possible during the final semesters of a bachelor’s degree), a Diplom or Magister degree program (applications may be submitted no earlier than after the intermediate examination or preliminary diploma), or a doctoral degree at a German university, and\nbelong to the Catholic Church or another Christian denomination, or\nbelong to another religion and are nominated by Catholic partners based on your demonstrable willingness to engage in interreligious dialogue\nand have sufficient knowledge of the German language (at least at a conversational level).\nAbove-average academic or research potential,\na focus of the studies or research on long-term reintegration into the respective home region (otherwise, the scholarship is considered a loan),\ncommitment to the church and social causes, or a willingness to engage in interfaith dialogue\nProficiency in German at a conversational level sufficient to participate in our mandatory educational program.\nThe selection committee meets twice a year. Please contact your KHG/KSG for the exact application deadlines.\nIf you are interested, please contact the relevant KHG/KSG at your university:\nThe Catholic University Communities\nFunded by",
    "response_status": 200,
    "retrieved_at": "2026-12-23T04:31:59Z",
-   "parser_version": "html-text/3"
+   "parser_version": "html-text/3",
+   "text_sha256": "91a042f976935f961260d078ec7c3b1f9a0fe29c068cb45348268ddef8d704f4",
+   "fingerprint": "4eccf1ba3e188bbdb5f35c64fce20347953296537fc30693896110daa2bf26ca"
   }
  ]
 }

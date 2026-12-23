@@ -436,7 +436,7 @@ def main(argv: Sequence[str] | None = None) -> int:
     """``python -m app.collect.snapshot URL...`` writes one artifact per page."""
 
     args = list(sys.argv[1:] if argv is None else argv)
-    out = Path("content/snapshots")
+    out = Path(__file__).resolve().parents[3] / "var/evidence/retained"
     if "--out" in args:
         index = args.index("--out")
         out = Path(args[index + 1])

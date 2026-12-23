@@ -1,5 +1,10 @@
 # Retained source snapshots
 
+Full page copies are other people's text, so they are **not** in this repository.
+They live in controlled storage: `var/evidence` (or `SCHOLARCHECK_EVIDENCE_DIR`),
+which must be backed up with the database. `index.json` here lists each page's
+address, time and SHA-256 so a copy can be proved to be the same one.
+
 One JSON file per fetched page, named after the snapshot id
 (`<host and path slug>-<first 8 hex of the text hash>`). Each file holds the
 snapshot the publication gate checks against and the provenance that explains
@@ -22,7 +27,7 @@ Collect or re-collect a page:
 
 ```bash
 cd backend && PYTHONPATH=. .venv/bin/python -m app.collect.snapshot \
-  --out ../content/snapshots 'https://www.sydney.edu.au/…/rtp-international.html'
+  'https://www.sydney.edu.au/…/rtp-international.html'
 ```
 
 The collector reads `robots.txt` first and refuses a page it may not fetch. It

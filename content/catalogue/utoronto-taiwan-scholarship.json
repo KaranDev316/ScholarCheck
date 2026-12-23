@@ -1237,19 +1237,20 @@
   "facts_hash": "f6498402b7e6b6949eedfa359b915b4edbc88046bb1762c8d5f878f24d84f5f0",
   "content_hash": "9a4b536c714a00bace4af2e1c00afe73b4911f3159141977f0ebc0490ccd1bd4",
   "opportunity_id": "utoronto-taiwan-scholarship",
-  "policy_version": "s01.publication.6",
+  "policy_version": "s01.publication.8",
   "snapshot_hashes": {
    "www-sgs-utoronto-ca-awards-taiwan-u-of-t-scholarship-811129a2": "53ac16ea52e3c68548113d7a6d374795391ff3ff2b2496cdefc7ab35bebe7cfc"
   }
  },
- "snapshots": [
+ "sources": [
   {
    "id": "www-sgs-utoronto-ca-awards-taiwan-u-of-t-scholarship-811129a2",
    "url": "https://www.sgs.utoronto.ca/awards/taiwan-u-of-t-scholarship/",
-   "body": "Taiwan-U of T Scholarship\nAward Overview\nAward Category: Admission Awards, Doctoral Awards, International Awards\nLevel of Study: Doctoral\nRequired Legal Status: International\nPurpose\nThe Ministry of Education (MOE), Taiwan and the University of Toronto (U of T) have entered into an agreement to support Taiwanese students pursuing doctoral education at U of T. This collaboration aims to strengthen academic exchange and promote the development of highly qualified professionals while fostering bilateral cooperation between Taiwan and Canada.\nThe Taiwan-U of T Scholarship is a co-funded program in which MOE and U of T share (1:1) the costs of tuition, fees, and stipends (normal funding commitment) for eligible Taiwanese students admitted to a PhD program at U of T. The program is expected to support up to five (5) doctoral students per year for the initial five-year term (2026-27 to 2030-31), with funding for a maximum of four (4) years per student.\nValue & Duration\nThe Taiwan-U of T Scholarship covers the full cost of tuition and mandatory fees (including UHIP) as well as an annual stipend equal to that normally offered by the program. The scholarship is valued at no less than $40,000 per year CAD and is available for up to four years.\nEligibility\nIn order to qualify for the Taiwan-U of T Scholarship, applicants must:\nBe citizens of the Republic of China (Taiwan) and normally reside in Taiwan, Penghu, Kinmen, or Matsu;\nSubmit an application to MOE before the deadline stated in the MOE scholarship announcement in the fall;\nApply for admission to a U of T PhD program in accordance with the University’s standard procedures before the published scholarship application deadline (current U of T PhD students are not eligible);\nReceive an offer of admission to a U of T PhD program commencing fall 2026\nMaintain enrollment and good academic standing throughout the period of scholarship support.\nApplication Process\nPlease visit the Taiwan MOE website for further instructions on the application process.\nFaculty members interested in admitting students applying to the Taiwan-U of T Scholarship are encouraged to connect with the SGS Awards Office with any questions.\nResults\nSpring of each year\nContacts & Resources\nMinistry of Education, R.O.C. (Taiwan)\nFor online application system inquiries: (02) 2920-5589 ext. 55, pa5@jesda.com.tw\nFor other application inquiries: (02) 7736-6710, viviyang@mail.moe.gov.tw\nApplication webpage: https://www.scholarship.moe.gov.tw/top100\nUniversity of Toronto\nFong Di Caterina\nManager, Graduate Awards, School of Graduate Studies\nPhone: 416-978-2150\nStudent Contact: graduate.awards@utoronto.ca\nU of T Administrator Contact: SGS Help Center",
    "response_status": 200,
    "retrieved_at": "2026-12-23T04:38:33Z",
-   "parser_version": "html-text/3"
+   "parser_version": "html-text/3",
+   "text_sha256": "811129a21c94d8fe0e01fb90e28903ea1cc65412d46622550291a49c0dd84b45",
+   "fingerprint": "53ac16ea52e3c68548113d7a6d374795391ff3ff2b2496cdefc7ab35bebe7cfc"
   }
  ]
 }

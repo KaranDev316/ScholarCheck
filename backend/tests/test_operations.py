@@ -31,7 +31,7 @@ Applications close 5 February 2027
 You must be enrolled in a doctoral program.
 Preference may be given to first-year students.
 Follow us on social media'''
-TEMPLATE = load_artifact(next((ROOT / 'content/snapshots').glob('nserc*.json')))
+TEMPLATE = load_artifact(Path(__file__).with_name('page_template.json'))
 AWARD = Candidate(id='example-award', name='Example Doctoral Award', provider='Example council', country='CA',
                   official_url=URL, source_name='Example Doctoral Award', study_levels=('doctoral',))
 TOKEN = 'operator-token-for-tests-0123456789'
