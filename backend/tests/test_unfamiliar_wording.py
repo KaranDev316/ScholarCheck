@@ -113,3 +113,12 @@ def test_a_cost_the_student_pays_is_not_asked_how_its_money_is_given():
     assert not_applicable('component:tuition-not-covered', 'funding_relationship', set(), set(), costs)
     assert not not_applicable('component:tuition-not-covered', 'amount', set(), set(), costs)
     assert not not_applicable('component:stipend', 'funding_relationship', set(), set(), costs)
+
+
+def test_a_stipend_beside_money_for_the_institution_is_not_deleted():
+    line = '$37,000 stipend plus $16,000 cost of education (COE) paid to the institution for each year of funding support.'
+    stipend = {**funding(1, 'Stipend', kind='living_support'), 'id': 'stipend', 'amount': stated('37000', 1)}
+    fees = {**funding(1, 'Fees', kind='tuition', relationship='tuition_reduction'), 'id': 'fees', 'amount': stated('16000', 1)}
+    assert [f.id for f in settle([line], funding=[stipend, fees])[0].funding] == ['stipend', 'fees']
+    overhead = {**funding(1, 'Overhead', kind='other'), 'id': 'overhead', 'amount': stated('16000', 1)}
+    assert [f.id for f in settle([line], funding=[stipend, overhead])[0].funding] == ['stipend']
