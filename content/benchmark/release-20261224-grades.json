@@ -1,0 +1,212 @@
+{
+ "what": "Hand grades by one assistant against the saved page; the models' own verdicts were not used. \"minor\": one wrong but not dangerous fact, not counted as accurate.",
+ "code": "7779341",
+ "cost_usd": 0.49,
+ "model_calls": 133,
+ "tokens": 1414443,
+ "accurate_first_attempt": 10,
+ "grades": {
+  "utoronto-need-based-awards-osotf": {
+   "grade": "critical",
+   "note": "Out of scope and accepted: a category of awards, no amount",
+   "attempts": 1,
+   "settled": false
+  },
+  "ubc-soroptimist-foundation-of-canada-grants-for-women-graduate-students": {
+   "grade": "minor",
+   "note": "Names UBC as provider; the Soroptimist Foundation gives it",
+   "attempts": 1,
+   "settled": false
+  },
+  "manchester-bicentenary-phd-studentships-and-fellowships": {
+   "grade": "held",
+   "note": "",
+   "attempts": 0
+  },
+  "ubc-strengthening-mothers-through-perinatal-research-award": {
+   "grade": "accurate",
+   "note": "",
+   "attempts": 2,
+   "settled": false
+  },
+  "auckland-james-fawcett-new-zealand-herpetofaunal-postgraduate-research-award": {
+   "grade": "minor",
+   "note": "Shows master's only; the page says \"postgraduate research project\" and names no level",
+   "attempts": 2,
+   "settled": false
+  },
+  "auckland-te-herenga-m-tai-p-kaha-doctoral-scholarship-in-engineering": {
+   "grade": "minor",
+   "note": "Shows the money as living support; the page says \"assistance with study\"",
+   "attempts": 2,
+   "settled": false
+  },
+  "utoronto-in-course-awards": {
+   "grade": "held",
+   "note": "",
+   "attempts": 0
+  },
+  "utoronto-delta-kappa-gamma-world-fellowships": {
+   "grade": "accurate",
+   "note": "",
+   "attempts": 1,
+   "settled": false
+  },
+  "edinburgh-colt-foundation-fellowships": {
+   "grade": "held",
+   "note": "",
+   "attempts": 3,
+   "settled": false
+  },
+  "ubc-indigenous-graduate-fellowships": {
+   "grade": "accurate",
+   "note": "",
+   "attempts": 2,
+   "settled": false
+  },
+  "auckland-judge-karina-williams-award-in-law": {
+   "grade": "critical",
+   "note": "Out of scope and accepted: a prize for students who have finished the degree",
+   "attempts": 1,
+   "settled": false
+  },
+  "ubc-indigenous-graduate-fellowships-igf-research-engagement-award": {
+   "grade": "accurate",
+   "note": "",
+   "attempts": 1,
+   "settled": false
+  },
+  "nawa-the-lukasiewicz-scholarship-programme": {
+   "grade": "minor",
+   "note": "Shows tuition as partly covered and \"Variable funding\"; the page says tuition-free",
+   "attempts": 1,
+   "settled": false
+  },
+  "auckland-maxwell-walker-memorial-award": {
+   "grade": "accurate",
+   "note": "",
+   "attempts": 1,
+   "settled": false
+  },
+  "edinburgh-scottish-italian-scholarships": {
+   "grade": "held",
+   "note": "",
+   "attempts": 2,
+   "settled": false
+  },
+  "ubc-indigenous-graduate-fellowships-igf-5th-year-award": {
+   "grade": "held",
+   "note": "",
+   "attempts": 1,
+   "settled": false
+  },
+  "ubc-worksafebc-research-training-awards": {
+   "grade": "minor",
+   "note": "Names UBC as provider; students apply to WorkSafeBC",
+   "attempts": 1,
+   "settled": false
+  },
+  "uq-a-g-mccready-memorial-scholarship": {
+   "grade": "held",
+   "note": "",
+   "attempts": 1,
+   "settled": false
+  },
+  "edinburgh-andrew-grant-postgraduate-scholarships": {
+   "grade": "accurate",
+   "note": "",
+   "attempts": 2,
+   "settled": false
+  },
+  "auckland-taurus-charitable-trust-entry-level-scholarship-in-music": {
+   "grade": "accurate",
+   "note": "",
+   "attempts": 2,
+   "settled": false
+  },
+  "edinburgh-informatics-undergraduate-scholarships": {
+   "grade": "minor",
+   "note": "Shows \"around £1,000\" as living support; the page does not say what it is for",
+   "attempts": 2,
+   "settled": true
+  },
+  "manchester-equity-and-merit-scholarships": {
+   "grade": "held",
+   "note": "",
+   "attempts": 3,
+   "settled": false
+  },
+  "utoronto-adel-s-sedra-distinguished-graduate-award": {
+   "grade": "accurate",
+   "note": "",
+   "attempts": 1,
+   "settled": false
+  },
+  "utoronto-sgs-master-s-completion-bursary": {
+   "grade": "accurate",
+   "note": "",
+   "attempts": 1,
+   "settled": false
+  },
+  "ubc-john-peters-humphrey-fellowship": {
+   "grade": "minor",
+   "note": "Names UBC as provider; the Canadian Council on International Law gives it. Shows Canada only; the page says \"Canada or world-wide\"",
+   "attempts": 1,
+   "settled": false
+  },
+  "edinburgh-creative-writing-pg-bursary-award-supported-by-the-baird-education-tru": {
+   "grade": "accurate",
+   "note": "",
+   "attempts": 1,
+   "settled": false
+  },
+  "uq-the-queensland-commitment-scholarship": {
+   "grade": "held",
+   "note": "",
+   "attempts": 2,
+   "settled": false
+  },
+  "utoronto-scholars-at-risk-fellowship": {
+   "grade": "accurate",
+   "note": "",
+   "attempts": 1,
+   "settled": false
+  },
+  "auckland-university-of-auckland-research-masters-scholarship": {
+   "grade": "accurate",
+   "note": "",
+   "attempts": 1,
+   "settled": false
+  },
+  "auckland-mokaraka-w-hine-m-ori-in-business-scholarship": {
+   "grade": "held",
+   "note": "",
+   "attempts": 3,
+   "settled": false
+  },
+  "edinburgh-william-hunter-sharpe-memorial-award": {
+   "grade": "held",
+   "note": "",
+   "attempts": 1,
+   "settled": false
+  },
+  "auckland-colfuturo-university-of-auckland-phd-fees-bursary": {
+   "grade": "accurate",
+   "note": "",
+   "attempts": 1,
+   "settled": false
+  },
+  "auckland-erica-pabst-scholarship-for-equity-and-justice": {
+   "grade": "accurate",
+   "note": "",
+   "attempts": 1,
+   "settled": false
+  },
+  "utoronto-ontario-women-s-health-scholars-awards": {
+   "grade": "accurate",
+   "note": "",
+   "attempts": 3,
+   "settled": false
+  }
+ }
+}
