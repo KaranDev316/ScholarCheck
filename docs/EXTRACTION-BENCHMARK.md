@@ -3,6 +3,40 @@
 Goal: raise the share of new records that reach the right gate decision with no
 human edits, without relaxing any gate.
 
+## Phase 2 results — 23 December 2026
+
+DeepSeek Flash (`deepseek-flash`). Every published record was read by hand against the saved
+official page; the checker's verdict was not used as proof. One grader, one run per held-out page.
+
+| Measure | Held-out, 24 pages | Benchmark, 4 cases x 3 | Rerun of the 24 after fixes | Target |
+|---|---|---|---|---|
+| Policy | `.8` | `.8` | `.9` | |
+| Should publish | 23 | 9 | 20 | |
+| Accurate, first extraction | 6 (26%) | 5 (56%) | 11 (55%) | 70% |
+| Accurate, at most one extra extraction | 12 (52%) | 8 (89%) | 14 (70%) | 80% |
+| Published | 17 | 9 | 16 | |
+| Published but wrong | 2 | 1 | 1 | 0 |
+| Accurate among published | 15 of 17 (88%) | 8 of 9 (89%) | 15 of 16 (94%) | |
+| Held although publishable | 6 | 0 | 4 | |
+| Rightly held | 1 | 3 of 3 (RMIT) | 1 | |
+
+**The release targets are not met.** Only the first column is independent evidence. The fixes were
+written after reading its failures, so the rerun shows that they work on these pages, not on new ones.
+
+- Held-out grades and reasons: `content/benchmark/unseen-20261223-grades.json`. Five more pages were
+  chosen and could not be read (three refused by robots rules, one missing, one unreachable).
+- Eight held-out pages are on providers the catalogue does not approve. They were first refused for that
+  reason, then run again with the providers approved for that run only; the second run is counted.
+- The held-out page counted as rightly held is a cyberattack notice. A seventh hold (China Scholarship Council at
+  Toronto) was right for that draft, but the page itself could be published, so it counts as publishable.
+- Wrong, held-out: Mackenzie King ("awarded annually" shown as a yearly payment), Naylor (professional
+  master's left out). Wrong, benchmark: CGRS D run 2 leaves out the $5,000 Indigenous supplement. Wrong,
+  rerun: Iranian Memorial had a second, blank benefit; policy `.10` refuses that.
+- The rerun lost three pages to a network failure; they are left out of its column. Its UQ
+  record also gives the application month as the intake, a field no page shows.
+- Cost: 88 model calls for 15 accurate held-out records, about 6 each. The account fell by $1.47 over
+  about 70 runs, roughly $0.02 a run or $0.03 to $0.04 per accurate record.
+
 ## Harness
 
 `backend/app/evaluation/harness.py`, cases in `content/benchmark/cases.json`.

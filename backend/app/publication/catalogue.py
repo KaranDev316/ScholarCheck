@@ -13,7 +13,7 @@ from app.domain.models import Opportunity
 from app.publication.approval import IMPORTED
 from app.publication.contracts import ValidationReport
 from app.publication.evidence_files import fetch, keep
-from app.publication.store import publish, read_snapshot
+from app.publication.store import PublicationBlocked, publish, read_snapshot
 
 DIRECTORY = Path(__file__).resolve().parents[3] / 'content/catalogue'
 
@@ -39,8 +39,12 @@ def read_pack(path: Path):
             [fetch(s) for s in pack['sources']])
 
 
-def load(conn, directory: Path = DIRECTORY) -> list[str]:
-    """Publish records the database does not have; never replace a newer revision."""
+def load(conn, directory: Path = DIRECTORY, refused: dict[str, list[str]] | None = None) -> list[str]:
+    """Publish records the database does not have; never replace a newer revision.
+
+    With ``refused``, a record the gate holds is left out and its reasons are put
+    there, so one record waiting for correction does not stop the others.
+    """
     names, paths = [], sorted(directory.glob('*.json'))
     if not paths:
         raise SystemExit(f'No checked records in {directory}. Run export-catalogue where the records were published.')
@@ -48,6 +52,13 @@ def load(conn, directory: Path = DIRECTORY) -> list[str]:
         record, report, snapshots = read_pack(path)
         if conn.execute("SELECT 1 FROM publication_state WHERE opportunity_id = %s AND assurance = 'source_checked'", (record.id,)).fetchone():
             continue
-        publish(conn, record, report, snapshots, authority=IMPORTED)
+        try:
+            with conn.transaction():
+                publish(conn, record, report, snapshots, authority=IMPORTED)
+        except PublicationBlocked as held:
+            if refused is None:
+                raise
+            refused[record.id] = list(held.decision.reasons)
+            continue
         names.append(record.id)
     return names

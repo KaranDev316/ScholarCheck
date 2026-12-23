@@ -452,6 +452,9 @@ def test_health_says_when_nothing_is_being_checked_or_read(live, tmp_path):
     heartbeat(live, datetime.now(UTC), 900, 'configured')
     recheck(live, tmp_path, CHANGED, extractor=Extractor(ModelQuotaExhausted('no credit')), checker=supported_checker)
     assert 'ran out of credit' in problems()
+    # A later check that did reach the model ends the warning.
+    recheck(live, tmp_path, CHANGED, extractor=Extractor(), checker=supported_checker)
+    assert 'ran out of credit' not in problems()
     assert pipeline_metrics(live, now=datetime.now(UTC) + timedelta(days=5))['health']['scheduler_running'] is False
 
 
@@ -573,6 +576,10 @@ def test_an_exported_catalogue_loads_through_the_gate(live, tmp_path, monkeypatc
     live.execute('TRUNCATE opportunities CASCADE')
     with pytest.raises(PublicationBlocked):
         load(live, tmp_path / 'packs')
+    # One refused record is reported and left out; it does not stop the rest.
+    refused = {}
+    assert load(live, tmp_path / 'packs', refused=refused) == [] and refused[AWARD.id]
+    assert live.execute('SELECT count(*) FROM publication_state').fetchone()[0] == 0
 
 
 def test_the_schema_can_be_applied_again_without_losing_data(live):

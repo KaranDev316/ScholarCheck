@@ -1304,7 +1304,7 @@
   "facts_hash": "62f20603a91b682472be3c3efdcab10e6e59fc5f98448696ce885797a8fae449",
   "content_hash": "a3d850cbdae36c8f0979cc0dcbcc8c97262fcb0ae133dc9f88e44157d446068c",
   "opportunity_id": "kaad-programme-1",
-  "policy_version": "s01.publication.8",
+  "policy_version": "s01.publication.10",
   "snapshot_hashes": {
    "www-kaad-de-en-stipendien-stipendienprogramm-1-c1a0da5a": "0ead91d6239379d483c7da19c6578224940b46e3cfa5cf486c2ce5ded04262d0"
   }

@@ -25,7 +25,8 @@ def monitoring_health(conn, now: datetime, overdue: int, stale: int) -> dict:
                            WHERE name = 'monitoring'""").fetchone()
     running = bool(beat) and (now - beat[1]).total_seconds() < max(300, 3 * beat[2])
     outage = conn.execute("""SELECT category FROM monitor_runs WHERE category IN ('model_unavailable','model_quota','model_not_configured')
-                             AND attempted_at > %s ORDER BY attempted_at DESC LIMIT 1""", (now - timedelta(hours=24),)).fetchone()
+                             AND attempted_at > %s AND NOT EXISTS (SELECT 1 FROM monitor_runs later WHERE later.attempted_at > monitor_runs.attempted_at
+                                 AND (later.outcome = 'published' OR later.proposal IS NOT NULL)) ORDER BY attempted_at DESC LIMIT 1""", (now - timedelta(hours=24),)).fetchone()
     problems = []
     if not running:
         problems.append('The recheck scheduler is not running, so no source is being checked.')

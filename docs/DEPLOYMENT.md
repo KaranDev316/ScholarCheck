@@ -56,7 +56,9 @@ already has. It does not refresh a source or invent a check date.
 It needs the evidence directory: a record whose page copy is missing or does not match its
 hash is refused, not loaded. Copy that directory to the server privately before this step.
 When the policy version changes, older files are refused: run `revalidate`, then
-`export-catalogue` again.
+`export-catalogue` again. A record the gate holds is reported and left out; the others load.
+On 23 December 2026, 29 of 31 loaded into an empty database: `utoronto-connaught-doctoral` and
+`utoronto-sandra-irving` wait for a correction. To move all 31, restore a database backup.
 
 For a native deployment, run `npm ci && npm run build` in `frontend`, install
 `backend` from `pyproject.toml`, set `DATABASE_URL`, `APP_ENV=production`,
