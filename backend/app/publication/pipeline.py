@@ -27,7 +27,7 @@ from app.publication.contracts import DecisionType, OmissionCheck, PublicationAs
 from app.publication.evidence_check import Adjudication, check_candidate
 from app.publication.gates import evaluate, PublicationBlocked
 from app.publication.register import load_register
-from app.publication.second_reading import second_findings
+from app.publication.second_reading import giver, partial_cover, second_findings
 from app.publication.settle import settle
 from app.publication.store import publish, retain_all
 
@@ -50,7 +50,7 @@ CHECK_TASK = ('Independently read the full snapshots. Check each stated reading 
 
 
 def validate(snapshots, extractor: JsonPass, checker: JsonPass, audit: Path, previous_record=None, target=None,
-             *, identity=None, study_levels=None, repairs=0, reader: JsonPass | None = None):
+             *, identity=None, study_levels=None, repairs=0, reader: JsonPass | None = None, listed=False):
     """Extract, check and decide; optionally let the extractor repair what the checker refused.
 
     A repair is a new proposal that starts again from the checker and the gate,
@@ -62,6 +62,9 @@ def validate(snapshots, extractor: JsonPass, checker: JsonPass, audit: Path, pre
     ``assurance.py`` and, when a ``reader`` is given, by a model that never sees
     the record (``second_reading.py``). What they find is a hold like any other,
     and allows one more repair of the named fields.
+
+    ``listed`` says that a provider's list led here, so the provider is only known to
+    list the award; when the blind reader names who gives it, that name is shown.
     """
 
     audit.mkdir(parents=True, exist_ok=False)
@@ -118,28 +121,42 @@ def validate(snapshots, extractor: JsonPass, checker: JsonPass, audit: Path, pre
         save('adjudications.json', [v.model_dump(mode='json') for v in verdicts])
         save('omissions.json', [o.model_dump(mode='json') for o in omissions])
         settled = settled_claims(candidate.model_dump(mode='json'), [v.model_dump(mode='json') for v in verdicts])
-        report = check_candidate(candidate, verdicts, checked_at=datetime.now(UTC), omissions=omissions)
-        save('report.json', report.model_dump(mode='json'))
-        decision = evaluate(candidate.opportunity, report, by_id, register=load_register())
-        if decision.decision is DecisionType.HOLD and (less := settle(proposal, verdicts, omissions, by_id)):
-            smaller, kept, answered = less
-            weaker = check_candidate(smaller, kept, checked_at=report.checked_at, omissions=answered)
-            retried = evaluate(smaller.opportunity, weaker, by_id, register=load_register())
-            if retried.decision is DecisionType.PUBLISH:
+        checked_at = datetime.now(UTC)
+        def judged(proposal, verdicts, omissions):
+            candidate = extract_candidate(proposal, by_id)
+            report = check_candidate(candidate, verdicts, checked_at=checked_at, omissions=omissions)
+            return candidate, report, evaluate(candidate.opportunity, report, by_id, register=load_register())
+        answer = proposal, verdicts, omissions
+        candidate, report, decision = judged(*answer)
+        if decision.decision is DecisionType.HOLD and (less := settle(*answer)):
+            weaker = judged(*less)
+            if weaker[2].decision is DecisionType.PUBLISH:
                 save('settled.json', {'before': list(decision.reasons)})
-                candidate, report, decision = smaller, weaker, retried
-                save('report.json', report.model_dump(mode='json'))
+                answer, (candidate, report, decision) = less, weaker
         found = []
         if decision.decision is DecisionType.PUBLISH:
-            found = list(findings(candidate.opportunity, report, by_id))
+            by_rule = lambda: findings(candidate.opportunity, report, by_id, listed=listed and reader is not None)
+            found = list(by_rule())
             if not found and reader is not None:
                 blind = call('reading', number, reader, {
-                    'task': 'read', 'award': identity or candidate.opportunity.model_dump(mode='json'), 'target_award': target, 'snapshots': pages})
+                    'task': 'read', 'award': identity or candidate.opportunity.model_dump(mode='json'), 'target_award': target, 'listed': listed, 'snapshots': pages})
                 save('reading-output.json' if number == 1 else f'reading-{number}-output.json', blind)
+                if listed and (name := giver(candidate.opportunity, by_id, blind)):
+                    named = answer[0].model_copy(update={'opportunity': answer[0].opportunity.model_copy(update={'funder': name})})
+                    answer = named, *answer[1:]
+                    candidate, report, decision = judged(*answer)
                 found = second_findings(candidate.opportunity, report, by_id, blind)
+                # Cover that only some holders get is shown as partial, in the page's own words.
+                if found and all(f.code == 'second_cover' for f in found) and (part := partial_cover(candidate.opportunity, report, by_id, blind)) and (less := settle(*answer, part)):
+                    weaker = judged(*less)
+                    if weaker[2].decision is DecisionType.PUBLISH:
+                        save('settled.json', {'before': [str(f) for f in found]})
+                        candidate, report, decision = weaker
+                        found = [*by_rule(), *second_findings(candidate.opportunity, report, by_id, blind)]
             if found:
                 decision = decision.model_copy(update={'decision': DecisionType.HOLD, 'assurance': PublicationAssurance.INSUFFICIENT_EVIDENCE,
                                                        'reasons': tuple(str(f) for f in found)})
+        save('report.json', report.model_dump(mode='json'))
         save('decision.json', decision.model_dump(mode='json'))
         tried.append({'attempt': number, 'decision': decision.decision.value, 'reasons': list(decision.reasons)})
         save('attempts.json', tried)

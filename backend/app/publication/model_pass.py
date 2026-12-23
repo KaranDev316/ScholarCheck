@@ -171,7 +171,7 @@ class ModelPass:
     def _read(self, payload: dict, snapshots: list[SourceSnapshot]) -> dict:
         # The record is never part of this request; that is what makes the reading independent.
         award = payload['award']
-        body = {'award': {'name': award['scheme_name'], 'provider': award['funder'], 'exact_target': payload.get('target_award')},
+        body = {'award': {'name': award['scheme_name'], 'provider' if not payload.get('listed') else 'listed_on_the_site_of': award['funder'], 'exact_target': payload.get('target_award')},
                 'source': source_view(snapshots)}
         for attempt in range(1, REPLY_ATTEMPTS + 1):
             raw = self._call('scholarcheck_read', READ_INSTRUCTIONS, body, Reading.model_json_schema())

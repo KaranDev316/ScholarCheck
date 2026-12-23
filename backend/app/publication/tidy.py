@@ -13,7 +13,7 @@ from __future__ import annotations
 import re
 from typing import TYPE_CHECKING
 
-from app.domain.enums import FundingStatus
+from app.domain.enums import FundingComponentKind, FundingStatus
 from app.publication.meaning import CLOSED_LABEL, NOT_OPEN, dates_in, today
 from app.publication.semantics import (
     AWARDED_EVERY, MANDATORY, PER_TIME, WHEN_TO_APPLY, PREFERENCE, SAYS_ESTIMATE, marked_estimate, paid_to_others, sentences,
@@ -227,6 +227,22 @@ def _funding(page: _Page, item: DraftFunding) -> None:
     _money(page, item)
 
 
+# Words that say what the money is for. Without one, an English page has not called it money for living.
+FOR_LIVING = re.compile(r'\b(?:living|stipends?|subsist\w*|maintenance|allowances?|accommodation|housing|food|meals|rent|board|cost of li\w+)\b', re.I)
+ENGLISH = re.compile(r'\b(?:the|of|for|and|with|will|to)\b', re.I)
+
+
+def _unstated_purpose(page: _Page, item: DraftFunding) -> None:
+    """Money whose purpose the page does not give is shown as such, not as living support."""
+
+    fields = (item.description, item.amount, item.conditions)
+    quote = ' '.join(page.text(f.first_line, f.last_line) for f in fields if f.value)
+    if item.kind.value == 'living_support' and len(ENGLISH.findall(quote)) > 1 and not FOR_LIVING.search(quote):
+        item.kind = FundingComponentKind.OTHER
+        if item.coverage.value:
+            _withdraw(item.coverage, 'The source does not say what the money is for.')
+
+
 def _says_nothing(item: DraftFunding) -> bool:
     return not (item.description.value or item.amount.value or item.conditions.value)
 
@@ -253,6 +269,7 @@ def tidy(draft: Draft, lines) -> Draft:
     if kept:  # leaving out money that is not the student's; never the whole award
         draft.funding = kept
     for item in draft.funding:
+        _unstated_purpose(page, item)
         _funding(page, item)
     for entry in draft.rounds:
         fields = [entry.label, entry.intake, entry.application_route, entry.deadline, entry.stage]

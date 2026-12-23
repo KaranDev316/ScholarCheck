@@ -3,6 +3,33 @@
 Goal: raise the share of new records that reach the right gate decision with no
 human edits, without relaxing any gate.
 
+## Second release evaluation: failed, 24 December 2026
+
+34 new unseen pages, code frozen at `7779341` (rules `s01.publication.12+assurance.2`), one run each. The targets were
+24 of 29 accurate, no serious error, and all five unsuitable pages refused. Graded by hand by one grader.
+
+| Measure | Result | Target |
+|---|---|---|
+| Pages of a documented degree award | 29 | |
+| Accurate, after automatic correction | 15 (52%; 95% interval about 34% to 69%) | 24 |
+| Accurate on the first attempt | 10 (34%) | |
+| Ready with a minor error | 7 | |
+| Held although publishable | 7 | |
+| Unsuitable pages refused | 3 of 5 | 5 of 5 |
+| Unsuitable pages accepted (critical by rule) | 2 | 0 |
+| Cost | $0.52, 133 model calls, 1.41 million tokens | $1.00 |
+
+No ready record of a real award had a wrong date, amount, currency or nationality rule. The two critical errors are a page
+about a group of awards (Toronto need-based awards) and a prize for people who have finished the degree (Auckland, Judge
+Karina Williams). The seven minor errors: the listing university shown as the provider of another body's award (3), money
+without a stated purpose shown as living support (2), tuition-free study shown as partly covered (1), a level guessed from
+"postgraduate" (1). Grades and notes: `content/benchmark/release-20261224-grades.json`.
+
+Each cause that code can settle has a rule and a case in `backend/tests/test_release_failures_2.py` (`assurance.3`). In a free
+replay of the saved answers both critical errors are stopped. **The replay is development evidence only.** The new questions
+to the blind reader (is this one award, who gives it) have not been put to a model yet, so their effect is unmeasured.
+Still held on purpose: awards that can be used in any country, and pages that say only "postgraduate" when their rules do too.
+
 ## First release evaluation: failed, 24 December 2026
 
 33 official pages that no model had read, chosen at random from university and government listings, one run each

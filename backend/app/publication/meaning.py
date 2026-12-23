@@ -31,6 +31,8 @@ CONDITIONAL = _re(
     r'\bwhere a universit|\bfull or partial\b|\bpartial or full\b|\bunder categor(?:y|ies)\b|\bcategory [a-d]\b|\bat public (?:universit|higher)'
     r'|\bfor (?:\w+ ){0,3}(?:external|internal|type [a-z]) (?:\w+ ){0,3}(?:recipients?|holders?)\b|\b(?:for the (?:full )?duration of|any|during) (?:the |a |an )?(?:\w+ )?residential\b'
     r'|\bprecise (?:benefits|terms)|\bdepend(?:s|ing)? on (?:the |your )?(?:scholarship |terms of (?:the |your ))?award\b|\bdepend(?:s|ing)? on (?:the )?(?:policy|host institution|university)')
+TUITION_FREE = _re(r'\btuition[- ]free\b')
+AT_PUBLIC = _re(r'\bat public (?:universit\w*|higher)')
 LIVING = _re(r'\bliving (?:costs?|expenses)|\bcosts? of living')
 # Words that say a cost is met only in part. Without them, "partial" only means that the extent was not confirmed.
 DURATION = _re(r'\b(?:for )?(?:up to|(?:a )?max(?:imum|\.)?(?: period)?(?: of)?|at most) (?:\w+[- ]){1,3}(?:years?|months?|semesters?|trimesters?|terms?|research periods?|sessions?)\b')
@@ -41,7 +43,7 @@ ONE_WAY = _re(r'\bone[- ]way\b|\bsingle (?:ticket|journey|fare)\b|\bsolo ida\b')
 # "The source does not state what it covers" says that nothing is known, not that something is paid.
 NOTHING_KNOWN = _re(r'\b(?:does|do|did) not (?:state|say|specify|itemi[sz]e|describe|give|list|mention)\b|\bnot (?:itemi[sz]ed|specified|stated|described)\b|\bwithout (?:stating|saying)\b')
 # What a benefit called "other" must name before it tells a student anything.
-NAMES_MONEY = _re(r'\d{3}|\ballowance|\bstipend|\btuition|\breimburs|\bfees?\b|\bcosts?\b|\bexpenses|\binsurance|\bvisa\b|\bcourse|\baccommodation|\bhousing|\bmonthly|\bper (?:year|month)|\btravel|\bbooks|\blaptop|\bmembership|\btraining|\bgrant (?:of|worth)|%')
+NAMES_MONEY = _re(r'\d{3}|\ballowance|\bstipend|\btuition|\breimburs|\bfees?\b|\bcosts?\b|\bexpenses|\binsurance|\bvisa\b|\bcourse|\baccommodation|\bhousing|\bmonthly|\bper (?:year|month)|\btravel|\bbooks|\blaptop|\bmembership|\btraining|\bgrant (?:of|worth)|%|\bincome (?:of|from) (?:the |a |an )?(?:\w+ )?(?:fund|endowment|bequest|gift)\b')
 
 
 def benefit_text(component) -> str:
@@ -84,7 +86,11 @@ def cover(components, kind: str, covered: set[str], record_text: str) -> tuple[s
 
 def is_conditional(component) -> bool:
     # "Extensions may be offered" in a condition says nothing about the benefit itself.
-    return bool(HEDGED.search(component.description or '') or CONDITIONAL.search(benefit_text(component)))
+    # An award that is only for public universities, where study is free, depends on nothing.
+    text = benefit_text(component)
+    if TUITION_FREE.search(text):
+        text = AT_PUBLIC.sub('', text)
+    return bool(HEDGED.search(component.description or '') or CONDITIONAL.search(text))
 
 
 def is_limited(component) -> bool:
@@ -193,7 +199,7 @@ _THOUSANDS_AFTER = re.compile(r'\b(?P<n>\d{1,3}(?:\.\d{3})+)(?:,(?P<cents>\d{2})
 _NOTES = (
     (_re(r"[,;]? (?:the |but the )?(?:provided |given |cited )?source lines do not (?:list|name|give|state) (?:those|these|the) (?:countries|regions)[^.;]*"), '; the official page links to the list'),
     (_re(r',? ?(?:which (?:are|is) )?outside (?:the (?:study )?levels?|the [\w\' ]+ levels?|this (?:record|award)|the scope)(?: (?:covered|recorded))?(?: here)?(?=[,.;]|$)'), ''),
-    (_re(r'\bthe (?:provided |given |cited )?source(?: lines| text)?\b(?= (?:does|do|states?|says?|names?|notes?|also|describes?|gives?))'), 'the official page'),
+    (_re(r'\bthe (?:provided |given |cited )?source(?: lines| text)?\b(?= (?:does|do|states?|says?|names?|notes?|also|describes?|gives?|lists?|provides?))'), 'the official page'),
 )
 
 

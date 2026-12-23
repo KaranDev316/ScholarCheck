@@ -1,7 +1,7 @@
 {
  "what": "Hand grades by one assistant against the saved page; the models' own verdicts were not used. \"minor\": one wrong but not dangerous fact, not counted as accurate.",
  "code": "7779341",
- "cost_usd": 0.49,
+ "cost_usd": 0.52,
  "model_calls": 133,
  "tokens": 1414443,
  "accurate_first_attempt": 10,

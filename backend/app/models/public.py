@@ -186,8 +186,7 @@ def _status(record, rounds: list[PublicRound], excerpts: dict[str, str], dates_d
     if dates_doubtful:
         return ApplicationStatus(state='unconfirmed', note='The official page changed since our last full check. Confirm the dates there.')
     live = [r for r in own if r.status != 'Closed' and not (meaning.SAYS_CLOSED.search(excerpts.get(r.id, '')) and len(own) == 1)]
-    ahead = sorted((date.fromisoformat(r.closes_on), r) for r in live if r.closes_on and date.fromisoformat(r.closes_on) >= today) \
-        if any(r.closes_on for r in live) else []
+    ahead = sorted(((date.fromisoformat(r.closes_on), r) for r in live if r.closes_on and date.fromisoformat(r.closes_on) >= today), key=lambda x: x[0])
     upcoming = None
     for closes, r in ahead:
         opens = meaning.opening_day(excerpts.get(r.id, ''), closes)

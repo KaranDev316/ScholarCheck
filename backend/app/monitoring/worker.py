@@ -32,7 +32,7 @@ from psycopg.types.json import Jsonb
 
 from app.collect.extract import PARSER_VERSIONS
 from app.collect.snapshot import PARSER_VERSION, SnapshotExists, collect, write_artifact
-from app.ingest.queue import classify, hold_category, retained
+from app.ingest.queue import LISTED, classify, hold_category, retained
 from app.monitoring.changes import changed_lines, is_material
 from app.domain.models import Opportunity
 from app.publication import meaning
@@ -167,7 +167,8 @@ def monitor(conn, opportunity_id, *, fetch=None, extractor=None, checker=None,
                 levels = sorted({p['degree_level'] for p in payload.get('programmes', [])})
                 candidate, report, decision = validate(
                     [s for _, s in snapshots], SelfCorrecting(extractor, retries=1), checker, audit,
-                    previous_record=payload, identity=identity, study_levels=levels, repairs=1, reader=reader)
+                    previous_record=payload, identity=identity, study_levels=levels, repairs=1, reader=reader,
+                    listed=_listed(conn, opportunity_id, payload['funder']))
                 if candidate.opportunity.id != opportunity_id:
                     raise ValueError('Extraction changed the registered opportunity identity')
                 if decision.decision is DecisionType.PUBLISH:
@@ -254,6 +255,13 @@ def monitor(conn, opportunity_id, *, fetch=None, extractor=None, checker=None,
              round(time.monotonic() - clock, 1), trigger, Jsonb(proposal) if proposal else None, final, tokens))
     log.info('record=%s outcome=%s category=%s', opportunity_id, outcome, category)
     return outcome
+
+
+def _listed(conn, opportunity_id: str, funder: str) -> bool:
+    """Whether the provider shown is only known from the list on which the award was found."""
+
+    row = conn.execute('SELECT cohort, provider FROM candidates WHERE id=%s', (opportunity_id,)).fetchone()
+    return bool(row and row[0] in LISTED and row[1] == funder)
 
 
 def published_flaws(conn, opportunity_id: str, revision: int, old) -> list:

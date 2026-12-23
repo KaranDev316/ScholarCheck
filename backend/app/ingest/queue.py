@@ -68,6 +68,10 @@ class DuplicateCandidate(ValueError):
     """The award is already in the queue or the catalogue."""
 
 
+# Found on a provider's list of awards: the provider is known to list the award, not to give it.
+LISTED = ('discovered', 'release-check')
+
+
 @dataclass(frozen=True)
 class Candidate:
     """One award to consider; ``source_name`` is its name as the page prints it."""
@@ -454,7 +458,8 @@ def process(conn: psycopg.Connection, candidate: Candidate, extractor, checker, 
             return validate(
                 pages, SelfCorrecting(extractor, retries=1),
                 _Progress(checker, lambda: _state(conn, candidate.id, 'validating')), folder,
-                target=candidate.target, identity=candidate.identity, study_levels=list(candidate.study_levels), repairs=1, reader=reader)
+                target=candidate.target, identity=candidate.identity, study_levels=list(candidate.study_levels), repairs=1, reader=reader,
+                listed=candidate.cohort in LISTED)
         result = read(snapshots, audit)
         if not completed and any(code_of(r) in SOURCE_CODES for r in result[2].reasons):
             # The page itself does not say enough. One look at the pages it links to, then decide.

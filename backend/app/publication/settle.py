@@ -11,7 +11,7 @@ says. A dispute about a date, a figure, a level or a rule is never settled this 
 
 import re
 
-from app.publication.candidate import ExtractedCandidate, ExtractionProposal, extract_candidate
+from app.publication.candidate import ExtractionProposal
 from app.publication.contracts import CheckResult, OmissionCheck
 
 REPAID = re.compile(r'\bloans?\b|\brepa(?:y|id|yment|yable)|\brefund', re.I)
@@ -28,13 +28,20 @@ def _starts(text: str) -> set:
     return {tuple(x.casefold() for x in found if x) for found in START.findall(text or '')}
 
 
+# "To help with living costs" is a contribution. The record shows it as partial cover, in its own words.
+HELPS = re.compile(r'\bhelps? (?:\w+ ){0,3}(?:with|towards?|cover|meet|started)\b|\bcontribut|\btowards\b|\bassist(?:s|ance)? (?:\w+ )?with\b', re.I)
+COST_KINDS = {'tuition', 'living_support', 'travel'}
+
+
 def _answered(entry: OmissionCheck, record) -> bool:
     """The checker reports as left out what the record prints in another field."""
 
     subject, _, kind = entry.fact.rpartition('.')
     said, name = entry.detail or entry.excerpt or '', subject.partition(':')[2]
+    part = next((c for c in record.funding_components if c.id == name), None)
+    if kind == 'coverage':
+        return bool(part and part.kind.value in COST_KINDS and part.description and HELPS.search(said))
     if kind == 'period':
-        part = next((c for c in record.funding_components if c.id == name), None)
         return bool(part and _lengths(said) and _lengths(said) <= _lengths(' '.join([part.description or '', *part.conditions])))
     if kind == 'intake':
         shown = ' '.join([record.summary, *(p.name for p in record.programmes), *(r.requirement for r in record.eligibility_rules),
@@ -43,12 +50,16 @@ def _answered(entry: OmissionCheck, record) -> bool:
     return False
 
 
-def settle(proposal: ExtractionProposal, verdicts: list, omissions: list[OmissionCheck], snapshots) -> tuple[ExtractedCandidate, list, list] | None:
-    """The same candidate without its disputed open-able fields, or None when there is nothing to settle."""
+def settle(proposal: ExtractionProposal, verdicts: list, omissions: list[OmissionCheck], disputed: dict[str, str] | None = None) -> tuple[ExtractionProposal, list, list] | None:
+    """The same proposal without its disputed open-able fields, or None when there is nothing to settle.
+
+    ``disputed`` names further fields to take back, with the reason: cover that the blind
+    reader found to be only for some holders.
+    """
 
     raw = proposal.model_dump(mode='json')
     record, components = raw['opportunity'], {f"component:{c['id']}": c for c in raw['opportunity']['funding_components']}
-    taken = {}
+    taken = dict(disputed or {})
     for v in verdicts:
         subject, _, kind = v.fact.rpartition('.')
         if v.result is CheckResult.SUPPORTED or subject not in components or kind not in ('coverage', 'funding_relationship'):
@@ -73,8 +84,7 @@ def settle(proposal: ExtractionProposal, verdicts: list, omissions: list[Omissio
     record['evidence'] = [e for e in record['evidence'] if e['id'] in cited]
     for item in [*record['funding_components'], *record['eligibility_rules']]:
         item['evidence_refs'] = [x for x in item['evidence_refs'] if x in cited]
-    candidate = extract_candidate(ExtractionProposal.model_validate(raw), snapshots)
-    return (candidate, [v for v in verdicts if v.fact not in taken],
+    return (ExtractionProposal.model_validate(raw), [v for v in verdicts if v.fact not in taken],
             [*kept, *(OmissionCheck(fact=key, stated=False, detail=reason) for key, reason in taken.items())])
 
 

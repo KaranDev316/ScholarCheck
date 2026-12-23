@@ -4,9 +4,9 @@ Branch `feature/scholarship-integration`. Input: 254 schemes in `scholarships_co
 Every entry's outcome, source and reason: [`scholarship-integration-ledger.csv`](scholarship-integration-ledger.csv).
 
 **Nothing from this list is published, and nobody has to approve anything.** Verified records are published
-automatically once the reliability evaluation has passed (`PUBLICATION-POLICY.md`). The first evaluation, on 24
-December 2026, **failed** ([`EXTRACTION-BENCHMARK.md`](EXTRACTION-BENCHMARK.md)), so the release is closed. The next one,
-34 fresh pages in `content/benchmark/release-20261224.json`, is ready but costs model tokens and needs the owner's agreement.
+automatically once the reliability evaluation has passed (`PUBLICATION-POLICY.md`). Two evaluations on 24
+December 2026 **failed** ([`EXTRACTION-BENCHMARK.md`](EXTRACTION-BENCHMARK.md)), so the release is closed. A further one
+needs new unseen pages, costs model tokens and needs the owner's agreement.
 
 | Outcome | Entries |
 |---|---|

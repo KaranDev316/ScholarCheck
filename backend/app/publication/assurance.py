@@ -24,18 +24,18 @@ from dataclasses import dataclass
 from datetime import date
 from typing import Literal
 
-from app.domain.models import Opportunity
+from app.domain.models import VARIES, Opportunity
 from app.models.public import public_record
 from app.publication import meaning
 from app.publication.contracts import SourceSnapshot, ValidationReport
 from app.publication.facts import FactState
 from app.publication.policy import CONFIRMED_HOSTS, is_approved_source
 
-ASSURANCE_VERSION = 'assurance.2'
+ASSURANCE_VERSION = 'assurance.3'
 
 
 # Findings that another official page may answer.
-SOURCE_CODES = frozenset({'no_level', 'no_benefit', 'no_eligibility', 'old_cycle', 'provider_not_named'})
+SOURCE_CODES = frozenset({'no_level', 'no_benefit', 'no_eligibility', 'old_cycle', 'provider_not_named', 'level_open', 'studied_elsewhere'})
 
 
 @dataclass(frozen=True)
@@ -73,7 +73,8 @@ FIGURE = re.compile(r'(?<![\w.,])\d[\d.,\u00a0\u202f ]*\d|\d')
 
 
 def _digits(text: str) -> set[str]:
-    return {re.sub(r'\D', '', m).lstrip('0') for m in FIGURE.findall(text)}
+    # "September 1, 2026" holds two figures: no thousands separator is followed by a space.
+    return {re.sub(r'\D', '', m).lstrip('0') for m in FIGURE.findall(text.replace(', ', ' ; '))}
 
 
 def _public_text(shown) -> Iterable[tuple[str, str]]:
@@ -86,8 +87,13 @@ def _public_text(shown) -> Iterable[tuple[str, str]]:
         yield f'round:{r.id}', f'{r.round} {r.note or ""}'
 
 
-def findings(record: Opportunity, report: ValidationReport, snapshots: Mapping[str, SourceSnapshot], today: date | None = None) -> tuple[Finding, ...]:
-    """Everything that stops this record from being published without a person."""
+def findings(record: Opportunity, report: ValidationReport, snapshots: Mapping[str, SourceSnapshot], today: date | None = None,
+             listed: bool = False) -> tuple[Finding, ...]:
+    """Everything that stops this record from being published without a person.
+
+    ``listed`` means that the provider's own list of awards led to this page, and that the
+    blind reader will be asked who gives the award.
+    """
 
     now = today or meaning.today()
     used = {r.snapshot_id for f in report.facts.facts for r in f.readings}
@@ -96,8 +102,8 @@ def findings(record: Opportunity, report: ValidationReport, snapshots: Mapping[s
     lines = [line for line in text.splitlines() if line.strip()]
     shown = public_record(record, report, report.checked_at)
     found: list[Finding] = []
-    found += _outside(record)
-    if not is_approved_source(record.links.requirements_url, CONFIRMED_HOSTS) and not _names_provider(record, text):
+    found += _outside(record) + _not_one_award(record, lines) + _elsewhere(record, lines)
+    if not listed and not is_approved_source(record.links.requirements_url, CONFIRMED_HOSTS) and not _names_provider(record, text):
         found.append(Finding('provider_not_named', 'funder', f'The pages held never name {record.funder}, so they do not show that this is its award.', 'source'))
     found += _levels(record, report, pages)
     found += _essentials(record, shown)
@@ -123,8 +129,37 @@ def _outside(record):
     return []
 
 
+# "In addition to any other requirements stated for the specific award": the page is about a group of awards.
+MANY_AWARDS = _re(r'\b(?:stated|listed|specified|required|set) (?:for|by|in) (?:the|each|every) (?:specific|individual|particular|respective) award\b|\ba category of (?:\w+[- ]){0,3}awards\b|\bShowing \d+\W\d+ of \d+ awards\b')
+GRADUATED = _re(r'\b(?:have|has|having) (?:met|completed|fulfilled|satisfied) (?:all )?(?:the |their )?requirements (?:to graduate|for graduation)\b')
+ABROAD = _re(r'\b(?:institutions?|universit(?:y|ies)|stud(?:y|ying) (?:at|in))\b[^.;\n]{0,60}\b(?:or|and) (?:world-?\s?wide|abroad|overseas|elsewhere in the world)\b(?! (?:students?|applicants?|candidates?|fees?|qualifications?))')
+
+
+def _not_one_award(record, lines):
+    if line := next((x for x in lines if MANY_AWARDS.search(x)), None):
+        return [Finding('not_one_award', 'record', f'The page is about a group of awards, not one: "{line.strip()[:200]}".', 'refuse')]
+    if any(GRADUATED.search(r.requirement) for r in record.eligibility_rules) and any(GRADUATED.search(x) for x in lines):
+        return [Finding('not_a_degree', 'record', 'The award is for people who have finished the degree, not for studying.', 'refuse')]
+    return []
+
+
+def _elsewhere(record, lines):
+    line = next((x for x in lines if ABROAD.search(x)), None)
+    if line and VARIES not in record.destinations and len(record.destinations) == 1:
+        return [Finding('studied_elsewhere', 'destinations', f'The award can be used outside the one country shown: "{line.strip()[:200]}".', 'source')]
+    return []
+
+
+POSTGRADUATE = _re(r'\bpostgraduate\b')
+NAMES_MASTER = _re(r'\bmaster|\bM(?:Sc|A|Phil|Res|Eng|Ed|BA|Com|Mus|Nurs|LitRes|FA|Arch)\b|\bsecond[- ]cycle|\bpostgraduate (?:taught|coursework)|\bLLM\b')
+
+
 def _levels(record, report, pages):
     out = []
+    # "Postgraduate" can be an honours year, a master's or a PhD. The linked rules usually say which.
+    text = '\n'.join(pages.values())
+    if any('master' in p.degree_level.value for p in record.programmes) and POSTGRADUATE.search(text) and not NAMES_MASTER.search(text):
+        out.append(Finding('level_open', 'programmes', 'The page says "postgraduate" and does not say which degrees.', 'source'))
     for p in record.programmes:
         level, names = p.degree_level.value, None
         names = LEVEL_NAMES.get(level)
