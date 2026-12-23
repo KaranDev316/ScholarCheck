@@ -136,7 +136,7 @@ describe('operations page', () => {
     const fetcher = serve()
     render(<OperationsPage />)
     await signIn()
-    const waiting = await screen.findByRole('region', { name: 'Waiting for a decision' })
+    const waiting = await screen.findByRole('region', { name: 'In progress' })
     expect(waiting).toHaveTextContent('5 February 2027')
     expect(waiting).toHaveTextContent('12 March 2027')
     expect(screen.getByRole('alert')).toHaveTextContent('No model key is set')

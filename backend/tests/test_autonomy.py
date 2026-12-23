@@ -156,8 +156,12 @@ def test_an_unchanged_page_is_not_sent_to_the_model_again(conn, tmp_path):
     assert ingest(conn, tmp_path, extractor=second, now=row(conn, 'next_attempt_at')[0], fetch=lambda _: page(changed)) == 'ready' and second.calls
 
 
-def test_a_page_that_says_too_little_is_completed_from_the_pages_it_links_to(conn, tmp_path):
-    thin = BODY.replace('$40,000 per year for up to three years', 'See the funding guidelines')
+@pytest.mark.parametrize('words, first_reading', [
+    ('See the funding guidelines', False),  # code sees that nothing is said about money: no model call is spent on it
+    ('Stipend: see the funding guidelines', True),  # only the reading shows that the benefit is missing
+])
+def test_a_page_that_says_too_little_is_completed_from_the_pages_it_links_to(conn, tmp_path, words, first_reading):
+    thin = BODY.replace('$40,000 per year for up to three years', words)
     nothing = {**draft()['funding'][0], 'description': stated('A scholarship; the page does not state its value.', 0), 'conditions': silent(),
                'amount': silent(), 'period': silent(), 'status': 'unspecified'}
     more = 'Example Doctoral Award – funding guidelines\nThe scholarship pays $40,000 per year for up to three years'
@@ -172,7 +176,7 @@ def test_a_page_that_says_too_little_is_completed_from_the_pages_it_links_to(con
     full = {**draft()['funding'][0], 'description': stated('$40,000 per year.', 8), 'conditions': stated('Paid for up to three years.', 8),
             'amount': stated('$40,000', 8), 'period': stated('per year', 8), 'funding_relationship': stated('grant', 8)}
     register(conn, AWARD)
-    outcome = ingest(conn, tmp_path, fetch=fetch, extractor=Extractor(draft(funding=[nothing], summary=stated('A doctoral award.', 0)),
+    outcome = ingest(conn, tmp_path, fetch=fetch, extractor=Extractor(*[draft(funding=[nothing], summary=stated('A doctoral award.', 0))] * first_reading,
                                                                      draft(funding=[full], summary=stated('A doctoral award.', 0))))
     assert outcome == 'ready', row(conn, 'failure_reason')
     assert asked == [URL, 'https://nserc-crsng.canada.ca/en/example/funding-guidelines']
@@ -285,6 +289,30 @@ def test_a_listing_adds_new_awards_once(conn, tmp_path):
     assert discover(conn, fetch=fetch, path=path, now=now) == {}
     assert discover(conn, fetch=fetch, path=path, now=now + timedelta(days=8)) == {url: '0 new of 2 named'}
     assert conn.execute("SELECT count(*) FROM candidates WHERE cohort = 'discovered' AND state = 'queued'").fetchone()[0] == 2
+
+
+def test_a_heading_about_awards_in_general_is_not_an_award():
+    for name in ('Killam Doctoral Scholarship', 'Felix Scholarships page', 'Image France Excellence Eiffel scholarship program'):
+        assert names_award(name), name
+    for heading in ('Scholarships and awards', 'Scholarships, loans and funding', "LSE", 'Research grant and project management', 'Grants and financial aid'):
+        assert not names_award(heading), heading
+
+
+def test_an_award_whose_page_failed_is_found_again_without_a_person_or_a_model(conn, tmp_path):
+    from app.ingest.recover import recover
+    path, now = tmp_path / 'backlog.json', datetime(2027, 1, 4, tzinfo=UTC)
+    entry = {'id': 'example-doctoral-award', 'name': 'Example Doctoral Award', 'names': ['Example Doctoral Award'], 'provider': 'Example', 'country': 'CA', 'study_levels': ['doctoral'], 'urls': [URL], 'sites': ['canada.ca']}
+    path.write_text(json.dumps({'awards': [entry, {**entry, 'id': 'kept', 'reserved': 'held out'}]}))
+    def down(url):
+        raise FetchFailed('no answer', kind='unavailable')
+    assert recover(conn, fetch=down, path=path, now=now) == {entry['id']: 'unavailable'}
+    assert recover(conn, fetch=down, path=path, now=now + timedelta(days=1)) == {}
+    assert recover(conn, fetch=lambda _: page('Example Doctoral Award\nNews and events'), path=path, now=now + timedelta(days=8)) == {entry['id']: 'incomplete'}
+    # The call on the site of another official body, as when a university reposts a foreign ministry's PDF.
+    repost = lambda _: page(url='https://www.university.ac.za/files/example-award.pdf')
+    assert recover(conn, fetch=repost, path=path, now=now + timedelta(days=45)) == {entry['id']: 'not_provider'}
+    assert recover(conn, fetch=lambda _: page(), path=path, now=now + timedelta(days=140)) == {entry['id']: 'recovered'}
+    assert conn.execute('SELECT state FROM candidates WHERE id = %s', (entry['id'],)).fetchone() == ('queued',)
 
 
 # ----------------------------------------------------------------- autopilot

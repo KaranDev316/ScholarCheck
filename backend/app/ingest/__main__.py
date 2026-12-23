@@ -8,6 +8,8 @@ from pathlib import Path
 import psycopg
 
 from app.ingest.queue import DuplicateCandidate, check_source, claim, load_candidates, process, register
+from app.ingest.discover import discover
+from app.ingest.recover import recover
 from app.operations.actions import retry_candidate
 from app.publication.model_pass import ModelUnavailable, check_connection, configured_pass, missing_configuration
 
@@ -61,6 +63,8 @@ def main():
     actions.add_parser('retry').add_argument('id', nargs='+')
     actions.add_parser('list')
     actions.add_parser('check-sources', help='fetch every waiting candidate without using a model').add_argument('--file', type=Path, default=DEFAULT_FILE)
+    actions.add_parser('recover', help='try the sources that could not be used yet; uses no model').add_argument('--limit', type=int)
+    actions.add_parser('discover', help='read the official listing pages that are due; uses no model')
     actions.add_parser('check-models', help='test the model keys with one tiny request each')
     args = parser.parse_args()
     if args.action == 'check-models':
@@ -85,6 +89,12 @@ def main():
             for candidate in load_candidates(args.file):
                 if candidate.id in waiting:
                     print(candidate.id, *(x for x in check_source(conn, candidate) if x), sep='\t', flush=True)
+        elif args.action == 'recover':
+            for name, result in recover(conn, limit=args.limit).items():
+                print(name, result, sep='\t', flush=True)
+        elif args.action == 'discover':
+            for url, result in discover(conn).items():
+                print(url, result, sep='\t', flush=True)
         elif args.action == 'retry':
             for name in args.id:
                 print(name, 'queued' if retry_candidate(conn, name, 'cli') else 'not waiting for a retry')

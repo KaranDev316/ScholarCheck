@@ -28,16 +28,27 @@ MAX_NEW = 10  # per listing and visit, so one page cannot use up the budget
 AWARD = re.compile(r'\b(?:scholarships?|fellowships?|studentships?|bursar(?:y|ies)|awards?|becas?|bolsas?|bourses?|stipend(?:ium|ien)|grants?)\b', re.I)
 # Outside the catalogue, or a page about awards in general.
 NOT_AN_AWARD = re.compile(r'\b(?:postdoc\w*|post-doc\w*|exchange|travel|conference|internships?|staff|teaching|book|prizes?|alumni|high school|schools?|short[- ]course|summer|emergency|hardship|childcare'
-                          r'|how to|apply|search|find|view all|browse|all scholarships|other|types of|about|faqs?|contact|news|login|manage|policy|terms|recipients?|winners?|past|closed)\b', re.I)
+                          r'|how to|apply|search|find|view all|browse|all scholarships|other|types of|about|faqs?|contact|news|login|manage|policy|terms|applying|check|details|organi[sz]ing|recipients?|winners?|discontinued|mentoring|dissertation|startup|participation|past|closed)\b', re.I)
 
 
 def listings(path: Path = FILE) -> list[dict]:
     return json.loads(path.read_text(encoding='utf-8'))['listings'] if path.exists() else []
 
 
+# Words that a heading about awards in general is made of; an award has at least one more.
+GENERAL = re.compile(r'\b(?:awards?|scholarships?|fellowships?|grants?|bursar(?:y|ies)|studentships?|loans?|funding|funded|donor|fees?|financ\w+|aid|research|project|management|student|students|studies|study|international|foreign'
+                     r'|graduate|postgraduate|undergraduate|masters?|phd|doctoral|programmes?|programs?|page|external|internal|university|government|country|based|home|status|host|organi[sz]ations?|holder|excellence|merit|taught|prof'
+                     r'|living|in|for|and|the|of|or|to|by|your|you|with|as|a|an|on|at|s)\b|[^\w\s]|\d+', re.I)
+
+
 def names_award(text: str, _url: str = '') -> bool:
-    words = text.split()
-    return 3 <= len(words) <= 16 and bool(AWARD.search(text)) and not NOT_AN_AWARD.search(text)
+    text = clean_name(text)
+    return 2 <= len(text.split()) <= 16 and bool(AWARD.search(text)) and not NOT_AN_AWARD.search(text) and bool(re.search(r'\b[A-ZÀ-Þ]\w', GENERAL.sub(' ', text)))
+
+
+def clean_name(text: str) -> str:
+    text = re.sub(r'^(?:Article )?Image\s+', '', text)
+    return re.sub(r'\s+(?:\(.*?\)|[|–-] .*|page)$', '', text).strip()
 
 
 def read_listing(url: str):
@@ -58,7 +69,7 @@ def read_listing(url: str):
 def candidates_on(page, listing: dict) -> list[Candidate]:
     found, seen = [], set()
     for link in page_links(page.text(), page.url, keep=names_award):
-        name = re.sub(r'\s+(?:\(.*?\)|[|–-] .*)$', '', link.text).strip()
+        name = clean_name(link.text)
         slug = re.sub(r'[^a-z0-9]+', '-', f"{listing['prefix']} {name}".casefold()).strip('-')[:80].strip('-')
         if slug in seen or not names_award(name):
             continue

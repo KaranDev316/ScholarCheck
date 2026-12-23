@@ -1,0 +1,2720 @@
+{
+ "what": "Awards from the supplied list whose official page could not be used on 23 December 2026. Read by app/ingest/recover.py.",
+ "awards": [
+  {
+   "id": "australia-awards-scholarships-africa",
+   "name": "Australia Awards Scholarships - Africa",
+   "names": [
+    "Australia Awards Scholarships - Africa"
+   ],
+   "provider": "Department of Foreign Affairs and Trade",
+   "country": "AU",
+   "study_levels": [
+    "taught_master",
+    "research_master"
+   ],
+   "urls": [
+    "https://australiaawardsafrica.org/awards/apply/",
+    "https://australiaawardsafrica.org/resources/Africa-Profile-2027-Intake.pdf"
+   ],
+   "sites": [
+    "australiaawardsafrica.org"
+   ]
+  },
+  {
+   "id": "brunei-darussalam-government-scholarship-bdgs",
+   "name": "Brunei Darussalam Government Scholarship (BDGS)",
+   "names": [
+    "Brunei Darussalam Government Scholarship (BDGS)",
+    "Brunei Darussalam Government Scholarship"
+   ],
+   "provider": "Ministry of Foreign Affairs, Brunei",
+   "country": "BN",
+   "study_levels": [
+    "bachelor",
+    "taught_master",
+    "research_master"
+   ],
+   "urls": [
+    "https://www.mfa.gov.bn/Pages/scholarship.aspx"
+   ],
+   "sites": [
+    "mfa.gov.bn"
+   ]
+  },
+  {
+   "id": "chinese-government-scholarship-bilateral-program-type-a",
+   "name": "Chinese Government Scholarship - Bilateral Program (Type A)",
+   "names": [
+    "Chinese Government Scholarship - Bilateral Program (Type A)",
+    "Chinese Government Bilateral Scholarship"
+   ],
+   "provider": "Ministry of Education / China Scholarship Council",
+   "country": "CN",
+   "study_levels": [
+    "bachelor",
+    "taught_master",
+    "research_master",
+    "doctoral"
+   ],
+   "urls": [
+    "https://www.campuschina.org",
+    "https://www.campuschina.org/scholarships/index.html",
+    "https://www.csc.edu.cn/studyinchina/scholarshipdetailen.aspx?cid=97&id=1277"
+   ],
+   "sites": [
+    "campuschina.org",
+    "csc.edu.cn"
+   ]
+  },
+  {
+   "id": "chinese-government-scholarship-silk-road-program",
+   "name": "Chinese Government Scholarship - Silk Road Program",
+   "names": [
+    "Chinese Government Scholarship - Silk Road Program",
+    "Chinese Government Silk Road Programme"
+   ],
+   "provider": "Ministry of Education / China Scholarship Council",
+   "country": "CN",
+   "study_levels": [
+    "bachelor",
+    "taught_master",
+    "research_master",
+    "doctoral"
+   ],
+   "urls": [
+    "https://www.campuschina.org"
+   ],
+   "sites": [
+    "campuschina.org",
+    "csc.edu.cn"
+   ]
+  },
+  {
+   "id": "chinese-government-scholarship-university-program-type-b",
+   "name": "Chinese Government Scholarship - University Program (Type B)",
+   "names": [
+    "Chinese Government Scholarship - University Program (Type B)"
+   ],
+   "provider": "Ministry of Education / China Scholarship Council",
+   "country": "CN",
+   "study_levels": [
+    "taught_master",
+    "research_master",
+    "doctoral"
+   ],
+   "urls": [
+    "https://www.campuschina.org"
+   ],
+   "sites": [
+    "campuschina.org",
+    "csc.edu.cn"
+   ]
+  },
+  {
+   "id": "mofcom-scholarship-csc-program",
+   "name": "MOFCOM Scholarship (CSC Program)",
+   "names": [
+    "MOFCOM Scholarship (CSC Program)",
+    "MOFCOM Scholarship"
+   ],
+   "provider": "Ministry of Commerce of China",
+   "country": "CN",
+   "study_levels": [
+    "taught_master",
+    "research_master",
+    "doctoral"
+   ],
+   "urls": [
+    "https://www.campuschina.org"
+   ],
+   "sites": [
+    "campuschina.org"
+   ]
+  },
+  {
+   "id": "colombian-government-reciprocity-scholarships-icetex",
+   "name": "Colombian Government Reciprocity Scholarships (ICETEX)",
+   "names": [
+    "Colombian Government Reciprocity Scholarships (ICETEX)",
+    "Beca Colombia"
+   ],
+   "provider": "ICETEX",
+   "country": "CO",
+   "study_levels": [
+    "taught_master",
+    "research_master"
+   ],
+   "urls": [
+    "https://web.icetex.gov.co"
+   ],
+   "sites": [
+    "icetex.gov.co"
+   ]
+  },
+  {
+   "id": "czech-government-scholarships-development-cooperation",
+   "name": "Czech Government Scholarships (Development Cooperation)",
+   "names": [
+    "Czech Government Scholarships (Development Cooperation)",
+    "Czech Government Development Scholarships"
+   ],
+   "provider": "Government of the Czech Republic",
+   "country": "CZ",
+   "study_levels": [
+    "bachelor",
+    "taught_master",
+    "research_master",
+    "doctoral"
+   ],
+   "urls": [
+    "https://www.dzs.cz/en/program/study-opportunities-foreigners-cr",
+    "https://www.studyin.cz/upcoming-events/835-czech-government-scholarships-2026-27-applications-now-open/",
+    "https://www.studyin.cz/scholarships/government-scholarships/",
+    "https://studyin.gov.cz/scholarships",
+    "https://msmt.gov.cz/eu-and-international-affairs/government-scholarships-developing-countries",
+    "https://mzv.gov.cz/jnp/en/foreign_relations/development_cooperation_and_humanitarian/scholarships/index.html"
+   ],
+   "sites": [
+    "dzs.cz",
+    "msmt.gov.cz",
+    "mzv.gov.cz",
+    "studyin.cz",
+    "studyin.gov.cz"
+   ]
+  },
+  {
+   "id": "czech-government-scholarships-for-indian-students-bilateral",
+   "name": "Czech Government Scholarships for Indian Students (bilateral)",
+   "names": [
+    "Czech Government Scholarships for Indian Students (bilateral)"
+   ],
+   "provider": "Government of the Czech Republic",
+   "country": "CZ",
+   "study_levels": [
+    "taught_master",
+    "research_master",
+    "doctoral"
+   ],
+   "urls": [
+    "https://mzv.gov.cz/newdelhi/en/index.html",
+    "https://mzv.gov.cz/newdelhi/en/culture_and_education/scholarships/index.html"
+   ],
+   "sites": [
+    "mzv.gov.cz"
+   ]
+  },
+  {
+   "id": "egyaid-egyptian-government-scholarships",
+   "name": "EGYAID Egyptian Government Scholarships",
+   "names": [
+    "EGYAID Egyptian Government Scholarships",
+    "Egyptian Government International Scholarships"
+   ],
+   "provider": "Ministry of Higher Education / Egyptian Agency of Partnership for Development",
+   "country": "EG",
+   "study_levels": [
+    "bachelor",
+    "taught_master",
+    "research_master",
+    "doctoral"
+   ],
+   "urls": [
+    "https://admission.study-in-egypt.gov.eg"
+   ],
+   "sites": [
+    "study-in-egypt.gov.eg"
+   ]
+  },
+  {
+   "id": "france-excellence-graduate-scholars-usa",
+   "name": "France Excellence Graduate Scholars (USA)",
+   "names": [
+    "France Excellence Graduate Scholars (USA)"
+   ],
+   "provider": "Embassy of France in the United States",
+   "country": "FR",
+   "study_levels": [
+    "taught_master",
+    "research_master"
+   ],
+   "urls": [
+    "https://www.usa.campusfrance.org/france-excellence-graduate-scholars"
+   ],
+   "sites": [
+    "campusfrance.org"
+   ]
+  },
+  {
+   "id": "daad-doctoral-programmes-in-germany",
+   "name": "DAAD Doctoral Programmes in Germany",
+   "names": [
+    "DAAD Doctoral Programmes in Germany",
+    "DAAD Doctoral Research Grants"
+   ],
+   "provider": "DAAD / German Federal Foreign Office",
+   "country": "DE",
+   "study_levels": [
+    "doctoral"
+   ],
+   "urls": [
+    "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/?detail=57135739"
+   ],
+   "reserved": "The provider redirects to an interim site that is kept for the held-out evaluation.",
+   "sites": [
+    "www2.daad.de"
+   ]
+  },
+  {
+   "id": "daad-epos-development-related-postgraduate-courses",
+   "name": "DAAD EPOS - Development-Related Postgraduate Courses",
+   "names": [
+    "DAAD EPOS - Development-Related Postgraduate Courses",
+    "DAAD Development-Related Postgraduate Courses (EPOS)"
+   ],
+   "provider": "DAAD / German government",
+   "country": "DE",
+   "study_levels": [
+    "taught_master",
+    "research_master",
+    "doctoral"
+   ],
+   "urls": [
+    "https://www.daad.de/go/en/stipa50076777"
+   ],
+   "reserved": "The provider redirects to an interim site that is kept for the held-out evaluation.",
+   "sites": [
+    "daad.de"
+   ]
+  },
+  {
+   "id": "daad-helmut-schmidt-programme-public-policy-and-good-governance",
+   "name": "DAAD Helmut-Schmidt-Programme (Public Policy and Good Governance)",
+   "names": [
+    "DAAD Helmut-Schmidt-Programme (Public Policy and Good Governance)",
+    "DAAD Helmut-Schmidt Programme"
+   ],
+   "provider": "DAAD / German Federal Foreign Office",
+   "country": "DE",
+   "study_levels": [
+    "taught_master",
+    "research_master"
+   ],
+   "urls": [
+    "https://www.daad.de/en/information-services-for-higher-education-institutions/further-information-on-daad-programmes/ppgg/"
+   ],
+   "reserved": "The provider redirects to an interim site that is kept for the held-out evaluation.",
+   "sites": [
+    "daad.de"
+   ]
+  },
+  {
+   "id": "daad-research-grants-in-germany",
+   "name": "DAAD Research Grants in Germany",
+   "names": [
+    "DAAD Research Grants in Germany",
+    "DAAD Research Grants – Short-Term"
+   ],
+   "provider": "DAAD",
+   "country": "DE",
+   "study_levels": [
+    "doctoral"
+   ],
+   "urls": [
+    "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/?detail=57742121"
+   ],
+   "reserved": "The provider redirects to an interim site that is kept for the held-out evaluation.",
+   "sites": [
+    "www2.daad.de"
+   ]
+  },
+  {
+   "id": "daad-study-scholarships-master-studies-for-all-academic-disciplines",
+   "name": "DAAD Study Scholarships - Master Studies for All Academic Disciplines",
+   "names": [
+    "DAAD Study Scholarships - Master Studies for All Academic Disciplines",
+    "DAAD Study Scholarships – Master's Studies"
+   ],
+   "provider": "DAAD / German Federal Foreign Office",
+   "country": "DE",
+   "study_levels": [
+    "taught_master",
+    "research_master"
+   ],
+   "urls": [
+    "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/?detail=50026200"
+   ],
+   "reserved": "The provider redirects to an interim site that is kept for the held-out evaluation.",
+   "sites": [
+    "www2.daad.de"
+   ]
+  },
+  {
+   "id": "daad-study-scholarships-for-stem-disciplines",
+   "name": "DAAD Study Scholarships for STEM Disciplines",
+   "names": [
+    "DAAD Study Scholarships for STEM Disciplines"
+   ],
+   "provider": "DAAD",
+   "country": "DE",
+   "study_levels": [
+    "taught_master",
+    "research_master"
+   ],
+   "urls": [
+    "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/?detail=57742130"
+   ],
+   "reserved": "The provider redirects to an interim site that is kept for the held-out evaluation.",
+   "sites": [
+    "www2.daad.de"
+   ]
+  },
+  {
+   "id": "greek-ministry-of-foreign-affairs-scholarships",
+   "name": "Greek Ministry of Foreign Affairs Scholarships",
+   "names": [
+    "Greek Ministry of Foreign Affairs Scholarships"
+   ],
+   "provider": "Hellenic Ministry of Foreign Affairs",
+   "country": "GR",
+   "study_levels": [
+    "bachelor",
+    "taught_master",
+    "research_master",
+    "doctoral"
+   ],
+   "urls": [
+    "https://www.mfa.gr/en/granting-of-fifty-50-scholarships-for-undergraduate-and-postgraduate-studies-in-greek-universities-for-the-academic-year-2026-2027/"
+   ],
+   "sites": [
+    "mfa.gr"
+   ]
+  },
+  {
+   "id": "stipendium-hungaricum-sports-scholarship",
+   "name": "Stipendium Hungaricum Sports Scholarship",
+   "names": [
+    "Stipendium Hungaricum Sports Scholarship"
+   ],
+   "provider": "Government of Hungary",
+   "country": "HU",
+   "study_levels": [
+    "bachelor",
+    "taught_master",
+    "research_master",
+    "doctoral"
+   ],
+   "urls": [
+    "https://stipendiumhungaricum.hu/documents/sport/SHS_Call_for_Applications.pdf"
+   ],
+   "sites": [
+    "stipendiumhungaricum.hu"
+   ]
+  },
+  {
+   "id": "iccr-ayush-scholarship-scheme-for-south-east-asian-region",
+   "name": "ICCR AYUSH Scholarship Scheme for South East Asian Region",
+   "names": [
+    "ICCR AYUSH Scholarship Scheme for South East Asian Region"
+   ],
+   "provider": "Government of India (ICCR)",
+   "country": "IN",
+   "study_levels": [
+    "bachelor",
+    "taught_master",
+    "research_master",
+    "doctoral"
+   ],
+   "urls": [
+    "https://a2ascholarships.iccr.gov.in",
+    "https://iccr.gov.in/academics/scholarships/iccr-scholarship/iccr-scholarship-schemes"
+   ],
+   "sites": [
+    "iccr.gov.in"
+   ]
+  },
+  {
+   "id": "iccr-aid-to-sri-lanka-scholarship-scheme",
+   "name": "ICCR Aid to Sri Lanka Scholarship Scheme",
+   "names": [
+    "ICCR Aid to Sri Lanka Scholarship Scheme"
+   ],
+   "provider": "Government of India (ICCR)",
+   "country": "IN",
+   "study_levels": [
+    "bachelor",
+    "taught_master",
+    "research_master",
+    "doctoral"
+   ],
+   "urls": [
+    "https://a2ascholarships.iccr.gov.in",
+    "https://iccr.gov.in/academics/scholarships/iccr-scholarship/iccr-scholarship-schemes"
+   ],
+   "sites": [
+    "iccr.gov.in"
+   ]
+  },
+  {
+   "id": "iccr-atal-bihari-vajpayee-general-scholarship-scheme",
+   "name": "ICCR Atal Bihari Vajpayee General Scholarship Scheme",
+   "names": [
+    "ICCR Atal Bihari Vajpayee General Scholarship Scheme",
+    "ICCR General Scholarship Scheme",
+    "ICCR Atal Bihari Vajpayee Scholarship"
+   ],
+   "provider": "Government of India (ICCR)",
+   "country": "IN",
+   "study_levels": [
+    "bachelor",
+    "taught_master",
+    "research_master",
+    "doctoral"
+   ],
+   "urls": [
+    "https://a2ascholarships.iccr.gov.in",
+    "https://iccr.gov.in/academics/scholarships/iccr-scholarship/iccr-scholarship-schemes"
+   ],
+   "sites": [
+    "iccr.gov.in"
+   ]
+  },
+  {
+   "id": "iccr-dr-a-p-j-abdul-kalam-commonwealth-scholarship-scheme",
+   "name": "ICCR Dr. A.P.J. Abdul Kalam Commonwealth Scholarship Scheme",
+   "names": [
+    "ICCR Dr. A.P.J. Abdul Kalam Commonwealth Scholarship Scheme",
+    "ICCR Commonwealth Scholarship Scheme"
+   ],
+   "provider": "Government of India (ICCR)",
+   "country": "IN",
+   "study_levels": [
+    "bachelor",
+    "taught_master",
+    "research_master",
+    "doctoral"
+   ],
+   "urls": [
+    "https://a2ascholarships.iccr.gov.in",
+    "https://iccr.gov.in/academics/scholarships/iccr-scholarship/iccr-scholarship-schemes"
+   ],
+   "sites": [
+    "iccr.gov.in"
+   ]
+  },
+  {
+   "id": "iccr-dr-b-r-ambedkar-scholarship-scheme",
+   "name": "ICCR Dr. B.R. Ambedkar Scholarship Scheme",
+   "names": [
+    "ICCR Dr. B.R. Ambedkar Scholarship Scheme"
+   ],
+   "provider": "Government of India (ICCR)",
+   "country": "IN",
+   "study_levels": [
+    "bachelor",
+    "taught_master",
+    "research_master",
+    "doctoral"
+   ],
+   "urls": [
+    "https://a2ascholarships.iccr.gov.in",
+    "https://iccr.gov.in/academics/scholarships/iccr-scholarship/iccr-scholarship-schemes"
+   ],
+   "sites": [
+    "iccr.gov.in"
+   ]
+  },
+  {
+   "id": "iccr-dr-s-radhakrishnan-cultural-exchange-scholarship-scheme",
+   "name": "ICCR Dr. S. Radhakrishnan Cultural Exchange Scholarship Scheme",
+   "names": [
+    "ICCR Dr. S. Radhakrishnan Cultural Exchange Scholarship Scheme"
+   ],
+   "provider": "Government of India (ICCR)",
+   "country": "IN",
+   "study_levels": [
+    "bachelor",
+    "taught_master",
+    "research_master",
+    "doctoral"
+   ],
+   "urls": [
+    "https://a2ascholarships.iccr.gov.in",
+    "https://iccr.gov.in/academics/scholarships/iccr-scholarship/iccr-scholarship-schemes"
+   ],
+   "sites": [
+    "iccr.gov.in"
+   ]
+  },
+  {
+   "id": "iccr-india-africa-maitri-scholarship-scheme",
+   "name": "ICCR India-Africa Maitri Scholarship Scheme",
+   "names": [
+    "ICCR India-Africa Maitri Scholarship Scheme",
+    "ICCR Africa Scholarship Scheme"
+   ],
+   "provider": "Government of India (ICCR)",
+   "country": "IN",
+   "study_levels": [
+    "bachelor",
+    "taught_master",
+    "research_master",
+    "doctoral"
+   ],
+   "urls": [
+    "https://a2ascholarships.iccr.gov.in",
+    "https://audit.hciaccra.gov.in/public_files/assets/pdf/ghana_whatsnew_iccr_annex-2_030326.pdf"
+   ],
+   "sites": [
+    "hciaccra.gov.in",
+    "iccr.gov.in"
+   ]
+  },
+  {
+   "id": "iccr-quad-stem-scholarship-scheme",
+   "name": "ICCR Quad STEM Scholarship Scheme",
+   "names": [
+    "ICCR Quad STEM Scholarship Scheme"
+   ],
+   "provider": "Government of India (ICCR)",
+   "country": "IN",
+   "study_levels": [
+    "bachelor"
+   ],
+   "urls": [
+    "https://a2ascholarships.iccr.gov.in",
+    "https://iccr.gov.in/academics/scholarships/iccr-scholarship/iccr-scholarship-schemes"
+   ],
+   "sites": [
+    "iccr.gov.in"
+   ]
+  },
+  {
+   "id": "iccr-suborno-jayanti-scholarship-scheme",
+   "name": "ICCR Suborno Jayanti Scholarship Scheme",
+   "names": [
+    "ICCR Suborno Jayanti Scholarship Scheme"
+   ],
+   "provider": "Government of India (ICCR)",
+   "country": "IN",
+   "study_levels": [
+    "bachelor",
+    "taught_master",
+    "research_master",
+    "doctoral"
+   ],
+   "urls": [
+    "https://a2ascholarships.iccr.gov.in",
+    "https://iccr.gov.in/academics/scholarships/iccr-scholarship/iccr-scholarship-schemes"
+   ],
+   "sites": [
+    "iccr.gov.in"
+   ]
+  },
+  {
+   "id": "ireland-fellows-programme-africa",
+   "name": "Ireland Fellows Programme - Africa",
+   "names": [
+    "Ireland Fellows Programme - Africa"
+   ],
+   "provider": "Government of Ireland (Irish Aid)",
+   "country": "IE",
+   "study_levels": [
+    "taught_master",
+    "research_master"
+   ],
+   "urls": [
+    "https://www.ireland.ie/en/ireland-fellows-programme/applying-for-the-ireland-fellows-programme/ireland-fellows-africa/"
+   ],
+   "sites": [
+    "ireland.ie"
+   ]
+  },
+  {
+   "id": "ireland-fellows-programme-frank-ferguson-fellowship",
+   "name": "Ireland Fellows Programme - Frank Ferguson Fellowship",
+   "names": [
+    "Ireland Fellows Programme - Frank Ferguson Fellowship"
+   ],
+   "provider": "Government of Ireland (Irish Aid)",
+   "country": "IE",
+   "study_levels": [
+    "taught_master",
+    "research_master"
+   ],
+   "urls": [
+    "https://www.ireland.ie/en/ireland-fellows-programme/applying-for-the-ireland-fellows-programme/ireland-fellows-frank-ferguson/"
+   ],
+   "sites": [
+    "ireland.ie"
+   ]
+  },
+  {
+   "id": "ireland-fellows-programme-latin-america",
+   "name": "Ireland Fellows Programme - Latin America",
+   "names": [
+    "Ireland Fellows Programme - Latin America"
+   ],
+   "provider": "Government of Ireland (Irish Aid)",
+   "country": "IE",
+   "study_levels": [
+    "taught_master",
+    "research_master"
+   ],
+   "urls": [
+    "https://www.ireland.ie/en/ireland-fellows-programme/applying-for-the-ireland-fellows-programme/",
+    "https://api.ireland.ie/en/ireland-fellows-programme/applying-for-the-ireland-fellows-programme/"
+   ],
+   "sites": [
+    "ireland.ie"
+   ]
+  },
+  {
+   "id": "ireland-fellows-programme-palestine",
+   "name": "Ireland Fellows Programme - Palestine",
+   "names": [
+    "Ireland Fellows Programme - Palestine"
+   ],
+   "provider": "Government of Ireland (Irish Aid)",
+   "country": "IE",
+   "study_levels": [
+    "taught_master",
+    "research_master"
+   ],
+   "urls": [
+    "https://www.ireland.ie/en/ireland-fellows-programme/applying-for-the-ireland-fellows-programme/",
+    "https://api.ireland.ie/en/ireland-fellows-programme/applying-for-the-ireland-fellows-programme/"
+   ],
+   "sites": [
+    "ireland.ie"
+   ]
+  },
+  {
+   "id": "ireland-fellows-programme-roger-casement-fellowship",
+   "name": "Ireland Fellows Programme - Roger Casement Fellowship",
+   "names": [
+    "Ireland Fellows Programme - Roger Casement Fellowship"
+   ],
+   "provider": "Government of Ireland (Irish Aid)",
+   "country": "IE",
+   "study_levels": [
+    "taught_master",
+    "research_master"
+   ],
+   "urls": [
+    "https://www.ireland.ie/en/ireland-fellows-programme/applying-for-the-ireland-fellows-programme/ireland-fellows-roger-casement/"
+   ],
+   "sites": [
+    "ireland.ie"
+   ]
+  },
+  {
+   "id": "ireland-fellows-programme-sean-macbride-fellowship",
+   "name": "Ireland Fellows Programme - Sean MacBride Fellowship",
+   "names": [
+    "Ireland Fellows Programme - Sean MacBride Fellowship"
+   ],
+   "provider": "Government of Ireland (Irish Aid)",
+   "country": "IE",
+   "study_levels": [
+    "taught_master",
+    "research_master"
+   ],
+   "urls": [
+    "https://www.ireland.ie/en/ireland-fellows-programme/applying-for-the-ireland-fellows-programme/ireland-fellows-sean-macbride/"
+   ],
+   "sites": [
+    "ireland.ie"
+   ]
+  },
+  {
+   "id": "ireland-fellows-programme-small-island-developing-states",
+   "name": "Ireland Fellows Programme - Small Island Developing States",
+   "names": [
+    "Ireland Fellows Programme - Small Island Developing States"
+   ],
+   "provider": "Government of Ireland (Irish Aid)",
+   "country": "IE",
+   "study_levels": [
+    "taught_master",
+    "research_master"
+   ],
+   "urls": [
+    "https://www.ireland.ie/en/ireland-fellows-programme/applying-for-the-ireland-fellows-programme/ireland-fellows-sids/"
+   ],
+   "sites": [
+    "ireland.ie"
+   ]
+  },
+  {
+   "id": "ireland-fellows-programme-vietnam-laos-and-cambodia",
+   "name": "Ireland Fellows Programme - Vietnam, Laos and Cambodia",
+   "names": [
+    "Ireland Fellows Programme - Vietnam, Laos and Cambodia"
+   ],
+   "provider": "Government of Ireland (Irish Aid)",
+   "country": "IE",
+   "study_levels": [
+    "taught_master",
+    "research_master"
+   ],
+   "urls": [
+    "https://www.ireland.ie/en/ireland-fellows-programme/applying-for-the-ireland-fellows-programme/",
+    "https://api.ireland.ie/en/ireland-fellows-programme/applying-for-the-ireland-fellows-programme/"
+   ],
+   "sites": [
+    "ireland.ie"
+   ]
+  },
+  {
+   "id": "kader-asmal-fellowship-programme",
+   "name": "Kader Asmal Fellowship Programme",
+   "names": [
+    "Kader Asmal Fellowship Programme"
+   ],
+   "provider": "Embassy of Ireland, South Africa",
+   "country": "IE",
+   "study_levels": [
+    "taught_master",
+    "research_master"
+   ],
+   "urls": [
+    "https://assets.ireland.ie/documents/IrelandFellows_KaderAsmalGuidanceNote.pdf"
+   ],
+   "sites": [
+    "ireland.ie"
+   ]
+  },
+  {
+   "id": "italian-government-maeci-scholarships",
+   "name": "Italian Government (MAECI) Scholarships",
+   "names": [
+    "Italian Government (MAECI) Scholarships",
+    "MAECI Government Scholarships"
+   ],
+   "provider": "Ministry of Foreign Affairs and International Cooperation",
+   "country": "IT",
+   "study_levels": [
+    "taught_master",
+    "research_master",
+    "doctoral"
+   ],
+   "urls": [
+    "https://studyinitaly.esteri.it/",
+    "https://www.esteri.it/wp-content/uploads/2026/03/Bando-26-27-ENG.pdf",
+    "https://studyinitaly.esteri.it/en/call-for-procedure"
+   ],
+   "sites": [
+    "esteri.it"
+   ]
+  },
+  {
+   "id": "mext-scholarship-university-recommendation-special-selection",
+   "name": "MEXT Scholarship - University Recommendation (Special Selection)",
+   "names": [
+    "MEXT Scholarship - University Recommendation (Special Selection)"
+   ],
+   "provider": "Government of Japan (MEXT)",
+   "country": "JP",
+   "study_levels": [
+    "bachelor",
+    "taught_master",
+    "research_master",
+    "doctoral"
+   ],
+   "urls": [
+    "https://www.mext.go.jp/content/20261209-mxt-kotokoku01-000053940_02.pdf"
+   ],
+   "sites": [
+    "mext.go.jp"
+   ]
+  },
+  {
+   "id": "mexican-government-excellence-scholarships-for-foreigners",
+   "name": "Mexican Government Excellence Scholarships for Foreigners",
+   "names": [
+    "Mexican Government Excellence Scholarships for Foreigners"
+   ],
+   "provider": "Ministry of Foreign Affairs (AMEXCID)",
+   "country": "MX",
+   "study_levels": [
+    "taught_master",
+    "research_master",
+    "doctoral"
+   ],
+   "urls": [
+    "https://embamex.sre.gob.mx/belgica/en/vermas/595-merit-scholarships-from-the-mexican-government-for-foreigners-2025"
+   ],
+   "sites": [
+    "sre.gob.mx"
+   ]
+  },
+  {
+   "id": "oas-academic-scholarship-program",
+   "name": "OAS Academic Scholarship Program",
+   "names": [
+    "OAS Academic Scholarship Program"
+   ],
+   "provider": "Organization of American States",
+   "country": "XX",
+   "study_levels": [
+    "bachelor",
+    "taught_master",
+    "research_master",
+    "doctoral"
+   ],
+   "urls": [
+    "https://www.oas.org/en/scholarships/",
+    "https://www.oas.org/en/scholarships/regularprogram.asp"
+   ],
+   "sites": [
+    "oas.org"
+   ]
+  },
+  {
+   "id": "russian-government-quota-scholarship",
+   "name": "Russian Government Quota Scholarship",
+   "names": [
+    "Russian Government Quota Scholarship",
+    "Russian Government Education Quota"
+   ],
+   "provider": "Government of the Russian Federation",
+   "country": "RU",
+   "study_levels": [
+    "bachelor",
+    "taught_master",
+    "research_master",
+    "doctoral"
+   ],
+   "urls": [
+    "https://education-in-russia.com/"
+   ],
+   "sites": [
+    "education-in-russia.com"
+   ]
+  },
+  {
+   "id": "saudi-government-scholarship-for-international-students",
+   "name": "Saudi Government Scholarship for International Students",
+   "names": [
+    "Saudi Government Scholarship for International Students",
+    "Saudi Government External Scholarships"
+   ],
+   "provider": "Ministry of Education, Saudi Arabia",
+   "country": "SA",
+   "study_levels": [
+    "bachelor",
+    "taught_master",
+    "research_master",
+    "doctoral"
+   ],
+   "urls": [
+    "https://studyinsaudi.moe.gov.sa/"
+   ],
+   "sites": [
+    "moe.gov.sa"
+   ]
+  },
+  {
+   "id": "slovak-bilateral-scholarships",
+   "name": "Slovak Bilateral Scholarships",
+   "names": [
+    "Slovak Bilateral Scholarships",
+    "Government Bilateral Scholarships"
+   ],
+   "provider": "Ministry of Education, Research, Development and Youth",
+   "country": "SK",
+   "study_levels": [
+    "bachelor",
+    "taught_master",
+    "research_master"
+   ],
+   "urls": [
+    "https://www.minedu.sk/scholarships-offered-within-the-framework-of-bilateral-programs-of-cooperation-for-20262027",
+    "https://www.minedu.sk/data/att/b40/34776.b2a337.pdf"
+   ],
+   "sites": [
+    "minedu.sk"
+   ]
+  },
+  {
+   "id": "swedish-institute-scholarship-for-global-professionals",
+   "name": "Swedish Institute Scholarship for Global Professionals",
+   "names": [
+    "Swedish Institute Scholarship for Global Professionals",
+    "SI Scholarship for Global Professionals"
+   ],
+   "provider": "Swedish Institute (public agency)",
+   "country": "SE",
+   "study_levels": [
+    "taught_master",
+    "research_master"
+   ],
+   "urls": [
+    "https://si.se/en/apply/scholarships/swedish-institute-scholarships-for-global-professionals/"
+   ],
+   "sites": [
+    "si.se"
+   ]
+  },
+  {
+   "id": "moe-taiwan-scholarship",
+   "name": "MOE Taiwan Scholarship",
+   "names": [
+    "MOE Taiwan Scholarship"
+   ],
+   "provider": "Ministry of Education",
+   "country": "TW",
+   "study_levels": [
+    "bachelor",
+    "taught_master",
+    "research_master",
+    "doctoral"
+   ],
+   "urls": [
+    "https://tafs.mofa.gov.tw/SchDetailed.aspx?loc=en&ItemId=18",
+    "https://taiwanscholarship.moe.gov.tw",
+    "https://taiwanscholarship.moe.gov.tw/web/index.aspx"
+   ],
+   "sites": [
+    "moe.gov.tw",
+    "mofa.gov.tw"
+   ]
+  },
+  {
+   "id": "mofa-taiwan-fellowship",
+   "name": "MOFA Taiwan Fellowship",
+   "names": [
+    "MOFA Taiwan Fellowship"
+   ],
+   "provider": "Ministry of Foreign Affairs",
+   "country": "TW",
+   "study_levels": [
+    "doctoral"
+   ],
+   "urls": [
+    "https://www.taiwanembassy.org/usnyc_en/post/9571.html",
+    "https://taiwanfellowship.ncl.edu.tw/eng/index.aspx"
+   ],
+   "sites": [
+    "ncl.edu.tw",
+    "taiwanembassy.org"
+   ]
+  },
+  {
+   "id": "mofa-taiwan-scholarship",
+   "name": "MOFA Taiwan Scholarship",
+   "names": [
+    "MOFA Taiwan Scholarship"
+   ],
+   "provider": "Ministry of Foreign Affairs",
+   "country": "TW",
+   "study_levels": [
+    "bachelor",
+    "taught_master",
+    "research_master",
+    "doctoral"
+   ],
+   "urls": [
+    "https://en.mofa.gov.tw/cp.aspx?n=1325"
+   ],
+   "sites": [
+    "mofa.gov.tw"
+   ]
+  },
+  {
+   "id": "taiwanicdf-higher-education-scholarship",
+   "name": "TaiwanICDF Higher Education Scholarship",
+   "names": [
+    "TaiwanICDF Higher Education Scholarship",
+    "TaiwanICDF Scholarship"
+   ],
+   "provider": "International Cooperation and Development Fund",
+   "country": "TW",
+   "study_levels": [
+    "bachelor",
+    "taught_master",
+    "research_master",
+    "doctoral"
+   ],
+   "urls": [
+    "https://www.icdf.org.tw/wSite/np?ctNode=31561&mp=2",
+    "https://www.icdf.org.tw",
+    "https://www.icdf.org.tw/wSite/DownloadFile?type=attach&file=f1796733757690.pdf&realname=2027+TaiwanICDF+Scholarship+Application+Guidebook_v2.pdf",
+    "https://www.icdf.org.tw/wSite/ct?xItem=12505&ctNode=30316&mp=2"
+   ],
+   "sites": [
+    "icdf.org.tw"
+   ]
+  },
+  {
+   "id": "fulbright-u-s-student-program",
+   "name": "Fulbright U.S. Student Program",
+   "names": [
+    "Fulbright U.S. Student Program"
+   ],
+   "provider": "Fulbright",
+   "country": "XX",
+   "study_levels": [
+    "taught_master",
+    "research_master",
+    "doctoral"
+   ],
+   "urls": [
+    "https://us.fulbrightonline.org/about/fulbright-us-student-program",
+    "https://us.fulbrightonline.org/",
+    "https://us.fulbrightonline.org/about/types-of-awards/study-research",
+    "https://us.fulbrightonline.org/countries/sub-saharan-africa/malawi/1560"
+   ],
+   "sites": [
+    "us.fulbrightonline.org"
+   ]
+  },
+  {
+   "id": "pan-african-university-scholarships",
+   "name": "Pan African University Scholarships",
+   "names": [
+    "Pan African University Scholarships"
+   ],
+   "provider": "African Union Commission",
+   "country": "XX",
+   "study_levels": [
+    "taught_master",
+    "research_master",
+    "doctoral"
+   ],
+   "urls": [
+    "https://pau-au.africa/news-events/news/news-detail?tx_news_pi1%5Baction%5D=detail&tx_news_pi1%5Bcontroller%5D=News&tx_news_pi1%5Bnews%5D=578&cHash=1f91429bbbecb69cf54c6a8c35ba1df3",
+    "https://pau-au.africa",
+    "https://pau-au.africa/scholarships",
+    "https://pau-au.africa/admissions"
+   ],
+   "sites": [
+    "pau-au.africa"
+   ]
+  },
+  {
+   "id": "government-scholarships-for-international-students",
+   "name": "Government Scholarships for International Students",
+   "names": [
+    "Government Scholarships for International Students"
+   ],
+   "provider": "Ministry of Higher Education",
+   "country": "DZ",
+   "study_levels": [
+    "bachelor",
+    "taught_master",
+    "research_master",
+    "doctoral"
+   ],
+   "urls": [
+    "https://www.mesrs.dz/"
+   ],
+   "sites": [
+    "mesrs.dz"
+   ]
+  },
+  {
+   "id": "australia-awards-pacific-scholarships",
+   "name": "Australia Awards Pacific Scholarships",
+   "names": [
+    "Australia Awards Pacific Scholarships"
+   ],
+   "provider": "DFAT",
+   "country": "AU",
+   "study_levels": [
+    "bachelor",
+    "taught_master",
+    "research_master"
+   ],
+   "urls": [
+    "https://www.dfat.gov.au/",
+    "https://www.australiaawardspacific.org/"
+   ],
+   "sites": [
+    "australiaawardspacific.org",
+    "dfat.gov.au"
+   ]
+  },
+  {
+   "id": "australia-for-asean-scholarships",
+   "name": "Australia for ASEAN Scholarships",
+   "names": [
+    "Australia for ASEAN Scholarships"
+   ],
+   "provider": "DFAT",
+   "country": "AU",
+   "study_levels": [
+    "taught_master",
+    "research_master"
+   ],
+   "urls": [
+    "https://www.dfat.gov.au/",
+    "https://asean.mission.gov.au/aesn/AustraliaforASEANScholarships.html"
+   ],
+   "sites": [
+    "dfat.gov.au",
+    "mission.gov.au"
+   ]
+  },
+  {
+   "id": "research-training-program-rtp",
+   "name": "Research Training Program (RTP)",
+   "names": [
+    "Research Training Program (RTP)"
+   ],
+   "provider": "Australian Government Department of Education",
+   "country": "AU",
+   "study_levels": [
+    "taught_master",
+    "research_master",
+    "doctoral"
+   ],
+   "urls": [
+    "https://www.education.gov.au/research-block-grants/research-training-program"
+   ],
+   "sites": [
+    "education.gov.au"
+   ]
+  },
+  {
+   "id": "prime-minister-s-education-assistance-trust-scholarships",
+   "name": "Prime Minister's Education Assistance Trust Scholarships",
+   "names": [
+    "Prime Minister's Education Assistance Trust Scholarships"
+   ],
+   "provider": "PMEAT",
+   "country": "BD",
+   "study_levels": [
+    "bachelor",
+    "taught_master",
+    "research_master"
+   ],
+   "urls": [
+    "https://www.pmeat.gov.bd/"
+   ],
+   "sites": [
+    "pmeat.gov.bd"
+   ]
+  },
+  {
+   "id": "government-undergraduate-scholarships",
+   "name": "Government Undergraduate Scholarships",
+   "names": [
+    "Government Undergraduate Scholarships"
+   ],
+   "provider": "Ministry of Education",
+   "country": "XX",
+   "study_levels": [
+    "bachelor"
+   ],
+   "urls": [
+    "https://www.education.gov.bt/"
+   ],
+   "sites": [
+    "education.gov.bt"
+   ]
+  },
+  {
+   "id": "bulgarian-government-scholarships",
+   "name": "Bulgarian Government Scholarships",
+   "names": [
+    "Bulgarian Government Scholarships"
+   ],
+   "provider": "Ministry of Education and Science",
+   "country": "BG",
+   "study_levels": [
+    "bachelor",
+    "taught_master",
+    "research_master",
+    "doctoral"
+   ],
+   "urls": [
+    "https://www.mon.bg",
+    "https://www.mon.bg/en/",
+    "https://www.mon.bg/obshtestvo/stipendii/"
+   ],
+   "sites": [
+    "mon.bg"
+   ]
+  },
+  {
+   "id": "juan-gomez-millas-international-scholarship",
+   "name": "Juan Gómez Millas International Scholarship",
+   "names": [
+    "Juan Gómez Millas International Scholarship"
+   ],
+   "provider": "Ministry of Education",
+   "country": "CL",
+   "study_levels": [
+    "bachelor"
+   ],
+   "urls": [
+    "https://www.mineduc.cl/",
+    "https://portal.beneficiosestudiantiles.cl/becas/beca-juan-gomez-millas-para-estudiantes-extranjeros"
+   ],
+   "sites": [
+    "beneficiosestudiantiles.cl",
+    "mineduc.cl"
+   ]
+  },
+  {
+   "id": "beijing-government-scholarship",
+   "name": "Beijing Government Scholarship",
+   "names": [
+    "Beijing Government Scholarship"
+   ],
+   "provider": "Beijing Government",
+   "country": "CN",
+   "study_levels": [
+    "bachelor",
+    "taught_master",
+    "research_master",
+    "doctoral"
+   ],
+   "urls": [
+    "https://english.beijing.gov.cn/",
+    "https://english.beijing.gov.cn/studyinginbeijing/scholarships/"
+   ],
+   "sites": [
+    "beijing.gov.cn"
+   ]
+  },
+  {
+   "id": "chinese-government-scholarship-pif-program",
+   "name": "Chinese Government Scholarship - PIF Program",
+   "names": [
+    "Chinese Government Scholarship - PIF Program"
+   ],
+   "provider": "CSC",
+   "country": "CN",
+   "study_levels": [
+    "bachelor",
+    "taught_master",
+    "research_master",
+    "doctoral"
+   ],
+   "urls": [
+    "https://www.campuschina.org"
+   ],
+   "sites": [
+    "campuschina.org",
+    "csc.edu.cn"
+   ]
+  },
+  {
+   "id": "international-chinese-language-teachers-scholarship",
+   "name": "International Chinese Language Teachers Scholarship",
+   "names": [
+    "International Chinese Language Teachers Scholarship"
+   ],
+   "provider": "Chinese.cn",
+   "country": "CN",
+   "study_levels": [
+    "bachelor",
+    "taught_master",
+    "research_master"
+   ],
+   "urls": [
+    "https://www.chinese.cn/",
+    "https://www.chinese.cn/page/#/pcpage/project_detail",
+    "https://cis.chinese.cn/"
+   ],
+   "sites": [
+    "chinese.cn"
+   ]
+  },
+  {
+   "id": "croatian-bilateral-scholarships",
+   "name": "Croatian Bilateral Scholarships",
+   "names": [
+    "Croatian Bilateral Scholarships",
+    "Bilateral Scholarships"
+   ],
+   "provider": "Agency for Mobility and EU Programmes",
+   "country": "HR",
+   "study_levels": [
+    "taught_master",
+    "research_master"
+   ],
+   "urls": [
+    "https://www.ampeu.hr",
+    "https://www.ampeu.hr/en/bilateral-scholarships",
+    "https://en.ampeu.hr/open-calls/scholarships-of-the-republic-of-croatia-call-for-applications-for-the-academic-year-2026-2027"
+   ],
+   "sites": [
+    "ampeu.hr"
+   ]
+  },
+  {
+   "id": "tertiary-scholarships-and-loans-service-scholarships",
+   "name": "Tertiary Scholarships and Loans Service Scholarships",
+   "names": [
+    "Tertiary Scholarships and Loans Service Scholarships"
+   ],
+   "provider": "TSLS",
+   "country": "FJ",
+   "study_levels": [
+    "bachelor",
+    "taught_master",
+    "research_master"
+   ],
+   "urls": [
+    "https://tsls.com.fj/",
+    "https://tsls.com.fj/scholarships/"
+   ],
+   "sites": [
+    "tsls.com.fj"
+   ]
+  },
+  {
+   "id": "france-excellence-charpak",
+   "name": "France Excellence Charpak",
+   "names": [
+    "France Excellence Charpak"
+   ],
+   "provider": "Campus France India",
+   "country": "FR",
+   "study_levels": [
+    "taught_master",
+    "research_master"
+   ],
+   "urls": [
+    "https://www.inde.campusfrance.org/",
+    "https://www.inde.campusfrance.org/france-excellence-charpak-scholarship",
+    "https://www.inde.campusfrance.org/charpak-masters-scholarship",
+    "https://www.inde.campusfrance.org/charpak-master-s-scholarship"
+   ],
+   "sites": [
+    "campusfrance.org"
+   ]
+  },
+  {
+   "id": "france-excellence-major",
+   "name": "France Excellence Major",
+   "names": [
+    "France Excellence Major"
+   ],
+   "provider": "AEFE",
+   "country": "FR",
+   "study_levels": [
+    "bachelor",
+    "taught_master",
+    "research_master"
+   ],
+   "urls": [
+    "https://www.aefe.fr/",
+    "https://www.aefe.fr/vie-scolaire/bourses/bourses-dexcellence-major",
+    "https://aefe.gouv.fr/fr/enseignement-francais/poursuite-des-etudes-dans-le-superieur/devenir-boursier-france-excellence-major"
+   ],
+   "sites": [
+    "aefe.fr",
+    "aefe.gouv.fr"
+   ]
+  },
+  {
+   "id": "daad-architecture-study-scholarships",
+   "name": "DAAD Architecture Study Scholarships",
+   "names": [
+    "DAAD Architecture Study Scholarships"
+   ],
+   "provider": "DAAD",
+   "country": "DE",
+   "study_levels": [
+    "taught_master",
+    "research_master"
+   ],
+   "urls": [
+    "https://www.daad.de/"
+   ],
+   "reserved": "The provider redirects to an interim site that is kept for the held-out evaluation.",
+   "sites": [
+    "daad.de"
+   ]
+  },
+  {
+   "id": "daad-fine-art-design-and-film-scholarships",
+   "name": "DAAD Fine Art, Design and Film Scholarships",
+   "names": [
+    "DAAD Fine Art, Design and Film Scholarships"
+   ],
+   "provider": "DAAD",
+   "country": "DE",
+   "study_levels": [
+    "taught_master",
+    "research_master"
+   ],
+   "urls": [
+    "https://www.daad.de/"
+   ],
+   "reserved": "The provider redirects to an interim site that is kept for the held-out evaluation.",
+   "sites": [
+    "daad.de"
+   ]
+  },
+  {
+   "id": "daad-in-country-in-region-scholarships",
+   "name": "DAAD In-Country/In-Region Scholarships",
+   "names": [
+    "DAAD In-Country/In-Region Scholarships"
+   ],
+   "provider": "DAAD",
+   "country": "DE",
+   "study_levels": [
+    "taught_master",
+    "research_master",
+    "doctoral"
+   ],
+   "urls": [
+    "https://www.daad.de/"
+   ],
+   "reserved": "The provider redirects to an interim site that is kept for the held-out evaluation.",
+   "sites": [
+    "daad.de"
+   ]
+  },
+  {
+   "id": "daad-music-study-scholarships",
+   "name": "DAAD Music Study Scholarships",
+   "names": [
+    "DAAD Music Study Scholarships"
+   ],
+   "provider": "DAAD",
+   "country": "DE",
+   "study_levels": [
+    "taught_master",
+    "research_master"
+   ],
+   "urls": [
+    "https://www.daad.de/"
+   ],
+   "reserved": "The provider redirects to an interim site that is kept for the held-out evaluation.",
+   "sites": [
+    "daad.de"
+   ]
+  },
+  {
+   "id": "daad-performing-arts-scholarships",
+   "name": "DAAD Performing Arts Scholarships",
+   "names": [
+    "DAAD Performing Arts Scholarships"
+   ],
+   "provider": "DAAD",
+   "country": "DE",
+   "study_levels": [
+    "taught_master",
+    "research_master"
+   ],
+   "urls": [
+    "https://www.daad.de/"
+   ],
+   "reserved": "The provider redirects to an interim site that is kept for the held-out evaluation.",
+   "sites": [
+    "daad.de"
+   ]
+  },
+  {
+   "id": "government-foreign-scholarships",
+   "name": "Government Foreign Scholarships",
+   "names": [
+    "Government Foreign Scholarships"
+   ],
+   "provider": "Scholarships Secretariat",
+   "country": "XX",
+   "study_levels": [
+    "bachelor",
+    "taught_master",
+    "research_master",
+    "doctoral"
+   ],
+   "urls": [
+    "https://scholarships.gov.gh/",
+    "https://scholarships.gov.gh/foreign"
+   ],
+   "sites": [
+    "scholarships.gov.gh"
+   ]
+  },
+  {
+   "id": "government-local-tertiary-scholarships",
+   "name": "Government Local Tertiary Scholarships",
+   "names": [
+    "Government Local Tertiary Scholarships"
+   ],
+   "provider": "Scholarships Secretariat",
+   "country": "GH",
+   "study_levels": [
+    "bachelor",
+    "taught_master",
+    "research_master"
+   ],
+   "urls": [
+    "https://scholarships.gov.gh/",
+    "https://scholarships.gov.gh/local-tertiary/"
+   ],
+   "sites": [
+    "scholarships.gov.gh"
+   ]
+  },
+  {
+   "id": "iky-scholarships-for-foreign-nationals",
+   "name": "IKY Scholarships for Foreign Nationals",
+   "names": [
+    "IKY Scholarships for Foreign Nationals",
+    "State Scholarships Foundation Scholarships"
+   ],
+   "provider": "State Scholarships Foundation (IKY)",
+   "country": "GR",
+   "study_levels": [
+    "taught_master",
+    "research_master",
+    "doctoral"
+   ],
+   "urls": [
+    "https://www.iky.gr/en/scholarships/",
+    "https://www.iky.gr/en/",
+    "https://www.iky.gr"
+   ],
+   "sites": [
+    "iky.gr"
+   ]
+  },
+  {
+   "id": "central-sector-scholarship-scheme",
+   "name": "Central Sector Scholarship Scheme",
+   "names": [
+    "Central Sector Scholarship Scheme"
+   ],
+   "provider": "National Scholarship Portal",
+   "country": "IN",
+   "study_levels": [
+    "bachelor",
+    "taught_master",
+    "research_master"
+   ],
+   "urls": [
+    "https://scholarships.gov.in/",
+    "https://www.education.gov.in/scholarships"
+   ],
+   "sites": [
+    "education.gov.in",
+    "scholarships.gov.in"
+   ]
+  },
+  {
+   "id": "inspire-scholarship-for-higher-education",
+   "name": "INSPIRE Scholarship for Higher Education",
+   "names": [
+    "INSPIRE Scholarship for Higher Education"
+   ],
+   "provider": "INSPIRE",
+   "country": "IN",
+   "study_levels": [
+    "bachelor",
+    "taught_master",
+    "research_master"
+   ],
+   "urls": [
+    "https://online-inspire.gov.in/",
+    "https://online-inspire.gov.in/Account/INSPIREProgram"
+   ],
+   "sites": [
+    "online-inspire.gov.in"
+   ]
+  },
+  {
+   "id": "national-overseas-scholarship",
+   "name": "National Overseas Scholarship",
+   "names": [
+    "National Overseas Scholarship"
+   ],
+   "provider": "NOS",
+   "country": "XX",
+   "study_levels": [
+    "taught_master",
+    "research_master",
+    "doctoral"
+   ],
+   "urls": [
+    "https://nosmsje.gov.in/"
+   ],
+   "sites": [
+    "nosmsje.gov.in"
+   ]
+  },
+  {
+   "id": "national-overseas-scholarship-for-st-students",
+   "name": "National Overseas Scholarship for ST Students",
+   "names": [
+    "National Overseas Scholarship for ST Students"
+   ],
+   "provider": "Tribal Affairs",
+   "country": "XX",
+   "study_levels": [
+    "taught_master",
+    "research_master",
+    "doctoral"
+   ],
+   "urls": [
+    "https://overseas.tribal.gov.in/"
+   ],
+   "sites": [
+    "tribal.gov.in"
+   ]
+  },
+  {
+   "id": "prime-minister-s-research-fellowship",
+   "name": "Prime Minister's Research Fellowship",
+   "names": [
+    "Prime Minister's Research Fellowship"
+   ],
+   "provider": "PMRF",
+   "country": "IN",
+   "study_levels": [
+    "doctoral"
+   ],
+   "urls": [
+    "https://www.pmrf.in/",
+    "https://www.pmrf.in/about"
+   ],
+   "sites": [
+    "pmrf.in"
+   ]
+  },
+  {
+   "id": "indonesian-education-scholarship-bpi",
+   "name": "Indonesian Education Scholarship (BPI)",
+   "names": [
+    "Indonesian Education Scholarship (BPI)"
+   ],
+   "provider": "BPI",
+   "country": "XX",
+   "study_levels": [
+    "bachelor",
+    "taught_master",
+    "research_master",
+    "doctoral"
+   ],
+   "urls": [
+    "https://beasiswa.kemdikbud.go.id/",
+    "https://beasiswa.kemdiktisaintek.go.id/"
+   ],
+   "sites": [
+    "kemdikbud.go.id",
+    "kemdiktisaintek.go.id"
+   ]
+  },
+  {
+   "id": "lpdp-scholarship",
+   "name": "LPDP Scholarship",
+   "names": [
+    "LPDP Scholarship"
+   ],
+   "provider": "LPDP",
+   "country": "XX",
+   "study_levels": [
+    "taught_master",
+    "research_master",
+    "doctoral"
+   ],
+   "urls": [
+    "https://lpdp.kemenkeu.go.id/",
+    "https://lpdp.kemenkeu.go.id/beasiswa/umum"
+   ],
+   "sites": [
+    "kemenkeu.go.id"
+   ]
+  },
+  {
+   "id": "adbjapan-scholarship-program",
+   "name": "ADB–Japan Scholarship Program",
+   "names": [
+    "ADB–Japan Scholarship Program"
+   ],
+   "provider": "Asian Development Bank",
+   "country": "XX",
+   "study_levels": [
+    "taught_master",
+    "research_master",
+    "doctoral"
+   ],
+   "urls": [
+    "https://www.adb.org/",
+    "https://www.adb.org/work-with-us/careers/japan-scholarship-program",
+    "https://www.adb.org/what-we-do/funds/japan-scholarship-program"
+   ],
+   "sites": [
+    "adb.org"
+   ]
+  },
+  {
+   "id": "isdb-master-s-scholarship",
+   "name": "IsDB Master's Scholarship",
+   "names": [
+    "IsDB Master's Scholarship"
+   ],
+   "provider": "IsDB",
+   "country": "XX",
+   "study_levels": [
+    "taught_master",
+    "research_master"
+   ],
+   "urls": [
+    "https://www.isdb.org/scholarships",
+    "https://www.isdb.org/scholarship-programmes"
+   ],
+   "sites": [
+    "isdb.org"
+   ]
+  },
+  {
+   "id": "isdb-merit-scholarship-for-high-technology",
+   "name": "IsDB Merit Scholarship for High Technology",
+   "names": [
+    "IsDB Merit Scholarship for High Technology"
+   ],
+   "provider": "IsDB",
+   "country": "XX",
+   "study_levels": [
+    "doctoral"
+   ],
+   "urls": [
+    "https://www.isdb.org/scholarships"
+   ],
+   "sites": [
+    "isdb.org"
+   ]
+  },
+  {
+   "id": "islamic-development-bank-undergraduate-scholarship",
+   "name": "Islamic Development Bank Undergraduate Scholarship",
+   "names": [
+    "Islamic Development Bank Undergraduate Scholarship"
+   ],
+   "provider": "IsDB",
+   "country": "XX",
+   "study_levels": [
+    "bachelor"
+   ],
+   "urls": [
+    "https://www.isdb.org/scholarships"
+   ],
+   "sites": [
+    "isdb.org"
+   ]
+  },
+  {
+   "id": "israel-mfa-scholarships",
+   "name": "Israel MFA Scholarships",
+   "names": [
+    "Israel MFA Scholarships",
+    "Israeli Government MFA Scholarships"
+   ],
+   "provider": "Israeli Ministry of Foreign Affairs",
+   "country": "IL",
+   "study_levels": [
+    "taught_master",
+    "research_master",
+    "doctoral"
+   ],
+   "urls": [
+    "https://www.gov.il",
+    "https://www.gov.il/en/pages/mfa-scholarships",
+    "https://www.gov.il/en/departments/general/mfa-scholarships-for-foreign-students"
+   ],
+   "sites": [
+    "gov.il"
+   ]
+  },
+  {
+   "id": "invest-your-talent-in-italy",
+   "name": "Invest Your Talent in Italy",
+   "names": [
+    "Invest Your Talent in Italy"
+   ],
+   "provider": "Official programme",
+   "country": "IT",
+   "study_levels": [
+    "taught_master",
+    "research_master"
+   ],
+   "urls": [
+    "https://investyourtalentapplication.esteri.it/",
+    "https://investyourtalentapplication.esteri.it/SitoInvestYourTalentApplication/progetto.asp"
+   ],
+   "sites": [
+    "esteri.it"
+   ]
+  },
+  {
+   "id": "jasso-honors-scholarship",
+   "name": "JASSO Honors Scholarship",
+   "names": [
+    "JASSO Honors Scholarship"
+   ],
+   "provider": "JASSO",
+   "country": "JP",
+   "study_levels": [
+    "bachelor",
+    "taught_master",
+    "research_master",
+    "doctoral"
+   ],
+   "urls": [
+    "https://www.jasso.go.jp/en/ryugaku/scholarship_j/shoreihi/index.html",
+    "https://www.studyinjapan.go.jp/en/planning/scholarships/jasso-scholarships/honors.html",
+    "https://www.jasso.go.jp/en/"
+   ],
+   "sites": [
+    "jasso.go.jp",
+    "studyinjapan.go.jp"
+   ]
+  },
+  {
+   "id": "jica-abe-initiative",
+   "name": "JICA ABE Initiative",
+   "names": [
+    "JICA ABE Initiative"
+   ],
+   "provider": "JICA",
+   "country": "JP",
+   "study_levels": [
+    "taught_master",
+    "research_master"
+   ],
+   "urls": [
+    "https://www.jica.go.jp/english/",
+    "https://www.jica.go.jp/english/activities/schemes/training/abe_initiative/index.html",
+    "https://www.jica.go.jp/english/our_work/types_of_assistance/tech/acceptance/training/abe/index.html",
+    "https://www.jica.go.jp/english/overseas/tunisia/activities/abe.html"
+   ],
+   "sites": [
+    "jica.go.jp"
+   ]
+  },
+  {
+   "id": "jica-sdgs-global-leadership-program",
+   "name": "JICA SDGs Global Leadership Program",
+   "names": [
+    "JICA SDGs Global Leadership Program"
+   ],
+   "provider": "JICA",
+   "country": "JP",
+   "study_levels": [
+    "taught_master",
+    "research_master",
+    "doctoral"
+   ],
+   "urls": [
+    "https://www.jica.go.jp/english/",
+    "https://www.jica.go.jp/english/activities/schemes/training/sdgs/index.html"
+   ],
+   "sites": [
+    "jica.go.jp"
+   ]
+  },
+  {
+   "id": "japanese-grant-aid-for-human-resource-development-scholarship-jds",
+   "name": "Japanese Grant Aid for Human Resource Development Scholarship (JDS)",
+   "names": [
+    "Japanese Grant Aid for Human Resource Development Scholarship (JDS)"
+   ],
+   "provider": "JDS",
+   "country": "JP",
+   "study_levels": [
+    "taught_master",
+    "research_master",
+    "doctoral"
+   ],
+   "urls": [
+    "https://jds-scholarship.org/",
+    "https://jds-scholarship.org/about/index.html",
+    "https://www.jica.go.jp/kenya/english/office/others/jds.html"
+   ],
+   "sites": [
+    "jds-scholarship.org",
+    "jica.go.jp"
+   ]
+  },
+  {
+   "id": "bolashak-international-scholarship",
+   "name": "Bolashak International Scholarship",
+   "names": [
+    "Bolashak International Scholarship"
+   ],
+   "provider": "Bolashak",
+   "country": "XX",
+   "study_levels": [
+    "taught_master",
+    "research_master",
+    "doctoral"
+   ],
+   "urls": [
+    "https://bolashak.gov.kz/",
+    "https://bolashak.gov.kz/en"
+   ],
+   "sites": [
+    "bolashak.gov.kz"
+   ]
+  },
+  {
+   "id": "kazakhstan-government-scholarship-for-foreigners",
+   "name": "Kazakhstan Government Scholarship for Foreigners",
+   "names": [
+    "Kazakhstan Government Scholarship for Foreigners",
+    "Kazakhstan Government Scholarships for Foreign Citizens"
+   ],
+   "provider": "Government of Kazakhstan",
+   "country": "KZ",
+   "study_levels": [
+    "bachelor",
+    "taught_master",
+    "research_master",
+    "doctoral"
+   ],
+   "urls": [
+    "https://studyin.kz/"
+   ],
+   "sites": [
+    "studyin.kz"
+   ]
+  },
+  {
+   "id": "higher-education-government-scholarships",
+   "name": "Higher Education Government Scholarships",
+   "names": [
+    "Higher Education Government Scholarships"
+   ],
+   "provider": "Ministry of Education",
+   "country": "KE",
+   "study_levels": [
+    "bachelor"
+   ],
+   "urls": [
+    "https://www.universitiesfund.go.ke/",
+    "https://www.education.go.ke/",
+    "https://www.hef.co.ke/"
+   ],
+   "sites": [
+    "education.go.ke",
+    "hef.co.ke",
+    "universitiesfund.go.ke"
+   ]
+  },
+  {
+   "id": "ministry-of-higher-education-scholarships",
+   "name": "Ministry of Higher Education Scholarships",
+   "names": [
+    "Ministry of Higher Education Scholarships"
+   ],
+   "provider": "MOHE",
+   "country": "XX",
+   "study_levels": [
+    "bachelor",
+    "taught_master",
+    "research_master",
+    "doctoral"
+   ],
+   "urls": [
+    "https://www.mohe.edu.kw/"
+   ],
+   "sites": [
+    "mohe.edu.kw"
+   ]
+  },
+  {
+   "id": "lithuanian-state-scholarships",
+   "name": "Lithuanian State Scholarships",
+   "names": [
+    "Lithuanian State Scholarships"
+   ],
+   "provider": "Education Exchanges Support Foundation",
+   "country": "LT",
+   "study_levels": [
+    "taught_master",
+    "research_master"
+   ],
+   "urls": [
+    "https://studyin.lt/plan-your-studies/scholarships/",
+    "https://studyin.lt/scholarships/",
+    "https://stipendijos.lt/en/"
+   ],
+   "sites": [
+    "stipendijos.lt",
+    "studyin.lt"
+   ]
+  },
+  {
+   "id": "malaysian-technical-cooperation-programme-mtcp",
+   "name": "Malaysian Technical Cooperation Programme (MTCP)",
+   "names": [
+    "Malaysian Technical Cooperation Programme (MTCP)"
+   ],
+   "provider": "MTCP",
+   "country": "MY",
+   "study_levels": [
+    "taught_master",
+    "research_master"
+   ],
+   "urls": [
+    "https://mtcp.kln.gov.my/",
+    "https://mtcp.kln.gov.my/scholarships"
+   ],
+   "sites": [
+    "kln.gov.my"
+   ]
+  },
+  {
+   "id": "mybrain-2-0",
+   "name": "MyBrain 2.0",
+   "names": [
+    "MyBrain 2.0"
+   ],
+   "provider": "Ministry of Higher Education",
+   "country": "MY",
+   "study_levels": [
+    "taught_master",
+    "research_master",
+    "doctoral"
+   ],
+   "urls": [
+    "https://biasiswa.mohe.gov.my/",
+    "https://www.mohe.gov.my/"
+   ],
+   "sites": [
+    "mohe.gov.my"
+   ]
+  },
+  {
+   "id": "mauritius-africa-scholarship-scheme",
+   "name": "Mauritius-Africa Scholarship Scheme",
+   "names": [
+    "Mauritius-Africa Scholarship Scheme"
+   ],
+   "provider": "Government of Mauritius",
+   "country": "MU",
+   "study_levels": [
+    "bachelor",
+    "taught_master",
+    "research_master"
+   ],
+   "urls": [
+    "https://tertiaryeducation.govmu.org/te/index.php/mass/",
+    "https://education.govmu.org/Pages/Downloads/Scholarships/Scholarships-Available.aspx",
+    "https://education.govmu.org/Pages/Mauritius-Africa-Scholarship-Scheme.aspx",
+    "https://education.govmu.org"
+   ],
+   "sites": [
+    "govmu.org"
+   ]
+  },
+  {
+   "id": "amci-moroccan-government-scholarships",
+   "name": "AMCI Moroccan Government Scholarships",
+   "names": [
+    "AMCI Moroccan Government Scholarships",
+    "AMCI International Scholarships"
+   ],
+   "provider": "Moroccan Agency for International Cooperation",
+   "country": "MA",
+   "study_levels": [
+    "bachelor",
+    "taught_master",
+    "research_master",
+    "doctoral"
+   ],
+   "urls": [
+    "https://www.amci.ma",
+    "https://www.amci.ma/",
+    "https://www.amci.ma/en/etudier-au-maroc"
+   ],
+   "sites": [
+    "amci.ma"
+   ]
+  },
+  {
+   "id": "bilateral-education-agreement-scholarships",
+   "name": "Bilateral Education Agreement Scholarships",
+   "names": [
+    "Bilateral Education Agreement Scholarships"
+   ],
+   "provider": "Federal Ministry of Education",
+   "country": "XX",
+   "study_levels": [
+    "bachelor",
+    "taught_master",
+    "research_master",
+    "doctoral"
+   ],
+   "urls": [
+    "https://education.gov.ng/"
+   ],
+   "sites": [
+    "education.gov.ng"
+   ]
+  },
+  {
+   "id": "nigerian-scholarship-award",
+   "name": "Nigerian Scholarship Award",
+   "names": [
+    "Nigerian Scholarship Award"
+   ],
+   "provider": "Federal Ministry of Education",
+   "country": "NG",
+   "study_levels": [
+    "bachelor",
+    "taught_master",
+    "research_master",
+    "doctoral"
+   ],
+   "urls": [
+    "https://education.gov.ng/",
+    "https://education.gov.ng/federal-scholarship-board/"
+   ],
+   "sites": [
+    "education.gov.ng"
+   ]
+  },
+  {
+   "id": "higher-education-external-scholarships",
+   "name": "Higher Education External Scholarships",
+   "names": [
+    "Higher Education External Scholarships"
+   ],
+   "provider": "MOHERI",
+   "country": "XX",
+   "study_levels": [
+    "bachelor",
+    "taught_master",
+    "research_master",
+    "doctoral"
+   ],
+   "urls": [
+    "https://www.moheri.gov.om/"
+   ],
+   "sites": [
+    "moheri.gov.om"
+   ]
+  },
+  {
+   "id": "hec-overseas-scholarships",
+   "name": "HEC Overseas Scholarships",
+   "names": [
+    "HEC Overseas Scholarships"
+   ],
+   "provider": "HEC",
+   "country": "XX",
+   "study_levels": [
+    "taught_master",
+    "research_master",
+    "doctoral"
+   ],
+   "urls": [
+    "https://www.hec.gov.pk/",
+    "https://www.hec.gov.pk/english/scholarshipsgrants/Pages/default.aspx"
+   ],
+   "sites": [
+    "hec.gov.pk"
+   ]
+  },
+  {
+   "id": "hec-scholarships-for-foreign-students",
+   "name": "HEC Scholarships for Foreign Students",
+   "names": [
+    "HEC Scholarships for Foreign Students"
+   ],
+   "provider": "Higher Education Commission",
+   "country": "PK",
+   "study_levels": [
+    "bachelor",
+    "taught_master",
+    "research_master",
+    "doctoral"
+   ],
+   "urls": [
+    "https://www.hec.gov.pk",
+    "https://www.hec.gov.pk/english/scholarshipsgrants/Pages/Foreign-Students.aspx"
+   ],
+   "sites": [
+    "hec.gov.pk"
+   ]
+  },
+  {
+   "id": "us-pakistan-knowledge-corridor-scholarships",
+   "name": "US-Pakistan Knowledge Corridor Scholarships",
+   "names": [
+    "US-Pakistan Knowledge Corridor Scholarships"
+   ],
+   "provider": "HEC",
+   "country": "XX",
+   "study_levels": [
+    "doctoral"
+   ],
+   "urls": [
+    "https://www.hec.gov.pk/",
+    "https://www.hec.gov.pk/english/scholarshipsgrants/USPAK/Pages/default.aspx"
+   ],
+   "sites": [
+    "hec.gov.pk"
+   ]
+  },
+  {
+   "id": "becal-international-scholarships",
+   "name": "BECAL International Scholarships",
+   "names": [
+    "BECAL International Scholarships"
+   ],
+   "provider": "BECAL",
+   "country": "XX",
+   "study_levels": [
+    "taught_master",
+    "research_master",
+    "doctoral"
+   ],
+   "urls": [
+    "https://becal.gov.py/",
+    "https://www.becal.gov.py/"
+   ],
+   "sites": [
+    "becal.gov.py"
+   ]
+  },
+  {
+   "id": "government-scholarship-programme",
+   "name": "Government Scholarship Programme",
+   "names": [
+    "Government Scholarship Programme"
+   ],
+   "provider": "Ministry of Education",
+   "country": "XX",
+   "study_levels": [
+    "bachelor",
+    "taught_master",
+    "research_master",
+    "doctoral"
+   ],
+   "urls": [
+    "https://www.edu.gov.qa/",
+    "https://www.edu.gov.qa/en"
+   ],
+   "sites": [
+    "edu.gov.qa"
+   ]
+  },
+  {
+   "id": "romanian-government-scholarships",
+   "name": "Romanian Government Scholarships",
+   "names": [
+    "Romanian Government Scholarships",
+    "Romanian Government MFA Scholarship"
+   ],
+   "provider": "Romanian Ministry of Foreign Affairs / Ministry of Education",
+   "country": "RO",
+   "study_levels": [
+    "bachelor",
+    "taught_master",
+    "research_master",
+    "doctoral"
+   ],
+   "urls": [
+    "https://scholarships.studyinromania.gov.ro/",
+    "https://studyinromania.gov.ro/scholarships",
+    "https://www.mae.ro/en/node/10251",
+    "https://studyinromania.gov.ro/mfa_2026-2027"
+   ],
+   "sites": [
+    "mae.ro",
+    "studyinromania.gov.ro"
+   ]
+  },
+  {
+   "id": "government-higher-education-scholarships",
+   "name": "Government Higher Education Scholarships",
+   "names": [
+    "Government Higher Education Scholarships"
+   ],
+   "provider": "HEC",
+   "country": "RW",
+   "study_levels": [
+    "bachelor"
+   ],
+   "urls": [
+    "https://www.hec.gov.rw/",
+    "https://www.hec.gov.rw/scholarships"
+   ],
+   "sites": [
+    "hec.gov.rw"
+   ]
+  },
+  {
+   "id": "custodian-of-the-two-holy-mosques-scholarship",
+   "name": "Custodian of the Two Holy Mosques Scholarship",
+   "names": [
+    "Custodian of the Two Holy Mosques Scholarship"
+   ],
+   "provider": "Ministry of Education",
+   "country": "XX",
+   "study_levels": [
+    "bachelor",
+    "taught_master",
+    "research_master",
+    "doctoral"
+   ],
+   "urls": [
+    "https://www.moe.gov.sa/"
+   ],
+   "sites": [
+    "moe.gov.sa"
+   ]
+  },
+  {
+   "id": "national-science-scholarship",
+   "name": "National Science Scholarship",
+   "names": [
+    "National Science Scholarship"
+   ],
+   "provider": "A\\*STAR",
+   "country": "XX",
+   "study_levels": [
+    "bachelor",
+    "doctoral"
+   ],
+   "urls": [
+    "https://www.a-star.edu.sg/",
+    "https://www.a-star.edu.sg/scholarships/for-undergraduate-studies/national-science-scholarship-bs",
+    "https://www.a-star.edu.sg/scholarships/for-graduate-studies/national-science-scholarship-phd"
+   ],
+   "sites": [
+    "a-star.edu.sg"
+   ]
+  },
+  {
+   "id": "singapore-international-graduate-award-singa",
+   "name": "Singapore International Graduate Award (SINGA)",
+   "names": [
+    "Singapore International Graduate Award (SINGA)"
+   ],
+   "provider": "A*STAR",
+   "country": "SG",
+   "study_levels": [
+    "doctoral"
+   ],
+   "urls": [
+    "https://www.a-star.edu.sg/scholarships/home/scholarships",
+    "https://www.a-star.edu.sg/Scholarships/for-graduate-studies/singapore-international-graduate-award-singa",
+    "https://www.a-star.edu.sg/scholarships/home/scholarships/singa",
+    "https://www.a-star.edu.sg/scholarships/home/scholarships/singa--scholarship",
+    "https://www.a-star.edu.sg"
+   ],
+   "sites": [
+    "a-star.edu.sg"
+   ]
+  },
+  {
+   "id": "national-scholarship-programme-of-the-slovak-republic",
+   "name": "National Scholarship Programme of the Slovak Republic",
+   "names": [
+    "National Scholarship Programme of the Slovak Republic",
+    "National Scholarship Programme"
+   ],
+   "provider": "Slovak government / SAIA",
+   "country": "SK",
+   "study_levels": [
+    "taught_master",
+    "research_master",
+    "doctoral"
+   ],
+   "urls": [
+    "https://www.scholarships.sk",
+    "https://www.scholarships.sk/en/",
+    "https://www.scholarships.sk/en/main/programme-terms/",
+    "https://www.scholarships.sk/en/main/programme-terms/for-foreign-applicants"
+   ],
+   "sites": [
+    "scholarships.sk"
+   ]
+  },
+  {
+   "id": "slovenian-bilateral-scholarships",
+   "name": "Slovenian Bilateral Scholarships",
+   "names": [
+    "Slovenian Bilateral Scholarships",
+    "Bilateral Government Scholarships"
+   ],
+   "provider": "CMEPIUS",
+   "country": "SI",
+   "study_levels": [
+    "taught_master",
+    "research_master"
+   ],
+   "urls": [
+    "https://www.cmepius.si",
+    "https://www.cmepius.si/en/scholarships/",
+    "https://www.cmepius.si/en/bilateral-scholarships/",
+    "https://eng.cmepius.si/kategorija_za_filter/study/"
+   ],
+   "sites": [
+    "cmepius.si"
+   ]
+  },
+  {
+   "id": "funza-lushaka-bursary",
+   "name": "Funza Lushaka Bursary",
+   "names": [
+    "Funza Lushaka Bursary"
+   ],
+   "provider": "Department of Education",
+   "country": "ZA",
+   "study_levels": [
+    "bachelor"
+   ],
+   "urls": [
+    "https://www.education.gov.za/",
+    "https://www.funzalushaka.doe.gov.za/",
+    "https://www.eservices.gov.za/",
+    "https://www.education.gov.za/Programmes/FunzaLushaka.aspx"
+   ],
+   "sites": [
+    "doe.gov.za",
+    "education.gov.za",
+    "eservices.gov.za"
+   ]
+  },
+  {
+   "id": "nsfas-bursary",
+   "name": "NSFAS Bursary",
+   "names": [
+    "NSFAS Bursary"
+   ],
+   "provider": "NSFAS",
+   "country": "ZA",
+   "study_levels": [
+    "bachelor"
+   ],
+   "urls": [
+    "https://www.nsfas.org.za/",
+    "https://www.nsfas.org.za/content/",
+    "https://www.nsfas.org.za/content/bursary-scheme.html"
+   ],
+   "sites": [
+    "nsfas.org.za"
+   ]
+  },
+  {
+   "id": "koica-scholarship-program",
+   "name": "KOICA Scholarship Program",
+   "names": [
+    "KOICA Scholarship Program",
+    "KOICA CIAT Scholarship"
+   ],
+   "provider": "Korea International Cooperation Agency",
+   "country": "KR",
+   "study_levels": [
+    "taught_master",
+    "research_master",
+    "doctoral"
+   ],
+   "urls": [
+    "https://www.koica.go.kr/koica_en/3490/subview.do",
+    "https://www.koica.go.kr/ciat/index.do",
+    "https://www.koica.go.kr/ciat_en/index.do",
+    "https://www.koica.go.kr"
+   ],
+   "sites": [
+    "koica.go.kr"
+   ]
+  },
+  {
+   "id": "aecid-scholarships",
+   "name": "AECID Scholarships",
+   "names": [
+    "AECID Scholarships",
+    "MAEC-AECID Scholarships"
+   ],
+   "provider": "Spanish Agency for International Development Cooperation",
+   "country": "ES",
+   "study_levels": [
+    "taught_master",
+    "research_master",
+    "doctoral"
+   ],
+   "urls": [
+    "https://www.aecid.es/ES/becas-y-lectorados",
+    "https://www.aecid.es/becas-y-lectorados",
+    "https://www.aecid.es"
+   ],
+   "sites": [
+    "aecid.es"
+   ]
+  },
+  {
+   "id": "sri-lanka-presidential-scholarships-for-foreign-students",
+   "name": "Sri Lanka Presidential Scholarships for Foreign Students",
+   "names": [
+    "Sri Lanka Presidential Scholarships for Foreign Students",
+    "Presidential Scholarships"
+   ],
+   "provider": "Ministry of Education, Sri Lanka",
+   "country": "LK",
+   "study_levels": [
+    "bachelor",
+    "taught_master",
+    "research_master"
+   ],
+   "urls": [
+    "https://mohe.gov.lk/index.php?lang=en",
+    "https://www.mohe.gov.lk/",
+    "https://www.mohe.gov.lk"
+   ],
+   "sites": [
+    "mohe.gov.lk"
+   ]
+  },
+  {
+   "id": "si-scholarship-pioneering-women-in-stem",
+   "name": "SI Scholarship Pioneering Women in STEM",
+   "names": [
+    "SI Scholarship Pioneering Women in STEM"
+   ],
+   "provider": "Swedish Institute",
+   "country": "SE",
+   "study_levels": [
+    "taught_master",
+    "research_master"
+   ],
+   "urls": [
+    "https://si.se/en/",
+    "https://si.se/en/apply/scholarships/si-scholarship-pioneering-women-in-stem/"
+   ],
+   "sites": [
+    "si.se"
+   ]
+  },
+  {
+   "id": "turkiye-success-scholarship",
+   "name": "Türkiye Success Scholarship",
+   "names": [
+    "Türkiye Success Scholarship"
+   ],
+   "provider": "Türkiye Bursları",
+   "country": "TR",
+   "study_levels": [
+    "bachelor",
+    "taught_master",
+    "research_master",
+    "doctoral"
+   ],
+   "urls": [
+    "https://www.turkiyeburslari.gov.tr/",
+    "https://www.turkiyeburslari.gov.tr/successscholarship",
+    "https://www.turkiyeburslari.gov.tr/page/prospective-students/success-scholarship"
+   ],
+   "sites": [
+    "turkiyeburslari.gov.tr"
+   ]
+  },
+  {
+   "id": "abu-dhabi-scholarships",
+   "name": "Abu Dhabi Scholarships",
+   "names": [
+    "Abu Dhabi Scholarships"
+   ],
+   "provider": "ADEK",
+   "country": "XX",
+   "study_levels": [
+    "bachelor",
+    "taught_master",
+    "research_master",
+    "doctoral"
+   ],
+   "urls": [
+    "https://www.adek.gov.ae/"
+   ],
+   "sites": [
+    "adek.gov.ae"
+   ]
+  },
+  {
+   "id": "ministry-of-education-overseas-scholarships",
+   "name": "Ministry of Education Overseas Scholarships",
+   "names": [
+    "Ministry of Education Overseas Scholarships"
+   ],
+   "provider": "Ministry of Education",
+   "country": "XX",
+   "study_levels": [
+    "bachelor",
+    "taught_master",
+    "research_master",
+    "doctoral"
+   ],
+   "urls": [
+    "https://www.moe.gov.ae/"
+   ],
+   "sites": [
+    "moe.gov.ae"
+   ]
+  },
+  {
+   "id": "commonwealth-split-site-scholarships",
+   "name": "Commonwealth Split-site Scholarships",
+   "names": [
+    "Commonwealth Split-site Scholarships"
+   ],
+   "provider": "UK FCDO / CSC",
+   "country": "GB",
+   "study_levels": [
+    "doctoral"
+   ],
+   "urls": [
+    "https://cscuk.fcdo.gov.uk/apply-now-for-commonwealth-split-site-scholarships/",
+    "https://cscuk.fcdo.gov.uk/scholarships/commonwealth-split-site-scholarships/",
+    "https://cscuk.fcdo.gov.uk/scholarships/commonwealth-split-site-scholarships-for-low-and-middle-income-countries/",
+    "https://cscuk.fcdo.gov.uk/"
+   ],
+   "sites": [
+    "fcdo.gov.uk"
+   ]
+  },
+  {
+   "id": "great-scholarships",
+   "name": "GREAT Scholarships",
+   "names": [
+    "GREAT Scholarships"
+   ],
+   "provider": "British Council",
+   "country": "GB",
+   "study_levels": [
+    "taught_master",
+    "research_master"
+   ],
+   "urls": [
+    "https://study-uk.britishcouncil.org/scholarships-funding/great-scholarships"
+   ],
+   "sites": [
+    "britishcouncil.org"
+   ]
+  },
+  {
+   "id": "women-in-stem-scholarships",
+   "name": "Women in STEM Scholarships",
+   "names": [
+    "Women in STEM Scholarships"
+   ],
+   "provider": "British Council",
+   "country": "GB",
+   "study_levels": [
+    "taught_master",
+    "research_master"
+   ],
+   "urls": [
+    "https://www.britishcouncil.org/",
+    "https://www.britishcouncil.org/study-work-abroad/in-uk/scholarship-women-stem",
+    "https://study-uk.britishcouncil.org/scholarships-funding/women-stem-scholarships"
+   ],
+   "sites": [
+    "britishcouncil.org"
+   ]
+  }
+ ]
+}

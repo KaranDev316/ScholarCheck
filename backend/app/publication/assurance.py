@@ -61,7 +61,7 @@ LEVEL_NAMES = {
 }
 INTERNAL = _re(r'\bsource (?:lines?|text)\b|\bsnapshots?\b|\bextractor\b|\bchecker\b|\bquoted (?:line|passage)s?\b|\bthis record\b|\bprovided (?:lines|text|pages?)\b')
 RETURN_DUTY = _re(r'\b(?:must|required|requires?|obliged|obligation|commit(?:ment|ted)?|undertake|expected|agree|bound) (?:\w+ ){0,6}return(?:ing)? (?:to|home)\b(?! the (?:form|application|document))|\bobligaci[óo]n de retorn')
-SAYS_RETURN = _re(r'\breturn|\bretorn|\bhome country')
+SAYS_RETURN = _re(r'\breturn|\bretorn|\bgo(?:ing)? back')
 SERVICE_DUTY = _re(r'\bservice (?:commitment|obligation|requirement)|\bscholarship[- ]for[- ]service\b|\b(?:must|required to|obliged to|commit to) (?:serve|work) (?:\w+ ){0,4}(?:for|at least) (?:\w+ ){0,3}(?:years?|months?)\b|\bbond(?:ed)? (?:of|for|period)\b')
 SAYS_SERVICE = _re(r'\bservice\b|\bserve|\bwork\b|\bemploy|\bbond')
 SHORT_STAY = _re(r'\b(\d{1,2}) ?(?:to|-|–|—) ?(\d{1,2}) months?\b|\b(?:up to|maximum(?: of)?|max\.?) (\d{1,2}) months?\b')
@@ -180,7 +180,8 @@ def _rounds(record, report, shown, lines, now):
 
 
 def _duties(record, lines):
-    said = ' '.join([record.summary, *(r.requirement for r in record.eligibility_rules), *(meaning.benefit_text(c) for c in record.funding_components)])
+    # A return ticket among the benefits is not the duty to go home.
+    said = ' '.join([record.summary, *(r.requirement for r in record.eligibility_rules), *(x for c in record.funding_components for x in c.conditions if not re.search(r'travel|flight|air|ticket', x, re.I))])
     out = []
     for code, duty, says, what in (('return_duty', RETURN_DUTY, SAYS_RETURN, 'return to their home country'), ('service_duty', SERVICE_DUTY, SAYS_SERVICE, 'work or serve after the award')):
         line = next((x for x in lines if duty.search(x)), None)

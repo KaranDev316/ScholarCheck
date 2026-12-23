@@ -1,0 +1,77 @@
+{
+  "what": "Official pages on which a provider lists its awards. Each was readable under its robots.txt on 23 December 2026. Read weekly by app/ingest/discover.py.",
+  "listings": [
+    {
+      "url": "https://cscuk.fcdo.gov.uk/scholarships/",
+      "provider": "Commonwealth Scholarship Commission in the UK",
+      "country": "GB",
+      "prefix": "cscuk"
+    },
+    {
+      "url": "https://nawa.gov.pl/en/students/foreign-students",
+      "provider": "Polish National Agency for Academic Exchange (NAWA)",
+      "country": "PL",
+      "prefix": "nawa"
+    },
+    {
+      "url": "https://www.campusfrance.org/en/bursaries-foreign-students",
+      "provider": "Campus France",
+      "country": "FR",
+      "prefix": "campusfrance"
+    },
+    {
+      "url": "https://www.anu.edu.au/study/scholarships/find-a-scholarship",
+      "provider": "Australian National University",
+      "country": "AU",
+      "prefix": "anu"
+    },
+    {
+      "url": "https://scholarships.uq.edu.au/scholarships",
+      "provider": "The University of Queensland",
+      "country": "AU",
+      "prefix": "uq"
+    },
+    {
+      "url": "https://www.grad.ubc.ca/scholarships-awards-funding/award-opportunities",
+      "provider": "University of British Columbia",
+      "country": "CA",
+      "prefix": "ubc"
+    },
+    {
+      "url": "https://www.sgs.utoronto.ca/awards/",
+      "provider": "University of Toronto",
+      "country": "CA",
+      "prefix": "utoronto"
+    },
+    {
+      "url": "https://www.ox.ac.uk/admissions/graduate/fees-and-funding/fees-funding-and-scholarship-search/scholarships-a-z-listing",
+      "provider": "University of Oxford",
+      "country": "GB",
+      "prefix": "oxford"
+    },
+    {
+      "url": "https://www.ed.ac.uk/student-funding/postgraduate/international",
+      "provider": "University of Edinburgh",
+      "country": "GB",
+      "prefix": "edinburgh"
+    },
+    {
+      "url": "https://www.manchester.ac.uk/study/international/finance-and-scholarships/funding/",
+      "provider": "The University of Manchester",
+      "country": "GB",
+      "prefix": "manchester"
+    },
+    {
+      "url": "https://www.lse.ac.uk/study-at-lse/graduate/fees-and-funding",
+      "provider": "London School of Economics and Political Science",
+      "country": "GB",
+      "prefix": "lse"
+    },
+    {
+      "url": "https://www.auckland.ac.nz/en/study/scholarships-and-awards/find-a-scholarship.html",
+      "provider": "University of Auckland",
+      "country": "NZ",
+      "prefix": "auckland"
+    }
+  ]
+}

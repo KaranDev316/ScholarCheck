@@ -39,7 +39,7 @@ from app.collect.snapshot import (
 from app.domain.models import VARIES
 from app.models.public import COUNTRIES
 from app.publication.approval import NotReleased, close_pending, current_revision, save_pending
-from app.publication.assurance import SOURCE_CODES, code_of
+from app.publication.assurance import LEVEL_NAMES, SOURCE_CODES, code_of
 from app.publication.contracts import DecisionType
 from app.publication.draft import DraftRefused
 from app.publication.model_pass import ModelNotConfigured, ModelQuotaExhausted, ModelUnavailable
@@ -346,6 +346,21 @@ def _supporting(candidate: Candidate, artifacts, fetch, audit_root: Path, conn) 
     return found
 
 
+LEVEL_NAMED = re.compile('|'.join(p.pattern for p in LEVEL_NAMES.values()), re.I)
+MONEY_NAMED = re.compile(r'\btuition|\bstipend|\ballowance|\bliving (?:costs|expenses)|\bairfare|\bflight|\bfully[- ]funded|\bfull scholarship|[$€£¥]\s?\d|\b(?:EUR|USD|GBP|AUD|CAD|JPY|INR|CHF)\b\s?\d'
+                         r'|\d\s?(?:€|EUR|USD|euros?)\b|\bmatr[íi]cula|\barancel|\bmanutenci[óo]n|\bmensalidade|\bfrais d|\bper month|\bmonthly\b|\bwaiver|\bfees? (?:are|is|will be) (?:covered|paid|waived)', re.I)
+
+
+def says_enough(snapshots, name: str) -> str | None:
+    """What the pages lack for a record to be possible, or None. Costs nothing, so it runs before any model."""
+
+    text = '\n'.join(s.body for s in snapshots)
+    if not any(page_names(name) in page_names(s.body) for s in snapshots):
+        return f'the page does not name {name!r}'
+    missing = [what for what, pattern in (('a study level', LEVEL_NAMED), ('what the award pays', MONEY_NAMED)) if not pattern.search(text)]
+    return f'the pages held do not say {" or ".join(missing)}' if missing else None
+
+
 class _Progress:
     """An adapter wrapper that records how far a candidate has got."""
 
@@ -394,8 +409,12 @@ def process(conn: psycopg.Connection, candidate: Candidate, extractor, checker, 
             snapshots.append(retained(conn, artifact.snapshot))
         fetched = True
         _state(conn, candidate.id, 'fetched', source_status='accessible')
-        if not any(page_names(candidate.source_name) in page_names(s.body) for s in snapshots):
-            raise DraftRefused([f'the page does not name {candidate.source_name!r}'])
+        completed = False
+        if says_enough(snapshots, candidate.source_name):
+            snapshots += _supporting(candidate, artifacts, fetch, audit_root, conn)
+            completed = True
+            if lacking := says_enough(snapshots, candidate.source_name):
+                raise SamePageRefused('extraction' if 'does not name' in lacking else 'incomplete_source', [lacking])
         if trigger == 'queue' and (known := _refused_before(conn, candidate.id, snapshots)):
             raise SamePageRefused(*known)
         def read(pages, folder):
@@ -404,7 +423,7 @@ def process(conn: psycopg.Connection, candidate: Candidate, extractor, checker, 
                 _Progress(checker, lambda: _state(conn, candidate.id, 'validating')), folder,
                 target=candidate.target, identity=candidate.identity, study_levels=list(candidate.study_levels), repairs=1, reader=reader)
         result = read(snapshots, audit)
-        if any(code_of(r) in SOURCE_CODES for r in result[2].reasons):
+        if not completed and any(code_of(r) in SOURCE_CODES for r in result[2].reasons):
             # The page itself does not say enough. One look at the pages it links to, then decide.
             more = _supporting(candidate, artifacts, fetch, audit_root, conn)
             if more:
@@ -495,4 +514,4 @@ def attempt_measures(audit: Path) -> dict:
 
 
 __all__ = ['Candidate', 'DuplicateCandidate', 'check_source', 'claim', 'classify', 'defer', 'hold_category', 'load_candidates',
-           'process', 'register', 'requeue', 'retained', 'text_key', 'url_key']
+           'process', 'register', 'requeue', 'retained', 'says_enough', 'text_key', 'url_key']

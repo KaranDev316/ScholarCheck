@@ -20,10 +20,13 @@ class UnreadablePdf(ValueError):
 
 def pdf_text(payload: bytes) -> str:
     from pypdf import PdfReader
+    from pypdf.constants import UserAccessPermissions
     try:
         reader = PdfReader(io.BytesIO(payload))
         if reader.is_encrypted and not reader.decrypt(''):
             raise UnreadablePdf('the PDF is protected by a password')
+        if reader.is_encrypted and not reader.user_access_permissions & UserAccessPermissions.EXTRACT:
+            raise UnreadablePdf('the publisher does not permit text to be taken from the PDF')
         if len(reader.pages) > MAX_PAGES:
             raise UnreadablePdf(f'the PDF has {len(reader.pages)} pages; at most {MAX_PAGES} are read')
         pages = [page.extract_text(extraction_mode='layout') or '' for page in reader.pages]

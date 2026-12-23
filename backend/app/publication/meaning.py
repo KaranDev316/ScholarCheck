@@ -56,7 +56,7 @@ def is_concrete(component) -> bool:
     if component.amount is not None:
         return True
     # "...; the source does not state what it covers" says nothing, the clause before it may.
-    text = ' '.join(x for x in re.split(r'(?<=[.;,])\s', component.description or '') if not NOTHING_KNOWN.search(x))
+    text = ' '.join(x for x in re.split(r'(?<=[.;])\s', component.description or '') if not NOTHING_KNOWN.search(x))
     return bool(text) and (component.kind.value != 'other' or bool(NAMES_MONEY.search(text)))
 
 

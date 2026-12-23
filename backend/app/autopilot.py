@@ -19,6 +19,7 @@ import psycopg
 
 from app.ingest.discover import discover
 from app.ingest.queue import claim, process
+from app.ingest.recover import recover
 from app.monitoring.worker import heartbeat, run_due
 from app.publication.model_pass import configured_pass
 from app.publication.release import closed_because, release_ready
@@ -69,6 +70,7 @@ def run_round(dsn: str, *, passes=configured_pass, budget: int | None = None, fe
     places = (lambda kind: {'audit_root': audit_root / kind} if audit_root else {})
     with psycopg.connect(dsn, autocommit=True) as conn:
         done['discovered'] = step('discovery', lambda: discover(conn, **({'fetch': listing_fetch} if listing_fetch else {})))
+        done['recovered'] = step('recovery', lambda: recover(conn, limit=PER_ROUND, **({'fetch': fetch} if fetch else {})))
         spent = tokens_today(conn) >= budget
         if extractor and checker and not spent:
             done['ingested'] = step('candidates', lambda: ingest_due(conn, extractor, checker, reader, budget=budget, fetch=fetch, **places('ingest')))
