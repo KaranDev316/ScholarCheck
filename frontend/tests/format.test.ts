@@ -184,6 +184,7 @@ describe('source check wording', () => {
   it('never claims a match for a page that changed or could not be read', () => {
     expect(sourceResultText('matches')).toBe('Matches the official page')
     expect(sourceResultText('changed')).toMatch(/has changed/)
+    expect(sourceResultText('under_review')).toMatch(/correcting a detail/)
     expect(sourceResultText('unconfirmed')).toMatch(/could not recheck/)
   })
 })

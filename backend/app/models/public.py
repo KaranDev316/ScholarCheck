@@ -52,9 +52,10 @@ class Links(DomainModel):
 
 class SourceCheck(DomainModel):
     # changed: the page differs now and the new text is not confirmed yet.
+    # under_review: our own newer rules object to a detail of this record.
     # unconfirmed: the page could not be read lately.
     checked_at: str
-    result: Literal['matches', 'changed', 'unconfirmed'] = 'matches'
+    result: Literal['matches', 'changed', 'unconfirmed', 'under_review'] = 'matches'
 
 class Headline(DomainModel):
     component: str

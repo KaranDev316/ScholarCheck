@@ -336,8 +336,9 @@ export function countryFlag(country: string): string {
 }
 
 /** Never says "matches" about a page known to have changed or that could not be read. */
-export function sourceResultText(result: 'matches' | 'changed' | 'unconfirmed'): string {
+export function sourceResultText(result: 'matches' | 'changed' | 'unconfirmed' | 'under_review'): string {
   if (result === 'changed') return 'The official page has changed since. Confirm the details there.'
+  if (result === 'under_review') return 'We are correcting a detail here. Confirm it on the official page.'
   if (result === 'unconfirmed') return 'We could not recheck the official page. Confirm the details there.'
   return 'Matches the official page'
 }

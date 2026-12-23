@@ -1,7 +1,8 @@
 """Checked records as files, so a new deployment starts from the same evidence.
 
-``export`` writes each published record with its validation report and the
-retained pages. ``load`` goes back through ``store.publish``: the gate runs
+``export`` writes each published record with its validation report, which holds
+the quoted lines, and the address, time and fingerprint of each page. The full
+pages go to controlled storage, not the repository. ``load`` goes back through ``store.publish``: the gate runs
 again on the retained text, so an edited or outdated file is refused, not
 trusted.
 """
@@ -10,7 +11,8 @@ from pathlib import Path
 
 from app.domain.models import Opportunity
 from app.publication.approval import IMPORTED
-from app.publication.contracts import SourceSnapshot, ValidationReport
+from app.publication.contracts import ValidationReport
+from app.publication.evidence_files import fetch, keep
 from app.publication.store import publish, read_snapshot
 
 DIRECTORY = Path(__file__).resolve().parents[3] / 'content/catalogue'
@@ -24,9 +26,9 @@ def export(conn, directory: Path = DIRECTORY) -> list[str]:
             ON (p.opportunity_id = r.opportunity_id AND p.revision = r.revision)
             WHERE p.assurance = 'source_checked' ORDER BY 1""").fetchall():
         ids = conn.execute('SELECT snapshot_id FROM revision_snapshots WHERE opportunity_id = %s AND revision = %s ORDER BY 1', (name, revision)).fetchall()
-        snapshots = [read_snapshot(conn, row[0]).model_dump(mode='json') for row in ids]
+        snapshots = [keep(read_snapshot(conn, row[0])) for row in ids]
         (directory / f'{name}.json').write_text(json.dumps(
-            {'record': payload, 'report': report, 'snapshots': snapshots}, indent=1, ensure_ascii=False) + '\n', encoding='utf-8')
+            {'record': payload, 'report': report, 'sources': snapshots}, indent=1, ensure_ascii=False) + '\n', encoding='utf-8')
         names.append(name)
     return names
 
@@ -34,7 +36,7 @@ def export(conn, directory: Path = DIRECTORY) -> list[str]:
 def read_pack(path: Path):
     pack = json.loads(path.read_text(encoding='utf-8'))
     return (Opportunity.model_validate(pack['record']), ValidationReport.model_validate(pack['report']),
-            [SourceSnapshot.model_validate(s) for s in pack['snapshots']])
+            [fetch(s) for s in pack['sources']])
 
 
 def load(conn, directory: Path = DIRECTORY) -> list[str]:

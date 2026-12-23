@@ -422,6 +422,9 @@ def test_students_are_told_when_the_page_changed_or_could_not_be_read(live, clie
         raise FetchFailed('no page', kind='blocked')
     monitor(live, AWARD.id, fetch=fail, audit_root=tmp_path / 'm', force=True)
     assert shown() == 'unconfirmed'
+    live.execute("UPDATE publication_state SET freshness = 'needs_recheck'")
+    live.execute("UPDATE monitor_state SET last_outcome = 'unchanged'")
+    assert shown() == 'under_review'
     recheck(live, tmp_path)
     assert shown() == 'matches'
 
@@ -543,14 +546,28 @@ def test_measures_come_from_stored_attempts_with_honest_denominators(conn, clien
     assert measures['catalogue']['by_level'] == {'PhD': 1} and measures['operator_actions'] == {'retry_candidate': 1, 'approve_revision': 1}
 
 
-def test_an_exported_catalogue_loads_through_the_gate(live, tmp_path):
+def test_an_exported_catalogue_loads_through_the_gate(live, tmp_path, monkeypatch):
+    from app.publication.evidence_files import EvidenceMissing
     from app.publication.gates import PublicationBlocked
+    monkeypatch.setenv('SCHOLARCHECK_EVIDENCE_DIR', str(tmp_path / 'evidence'))
     assert export(live, tmp_path / 'packs') == [AWARD.id]
     live.execute('TRUNCATE opportunities, candidates CASCADE')
     live.execute('ALTER TABLE opportunity_revisions DISABLE TRIGGER ALL')
     assert load(live, tmp_path / 'packs') == [AWARD.id] and load(live, tmp_path / 'packs') == []
     path = tmp_path / 'packs' / f'{AWARD.id}.json'
     pack = json.loads(path.read_text())
+    # The repository file holds provenance only; the page is in controlled storage.
+    assert 'body' not in pack['sources'][0] and len(pack['sources'][0]['text_sha256']) == 64
+    page = next((tmp_path / 'evidence/pages').glob('*.json'))
+    kept = page.read_text()
+    live.execute('TRUNCATE opportunities CASCADE')
+    page.write_text(kept.replace('doctoral', 'bachelor', 1))
+    with pytest.raises(EvidenceMissing, match='fingerprint'):
+        load(live, tmp_path / 'packs')
+    page.unlink()
+    with pytest.raises(EvidenceMissing, match='Restore'):
+        load(live, tmp_path / 'packs')
+    page.write_text(kept)
     pack['record']['summary'] = 'Everyone gets $90,000.'
     path.write_text(json.dumps(pack))
     live.execute('TRUNCATE opportunities CASCADE')

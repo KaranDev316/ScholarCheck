@@ -25,6 +25,7 @@ def published(conn, identifier=None):
     # The date students see is the last time the page was read and still said this.
     rows = conn.execute('''SELECT r.payload, r.report, greatest(r.checked_at, m.last_success_at),
             CASE WHEN s.freshness = 'needs_recheck' AND m.last_outcome = 'held' THEN 'changed'
+                 WHEN s.freshness = 'needs_recheck' THEN 'under_review'
                  WHEN s.freshness = 'stale' OR greatest(r.checked_at, m.last_success_at) < now() - %s THEN 'unconfirmed'
                  ELSE 'matches' END
         FROM opportunity_revisions r

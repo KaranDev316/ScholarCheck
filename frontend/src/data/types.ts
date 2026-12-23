@@ -89,7 +89,7 @@ export interface SourceCheck {
   /** When the record was last checked, as an ISO 8601 timestamp. */
   checkedAt: string
   /** changed: the page differs now. unconfirmed: the page could not be read lately. */
-  result: 'matches' | 'changed' | 'unconfirmed'
+  result: 'matches' | 'changed' | 'unconfirmed' | 'under_review'
 }
 
 export interface OfficialLinks {
