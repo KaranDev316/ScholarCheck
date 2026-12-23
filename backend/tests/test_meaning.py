@@ -94,7 +94,7 @@ def test_opening_days_are_read_beside_the_closing_day():
 
 def rounds(*items):
     from app.models.public import PublicRound
-    return [PublicRound.model_construct(id=str(i), round=label, closes_on=closes, date_as_published=shown, status=status, later_step=later)
+    return [PublicRound.model_construct(note=None, id=str(i), round=label, closes_on=closes, date_as_published=shown, status=status, later_step=later)
             for i, (label, shown, closes, status, later) in enumerate(items)]
 
 

@@ -14,6 +14,7 @@ import re
 from typing import TYPE_CHECKING
 
 from app.domain.enums import FundingStatus
+from app.publication.meaning import CLOSED_LABEL, NOT_OPEN, dates_in, today
 from app.publication.semantics import (
     AWARDED_EVERY, MANDATORY, PER_TIME, WHEN_TO_APPLY, PREFERENCE, SAYS_ESTIMATE, marked_estimate, paid_to_others, sentences,
 )
@@ -266,6 +267,11 @@ def tidy(draft: Draft, lines) -> Draft:
             row = next((t for t in page.text(at, entry.deadline.last_line).split('\n') if value.casefold() in t.casefold()), '')
             if row and marked_estimate(row.strip(), value, page.lines[at][0].body):
                 entry.label.value = f'{entry.label.value.rstrip(" *^†‡")} (estimated date)'
+        # A page that is "not currently open" with a closing day in the past has closed this round.
+        over = dates_in(value or '')
+        if entry.label.value and over and max(over) < today() and not CLOSED_LABEL.search(entry.label.value) \
+                and any(NOT_OPEN.search(text) for snapshot, text in page.lines if at is not None and 0 <= at < len(page.lines) and snapshot.id == page.lines[at][0].id):
+            entry.label.value = f'{entry.label.value.rstrip()} (closed)'
     for rule in draft.eligibility:
         quote = page.text(rule.first_line, rule.last_line)
         if rule.blocking and PREFERENCE.search(quote) and PREFERENCE.search(rule.requirement) and not MANDATORY.search(quote):

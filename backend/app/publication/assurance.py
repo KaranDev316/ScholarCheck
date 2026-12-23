@@ -31,7 +31,7 @@ from app.publication.contracts import SourceSnapshot, ValidationReport
 from app.publication.facts import FactState
 from app.publication.policy import CONFIRMED_HOSTS, is_approved_source
 
-ASSURANCE_VERSION = 'assurance.1'
+ASSURANCE_VERSION = 'assurance.2'
 
 
 # Findings that another official page may answer.
@@ -54,7 +54,7 @@ def _re(pattern: str) -> re.Pattern:
 
 
 LEVEL_NAMES = {
-    'bachelor': _re(r"\bbachelor|\bbacca?laur[ée]at|\bundergraduate|\bfirst[- ](?:cycle|degree)|\blicen[cs]|\bgradua[çc][ãa]o|\bpregrado|\bBSc?\b|\blicenciatura|\bcarreras? universitaria|\bgrado\b|\bfirst cycle|\b(?:higher|tertiary) (?:education )?degree"),
+    'bachelor': _re(r"\bbachelor|\bbacca?laur[ée]at|\bundergraduate|\bfirst[- ](?:cycle|degree)|\blicen[cs]|\bgradua[çc][ãa]o|\bpregrado|\bBSc?\b|\bB[A-Z][A-Za-z]*\s?\(Hons\)|\blicenciatura|\bcarreras? universitaria|\bgrado\b|\bfirst cycle|\b(?:higher|tertiary) (?:education )?degree"),
     'taught_master': _re(r"\bmaster|\bm[áa]ster|\bmaestr[íi]a|\bmestrado|\bma[îi]trise|\bsecond[- ]cycle|\bMSc?\b|\bgraduate (?:degree|program|stud)|\bpostgraduate (?:taught|degree|stud|level|program)|\bmag[ií]ster|\bpostgraduate coursework"),
     'research_master': _re(r"\bmaster|\bm[áa]ster|\bmaestr[íi]a|\bmestrado|\bma[îi]trise|\bsecond[- ]cycle|\bmag[ií]ster|\bMPhil|\bgraduate (?:degree|program|stud)|\bhigher degrees? by research|\bHDR\b|\bpostgraduate research"),
     'doctoral': _re(r"\bph\.?\s?d|\bdoctora|\bdoctorat|\bdoutorado|\bD\.?Phil|\bpromotion\b|\bthird[- ]cycle|\bhigher degrees? by research|\bHDR\b|\bdoctor(?:'s)? degree"),
@@ -67,7 +67,7 @@ SAYS_SERVICE = _re(r'\bservice (?:commitment|obligation|requirement|agreement|pe
 SHORT_STAY = _re(r'\b(\d{1,2}) ?(?:to|-|–|—) ?(\d{1,2}) months?\b|\b(?:up to|maximum(?: of)?|max\.?) (\d{1,2}) months?\b')
 DEGREE_WORDS = _re(r'\bfull(?:[- ]time)? degree|\bdegree[- ](?:seeking|program|stud|course)|\b(?:complete|obtain|pursue|earn|towards?|leading to|enrol\w* in) (?:\w+ ){0,5}(?:degree|master|ph\.?d|doctorate|bachelor)|\bmaster(?:.s)? (?:degree|program)|\b(?:bachelor|doctoral|ph\.?d) (?:degree|program|stud)')
 APPLICATION_CLOSES = _re(r'\b(?:application|submission|closing)s? (?:\w+ ){0,3}(?:deadline|clos|due|date|end)|\bdeadline (?:for|to|of) (?:\w+ ){0,3}(?:appl|submi)|\bapply by\b|\bappl(?:y|ications?) (?:\w+ ){0,6}(?:until|before|no later than|by)\b|\bappl(?:y|ications?)[^.;|\n]{0,60}\bbetween\b')
-NOT_STUDENT = _re(r'\bnominat|\brefere(?:e|nce)|\bresults?\b|\bnotif|\binterview|\bannounce|\bcontinuing|\brenew|\bposted\b|\bpublished on\b|\bupdated\b|\bembass')
+NOT_STUDENT = _re(r'\bnominat|\boutcomes?\b|\brefere(?:e|nce)|\bresults?\b|\bnotif|\binterview|\bannounce|\bcontinuing|\brenew|\bposted\b|\bpublished on\b|\bupdated\b|\bembass')
 SINCE = _re(r'\bsince\b|\bonwards?\b|\bdepuis\b|\bcompter de\b|\bpartir d|\bdesde\b')
 FIGURE = re.compile(r'(?<![\w.,])\d[\d.,\u00a0\u202f ]*\d|\d')
 
@@ -154,7 +154,11 @@ def _rounds(record, report, shown, lines, now):
     own = [r for r in shown.rounds if not r.later_step]
     known_closed = any(r.status == 'Closed' for r in shown.rounds) or shown.application_status.state in ('closed', 'discontinued')
     passed = bool(own) and all(r.closes_on and date.fromisoformat(r.closes_on) < now for r in own)
-    closed = next((line for line in lines if meaning.SAYS_CLOSED.search(line) and not re.search(r'\bif\b|\bonce\b|\bwhen\b|\bafter\b|\bunless\b|\buntil\b', line, re.I)), None)
+    if (gone := next((line for line in lines if meaning.DISCONTINUED_LINE.search(line)), None)) and shown.application_status.state != 'discontinued':
+        out.append(Finding('discontinued_not_shown', 'summary', f'The page says "{gone.strip()}" where it gives the deadline or status. A student must not wait for a next round: '
+                           'begin the summary with "This award is discontinued." and quote that line.'))
+    says_closed = lambda line: meaning.SAYS_CLOSED.search(line) or meaning.NOT_OPEN.search(line) and shown.application_status.state != 'upcoming'
+    closed = next((line for line in lines if says_closed(line) and not re.search(r'\bif\b|\bonce\b|\bwhen\b|\bafter\b|\bunless\b|\buntil\b', line, re.I)), None)
     if closed and not known_closed and not passed:
         out.append(Finding('closed_not_shown', 'rounds', f'The page says that applications are closed: "{closed.strip()[:200]}". Record that round with "(closed)" at the end of '
                            'its label and quote this line, or, if the line is about another award or round, record the round that is open with its own line.'))

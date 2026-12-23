@@ -119,7 +119,7 @@ MULTIPLE = 'Multiple countries'
 LEVELS = {'doctoral': 'PhD', 'bachelor': "Bachelor's", 'research_master': "Master's", 'taught_master': "Master's"}
 
 
-FULL_DATE = re.compile(r'\b(?:(\d{1,2})(?:st|nd|rd|th)? ([A-Za-z]{3,9})\.?,? (\d{4})|([A-Za-z]{3,9})\.? (\d{1,2})(?:st|nd|rd|th)?,? (\d{4}))\b')
+FULL_DATE = re.compile(r'\b(?:(\d{1,2})(?:st|nd|rd|th)?(?: of)? ([A-Za-z]{3,9})\.?,? (\d{4})|([A-Za-z]{3,9})\.? (\d{1,2})(?:st|nd|rd|th)?,? (\d{4}))\b')
 TENTATIVE = re.compile(r'\b(?:likely|estimated?|approximate(?:ly)?|expected|tentative|tbc|usually)\b', re.I)
 
 
@@ -158,6 +158,10 @@ def _started_entry(text: str) -> str | None:
     return said if (today.year, today.month) > (year, month) else None
 
 
+def _stage(shown: PublicRound) -> str:
+    return (shown.note or '').rpartition('; ')[2]
+
+
 YEAR = r'\b20\d\d\b'
 
 
@@ -193,6 +197,8 @@ def _status(record, rounds: list[PublicRound], excerpts: dict[str, str], dates_d
             return ApplicationStatus(state='open', note=f'Applications close on {closes:%-d %B %Y}.', opens_on=opens.isoformat() if opens else None)
     if upcoming:
         return upcoming
+    if any(_stage(r) == 'scholarship' for _, r in ahead):
+        ahead = [x for x in ahead if _stage(x[1]) == 'scholarship']
     if ahead:
         return ApplicationStatus(state='unconfirmed', note=f'Applications close on {ahead[0][0]:%-d %B %Y}. The page does not say when they open.')
     if own and not live:
@@ -222,6 +228,8 @@ def _derive_deadline(record, rounds: list[PublicRound], dates_doubtful: bool = F
         known = [r.date_as_published for r in rounds if not r.later_step and r.closes_on]
         return PublicDeadline(type='unknown', source_url=source_url, note=(
             'The official page changed since our last full check. ' + (f'The last confirmed date was {known[0]}. ' if known else '') + 'Confirm it with the provider.'))
+    if meaning.DISCONTINUED.search(record.summary):
+        return PublicDeadline(type='varies', source_url=source_url, note='The official page says that this award is no longer offered.')
     own = [r for r in rounds if not r.later_step]
     if own and all(r.status == 'Closed' for r in own):
         return PublicDeadline(type='varies', source_url=source_url, note=(
@@ -233,6 +241,13 @@ def _derive_deadline(record, rounds: list[PublicRound], dates_doubtful: bool = F
         today = datetime.now(timezone.utc).date().isoformat()
         upcoming = [d for d in fixed_dates if d >= today]
         chosen = upcoming[0] if upcoming else fixed_dates[-1]
+        # The day to apply for the award itself, when the page prints one; the earlier day for the course is said beside it.
+        award = sorted(r.closes_on for r in own if r.closes_on in upcoming and _stage(r) == 'scholarship')
+        course = [r for r in own if r.closes_on in upcoming and _stage(r) == 'admission']
+        if award and course and min(r.closes_on for r in course) < award[0]:
+            first = date.fromisoformat(min(r.closes_on for r in course))
+            return PublicDeadline(type='fixed', date=award[0], source_url=source_url, note=(
+                f'This is the day for the scholarship. The official page gives {first:%-d %B %Y} for the course application, which comes first.'))
         return PublicDeadline(type='fixed', date=chosen, source_url=source_url)
 
     entries = {r.id: r.intake or '' for r in record.rounds}

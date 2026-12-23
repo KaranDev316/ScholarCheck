@@ -146,7 +146,7 @@ def is_other_date(excerpt: str) -> bool:
 
 MONTHS = 'january february march april may june july august september october november december'.split()
 _MONTH = r'(?:jan(?:uary)?|feb(?:ruary)?|mar(?:ch)?|apr(?:il)?|may|june?|july?|aug(?:ust)?|sept?(?:ember)?|oct(?:ober)?|nov(?:ember)?|dec(?:ember)?)'
-DAY = re.compile(rf'\b(?:(\d{{1,2}})(?:st|nd|rd|th)? ({_MONTH})\b\.?(?:,? (\d{{4}}))?|({_MONTH})\b\.? (\d{{1,2}})(?:st|nd|rd|th)?\b(?:,? (\d{{4}}))?)', re.I)
+DAY = re.compile(rf'\b(?:(\d{{1,2}})(?:st|nd|rd|th)?(?: of)? ({_MONTH})\b\.?(?:,? (\d{{4}}))?|({_MONTH})\b\.? (\d{{1,2}})(?:st|nd|rd|th)?\b(?:,? (\d{{4}}))?)', re.I)
 
 
 def dates_in(text: str, year: int | None = None) -> list[date]:
@@ -182,6 +182,9 @@ SAYS_OPEN = _re(r'\b(?:is|are) (?:now |currently )?open\b|\bnow open\b|\bcurrent
 SAYS_CLOSED = _re(r'\b(?:applications?|call|competition|admission|round|programme|programmes|selection)\b[^.;\n]{0,90}\b(?:is|are|has|have|now) (?:\w+ ){0,2}closed\b|\bapplications closed\b'
                   r'|\bconcurso concluido\b|\bconvocatoria (?:cerrada|finalizada)|\bpostulaciones? (?:cerrad|finaliz)\w+|\binscri[çc](?:ões|ao|ão) encerrad|\bcandidatures? (?:closes|terminées)')
 DISCONTINUED = _re(r'\b(?:scholarship|programme|program|scheme|award)\b[^.;\n]{0,60}\b(?:has been |is |was )?(?:discontinued|terminated permanently|no longer (?:offered|available|awarded))')
+# "Deadline: Discontinued", or the word alone under such a heading, is said of the award itself.
+DISCONTINUED_LINE = _re(r'^\W*(?:(?:deadline|status|application status)\W+)?discontinued\W*$')
+NOT_OPEN = _re(r'\bnot (?:currently |presently )?open (?:for|to) (?:new )?applications?\b')
 
 
 # --- wording for students
@@ -212,5 +215,5 @@ def today() -> date:
     return datetime.now().astimezone().date()
 
 
-__all__ = ['CLOSED_LABEL', 'CONDITIONAL', 'CONTRIBUTION', 'HEDGED', 'DISCONTINUED', 'NOTHING_KNOWN', 'SAYS_CLOSED', 'SAYS_OPEN', 'cover', 'dates_in',
+__all__ = ['CLOSED_LABEL', 'CONDITIONAL', 'CONTRIBUTION', 'HEDGED', 'DISCONTINUED', 'DISCONTINUED_LINE', 'NOT_OPEN', 'NOTHING_KNOWN', 'SAYS_CLOSED', 'SAYS_OPEN', 'cover', 'dates_in',
            'funding_class', 'is_concrete', 'is_limited', 'is_later_step', 'is_other_date', 'opening_day', 'plain', 'today']

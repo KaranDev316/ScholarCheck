@@ -41,8 +41,14 @@ GENERAL = re.compile(r'\b(?:awards?|scholarships?|fellowships?|grants?|bursar(?:
                      r'|living|in|for|and|the|of|or|to|by|your|you|with|as|a|an|on|at|s)\b|[^\w\s]|\d+', re.I)
 
 
+# Column headings and help pages stand between the awards of a listing.
+HELP_PAGE = re.compile(r'\b(?:guidelines?|handbook|faqs?|policy|policies|how to)\b|^(?:award|scholarship) (?:name|title|type|value)$', re.I)
+
+
 def names_award(text: str, _url: str = '') -> bool:
     text = clean_name(text)
+    if HELP_PAGE.search(text):
+        return False
     return 2 <= len(text.split()) <= 16 and bool(AWARD.search(text)) and not NOT_AN_AWARD.search(text) and bool(re.search(r'\b[A-ZÀ-Þ]\w', GENERAL.sub(' ', text)))
 
 

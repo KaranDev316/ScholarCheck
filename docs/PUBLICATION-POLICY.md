@@ -6,7 +6,7 @@ Nothing is deployed. The version history is in `backend/app/publication/policy.p
 Nobody approves records. Three locks decide, and each is code:
 
 1. **The evidence gate** (`gates.py`), below. Every claim must agree with a quoted line of a retained official page.
-2. **An independent reading** (`assurance.py`, version `assurance.1`). It reads the saved pages without looking at
+2. **An independent reading** (`assurance.py`, version `assurance.2`). It reads the saved pages without looking at
    what the models said, and searches for the mistakes that the first two passes are known to miss: a page that says
    applications are closed, a printed deadline that the record lacks, a date that is not an application date, a level
    the page never names, no stated benefit, a duty to return home or to serve, an old round, an award that is not a
@@ -20,8 +20,10 @@ A record that passes 1 and 2 while 3 is closed is `ready`. It is published by it
 An optional third model pass (`second_reading.py`, `VERIFY_MODEL`) answers a few critical questions from the page
 without seeing the record; a difference sends the record back. Agreement between models is never taken as proof.
 
-**Correction.** A finding names a field. The extractor gets the finding and answers again, at most twice. If the
-page itself says too little, up to two linked official pages or PDFs are added once.
+**Correction.** A finding names a field. The extractor gets the finding and answers again, at most twice; a problem
+that a repair uncovers gets one repair of its own, at most four readings in all. When the only dispute left is how far a
+benefit goes or what kind of money it is, the claim is taken back and the record says less (`settle.py`); a dispute about
+a date, figure, level or rule still holds the record. If the page itself says too little, up to two linked official pages or PDFs are added once.
 
 **Uncertainty.** What still fails stays private with its reason and a date for the next attempt. For a published
 record the last supported version stays; a fact whose quoted line has gone, or a date a newer rule finds wrong, is

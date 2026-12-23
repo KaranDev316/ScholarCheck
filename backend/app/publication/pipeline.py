@@ -7,6 +7,7 @@ receives the full retained pages and candidate, not the extractor's verdict.
 import argparse
 import json
 import os
+import re
 import shlex
 import subprocess
 from datetime import UTC, datetime
@@ -27,6 +28,7 @@ from app.publication.evidence_check import Adjudication, check_candidate
 from app.publication.gates import evaluate, PublicationBlocked
 from app.publication.register import load_register
 from app.publication.second_reading import second_findings
+from app.publication.settle import settle
 from app.publication.store import publish, retain_all
 
 JsonPass = Callable[[dict], object]
@@ -86,11 +88,11 @@ def validate(snapshots, extractor: JsonPass, checker: JsonPass, audit: Path, pre
     request.update({key: value for key, value in (('target_award', target), ('identity', identity),
                                                   ('study_levels', study_levels)) if value})
     by_id = {s.id: s for s in snapshots}
-    current, number, settled = request, 0, {}
+    current, number, settled, put = request, 0, {}, set()
     while True:
         number += 1
         if number > 1:
-            for name in ('proposal.json', 'checking-output.json', 'adjudications.json', 'omissions.json', 'report.json', 'decision.json'):
+            for name in ('proposal.json', 'checking-output.json', 'adjudications.json', 'omissions.json', 'report.json', 'decision.json', 'settled.json'):
                 if (audit / name).exists():
                     (audit / name).rename(audit / f'attempt-{number - 1}-{name}')
         try:
@@ -119,12 +121,22 @@ def validate(snapshots, extractor: JsonPass, checker: JsonPass, audit: Path, pre
         report = check_candidate(candidate, verdicts, checked_at=datetime.now(UTC), omissions=omissions)
         save('report.json', report.model_dump(mode='json'))
         decision = evaluate(candidate.opportunity, report, by_id, register=load_register())
+        if decision.decision is DecisionType.HOLD and (less := settle(proposal, verdicts, omissions, by_id)):
+            smaller, kept, answered = less
+            weaker = check_candidate(smaller, kept, checked_at=report.checked_at, omissions=answered)
+            retried = evaluate(smaller.opportunity, weaker, by_id, register=load_register())
+            if retried.decision is DecisionType.PUBLISH:
+                save('settled.json', {'before': list(decision.reasons)})
+                candidate, report, decision = smaller, weaker, retried
+                save('report.json', report.model_dump(mode='json'))
         found = []
         if decision.decision is DecisionType.PUBLISH:
             found = list(findings(candidate.opportunity, report, by_id))
             if not found and reader is not None:
-                found = second_findings(candidate.opportunity, report, by_id, call('reading', number, reader, {
-                    'task': 'read', 'award': identity or candidate.opportunity.model_dump(mode='json'), 'target_award': target, 'snapshots': pages}))
+                blind = call('reading', number, reader, {
+                    'task': 'read', 'award': identity or candidate.opportunity.model_dump(mode='json'), 'target_award': target, 'snapshots': pages})
+                save('reading-output.json' if number == 1 else f'reading-{number}-output.json', blind)
+                found = second_findings(candidate.opportunity, report, by_id, blind)
             if found:
                 decision = decision.model_copy(update={'decision': DecisionType.HOLD, 'assurance': PublicationAssurance.INSUFFICIENT_EVIDENCE,
                                                        'reasons': tuple(str(f) for f in found)})
@@ -134,11 +146,22 @@ def validate(snapshots, extractor: JsonPass, checker: JsonPass, audit: Path, pre
         # A recorded review finding is a deliberate hold that no new extraction may answer.
         repairable = [str(f) for f in found if f.action == 'correct'] if found else [r for r in decision.reasons if 'open review finding' not in r]
         allowed = repairs + bool(found and repairs)
+        # A problem that a repair uncovered was never put to the extractor. It gets one chance, never more than two extra.
+        if repairs and tried and not {_subject(r) for r in repairable} & put:
+            allowed = min(max(allowed, number), repairs + 2)
+        put |= {_subject(r) for r in repairable}
         if decision.decision is DecisionType.PUBLISH or number > allowed or len(repairable) < len(decision.reasons):
             return candidate, report, decision
         result = candidate, report, decision
         current = {**request, 'problems': repairable[:40],
                    'previous_attempt': getattr(extractor, 'last_draft', None) or proposal_raw}
+
+
+def _subject(reason: str) -> str:
+    """The field a reason is about, so that the same dispute in other words is not a new one."""
+
+    m = re.search(r'\b(?:component|round|rule|programme):[\w-]+|^\[[a-z_]+\]', reason)
+    return m[0] if m else reason.partition(':')[0]
 
 
 def main():

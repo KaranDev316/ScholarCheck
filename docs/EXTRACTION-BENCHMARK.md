@@ -3,6 +3,29 @@
 Goal: raise the share of new records that reach the right gate decision with no
 human edits, without relaxing any gate.
 
+## First release evaluation: failed, 24 December 2026
+
+33 official pages that no model had read, chosen at random from university and government listings, one run each
+(`deepseek-flash`, rules `s01.publication.12+assurance.1`, commit `e7930a5`). Every ready record was graded by hand by
+one grader against its page. The "accurate" share needed is 80%.
+
+| Measure | Result |
+|---|---|
+| Pages of a documented degree award | 26 |
+| Accurate | 10 (38%; 95% interval about 22% to 57%) |
+| Usable, with a minor error | 3 |
+| Critical error | 1: UBC prints "Discontinued"; the record said closed, ask about the next round |
+| Held although publishable | 12 |
+| Out-of-scope or empty pages refused | 7 of 7 |
+| Cost | $0.55, 1.65 million tokens, about $0.017 a page |
+
+Grades: `content/benchmark/release-20261223-grades.json`. The result in `content/publication/reliability.json` keeps the
+release closed. Most of the 12 were held for one disputed field after the repairs. Each cause is now a rule with a case in
+`backend/tests/test_release_failures.py` (`assurance.2`). In a free replay of the saved answers, five of the 12 pass
+the code checks and the critical error is stopped. The blind reader is not part of that replay: its answers were not saved in
+that run (they are now), so the replay does not show the final result. **These pages are now development evidence: only a new set of unseen pages can show whether the
+system is reliable.**
+
 ## Phase 2 results — 23 December 2026
 
 DeepSeek Flash (`deepseek-flash`). Every published record was read by hand against the saved

@@ -559,6 +559,7 @@ def _quoted_but_unstated(record: Opportunity, facts: MaterialFacts) -> list[str]
             figures = {digits_only(m.group()) for span in (shown.excerpts if shown else ()) for m in MONEY.finditer(span)}
             # A line may price another benefit: "$44,293 stipend, relocation allowance".
             figures -= {digits_only(str(c.amount)) for c in record.funding_components if c.amount is not None}
+            figures -= {digits_only(m.group()) for c in record.funding_components if c.id != component.id for m in MONEY.finditer(c.description or "")}
             if len(figures) == 1 and not next(iter(figures)) in digits_only(description):
                 held.append(f"{prefix}.amount: marked not stated, but the quoted source line gives one figure")
         elif component.amount is not None and amount is not None:
