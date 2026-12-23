@@ -113,10 +113,20 @@ def _parse_iso_deadline(text: str | None) -> str | None:
     return found.pop() if len(found) == 1 else None
 
 
+# A date for a step after applying. It belongs in the list of rounds, never in the
+# one line a student reads as "apply by".
+LATER_STEP = re.compile(r'\b(?:second[- ]stage|stage (?:2|two)|nominations?|transcripts?|supporting documents|finalists?|interviews?)\b', re.I)
+
+
+def _is_later_step(round_: PublicRound) -> bool:
+    return round_.note.split('; ')[-1] == 'nomination' or bool(LATER_STEP.search(round_.round))
+
+
 def _derive_deadline(record, rounds: list[PublicRound]) -> PublicDeadline:
     source_url = str(record.links.requirements_url)
+    own = [r for r in rounds if not _is_later_step(r)]
     fixed_dates = sorted(
-        iso for iso in (_parse_iso_deadline(r.date_as_published) for r in rounds) if iso
+        iso for iso in (_parse_iso_deadline(r.date_as_published) for r in own) if iso
     )
     if fixed_dates:
         today = datetime.now(timezone.utc).date().isoformat()
@@ -131,9 +141,10 @@ def _derive_deadline(record, rounds: list[PublicRound]) -> PublicDeadline:
             note="Set by your institution. Confirm with your university's graduate office.",
             source_url=source_url,
         )
-    said = next((r.date_as_published for r in rounds if r.date_as_published != 'Not stated'), None)
+    said = list(dict.fromkeys(r.date_as_published for r in own if r.date_as_published != 'Not stated'))
     if said:
-        return PublicDeadline(type='varies', note=f'The official page says: “{said}”.', source_url=source_url)
+        quoted = '; '.join(f'“{date}”' for date in said)
+        return PublicDeadline(type='varies', note=f'The official page says: {quoted}.', source_url=source_url)
     if 'rolling' in combined or 'ongoing' in combined:
         return PublicDeadline(type='rolling', note='Rolling intake.', source_url=source_url)
     return PublicDeadline(
@@ -176,7 +187,11 @@ def public_record(record, report, checked_at):
         rounds.append(PublicRound(id=r.id, round=r.label, date_as_published=deadline or 'Not stated',
             status='Deadline published' if dated else 'Confirm with provider',
             note='; '.join(x for x in [r.route, stage] if x)))
-    headline = next((Headline(component=c.label, amount=c.amount, currency=c.currency, basis=c.basis or '') for c in components if c.amount), None)
+    # A small extra (a family allowance) must not stand in for a main benefit of
+    # the same kind whose amount the source only gives as "up to".
+    main = [c for i, c in enumerate(components) if c.amount and not any(
+        earlier.label == c.label and not earlier.amount for earlier in components[:i])]
+    headline = next((Headline(component=c.label, amount=c.amount, currency=c.currency, basis=c.basis or '') for c in main), None)
     deadline_info = _derive_deadline(record, rounds)
     return PublicOpportunity(id=record.id, title=record.scheme_name, provider=record.funder,
         country=', '.join(COUNTRIES.get(c,c) for c in record.destinations),
