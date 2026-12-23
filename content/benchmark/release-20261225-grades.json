@@ -1,7 +1,7 @@
 {
  "what": "Hand grades by one assistant against the saved page; the models' own verdicts were not used. \"minor\": one wrong but not dangerous fact, not counted as accurate.",
  "code": "cd86c06",
- "cost_usd": 0.39,
+ "cost_usd": 0.44,
  "model_calls": 103,
  "tokens": 1219165,
  "accurate_first_attempt": 1,

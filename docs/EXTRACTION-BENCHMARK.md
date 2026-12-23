@@ -16,7 +16,7 @@ human edits, without relaxing any gate.
 | Critical | 2: Rhodes shown as study in Canada, not Oxford; a UBC budget divided by faculties accepted as an award |
 | Held although publishable | 7 |
 | Unsuitable pages refused | 3 of 4 |
-| Cost | $0.39, 103 model calls, 1.22 million tokens |
+| Cost | $0.44, 103 model calls, 1.22 million tokens |
 
 This is worse than the second test (15 of 29). Three of the nine minor errors came from the previous fix: it showed donors as
 the provider of Auckland awards, and it had only been checked by replays, which held no answers to the new question. The other
