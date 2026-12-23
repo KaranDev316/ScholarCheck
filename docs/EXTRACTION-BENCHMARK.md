@@ -202,7 +202,7 @@ These results came **after** the fixes and are not unseen results.
 
 ### Original benchmark, rerun
 
-Same 4 cases, 3 runs each, code `6789f5a` plus the later prompt fixes. These pages were used during
+Same 4 cases, 3 runs each, code `58b3310`. These pages were used during
 development. The harness does not use the checker's objections to repair a record; the queue does.
 
 | Measure | GPT-4.1, baseline | GPT-4.1, targeted | DeepSeek Flash, new protocol |
