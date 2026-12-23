@@ -308,6 +308,25 @@ def write_summary(results: list[dict], out: Path, label: str) -> dict:
     return summary
 
 
+def approve_for_this_run(hosts: list[str]) -> None:
+    """Let the gate accept more providers in this process only.
+
+    In production an operator approves a provider before any candidate from it
+    runs. A held-out cohort has to be judged under the same condition, without
+    adding its providers to the catalogue's own list.
+    """
+    from app.publication.gates import evaluate
+    defaults = evaluate.__kwdefaults__ or {}
+    if 'approved_hosts' in defaults:
+        defaults['approved_hosts'] = (*defaults['approved_hosts'], *hosts)
+    else:
+        names = evaluate.__code__.co_varnames[:evaluate.__code__.co_argcount]
+        values = list(evaluate.__defaults__)
+        at = names.index('approved_hosts') - (len(names) - len(values))
+        values[at] = (*values[at], *hosts)
+        evaluate.__defaults__ = tuple(values)
+
+
 # ----------------------------------------------------------------------- CLI
 def _live_adapters():
     from app.publication.model_pass import configured_pass, missing_configuration
@@ -324,6 +343,7 @@ def main(argv=None):
     run.add_argument('--cases', type=Path, default=CASES_FILE, help='another case file, for example a held-out cohort')
     run.add_argument('--pages', type=Path, help='where that file\'s retained pages are kept')
     run.add_argument('--repairs', type=int, default=1, help='repairs after a refusal, as in production (0 = none)')
+    run.add_argument('--approve-host', action='append', default=[], help='accept this provider in this run only')
     run.add_argument('--repeats', type=int, default=1)
     run.add_argument('--case', action='append', help='limit to these case ids')
     run.add_argument('--out', type=Path)
@@ -361,6 +381,7 @@ def main(argv=None):
         print(markdown(write_summary(results, args.directory, args.directory.name), args.directory.name))
         return
 
+    approve_for_this_run(args.approve_host)
     extractor, checker = _live_adapters()
     if args.retries:
         extractor = SelfCorrecting(extractor, args.retries)
@@ -369,7 +390,7 @@ def main(argv=None):
     out = args.out or ROOT / 'var/eval' / label
     out.mkdir(parents=True, exist_ok=False)
     (out / 'config.json').write_text(json.dumps({
-        'parser': args.parser, 'retries': args.retries, 'repairs': args.repairs, 'cases': str(args.cases), 'targeted': not args.untargeted, 'repeats': args.repeats,
+        'parser': args.parser, 'retries': args.retries, 'repairs': args.repairs, 'cases': str(args.cases), 'approved_for_this_run': args.approve_host, 'targeted': not args.untargeted, 'repeats': args.repeats,
         'extract_model': os.getenv('EXTRACT_MODEL'), 'check_model': os.getenv('CHECK_MODEL'),
         'commit': subprocess.run(['git', 'rev-parse', 'HEAD'], cwd=ROOT, capture_output=True, text=True).stdout.strip(),
     }, indent=2) + '\n')
