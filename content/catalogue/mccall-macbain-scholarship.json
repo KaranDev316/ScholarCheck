@@ -2584,7 +2584,7 @@
   "facts_hash": "69e378c97a5d677c4ff07144fe83cfd6156685a216faf294e0859cbc1477a27c",
   "content_hash": "6c20cc736849ba1a9c64fad9704353e1f36cf24019eef7fb9f1604ae06cd73ce",
   "opportunity_id": "mccall-macbain-scholarship",
-  "policy_version": "s01.publication.10",
+  "policy_version": "s01.publication.11",
   "snapshot_hashes": {
    "mccallmacbainscholars-org-faq-dadd5c82": "511a2f7925218125357009157343538399e38ec241d5d98ba98c024196431859",
    "mccallmacbainscholars-org-apply-2fd3878c": "071fe54754c9996a2f81f5bb3973ff5846ad7c5ad7e538adfd14b68f146dd6e3"

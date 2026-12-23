@@ -2830,7 +2830,7 @@
   "facts_hash": "b9a1aad08709bae2139b791dd19c3f36a108a503d52458de8f4e9d3e94a41289",
   "content_hash": "24442c6b9582247ed0a62c8c44de4e2aacb5919e48380e84585523437d7a45ac",
   "opportunity_id": "kas-international-doctoral",
-  "policy_version": "s01.publication.10",
+  "policy_version": "s01.publication.11",
   "snapshot_hashes": {
    "www-kas-de-international-talent-development-3d816c2a": "85c90936305abaec714ac0f0c533146fc6554bae3fe1481519c2cf2c2235b1f9"
   }

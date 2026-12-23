@@ -37,6 +37,21 @@ written after reading its failures, so the rerun shows that they work on these p
 - Cost: 88 model calls for 15 accurate held-out records, about 6 each. The account fell by $1.47 over
   about 70 runs, roughly $0.02 a run or $0.03 to $0.04 per accurate record.
 
+### Rerun after the coverage fix (policy `.11`, same 24 pages, development evidence only)
+
+| Measure | Result | Target |
+|---|---|---|
+| Accurate, first extraction | 11 of 23 (48%) | 70% |
+| Accurate, at most one extra extraction | 19 of 23 (83%) | 80% |
+| Published | 20, all 20 accurate | 0 wrong |
+| Held although publishable | 3 (one of those drafts was wrong and rightly held) | |
+| Rightly refused | 1 (DAAD notice) | |
+
+No run was lost this time; the policy `.9` rerun lost three, so the two columns do not cover the same pages.
+Grades: `content/benchmark/unseen-20261223-rerun-policy11-grades.json`. Naylor was accurate only after
+two extra extractions. Cost: $0.36. The pages have now shaped two rounds of fixes, so 83% and zero wrong
+do not show that the release targets are met; that needs pages nobody has worked on.
+
 ## Harness
 
 `backend/app/evaluation/harness.py`, cases in `content/benchmark/cases.json`.

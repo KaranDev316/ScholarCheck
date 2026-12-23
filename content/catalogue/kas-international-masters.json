@@ -2763,7 +2763,7 @@
   "facts_hash": "4f322d1f18f1992bdddb9aa769eb97642e56be24372c4f7aa59b1fc5b300fff5",
   "content_hash": "d89f3c349ddf05548c00addea11f4e270994bd550af0c0a242e2a38506003851",
   "opportunity_id": "kas-international-masters",
-  "policy_version": "s01.publication.10",
+  "policy_version": "s01.publication.11",
   "snapshot_hashes": {
    "www-kas-de-international-talent-development-3d816c2a": "85c90936305abaec714ac0f0c533146fc6554bae3fe1481519c2cf2c2235b1f9"
   }

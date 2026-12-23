@@ -2309,7 +2309,7 @@
   "facts_hash": "b9e813edcb338648c8c4681a512c427ae536adaa640305a8d02988e273bb2d1a",
   "content_hash": "447687fde15afeae09057e71e48ee31f3f70ae2edbc51fb90aa85c33f57d2875",
   "opportunity_id": "anu-rtp-stipend",
-  "policy_version": "s01.publication.10",
+  "policy_version": "s01.publication.11",
   "snapshot_hashes": {
    "study-anu-edu-au-australian-government-research-training-program-rtp-s-2bc69ba3": "6e151c69b39bdcc758a36fe8136e5979fe6972db9132b542d70c76d3424332cf"
   }
