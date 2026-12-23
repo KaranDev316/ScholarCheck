@@ -50,6 +50,7 @@ def test_a_sound_record_has_no_findings():
     pytest.param(BODY.replace('doctoral program', 'postgraduate program').replace('Doctoral', 'Postgraduate'), {}, 'level_not_named', id='australia-awards'),
     pytest.param(BODY + '\nScholars are required to return to their home country after the award.', {}, 'return_duty', id='joint-japan-world-bank'),
     pytest.param(BODY + '\nThere is a service commitment of one year for each year of funding.', {}, 'service_duty', id='smart'),
+    pytest.param(BODY + '\nExample Scholarship-for-Service Program\n91% of scholars completed service commitments', {'summary': stated('A scholarship-for-service with guaranteed employment.', 0)}, 'service_duty', id='smart-name-only'),
 ])
 def test_the_mistakes_the_old_checker_approved_are_found(body, changes, code):
     if changes.get('rounds') == []:

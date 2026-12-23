@@ -90,3 +90,29 @@ def test_opening_days_are_read_beside_the_closing_day():
     assert dates_in(window) == [date(2027, 2, 26)]
     assert opening_day(window, date(2027, 2, 26)) == date(2027, 1, 18)
     assert opening_day('Applications close on 26 February 2027', date(2027, 2, 26)) is None
+
+
+def rounds(*items):
+    from app.models.public import PublicRound
+    return [PublicRound.model_construct(id=str(i), round=label, closes_on=closes, date_as_published=shown, status=status, later_step=later)
+            for i, (label, shown, closes, status, later) in enumerate(items)]
+
+
+@pytest.mark.parametrize('items, quotes, state', [
+    pytest.param([('Applications', '5 February 2027', '2027-02-05', 'Listed', False)], {'0': 'Applications are open until 5 February 2027'}, 'open', id='open'),
+    pytest.param([('Applications', '5 February 2027', '2027-02-05', 'Listed', False)], {'0': 'Applications: 10 January 2027 to 5 February 2027'}, 'upcoming', id='opens later'),
+    pytest.param([('Applications', '5 February 2027', '2027-02-05', 'Listed', False)], {'0': 'Deadline 5 February 2027'}, 'unconfirmed', id='no opening day'),
+    pytest.param([('Applications', '1 November 2026', '2026-11-01', 'Listed', False)], {'0': 'Deadline 1 November 2026'}, 'next_round_not_announced', id='open-doors'),
+    pytest.param([('Applications', 'Not stated', None, 'Closed', False)], {'0': 'Concurso concluido'}, 'closed', id='beca-generacion'),
+    pytest.param([('Call 2027-2028', '18 September 2026', '2026-09-18', 'Listed', False), ('Next call: August 2027', 'Not stated', None, 'Listed', False)], {}, 'closed', id='ares'),
+    pytest.param([('Applications', 'Not stated', None, 'Listed', False)], {'0': 'See the site'}, 'unconfirmed', id='nothing said'),
+    pytest.param([('Interview', '5 February 2027', '2027-02-05', 'Listed', True)], {}, 'unconfirmed', id='later step only'),
+])
+def test_the_application_status_says_only_what_the_page_supports(monkeypatch, items, quotes, state):
+    from types import SimpleNamespace
+
+    from app.models import public
+    monkeypatch.setattr(public.meaning, 'today', lambda: date(2026, 12, 23))
+    shown = public._status(SimpleNamespace(summary='An award.'), rounds(*items), quotes, False)
+    assert shown.state == state, shown.note
+    assert public._status(SimpleNamespace(summary='An award.'), rounds(*items), quotes, True).state == 'unconfirmed'

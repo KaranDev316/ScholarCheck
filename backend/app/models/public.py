@@ -169,6 +169,9 @@ def _month_passed(shown: PublicRound, today: date) -> bool:
     return bool(years and months) and (int(max(years)), max(months)) < (today.year, today.month)
 
 
+NEXT_ROUND = re.compile(r'\bnext (?:call|round|competition|intake|cycle|application period)\b', re.I)
+
+
 def _status(record, rounds: list[PublicRound], excerpts: dict[str, str], dates_doubtful: bool) -> ApplicationStatus:
     """Open, closed or not known, from what the pages print and today's date."""
 
@@ -194,6 +197,11 @@ def _status(record, rounds: list[PublicRound], excerpts: dict[str, str], dates_d
         return ApplicationStatus(state='unconfirmed', note=f'Applications close on {ahead[0][0]:%-d %B %Y}. The page does not say when they open.')
     if own and not live:
         return ApplicationStatus(state='closed', note='The official page says that applications are closed. The next round is not confirmed.')
+    # "Next call: August 2027" beside a round that has ended announces a round; it does not open one.
+    announced = [r for r in live if not r.closes_on and NEXT_ROUND.search(r.round)]
+    ended = [r for r in own if r not in announced]
+    if announced and ended and all(r.status == 'Closed' or (r.closes_on and date.fromisoformat(r.closes_on) < today) for r in ended):
+        return ApplicationStatus(state='closed', note=f'Applications are closed. The official page announces: {announced[0].round.rstrip(".")}.')
     undated = [r for r in live if not r.closes_on]
     # "Open since August" says little in December: such a page is not proof that a student can still apply.
     recent = lambda text: all((today - d).days < 90 for d in meaning.dates_in(text))

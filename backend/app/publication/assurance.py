@@ -63,7 +63,7 @@ INTERNAL = _re(r'\bsource (?:lines?|text)\b|\bsnapshots?\b|\bextractor\b|\bcheck
 RETURN_DUTY = _re(r'\b(?:must|required|requires?|obliged|obligation|commit(?:ment|ted)?|undertake|expected|agree|bound) (?:\w+ ){0,6}return(?:ing)? (?:to|home)\b(?! the (?:form|application|document))|\bobligaci[óo]n de retorn')
 SAYS_RETURN = _re(r'\breturn|\bretorn|\bgo(?:ing)? back')
 SERVICE_DUTY = _re(r'\bservice (?:commitment|obligation|requirement)|\bscholarship[- ]for[- ]service\b|\b(?:must|required to|obliged to|commit to) (?:serve|work) (?:\w+ ){0,4}(?:for|at least) (?:\w+ ){0,3}(?:years?|months?)\b|\bbond(?:ed)? (?:of|for|period)\b')
-SAYS_SERVICE = _re(r'\bservice\b|\bserve|\bwork\b|\bemploy|\bbond')
+SAYS_SERVICE = _re(r'\bservice (?:commitment|obligation|requirement|agreement|period)|\b(?:must|required|oblig\w+|commit\w*|undertake|agree) (?:to )?(?:\w+ ){0,2}(?:serve|work)\b|\bbond')
 SHORT_STAY = _re(r'\b(\d{1,2}) ?(?:to|-|–|—) ?(\d{1,2}) months?\b|\b(?:up to|maximum(?: of)?|max\.?) (\d{1,2}) months?\b')
 DEGREE_WORDS = _re(r'\bfull(?:[- ]time)? degree|\bdegree[- ](?:seeking|program|stud|course)|\b(?:complete|obtain|pursue|earn|towards?|leading to|enrol\w* in) (?:\w+ ){0,5}(?:degree|master|ph\.?d|doctorate|bachelor)|\bmaster(?:.s)? (?:degree|program)|\b(?:bachelor|doctoral|ph\.?d) (?:degree|program|stud)')
 APPLICATION_CLOSES = _re(r'\b(?:application|submission|closing)s? (?:\w+ ){0,3}(?:deadline|clos|due|date|end)|\bdeadline (?:for|to|of) (?:\w+ ){0,3}(?:appl|submi)|\bapply by\b|\bappl(?:y|ications?) (?:\w+ ){0,6}(?:until|before|no later than|by)\b|\bappl(?:y|ications?)[^.;|\n]{0,60}\bbetween\b')
@@ -184,7 +184,8 @@ def _duties(record, lines):
     said = ' '.join([record.summary, *(r.requirement for r in record.eligibility_rules), *(x for c in record.funding_components for x in c.conditions if not re.search(r'travel|flight|air|ticket', x, re.I))])
     out = []
     for code, duty, says, what in (('return_duty', RETURN_DUTY, SAYS_RETURN, 'return to their home country'), ('service_duty', SERVICE_DUTY, SAYS_SERVICE, 'work or serve after the award')):
-        line = next((x for x in lines if duty.search(x)), None)
+        # The name of an award ("Scholarship-for-Service") tells a student nothing about the duty.
+        line = next(iter(sorted((x for x in lines if duty.search(x)), key=lambda x: bool(re.search(r'scholarship[- ]for[- ]service', x, re.I)))), None)
         if line and not says.search(said):
             out.append(Finding(code, 'eligibility', f'The page says that holders must {what}: "{line.strip()[:240]}". Add this as a requirement with that line as its quote.'))
     return out
