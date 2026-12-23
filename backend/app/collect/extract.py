@@ -11,7 +11,7 @@ the retained text; when a page has no usable main region the whole body is kept,
 because a noisy snapshot still quotes real text while a truncated one invents
 silence.
 
-Three renderings exist, named by parser version, because a snapshot's body is
+Four renderings exist, named by parser version, because a snapshot's body is
 matched against excerpts and compared by the monitor: changing the rendering of
 an already-retained page would look like a source change. ``html-text/1`` is
 kept byte-for-byte. ``html-text/2`` also:
@@ -25,13 +25,16 @@ kept byte-for-byte. ``html-text/2`` also:
 * removes template debug text (``ispopup: false``) and icon-tile scaffolding
   (``Link URL:``, ``Icon: /path.svg``, the ``Title :``/``Description :`` labels).
 
-``html-text/3`` (the default for new collections) corrects one fault in version
+``html-text/3`` corrects one fault in version
 2: accordions and tabs keep their closed panels in the page with ``hidden`` or
 ``aria-hidden``, and version 2 dropped them, losing whole eligibility sections.
 Version 3 keeps a hidden block of content and still drops hidden inline
 decoration and navigation.
 
-Nothing in ``html-text/2`` or ``html-text/3`` rewrites page wording: it only removes non-content
+``html-text/4`` (the default for new collections) puts the page's own heading first when the
+template keeps it outside the main region and the text would otherwise never name its subject.
+
+Nothing in ``html-text/2`` or later rewrites page wording: it only removes non-content
 and joins table cells that the page lays out side by side.
 """
 
@@ -108,7 +111,8 @@ MAIN = frozenset({"article", "main"})
 PARSER_V1 = "html-text/1"
 PARSER_V2 = "html-text/2"
 PARSER_V3 = "html-text/3"
-PARSER_VERSIONS = (PARSER_V1, PARSER_V2, PARSER_V3)
+PARSER_V4 = "html-text/4"
+PARSER_VERSIONS = (PARSER_V1, PARSER_V2, PARSER_V3, PARSER_V4)
 
 # html-text/2: component configuration slots (not page content).
 CONFIG_SLOT = re.compile(
@@ -125,6 +129,7 @@ TILE_LABEL = re.compile(r"^(?:Title|Description)\s+:\s+")
 CELL = frozenset({"td", "th"})
 
 EMBEDDED_TAG = re.compile(r"</?[a-zA-Z][^<>]{0,200}>")
+HEADING = re.compile(r"<h1\b[^>]*>(.*?)</h1>", re.I | re.S)
 SPACE = re.compile(r"[^\S\n]+")
 BLANK_LINES = re.compile(r"\n{2,}")
 ESCAPED_NEWLINE = re.compile(r"\\[rn]")
@@ -271,18 +276,21 @@ class _RendererV3(_RendererV2):
         return tag not in self.PANELS and super()._is_hidden(tag, attrs)
 
 
-_RENDERERS = {PARSER_V1: _Renderer, PARSER_V2: _RendererV2, PARSER_V3: _RendererV3}
+_RENDERERS = {PARSER_V1: _Renderer, PARSER_V2: _RendererV2, PARSER_V3: _RendererV3, PARSER_V4: _RendererV3}
 
 
-def extract_text(markup: str, parser_version: str = PARSER_V3) -> str:
+def extract_text(markup: str, parser_version: str = PARSER_V4) -> str:
     """Return the readable text of ``markup``, or ``""`` when there is none."""
 
     if parser_version not in PARSER_VERSIONS:
         raise ValueError(f"unknown parser version {parser_version!r}")
     preferred = _render(markup, only_main=True, version=parser_version)
-    if len(preferred) >= 400:
-        return preferred
-    return _render(markup, only_main=False, version=parser_version)
+    text = preferred if len(preferred) >= 400 else _render(markup, only_main=False, version=parser_version)
+    if parser_version != PARSER_V4 or not text:
+        return text
+    heading = next((h for m in HEADING.finditer(markup) if (h := " ".join(html.unescape(EMBEDDED_TAG.sub(" ", m[1])).split()))), "")
+    named = heading.casefold() in " ".join(text.split()).casefold()
+    return text if not heading or named or len(heading) > 300 else f"{heading}\n{text}"
 
 
 def _render(markup: str, *, only_main: bool, version: str = PARSER_V1) -> str:
@@ -314,4 +322,4 @@ def _clean_line(line: str) -> str:
     return TILE_LABEL.sub("", line)
 
 
-__all__ = ["PARSER_V1", "PARSER_V2", "PARSER_V3", "PARSER_VERSIONS", "extract_text"]
+__all__ = ["PARSER_V1", "PARSER_V2", "PARSER_V3", "PARSER_V4", "PARSER_VERSIONS", "extract_text"]

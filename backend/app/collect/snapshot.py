@@ -36,7 +36,7 @@ from urllib.parse import urljoin, urlsplit
 
 from pydantic import Field, HttpUrl
 
-from app.collect.extract import PARSER_V3, PARSER_VERSIONS, extract_text
+from app.collect.extract import PARSER_V4, PARSER_VERSIONS, extract_text
 from app.collect.links import MAX_LINKS, PageLink, page_links, score
 from app.collect.pdf import PARSER_PDF, PDF_TYPE, UnreadablePdf, pdf_text
 from app.collect.robots import RobotsRules
@@ -46,7 +46,7 @@ from app.publication.contracts import SourceSnapshot
 
 # New collections use the current rendering; the monitor re-collects a page with
 # the version its published snapshot was rendered by (see extract.py).
-PARSER_VERSION = PARSER_V3
+PARSER_VERSION = PARSER_V4
 USER_AGENT = "ScholarCheck/0.1 (evidence collection; +https://github.com/scholarcheck)"
 ROBOTS_AGENT = "ScholarCheck"
 TIMEOUT_SECONDS = 30

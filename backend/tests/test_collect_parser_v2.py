@@ -1,7 +1,7 @@
 """html-text/2: table rows stay whole and template residue is removed; v1 is unchanged."""
 import pytest
 
-from app.collect.extract import PARSER_V1, PARSER_V2, PARSER_V3, extract_text
+from app.collect.extract import PARSER_V1, PARSER_V2, PARSER_V3, PARSER_V4, extract_text
 
 FILLER = "<p>" + "Official scholarship page text. " * 20 + "</p>"
 
@@ -74,3 +74,14 @@ def test_v3_is_the_default_and_unknown_versions_are_refused():
     assert extract_text(PAGE) == extract_text(PAGE, PARSER_V3)
     with pytest.raises(ValueError):
         extract_text(PAGE, "html-text/9")
+
+
+def test_a_heading_outside_the_main_region_still_names_the_page():
+    """UBC award pages: eight unseen awards were passed over because the text never named them."""
+
+    words = "<p>$20,000 for master's students.</p>" * 20
+    page = f'<h1 class="page-title"><span>WorkSafe Training &amp; Research Awards</span></h1><main>{words}</main>'
+    old, new = extract_text(page, PARSER_V3), extract_text(page, PARSER_V4)
+    assert "WorkSafe" not in old and new == "WorkSafe Training & Research Awards\n" + old
+    inside = f"<main><h1>WorkSafe Awards</h1>{words}</main>"
+    assert extract_text(inside, PARSER_V4) == extract_text(inside, PARSER_V3)
