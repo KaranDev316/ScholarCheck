@@ -38,7 +38,7 @@ def words(text: str) -> str:
 CLAUSE = re.compile(r'[;:()|\n]|[.,](?!\d)')  # not the comma in 5,000
 DENIED = re.compile(r'\b(?:not|no|without|excluding|excludes)\b')
 LIMITED = re.compile(r'\b(?:up to|at most|max(?:imum)?|capped?|contribut\w*|towards?|helps? with|one[- ]way|half|part|partial(?:ly)?'
-                     r'|differential)\b|\d ?%|[$€£] ?\d')
+                     r'|differential)\b|\d ?%|^(?!.*\b(?:full|whole|entire|all)\b).*[$€£] ?\d')
 # A stipend normally has a sum or a maximum; only help towards, or on top of, living costs is limited.
 TOPS_UP = re.compile(r'\b(?:contribut\w*|towards?|helps? with|partial(?:ly)?|top[- ]?up|supplement\w*)\b')
 # Neither the whole, nor how long a benefit lasts, is a limit on what it covers.
@@ -85,7 +85,10 @@ def value_in_text(kind: str, value: str, excerpt: str) -> bool:
     if kind == 'currency':
         aliases = {'cad': ('cad', 'ca$', 'c$', 'canadian dollars', 'dollars canadiens'),
                    'aud': ('aud', 'a$', 'au$', 'australian dollars', 'dollars australiens'),
-                   'usd': ('usd', 'us$', 'us dollars'), 'eur': ('eur', '€', 'euros')}
+                   'usd': ('usd', 'us$', 'us $', 'us dollars'), 'eur': ('eur', '€', 'euros'),
+                   'gbp': ('gbp', '£', 'pounds sterling'), 'hkd': ('hkd', 'hk$', 'hk $'), 'nzd': ('nzd', 'nz$', 'nz $'),
+                   # One sign for two currencies: the checker decides which one the page means.
+                   'jpy': ('jpy', 'yen', '¥', '￥'), 'cny': ('cny', 'rmb', 'yuan', '¥', '￥')}
         return any(re.search(r'(?<!\w)' + re.escape(term) + r'(?![a-z])', text)
                    for term in aliases.get(value, (value,)))
     if kind == 'period':

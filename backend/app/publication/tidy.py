@@ -22,7 +22,7 @@ from app.publication.values import amount_in_text, contradiction, number, value_
 if TYPE_CHECKING:
     from app.publication.draft import Draft, DraftFunding, Stated
 
-CURRENCIES = ('CAD', 'AUD', 'EUR', 'USD')
+CURRENCIES = ('CAD', 'AUD', 'EUR', 'USD', 'GBP', 'HKD', 'NZD', 'JPY', 'CNY')
 YEAR = re.compile(r'\b20\d{2}(?:\s?[-–/]\s?(?:20)?\d{2})?\b')
 PERIOD_HEADING = re.compile(r'\b(?:per|par|year|yearly|annual|année|month|mois|term|trimestre|semester|session|crédit|credit)\b', re.I)
 MONEY = re.compile(r'[$€£]\s?\d|\d\s?[$€£]|\b(?:CAD|AUD|EUR|USD)\s?\$?\s?\d')
@@ -135,7 +135,7 @@ def _money(page: _Page, item: DraftFunding) -> None:
     named = lambda i: [c for c in CURRENCIES if value_in_text('currency', c, page.lines[i][1])]
     if not (item.currency.value and value_in_text('currency', item.currency.value, page.text(item.currency.first_line, item.currency.last_line))):
         found = next(((i, named(i)[0]) for i in [at, *notes] if len(named(i)) == 1), None)
-        if found:
+        if found and item.currency.value in (None, found[1]):  # never swap one currency for another
             _point(item.currency, *found)
         elif item.currency.value:
             _withdraw(item.currency, 'The source prints no currency name for this figure.')

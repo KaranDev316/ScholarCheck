@@ -52,7 +52,7 @@ def test_a_limit_or_denial_of_this_benefit_is_still_caught(claim, line, verdict)
     ('full tuition', 'Full fees are covered, and Scholars are not liable to pay for any part of the tuition fee.'),
     ('full tuition', '100% tuition fees for up to 14 research periods.'), ('flights', 'Return airfare (fares for dependants are not reimbursed)'),
     ('full tuition', 'Full tuition fees; partial help with accommodation'), ('living costs', 'A stipend of up to $30,000; tuition is not covered'),
-    ('flights', '往復航空券'), ('full tuition', 'الإعفاء من الرسوم الدراسية'), ('living costs', 'Miesięczne stypendium')])
+    ('full tuition', '$24,000 stipend plus full tuition coverage'), ('flights', '往復航空券'), ('full tuition', 'الإعفاء من الرسوم الدراسية'), ('living costs', 'Miesięczne stypendium')])
 def test_a_limit_on_something_else_or_another_language_is_left_to_the_checker(claim, line):
     assert contradiction('coverage', claim, line) is None
 
@@ -83,3 +83,16 @@ def test_a_closed_round_is_shown_as_closed_and_never_as_open():
     closed, usual = show('2025-26 round (closed)'), show('2025-26 round')
     assert closed.rounds[0].status == 'Closed' and 'closed' in closed.deadline.note
     assert usual.rounds[0].status == 'Confirm with provider'
+
+
+@pytest.mark.parametrize('line, amount, claimed, expected', [
+    ('Stipend at the rate of £1,712 per month', '1712', 'GBP', 'GBP'), ('Stipend at the rate of £1,712 per month', '1712', None, 'GBP'),
+    ('Scholarship | ¥117,000 per month', '117000', 'JPY', 'JPY'), ('Scholarship | ¥117,000 per month', '117000', None, None),
+    ('US $600 travel allowance for each trip', '600', 'USD', 'USD'),
+    ('Annual stipend of HK$337,200 (approximately US$43,230)', '337200', 'HKD', 'HKD'),
+    ('Annual stipend of HK$337,200 (approximately US$43,230)', '337200', None, None),
+    ('Stipend of 80,000 Ft (about €200)', '80,000', 'HUF', None), ('A stipend of $5,000', '5000', 'CAD', None)])
+def test_a_printed_currency_is_kept_and_never_swapped_or_guessed(line, amount, claimed, expected):
+    part = {**funding(1, 'Monthly stipend.'), 'amount': stated(amount, 1),
+            'currency': stated(claimed, 1) if claimed else silent()}
+    assert settle([line], funding=[part])[0].funding[0].currency.value == expected
