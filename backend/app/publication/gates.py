@@ -240,7 +240,7 @@ def evaluate(
     held.extend(_record_fact_disagreements(record, report.facts))
     held.extend(_silence_problems(report))
     held.extend(_quoted_but_unstated(record, report.facts))
-    held.extend(_qualifier_problems(record, report.facts))
+    held.extend(_qualifier_problems(record, report.facts, snapshots))
 
     if rejected:
         decision = DecisionType.REJECT
@@ -529,7 +529,53 @@ def _quoted_but_unstated(record: Opportunity, facts: MaterialFacts) -> list[str]
     return list(dict.fromkeys(held))
 
 
-def _qualifier_problems(record: Opportunity, facts: MaterialFacts) -> list[str]:
+MAX_TABLE_ROWS = 12
+
+
+def _cells(line: str) -> list[str]:
+    return [cell.strip() for cell in line.split("|")]
+
+
+def _beside_amount(kind: str, value: str, fact: MaterialFact | None, amount, line: str,
+                   snapshots: Mapping[str, SourceSnapshot]) -> bool:
+    """Whether ``value`` belongs to the amount on ``line``.
+
+    It does when it is on the same line. In a table it may instead be the header
+    of the amount's own column (period), or a note touching the table (currency,
+    year). Anything else could belong to another figure, so it does not count.
+    """
+
+    if value_in_text(kind, value, line):
+        return True
+    if fact is None or "|" not in line:
+        return False
+    if kind == "rate_year" and re.search(r"\b20\d{2}\b", line):
+        return False
+    column = next((i for i, cell in enumerate(_cells(line)) if amount_in_text(amount, cell)), None)
+    for reading in fact.readings:
+        snapshot = snapshots.get(reading.snapshot_id)
+        body = [row for row in snapshot.body.split("\n") if row.strip()] if snapshot else []
+        cited = {row.strip() for row in reading.excerpt.split("\n")}
+        for at in (i for i, row in enumerate(body) if row.strip() == line.strip()):
+            top, bottom = at, at
+            while top > 0 and "|" in body[top - 1]:
+                top -= 1
+            while bottom + 1 < len(body) and "|" in body[bottom + 1]:
+                bottom += 1
+            if kind == "period":
+                header = _cells(body[top])
+                if (top < at and body[top].strip() in cited and not MONEY.search(body[top]) and column is not None
+                        and len(header) == len(_cells(line)) and value_in_text(kind, value, header[column])):
+                    return True
+            elif bottom - top < MAX_TABLE_ROWS:
+                for near in (top - 1, bottom + 1):
+                    if (0 <= near < len(body) and body[near].strip() in cited and not MONEY.search(body[near])
+                            and value_in_text(kind, value, body[near])):
+                        return True
+    return False
+
+
+def _qualifier_problems(record: Opportunity, facts: MaterialFacts, snapshots: Mapping[str, SourceSnapshot]) -> list[str]:
     held = []
     for component in record.funding_components:
         prefix = f"component:{component.id}"
@@ -550,11 +596,12 @@ def _qualifier_problems(record: Opportunity, facts: MaterialFacts) -> list[str]:
                 lines = [line for line in reading.excerpt.splitlines() if amount_in_text(component.amount, line)]
                 if (not year or year.state is not FactState.STATED) and any(re.search(r'\b20\d{2}\b', line) for line in lines):
                     held.append(f"{prefix}: source amount has a year but the fact leaves it unspecified")
-                if not any((not component.currency or value_in_text('currency', component.currency, line))
-                           and (not component.period or value_in_text('period', component.period, line))
-                           and (not year or year.state is not FactState.STATED or year.value in line)
-                           for line in lines):
-                    held.append(f"{prefix}: amount, currency, period and rate year are not associated in one source row")
+                wanted = [(kind, value) for kind, value in (
+                    ("currency", component.currency), ("period", component.period),
+                    ("rate_year", year.value if year and year.state is FactState.STATED else None)) if value]
+                if not any(all(_beside_amount(kind, value, facts.find(f"{prefix}.{kind}"), component.amount, line, snapshots)
+                               for kind, value in wanted) for line in lines):
+                    held.append(f"{prefix}: amount, currency, period and rate year are not associated in one source row or table")
     for round_entry in record.rounds:
         deadline = facts.find(f"round:{round_entry.id}.deadline")
         stage = facts.find(f"round:{round_entry.id}.stage")

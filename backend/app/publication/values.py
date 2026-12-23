@@ -44,8 +44,8 @@ def value_in_text(kind: str, value: str, excerpt: str) -> bool:
         except InvalidOperation:
             return False
     if kind == 'currency':
-        aliases = {'cad': ('cad', 'ca$', 'c$', 'canadian dollars'),
-                   'aud': ('aud', 'a$', 'au$', 'australian dollars'),
+        aliases = {'cad': ('cad', 'ca$', 'c$', 'canadian dollars', 'dollars canadiens'),
+                   'aud': ('aud', 'a$', 'au$', 'australian dollars', 'dollars australiens'),
                    'usd': ('usd', 'us$', 'us dollars'), 'eur': ('eur', '€', 'euros')}
         return any(re.search(r'(?<!\w)' + re.escape(term) + r'(?![a-z])', text)
                    for term in aliases.get(value, (value,)))

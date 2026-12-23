@@ -348,3 +348,42 @@ def test_the_connection_check_reports_the_model_or_the_fault():
     assert check_connection(deepseek(chat({'ready': True}))[0]) == 'deepseek-v4-pro'
     with pytest.raises(ModelNotConfigured, match='DEEPSEEK_API_KEY'):
         check_connection(deepseek(401)[0])
+
+
+# ------------------------------------------------------- amounts in tables
+TABLE = """Example Doctoral Award
+You must be enrolled in a doctoral program.
+Valeur : recherche
+Par crédit | Par année (3 trimestres)
+353,69 $ | 15 916,05 $
+Les montants ci-dessus sont en dollars canadiens.
+Valeur : hors recherche
+Par crédit | Par année (3 trimestres)
+251,88 $ | 11 334,60 $
+Année 2026-2027. Les montants ci-dessus sont en dollars canadiens."""
+
+
+def table_problems(**fields):
+    from app.publication.self_check import mechanical
+    snapshot = SNAPSHOT.model_copy(update={'body': TABLE})
+    fund = {**draft()['funding'][0], 'description': stated('A tuition exemption.', 0), 'conditions': silent(),
+            'amount': stated('15 916,05', 4), 'currency': stated('CAD', 5), 'period': stated('Par année', 3), 'funding_relationship': stated('grant', 0), **fields}
+    body = draft(summary=stated('A doctoral award.', 0), funding=[fund],
+                 eligibility=[{**draft()['eligibility'][0], 'first_line': 1, 'last_line': 1}],
+                 rounds=[{**draft()['rounds'][0], 'label': stated('Automatic', 0), 'deadline': silent(), 'stage': silent()}])
+    raw = adapter(body)({'task': 'extract', 'snapshots': [snapshot.model_dump(mode='json')], 'identity': IDENTITY})
+    result = mechanical(raw, [snapshot])
+    return result.get('defects', result['reasons'])
+
+
+def test_a_table_gives_its_amounts_their_own_header_and_the_note_that_touches_it():
+    assert table_problems() == []
+
+
+@pytest.mark.parametrize('fields', [
+    {'period': stated('Par crédit', 3)},          # the other column's header
+    {'rate_year': stated('2026-2027', 9)},        # the other table's note
+    {'currency': stated('CAD', 9)},               # the other table's note
+])
+def test_a_value_from_another_column_or_table_is_not_attached(fields):
+    assert any('not associated' in p for p in table_problems(**fields))
