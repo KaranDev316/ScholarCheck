@@ -70,6 +70,8 @@ CYCLE_HEADING = _re(r'\bappl|\bround|\bdates?\b|\bdeadline|\bintake|\bcycle|\bac
 WHEN_TO_APPLY = _re(r'^\W*application (?:dates?|period|season|window)s?\s*[:|]')
 
 # --- levels
+# A degree that an applicant already holds says nothing about the study that is paid.
+HELD_BEFORE = _re(r'\balready (?:have|has|hold|holds|holding|completed|obtained|studied)\b|\bprevious(?:ly)?\b|\bprior\b|\b(?:hold|holds|holding|gained|obtained) (?:a|an|another)\b')
 BOTH_MASTERS = _re(r"\bmaster\W?s?\b[^.;]{0,40}?\b(?:research(?:[- ](?:stream|based))?\W{0,3}(?:or|and|/)\W{0,3}(?:professional|course(?:work|[- ]based)|taught)"
                    r"|(?:professional|course(?:work|[- ]based)|taught)\W{0,3}(?:or|and|/)\W{0,3}research)"
                    r"|\b(?:(?:professional|course(?:work|[- ]based)|taught) (?:or|and) research|research (?:or|and) (?:professional|course(?:work|[- ]based)|taught))[- \w]{0,12} master")
@@ -315,7 +317,7 @@ def _levels(record, facts) -> list[str]:
     shown = {p.degree_level.value for p in record.programmes}
     if shown & {'taught_master', 'research_master'} and not {'taught_master', 'research_master'} <= shown:
         for fact in facts.facts:
-            if fact.kind.value in ('programme', 'eligibility_restriction') and _any(BOTH_MASTERS, _quotes(fact)):
+            if fact.kind.value in ('programme', 'eligibility_restriction') and _any(BOTH_MASTERS, [q for q in _quotes(fact) if not HELD_BEFORE.search(q)]):
                 return ["programmes: the source names both research and professional or coursework master's degrees; record both levels"]
     return []
 

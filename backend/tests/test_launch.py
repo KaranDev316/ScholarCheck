@@ -198,7 +198,7 @@ def test_public_record_exposes_structured_currency_without_inline_placeholder():
     assert cgrsd.components[0].currency is None
     assert cgrsd.deadline is not None
     assert cgrsd.deadline.type == 'varies'
-    assert cgrsd.deadline.note == "Set by your institution. Confirm with your university's graduate office."
+    assert cgrsd.deadline.note == 'The official page prints “October 17”; your institution may set an earlier day. Ask its graduate office.'
     assert cgrsd.deadline.source_url == str(r.links.requirements_url)
 
     known = sample_record()

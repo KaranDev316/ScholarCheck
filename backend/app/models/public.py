@@ -256,13 +256,16 @@ def _derive_deadline(record, rounds: list[PublicRound], dates_doubtful: bool = F
             f'The official page describes {started[0]} entry, which has already started. Ask the provider about the next round.'))
 
     combined = ' '.join(f'{r.round} {r.note}' for r in rounds).casefold()
+    said = list(dict.fromkeys(r.date_as_published for r in own if r.date_as_published != 'Not stated'))
+    # "Close on the 15th of October" is a day to know, also when the institution sends the application in.
+    printed = any(re.search(rf'\b(?:{"|".join(meaning.MONTHS)})\b', x, re.I) and re.search(r'\d', x) for x in said)
     if 'institution' in combined or re.search(r'(?:^|; )(?:university|nomination)(?: |$)', combined):
         return PublicDeadline(
             type='varies',
-            note="Set by your institution. Confirm with your university's graduate office.",
+            note=(f'The official page prints “{said[0]}”; your institution may set an earlier day. Ask its graduate office.' if printed
+                  else "Set by your institution. Confirm with your university's graduate office."),
             source_url=source_url,
         )
-    said = list(dict.fromkeys(r.date_as_published for r in own if r.date_as_published != 'Not stated'))
     if said:
         quoted = '; '.join(f'“{date}”' for date in said)
         return PublicDeadline(type='varies', note=f'The official page says: {quoted}.', source_url=source_url)

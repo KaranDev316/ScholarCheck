@@ -39,6 +39,7 @@ DURATION = _re(r'\b(?:for )?(?:up to|(?:a )?max(?:imum|\.)?(?: period)?(?: of)?|
 LIMIT = _re(r'\bup to\b|\bmax(?:imum|\.)|\bcapped\b|\bat most\b|\d ?%|\bpart of\b|\bpartial|\bnot a full|\breduc(?:ed|tion)|\bremaining amount|\bone[- ]way\b|\bcontribut(?:e|es|ing|ion (?:to|towards?))\b')
 AIR = _re(r'\bflights?\b|\bair ?fares?\b|\bair[- ]?(?:travel|ticket|line)|\bairline\b|\bplane ticket|\bpasaje|\bpassage[mn]|\bbillet|\btravel (?:costs|expenses) (?:to|from|between)|\breturn (?:travel|ticket|economy)|\bround[- ]trip')
 OTHER_TRAVEL = _re(r'\bconference|\bresearch[- ]related travel|\bfield ?(?:work|trip)|\blocal transport|\bto classes\b|\bpublic transport|\bstudy (?:trip|visit)|\bacademic travel|\bcommut')
+TOWARD_TRAVEL = _re(r'\btowards? (?:[\w ,()]+ )?travel\b')
 ONE_WAY = _re(r'\bone[- ]way\b|\bsingle (?:ticket|journey|fare)\b|\bsolo ida\b')
 # "The source does not state what it covers" says that nothing is known, not that something is paid.
 NOTHING_KNOWN = _re(r'\b(?:does|do|did) not (?:state|say|specify|itemi[sz]e|describe|give|list|mention)\b|\bnot (?:itemi[sz]ed|specified|stated|described)\b|\bwithout (?:stating|saying)\b')
@@ -50,6 +51,12 @@ def benefit_text(component) -> str:
     return ' '.join([component.description or '', *component.conditions])
 
 
+def says_something(component) -> str:
+    """The description without the clauses that only say what the page leaves out."""
+
+    return ' '.join(x for x in re.split(r'(?<=[.;])\s', component.description or '') if not NOTHING_KNOWN.search(x))
+
+
 def is_concrete(component) -> bool:
     """Whether a student learns something about the money: a figure, or a named cost."""
 
@@ -58,7 +65,7 @@ def is_concrete(component) -> bool:
     if component.amount is not None:
         return True
     # "...; the source does not state what it covers" says nothing, the clause before it may.
-    text = ' '.join(x for x in re.split(r'(?<=[.;])\s', component.description or '') if not NOTHING_KNOWN.search(x))
+    text = says_something(component)
     return bool(text) and (component.kind.value != 'other' or bool(NAMES_MONEY.search(text)))
 
 
@@ -73,9 +80,12 @@ def cover(components, kind: str, covered: set[str], record_text: str) -> tuple[s
     own = [c for c in components if c.kind.value == kind and (c.description or c.amount is not None)]
     if kind == 'travel':
         own = [c for c in own if AIR.search(c.description or '') or not OTHER_TRAVEL.search(c.description or '')]
+        # "Toward tuition, living expenses and travel" does not say that the way to the university is paid.
+        own = [c for c in own if AIR.search(c.description or '') or not TOWARD_TRAVEL.search(c.description or '')]
     short = kind == 'living_support' and bool(STUDENT_PAYS.search(record_text) or any(
         CONTRIBUTION.search(x) and LIVING.search(x) for x in re.split(r'(?<=[.;])\s', record_text)))
-    named = [c for c in own if not NOTHING_KNOWN.search(c.description or '')]
+    # "Fees are covered; the amount is not stated" still names a benefit.
+    named = [c for c in own if says_something(c)]
     if any(c.id in covered and c.status.value == 'specified' and not short and not is_conditional(c) and not CONTRIBUTION.search(benefit_text(c))
            and not (kind == 'travel' and ONE_WAY.search(c.description or '')) for c in named):
         return 'stated', None, False, False

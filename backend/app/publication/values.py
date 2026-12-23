@@ -107,6 +107,8 @@ def value_in_text(kind: str, value: str, excerpt: str) -> bool:
         patterns = {'full tuition': ('100% tuition', '100% of tuition', '100 per cent of tuition', '100 percent of tuition', 'full tuition', 'full cost of tuition', 'full course fee', 'all tuition'),
                     'living costs': ('stipend', 'living allowance', 'living costs', 'living expenses'),
                     'flights': ('airfare', 'flights', 'air ticket')}
+        if value == 'full tuition' and re.search(r'\b100 ?(?:%|per ?cent) of (?:the |your )?(?:\w+ ){0,2}tuition\b', text):
+            return True
         return value in patterns and any(term in text for term in patterns[value])
     if kind == 'rate_year':
         return re.search(r'(?<!\d)' + re.escape(value) + r'(?!\d)', text) is not None

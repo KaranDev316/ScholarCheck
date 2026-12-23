@@ -29,7 +29,7 @@ def _starts(text: str) -> set:
 
 
 # "To help with living costs" is a contribution. The record shows it as partial cover, in its own words.
-HELPS = re.compile(r'\bhelps? (?:\w+ ){0,3}(?:with|towards?|cover|meet|started)\b|\bcontribut|\btowards\b|\bassist(?:s|ance)? (?:\w+ )?with\b', re.I)
+HELPS = re.compile(r'\bhelps? (?:\w+ ){0,3}(?:with|towards?|cover|meet|started)\b|\bcontribut|\btowards\b|\bassist(?:s|ance)? (?:\w+ )?with\b|\ballowance for (?:[\w,]+ ){0,3}accommodations?\b', re.I)
 COST_KINDS = {'tuition', 'living_support', 'travel'}
 
 

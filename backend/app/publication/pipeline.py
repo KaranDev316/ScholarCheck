@@ -141,8 +141,9 @@ def validate(snapshots, extractor: JsonPass, checker: JsonPass, audit: Path, pre
                 blind = call('reading', number, reader, {
                     'task': 'read', 'award': identity or candidate.opportunity.model_dump(mode='json'), 'target_award': target, 'listed': listed, 'snapshots': pages})
                 save('reading-output.json' if number == 1 else f'reading-{number}-output.json', blind)
-                if listed and (name := giver(candidate.opportunity, by_id, blind)):
-                    named = answer[0].model_copy(update={'opportunity': answer[0].opportunity.model_copy(update={'funder': name})})
+                known = {**({'funder': name} if listed and (name := giver(candidate.opportunity, by_id, blind)) else {}), **(place(candidate.opportunity) if listed else {})}
+                if known:
+                    named = answer[0].model_copy(update={'opportunity': answer[0].opportunity.model_copy(update=known)})
                     answer = named, *answer[1:]
                     candidate, report, decision = judged(*answer)
                 found = second_findings(candidate.opportunity, report, by_id, blind)
@@ -172,6 +173,13 @@ def validate(snapshots, extractor: JsonPass, checker: JsonPass, audit: Path, pre
         result = candidate, report, decision
         current = {**request, 'problems': repairable[:40],
                    'previous_attempt': getattr(extractor, 'last_draft', None) or proposal_raw}
+
+
+def place(record) -> dict:
+    """Where a listed award is held, when its own programmes agree on a country other than the list's."""
+
+    places = {p.country for p in record.programmes}
+    return {'destinations': tuple(places)} if len(places) == 1 and None not in places and not places & set(record.destinations) else {}
 
 
 def _subject(reason: str) -> str:

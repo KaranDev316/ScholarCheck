@@ -170,6 +170,8 @@ def _funding(page: _Page, item: DraftFunding) -> None:
     fields = [item.description, item.conditions, item.amount, item.currency, item.period, item.rate_year, item.coverage, item.funding_relationship]
     for field in fields:
         _locate(page, field, fields)
+    if item.period.value and re.search(r'\b20\d\d\b', item.period.value) and not item.rate_year.value:
+        _withdraw(item.period, 'The page gives the academic year of the award, not how often it is paid.')
     _extent(page, item)
     quote = page.text(item.description.first_line, item.description.last_line)
     if not item.funding_relationship.value and quote and 'loan' not in quote.casefold():

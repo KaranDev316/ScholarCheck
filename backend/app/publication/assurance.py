@@ -31,7 +31,7 @@ from app.publication.contracts import SourceSnapshot, ValidationReport
 from app.publication.facts import FactState
 from app.publication.policy import CONFIRMED_HOSTS, is_approved_source
 
-ASSURANCE_VERSION = 'assurance.3'
+ASSURANCE_VERSION = 'assurance.4'
 
 
 # Findings that another official page may answer.
@@ -131,12 +131,15 @@ def _outside(record):
 
 # "In addition to any other requirements stated for the specific award": the page is about a group of awards.
 MANY_AWARDS = _re(r'\b(?:stated|listed|specified|required|set) (?:for|by|in) (?:the|each|every) (?:specific|individual|particular|respective) award\b|\ba category of (?:\w+[- ]){0,3}awards\b|\bShowing \d+\W\d+ of \d+ awards\b')
+# A budget that faculties divide by their own criteria is no award that a student can judge.
+BUDGET = _re(r'\ballocat\w*\b[^.;]{0,60}\b(?:to|among|amongst) (?:[\w-]+ ){0,3}(?:faculties|departments|divisions|graduate (?:units?|program\w*))\b')
 GRADUATED = _re(r'\b(?:have|has|having) (?:met|completed|fulfilled|satisfied) (?:all )?(?:the |their )?requirements (?:to graduate|for graduation)\b')
 ABROAD = _re(r'\b(?:institutions?|universit(?:y|ies)|stud(?:y|ying) (?:at|in))\b[^.;\n]{0,60}\b(?:or|and) (?:world-?\s?wide|abroad|overseas|elsewhere in the world)\b(?! (?:students?|applicants?|candidates?|fees?|qualifications?))')
 
 
 def _not_one_award(record, lines):
-    if line := next((x for x in lines if MANY_AWARDS.search(x)), None):
+    vague = all(c.amount is None and c.status.value == 'unspecified' for c in record.funding_components)
+    if line := next((x for x in lines if MANY_AWARDS.search(x) or vague and BUDGET.search(x)), None):
         return [Finding('not_one_award', 'record', f'The page is about a group of awards, not one: "{line.strip()[:200]}".', 'refuse')]
     if any(GRADUATED.search(r.requirement) for r in record.eligibility_rules) and any(GRADUATED.search(x) for x in lines):
         return [Finding('not_a_degree', 'record', 'The award is for people who have finished the degree, not for studying.', 'refuse')]

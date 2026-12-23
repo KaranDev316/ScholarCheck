@@ -3,6 +3,28 @@
 Goal: raise the share of new records that reach the right gate decision with no
 human edits, without relaxing any gate.
 
+## Third release evaluation: failed, 24 December 2026
+
+24 unseen pages from Auckland, Edinburgh, Toronto and UBC, code frozen at `cd86c06` (`assurance.3`), one run each.
+
+| Measure | Result |
+|---|---|
+| Pages of a documented degree award | 20 |
+| Accurate, after automatic correction | 3 (15%; 95% interval about 5% to 36%) |
+| Accurate on the first attempt | 1 |
+| Ready with a minor error | 9 |
+| Critical | 2: Rhodes shown as study in Canada, not Oxford; a UBC budget divided by faculties accepted as an award |
+| Held although publishable | 7 |
+| Unsuitable pages refused | 3 of 4 |
+| Cost | $0.39, 103 model calls, 1.22 million tokens |
+
+This is worse than the second test (15 of 29). Three of the nine minor errors came from the previous fix: it showed donors as
+the provider of Auckland awards, and it had only been checked by replays, which held no answers to the new question. The other
+causes were mostly new. Fixing each cause after a test has therefore **not** been shown to raise accuracy on unseen pages.
+
+The causes are fixed with cases in `backend/tests/test_release_failures_3.py` (`assurance.4`); their effect on unseen pages
+is unmeasured. Grades: `content/benchmark/release-20261225-grades.json`.
+
 ## Second release evaluation: failed, 24 December 2026
 
 34 new unseen pages, code frozen at `7779341` (rules `s01.publication.12+assurance.2`), one run each. The targets were

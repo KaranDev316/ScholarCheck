@@ -29,7 +29,7 @@ closing_dates: each last day for STUDENTS to apply for this award as a new appli
 tuition, living, flights: "full" when the award pays all of it for every new holder; "part" when it pays a limited sum, a contribution, or only for some holders, places or award types; "none" when the lines say it is not paid; "not_said" when they do not mention it. When a benefit is only for some holders (for example only those who study on campus) it is "part". A stipend or living allowance is "full" for living, unless the lines call it a contribution, a top-up or a supplement, or only some holders get it. Travel to conferences, for research or within the city is not "flights"; flights means travel between the home country and the place of study.
 study_countries: ISO two-letter codes of the countries of study; empty when they vary or are not named.
 one_award: "no" when the lines describe a group or list of different awards, or a programme page that sends readers elsewhere for each award; "yes" when they describe one award, even with several places, levels or amounts.
-given_by: the body that gives the award, as printed, when the lines name one: who awards it, funds and selects it, or receives the application directly. A university that only lists another body's award, or only forwards applications, does not give it. Use null when no body is named.
+given_by: the body that gives the award, as printed, when the lines name one: who awards it or receives the application directly. A donor that only funds it ("funded by", "in memory of") does not give it. A university that only lists another body's award, or only forwards applications, does not give it. Give the full name, never "the University". Use null when no body is named.
 duties: what a holder must do after or in return for the award (return home, work for a time, repay), each in a few words. Empty when none is stated."""
 
 
@@ -182,6 +182,11 @@ def _name_words(name: str) -> set[str]:
     return set(re.findall(r'[^\W\d_]{3,}', name.casefold())) - {'the', 'and', 'for', 'university', 'foundation', 'council', 'national', 'institute', 'ministry', 'school', 'faculty', 'college', 'department', 'trust', 'canada'}
 
 
+NO_NAME = re.compile(r'(?:the )?(?:university|school|college|faculty|department|trust|foundation|government|council|provider|institution|agency|programme|program)', re.I)
+DONOR = re.compile(r'\bfund(?:ed|s) by\b|\bfinanced\b|\bdonat|\bdonor|\bgift\b|\bbequest|\bin (?:loving )?memory\b|\bsupport(?:ed)? (?:of|by|from)\b|\bestablished\b[^.]*\bby\b', re.I)
+GIVES = re.compile(r'\b(?:awards|awarded|offers?|offered|provides?|provided|grants|selects?|administers?|administered)\b|\bappl(?:y|ications?)\b|\bdate set by\b|\bdeadline\b', re.I)
+
+
 def giver(record: Opportunity, snapshots: Mapping[str, SourceSnapshot], raw: object) -> str | None:
     """The body that gives an award found on another body's list, when the cited lines print its name."""
 
@@ -189,9 +194,13 @@ def giver(record: Opportunity, snapshots: Mapping[str, SourceSnapshot], raw: obj
     if not answer or not answer.name:
         return None
     printed = [line for _, line in numbered_lines(list(snapshots.values()))]
-    lines = ' '.join(printed[n] for n in answer.lines[:6] if 0 <= n < len(printed))
+    lines = ' '.join(' '.join(printed[n].split()) + ' .' for n in answer.lines[:6] if 0 <= n < len(printed))
     name = ' '.join(answer.name.split())
-    if name.casefold() not in ' '.join(lines.split()).casefold() or not 1 < len(name.split()) <= 12:
+    said = [x for x in re.split(r'(?<=[.;])\s', lines) if name.casefold() in x.casefold()]
+    if len(name.split()) > 12 or NO_NAME.fullmatch(name):
+        return None
+    # Who pays is not who awards: a student applies to the body that awards.
+    if not any(not DONOR.search(x) and (GIVES.search(x) or name.casefold() in record.scheme_name.casefold()) for x in said):
         return None
     # A faculty, school or office of the same university is not another provider.
     if _name_words(name) & _name_words(record.funder) or re.match(r'(?:the )?(?:school|faculty|department|office|college|graduate|division)\b', name, re.I):
