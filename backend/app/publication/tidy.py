@@ -1,0 +1,193 @@
+"""Bookkeeping code can do from the page itself, before a draft is judged.
+
+Half of all first drafts were sent back for things that need no reading: the
+currency of a table stands in the note under it, the period in the heading of
+the amount's own column, a quote is off by one line. Asking a model again costs
+a full call and can break what was right. Each step here only points at words on
+the page or withdraws a claim; it never adds a value the page does not print,
+and the checker and the gate still judge every result.
+"""
+
+from __future__ import annotations
+
+import re
+from typing import TYPE_CHECKING
+
+from app.publication.semantics import (
+    BODY_GETS, MANDATORY, PREFERENCE, SAYS_ESTIMATE, TO_BODY, TO_STUDENT, marked_estimate, sentences,
+)
+from app.publication.values import amount_in_text, number, value_in_text
+
+if TYPE_CHECKING:
+    from app.publication.draft import Draft, DraftFunding, Stated
+
+CURRENCIES = ('CAD', 'AUD', 'EUR', 'USD')
+YEAR = re.compile(r'\b20\d{2}(?:\s?[-–/]\s?(?:20)?\d{2})?\b')
+PERIOD_HEADING = re.compile(r'\b(?:per|par|year|yearly|annual|année|month|mois|term|trimestre|semester|session|crédit|credit)\b', re.I)
+MONEY = re.compile(r'[$€£]\s?\d|\d\s?[$€£]|\b(?:CAD|AUD|EUR|USD)\s?\$?\s?\d')
+ALL_AMOUNTS = re.compile(r'\b(?:all (?:the )?(?:amounts|figures|values)|tous les montants|les montants indiqués)\b', re.I)
+NEARBY = 4
+COVERAGE = {'tuition': 'full tuition', 'living_support': 'living costs', 'travel': 'flights'}
+
+
+class _Page:
+    def __init__(self, lines) -> None:
+        self.lines = lines  # (snapshot, text), numbered as the model sees them
+
+    def text(self, first: int | None, last: int | None) -> str:
+        if first is None or not 0 <= first < len(self.lines):
+            return ''
+        return '\n'.join(text for _, text in self.lines[first:(first if last is None else last) + 1])
+
+    def same_page(self, left: int, right: int) -> bool:
+        return 0 <= right < len(self.lines) and self.lines[left][0].id == self.lines[right][0].id
+
+    def table(self, at: int) -> tuple[int, int]:
+        top = bottom = at
+        while self.same_page(at, top - 1) and '|' in self.lines[top - 1][1]:
+            top -= 1
+        while self.same_page(at, bottom + 1) and '|' in self.lines[bottom + 1][1]:
+            bottom += 1
+        return top, bottom
+
+
+def _point(field: Stated, line: int, value: str | None = None) -> None:
+    field.first_line = field.last_line = line
+    field.not_stated_reason = None
+    if value is not None:
+        field.value = value
+
+
+def _withdraw(field: Stated, reason: str) -> None:
+    field.value = field.first_line = field.last_line = None
+    field.not_stated_reason = reason
+
+
+def _relocate(page: _Page, kind: str, field: Stated) -> None:
+    """A verbatim value cited a few lines off: point at the one nearby line that prints it."""
+
+    if not field.value or field.first_line is None or not 0 <= field.first_line < len(page.lines):
+        return
+    if value_in_text(kind, field.value, page.text(field.first_line, field.last_line)):
+        return
+    last = field.last_line if field.last_line is not None else field.first_line
+    near = [i for i in range(field.first_line - NEARBY, last + NEARBY + 1)
+            if page.same_page(field.first_line, i) and value_in_text(kind, field.value, page.lines[i][1])]
+    if len(near) == 1:
+        _point(field, near[0])
+
+
+def _amount_line(page: _Page, field: Stated) -> int | None:
+    try:
+        value = number(re.sub(r'[$€£]|[A-Z]{1,3}\b', '', field.value or ''))
+    except ArithmeticError:
+        return None
+    if field.first_line is None or not 0 <= field.first_line < len(page.lines):
+        return None
+    last = field.last_line if field.last_line is not None else field.first_line
+    found = [i for i in range(field.first_line, min(last + 1, len(page.lines))) if amount_in_text(value, page.lines[i][1])]
+    return found[0] if len(found) == 1 else None
+
+
+def _money(page: _Page, item: DraftFunding) -> None:
+    """Currency, year and period from the amount's own line, column heading or table note."""
+
+    at = _amount_line(page, item.amount)
+    if at is None:
+        return
+    line = page.lines[at][1]
+    notes = []
+    if '|' in line:
+        top, bottom = page.table(at)
+        notes = [i for i in (top - 1, bottom + 1) if page.same_page(at, i) and not MONEY.search(page.lines[i][1])]
+        value = number(re.sub(r'[$€£]|[A-Z]{1,3}\b', '', item.amount.value))
+        column = next((i for i, cell in enumerate(line.split('|')) if amount_in_text(value, cell)), None)
+        heading = [cell.strip() for cell in page.lines[top][1].split('|')]
+        if top < at and column is not None and len(heading) == len(line.split('|')) and PERIOD_HEADING.search(heading[column]) \
+                and not MONEY.search(page.lines[top][1]) and not (item.period.value and value_in_text('period', item.period.value, line)):
+            _point(item.period, top, heading[column])
+    notes += [i for i in range(len(page.lines)) if page.same_page(at, i) and ALL_AMOUNTS.search(page.lines[i][1])]
+
+    named = lambda i: [c for c in CURRENCIES if value_in_text('currency', c, page.lines[i][1])]
+    if not (item.currency.value and value_in_text('currency', item.currency.value, page.text(item.currency.first_line, item.currency.last_line))):
+        found = next(((i, named(i)[0]) for i in [at, *notes] if len(named(i)) == 1), None)
+        if found:
+            _point(item.currency, *found)
+        elif item.currency.value:
+            _withdraw(item.currency, 'The source prints no currency name for this figure.')
+
+    oldest = page.lines[at][0].retrieved_at.year - 1
+    years = lambda i: list(dict.fromkeys(y for y in YEAR.findall(page.lines[i][1]) if int(y[:4]) >= oldest))
+    stated = item.rate_year.value and value_in_text('rate_year', item.rate_year.value, page.text(item.rate_year.first_line, item.rate_year.last_line))
+    if not stated or (item.rate_year.first_line not in (at, *notes)):
+        for i in ([at] if years(at) else notes):
+            if len(years(i)) == 1:
+                _point(item.rate_year, i, years(i)[0])
+                break
+
+
+def _funding(page: _Page, item: DraftFunding) -> None:
+    quote = page.text(item.description.first_line, item.description.last_line)
+    if not item.funding_relationship.value and quote and 'loan' not in quote.casefold():
+        for relation in (('tuition_reduction',) if item.kind.value == 'tuition' else ('grant',)):
+            if value_in_text('funding_relationship', relation, quote):
+                item.funding_relationship.value = relation
+                item.funding_relationship.first_line = item.description.first_line
+                item.funding_relationship.last_line = item.description.last_line
+                item.funding_relationship.not_stated_reason = None
+    if item.coverage.value:
+        lines = page.text(item.coverage.first_line, item.coverage.last_line)
+        wrong = (item.coverage.value != COVERAGE.get(item.kind.value) or item.status.value != 'specified'
+                 or item.funding_relationship.value in (None, 'loan', 'employment', 'not_stated')
+                 or not value_in_text('coverage', item.coverage.value, lines))
+        if wrong:
+            _withdraw(item.coverage, 'The source does not say that this cost is covered in full.')
+    if not item.amount.value:
+        if item.rate_year.value:
+            _withdraw(item.rate_year, 'No single amount is stated.')
+        if item.currency.value:
+            _withdraw(item.currency, 'No single amount is stated.')
+        return
+    _relocate(page, 'amount', item.amount)
+    _money(page, item)
+
+
+def _paid_to_others(page: _Page, item: DraftFunding) -> bool:
+    field = item.amount if item.amount.value else item.description
+    said = sentences(page.text(field.first_line, field.last_line))
+    if item.amount.value:
+        try:
+            value = number(re.sub(r'[$€£]|[A-Z]{1,3}\b', '', item.amount.value))
+            said = [s for s in said if amount_in_text(value, s)]
+        except ArithmeticError:
+            return False
+    return (item.kind.value != 'tuition' and item.funding_relationship.value != 'tuition_reduction' and bool(said)
+            and all((TO_BODY.search(s) or BODY_GETS.search(s)) and not TO_STUDENT.search(s) for s in said))
+
+
+def tidy(draft: Draft, lines) -> Draft:
+    """A copy of the draft with its bookkeeping settled from the page."""
+
+    draft = draft.model_copy(deep=True)
+    page = _Page(lines)
+    kept = [item for item in draft.funding if not _paid_to_others(page, item)]
+    if kept:  # leaving out money that is not the student's; never the whole award
+        draft.funding = kept
+    for item in draft.funding:
+        _funding(page, item)
+    for entry in draft.rounds:
+        for kind in ('deadline', 'intake', 'application_route'):
+            _relocate(page, kind, getattr(entry, kind))
+        value, at = entry.deadline.value, entry.deadline.first_line
+        if value and entry.label.value and at is not None and 0 <= at < len(page.lines) and not SAYS_ESTIMATE.search(f'{entry.label.value} {value}'):
+            row = next((t for t in page.text(at, entry.deadline.last_line).split('\n') if value.casefold() in t.casefold()), '')
+            if row and marked_estimate(row.strip(), value, page.lines[at][0].body):
+                entry.label.value = f'{entry.label.value.rstrip(" *^†‡")} (estimated date)'
+    for rule in draft.eligibility:
+        quote = page.text(rule.first_line, rule.last_line)
+        if rule.blocking and PREFERENCE.search(quote) and PREFERENCE.search(rule.requirement) and not MANDATORY.search(quote):
+            rule.blocking = False
+    return draft
+
+
+__all__ = ['tidy']

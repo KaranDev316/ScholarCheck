@@ -385,7 +385,8 @@ def test_a_table_gives_its_amounts_their_own_header_and_the_note_that_touches_it
     {'rate_year': stated('2026-2027', 9)},        # the other table's note
     {'currency': stated('CAD', 9)},               # the other table's note
 ])
-def test_a_value_from_another_column_or_table_is_not_attached(fields):
+def test_a_value_from_another_column_or_table_is_not_attached(fields, monkeypatch):
+    monkeypatch.setattr('app.publication.draft.tidy', lambda draft, lines: draft)  # the gate alone
     assert any('not associated' in p for p in table_problems(**fields))
 
 

@@ -24,7 +24,7 @@ from app.publication.checklist import (
 )
 from app.publication.contracts import SourceSnapshot
 from app.publication.draft import (
-    EXTRACT_INSTRUCTIONS, Draft, DraftRefused, compile_draft, source_view,
+    EXTRACT_INSTRUCTIONS, REPAIR_INSTRUCTIONS, Draft, DraftPatch, DraftRefused, apply_patch, compile_draft, source_view,
 )
 
 MAX_OUTPUT_TOKENS = 32_000
@@ -119,13 +119,21 @@ class ModelPass:
         previous = payload.get('previous_record')
         if previous:
             body['previous_record'] = {k: v for k, v in previous.items() if k != 'evidence'}
-        instructions = EXTRACT_INSTRUCTIONS
-        if payload.get('problems'):
-            body['previous_attempt'] = payload.get('previous_attempt')
-            body['problems'] = payload['problems']
-            instructions += ('\nprevious_attempt was refused for the reasons in `problems`. Return a complete corrected draft: '
-                             'fix every problem from the source, keep what was right, and mark a value not stated only when the source is silent.')
-        raw = self._call('scholarcheck_draft', instructions, body, Draft.model_json_schema())
+        earlier = payload.get('previous_attempt')
+        if payload.get('problems') and _is_draft(earlier):
+            # Small answer, and the same opening as the first request, so the service can reuse it.
+            body.update(previous_attempt=earlier, problems=payload['problems'], instructions=REPAIR_INSTRUCTIONS)
+            changes = self._call('scholarcheck_repair', EXTRACT_INSTRUCTIONS, body, DraftPatch.model_json_schema())
+            try:
+                raw = changes if _is_draft(changes) else apply_patch(earlier, DraftPatch.model_validate(changes))
+            except ValidationError as error:
+                self.last_draft = earlier
+                raise DraftRefused([f"{'.'.join(map(str, e['loc']))}: {e['msg']}" for e in error.errors()]) from error
+        else:
+            if payload.get('problems'):
+                body.update(previous_attempt=earlier, problems=payload['problems'],
+                            instructions='previous_attempt was refused for the reasons in `problems`. Return a complete corrected draft.')
+            raw = self._call('scholarcheck_draft', EXTRACT_INSTRUCTIONS, body, Draft.model_json_schema())
         self.last_draft = raw
         try:
             draft = Draft.model_validate(raw)
@@ -134,12 +142,12 @@ class ModelPass:
         return compile_draft(draft, snapshots, identity)
 
     def _check(self, payload: dict, snapshots: list[SourceSnapshot]) -> dict:
-        body, claims, silences = build_checklist(payload['candidate'], snapshots)
+        body, claims, silences = build_checklist(payload['candidate'], snapshots, payload.get('settled'))
         instructions = CHECK_INSTRUCTIONS
         for attempt in range(1, REPLY_ATTEMPTS + 1):
             raw = self._call('scholarcheck_check', instructions, body, CheckerAnswers.model_json_schema())
             try:
-                return read_answers(CheckerAnswers.model_validate(raw), payload['candidate'], snapshots, claims, silences)
+                return read_answers(CheckerAnswers.model_validate(raw), payload['candidate'], snapshots, claims, silences, payload.get('settled'))
             except ValueError as error:
                 # Only the form is asked for again, never a different verdict.
                 if attempt == REPLY_ATTEMPTS:
@@ -255,6 +263,14 @@ class DeepSeekPass(ModelPass):
         usage = result.get('usage')
         return usage and {'input_tokens': usage.get('prompt_tokens', 0), 'output_tokens': usage.get('completion_tokens', 0),
                           'total_tokens': usage.get('total_tokens', 0), 'cached_tokens': usage.get('prompt_cache_hit_tokens', 0)}
+
+
+def _is_draft(value: object) -> bool:
+    try:
+        Draft.model_validate(value)
+        return True
+    except ValidationError:
+        return False
 
 
 def _form_problem(error: ValueError) -> str:

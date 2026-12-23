@@ -14,6 +14,7 @@ reported, because an omission misleads a student as much as an error does.
 
 from __future__ import annotations
 
+import json
 from datetime import UTC, datetime
 from typing import Literal
 
@@ -91,7 +92,24 @@ def _statement(fact: dict, record: dict) -> str:
     return f"Application round '{label}': its {kind} is: {value}"
 
 
-def build_checklist(candidate: dict, snapshots: list[SourceSnapshot]) -> tuple[dict, dict, dict]:
+def settled_claims(candidate: dict, adjudications: list[dict]) -> dict[str, str]:
+    """Claims this checker already supported, by exact statement and quote.
+
+    A repair changes a few items. Asking again about the others costs a full
+    call and can only add chance; any change of wording, quote, or the item's
+    kind or weight makes a different key and is asked afresh.
+    """
+
+    facts = {f"{f['subject']}.{f['kind']}": f for f in candidate['facts']['facts']}
+    return {_claim_key(facts[a['fact']], a['snapshot_id'], a['excerpt'], candidate['opportunity']): (a['applies_to'] or {}).get('note', '')
+            for a in adjudications if a['result'] == 'supported' and a['excerpt']}
+
+
+def _claim_key(fact: dict, snapshot_id: str, excerpt: str, record: dict) -> str:
+    return json.dumps([fact['subject'], fact['kind'], _statement(fact, record), snapshot_id, excerpt], ensure_ascii=False)
+
+
+def build_checklist(candidate: dict, snapshots: list[SourceSnapshot], settled: dict[str, str] | None = None) -> tuple[dict, dict, dict]:
     """The payload for the checker, and what each id stands for."""
 
     record, facts = candidate['opportunity'], candidate['facts']['facts']
@@ -100,6 +118,8 @@ def build_checklist(candidate: dict, snapshots: list[SourceSnapshot]) -> tuple[d
         key = f"{fact['subject']}.{fact['kind']}"
         if fact['state'] == 'stated':
             for reading in fact['readings']:
+                if _claim_key(fact, reading['snapshot_id'], reading['excerpt'], record) in (settled or {}):
+                    continue
                 identifier = f'c{len(claims)}'
                 claim_keys[identifier] = (fact, reading)
                 claims.append({'claim_id': identifier, 'claim': _statement(fact, record),
@@ -118,7 +138,7 @@ def build_checklist(candidate: dict, snapshots: list[SourceSnapshot]) -> tuple[d
 
 
 def read_answers(answers: CheckerAnswers, candidate: dict, snapshots: list[SourceSnapshot],
-                 claim_keys: dict, silence_keys: dict) -> dict:
+                 claim_keys: dict, silence_keys: dict, settled: dict[str, str] | None = None) -> dict:
     """Bind the answers to the exact claims asked; refuse a skipped or repeated one."""
 
     if sorted(a.claim_id for a in answers.claims) != sorted(claim_keys):
@@ -130,9 +150,11 @@ def read_answers(answers: CheckerAnswers, candidate: dict, snapshots: list[Sourc
              if f['kind'] == 'rate_year' and f['state'] == 'stated'}
     lines = numbered_lines(snapshots)
 
+    kept = [(ClaimAnswer(claim_id='', lines_say=said, difference=None, about_this_award=True, result='supported'), fact, reading)
+            for fact in candidate['facts']['facts'] if fact['state'] == 'stated' for reading in fact['readings']
+            if (said := (settled or {}).get(_claim_key(fact, reading['snapshot_id'], reading['excerpt'], record))) is not None]
     adjudications = []
-    for answer in answers.claims:
-        fact, reading = claim_keys[answer.claim_id]
+    for answer, fact, reading in [*((a, *claim_keys[a.claim_id]) for a in answers.claims), *kept]:
         difference = (answer.difference or '').strip()
         differs = difference.casefold() not in NO_DIFFERENCE
         result, reason = answer.result, None
@@ -175,4 +197,4 @@ def read_answers(answers: CheckerAnswers, candidate: dict, snapshots: list[Sourc
     return {'adjudications': adjudications, 'omissions': omissions}
 
 
-__all__ = ['CHECK_INSTRUCTIONS', 'CheckerAnswers', 'build_checklist', 'read_answers']
+__all__ = ['CHECK_INSTRUCTIONS', 'CheckerAnswers', 'build_checklist', 'read_answers', 'settled_claims']

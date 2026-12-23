@@ -1,0 +1,102 @@
+"""What code settles from the page before a draft is judged, and what it must leave alone."""
+from datetime import UTC, datetime
+
+import pytest
+
+from app.publication.checklist import build_checklist, settled_claims
+from app.publication.contracts import SourceSnapshot
+from app.publication.draft import Draft, DraftPatch, apply_patch, compile_draft, numbered_lines
+from app.publication.self_check import mechanical
+from app.publication.tidy import tidy
+from tests.test_model_pass import draft, silent, stated
+from tests.test_semantics import CONNAUGHT, IDENTITY, SYDNEY, URL, funding, round_, rule
+
+TABLE = ['Tarification', 'Par crédit | Par trimestre | Par année (3 trimestres)', '353,69 $ | 5 305,35 $ | 15 916,05 $',
+         'Tarification 2026-2027. Tous les montants indiqués sont en dollars canadiens.']
+
+
+def settle(lines, **parts):
+    page = SourceSnapshot(id='snap-page', url=URL, body='\n'.join(['Example Award for doctoral students', *lines]),
+                          retrieved_at=datetime(2026, 12, 23, tzinfo=UTC), parser_version='html-text/3')
+    body = Draft.model_validate(draft(**{'summary': stated('An award for doctoral students.', 0), 'rounds': [], 'funding': [funding(0, 'An award.')],
+                                         'eligibility': [rule(0, 'Be a doctoral student.')], **parts}))
+    result = mechanical(compile_draft(body, [page], IDENTITY), [page])
+    return tidy(body, numbered_lines([page])), result.get('defects', result['reasons'])
+
+
+def test_a_table_figure_gets_its_own_heading_currency_and_year():
+    part = {**funding(0, 'A fee exemption award.', amount='15 916,05'), 'amount': stated('15 916,05', 3)}
+    done, defects = settle(TABLE, funding=[part])
+    item = done.funding[0]
+    assert (item.period.value, item.period.first_line) == ('Par année (3 trimestres)', 2)
+    assert (item.currency.value, item.rate_year.value) == ('CAD', '2026-2027') and defects == []
+
+
+def test_a_bare_dollar_sign_is_never_given_a_currency():
+    item = settle(['The award pays $10,000 per year.'], funding=[{**funding(1, 'An award of $10,000.', amount='$10,000'), 'currency': stated('CAD', 1)}])[0].funding[0]
+    assert item.currency.value is None
+
+
+def test_a_note_under_another_table_is_not_used():
+    lines = [*TABLE[:3], 'Autre bourse', 'Par année', '9 000,00 $', 'Les prix ci-dessus : 2026-2027, dollars canadiens.']
+    item = settle(lines, funding=[{**funding(0, 'A fee award.'), 'amount': stated('15 916,05', 3)}])[0].funding[0]
+    assert item.currency.value is None and item.rate_year.value is None
+
+
+def test_a_quote_off_by_a_line_is_pointed_at_the_only_line_that_fits():
+    lines = ['Dates', 'Applications close 5 February 2027.', 'Contact us']
+    assert settle(lines, rounds=[round_(1, 'Applications', '5 February 2027')])[0].rounds[0].deadline.first_line == 2
+    twice = ['Dates', 'Round A closes 5 February 2027.', 'Round B closes 5 February 2027.']
+    assert settle(twice, rounds=[round_(1, 'Applications', '5 February 2027')])[0].rounds[0].deadline.first_line == 1
+
+
+def test_an_estimate_in_the_footnote_is_added_to_the_label():
+    done, defects = settle(SYDNEY, rounds=[round_(3, 'Research Period 3 and 4, 2028*', 'Mid-December 2027')])
+    assert done.rounds[0].label.value == 'Research Period 3 and 4, 2028 (estimated date)' and defects == []
+    assert settle(SYDNEY, rounds=[round_(2, 'Period 1', '10 September 2027')])[0].rounds[0].label.value == 'Period 1'
+
+
+def test_money_for_the_department_is_left_out_but_never_the_whole_award():
+    other = {**funding(1, 'A contribution.', amount='$10,000'), 'id': 'unit'}
+    assert [f.id for f in settle([CONNAUGHT], funding=[funding(0, 'An award.'), other])[0].funding] == ['award']
+    alone, defects = settle([CONNAUGHT], funding=[other])
+    assert [f.id for f in alone.funding] == ['unit'] and any('not to the student' in d for d in defects)
+
+
+def test_full_coverage_is_withdrawn_when_the_source_does_not_say_full():
+    part = {**funding(1, 'Tuition support.', kind='tuition', relationship='tuition_reduction'), 'coverage': stated('full tuition', 1)}
+    done, defects = settle(['The award helps with tuition fees.'], funding=[part])
+    assert done.funding[0].coverage.value is None and defects == []
+
+
+@pytest.mark.parametrize('line,requirement,blocking', [
+    ('Preference may be given to first-year students.', 'Preference for first-year students.', False),
+    ('Preference may be given to first-year students.', 'Be a first-year student.', True)])  # a changed meaning is not tidied away
+def test_only_a_correctly_worded_preference_is_marked_optional(line, requirement, blocking):
+    assert settle([line], eligibility=[rule(1, requirement)])[0].eligibility[0].blocking is blocking
+
+
+def test_a_repair_replaces_only_what_it_names():
+    before = draft(funding=[funding(0, 'One.'), {**funding(0, 'Two.'), 'id': 'second'}])
+    patch = DraftPatch.model_validate({'funding': [funding(0, 'Corrected.')], 'remove': ['funding:second']})
+    after = apply_patch(before, patch)
+    assert [f['description']['value'] for f in after['funding']] == ['Corrected.']
+    assert after['rounds'] == before['rounds'] and after['summary'] == before['summary']
+
+
+def test_only_an_identical_supported_claim_is_not_asked_again():
+    from tests.test_evaluation import supported_checker
+    page = SourceSnapshot(id='snap-page', url=URL, body='Example Award for doctoral students\nPreference is given to women.',
+                          retrieved_at=datetime(2026, 12, 23, tzinfo=UTC), parser_version='html-text/3')
+    from app.publication.candidate import ExtractionProposal, extract_candidate
+    def candidate(requirement):
+        body = draft(summary=stated('An award.', 0), rounds=[], funding=[funding(0, 'An award.')], eligibility=[rule(1, requirement, blocking=False)])
+        return extract_candidate(ExtractionProposal.model_validate(compile_draft(Draft.model_validate(body), [page], IDENTITY)), {page.id: page}).model_dump(mode='json')
+    first, second = candidate('Preference for women.'), candidate('Women are preferred.')
+    verdicts = supported_checker({'candidate': first})['adjudications']
+    settled = settled_claims(first, verdicts)
+    assert build_checklist(first, [page], settled)[0]['claims'] == []
+    asked = build_checklist(second, [page], settled)[0]['claims']
+    assert len(asked) == 1 and 'Women are preferred' in asked[0]['claim']
+    verdicts[0]['result'] = 'unclear'
+    assert len(build_checklist(first, [page], settled_claims(first, verdicts))[0]['claims']) == 1

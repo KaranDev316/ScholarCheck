@@ -17,6 +17,8 @@ qualifies ("up to") must keep its qualifier in the description.
 
 ``s01.publication.7`` adds ``semantics``: a quote must also mean what the claim
 says about who is paid, on what condition, for which step and with what certainty.
+``s01.publication.8`` also refuses a cost shown as a benefit and a nomination round
+with another stage.
 
 The approved hosts are the official providers the regression fixtures and the
 launch set cite. Government portals, universities and established scholarship
@@ -35,7 +37,7 @@ from urllib.parse import urlsplit
 
 from pydantic import HttpUrl
 
-POLICY_VERSION = "s01.publication.7"
+POLICY_VERSION = "s01.publication.8"
 
 APPROVED_SOURCE_HOSTS: tuple[str, ...] = (
     "nserc-crsng.canada.ca",

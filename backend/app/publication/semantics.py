@@ -40,6 +40,7 @@ LIVING_MONEY = _re(r'\bliving\b|\bstipend|\bmaintenance\b|\bsubsistence\b|\bmont
 ONE_TIME = _re(r'\bone[- ](?:time|off)\b|\blump[- ]sum\b|\bsingle payment\b|\bnon-?recurring\b|\bpaid once\b')
 GUARANTEE = _re(r'\bguarant\w*|\bgaranti\w*')
 NO_GUARANTEE = _re(r"\b(?:not|no|cannot|never|n't|without)\b[^.;]{0,30}\bguarant\w*")
+EXTRA_COST = _re(r'\b(?:costs?|fees?|premiums?)\b[^.;]{0,80}\b(?:in addition to|not (?:covered|included)|extra|must be paid|responsib)|\b(?:is|are) not (?:covered|included)\b|\bresponsible for (?:paying|the cost|their)')
 MAXIMUM_AFTER = _re(r'^\s*(?:\(\s*)?(?:maximum|max\b|or less)')
 SAYS_MAXIMUM = _re(r'\bup to\b|\bmax|\bor less\b|\bat most\b|\bjusqu')
 
@@ -126,6 +127,8 @@ def _funding(record, facts, pages) -> list[str]:
             held.append(f'{name}.conditions: the source says the money can be forgiven; the conditions must say when')
         if not fees and any((TO_BODY.search(s) or BODY_GETS.search(s)) and not TO_STUDENT.search(s) for s in carrying):
             held.append(f'{name}: the source pays this to a department, supervisor or institution, not to the student; it is not a student benefit, so leave it out')
+        if part.kind.value != 'upfront_cost' and part.relationship.value == 'not_stated' and carrying and all(EXTRA_COST.search(s) for s in carrying):
+            held.append(f'{name}: the source describes a cost that is extra or not covered, not a benefit; leave it out or use the kind "upfront_cost"')
         if part.kind.value == 'living_support' and _any(RESEARCH_MONEY, carrying) and not _any(LIVING_MONEY, carrying):
             held.append(f'{name}: the source calls this research or project money, not living support; use the kind "other"')
         clauses = [c for s in carrying for c in _clauses(s)]
@@ -163,7 +166,7 @@ def _row_of(value: str, quote: str) -> str:
     return next((s for s in sentences(quote) if wanted in ' '.join(s.split()).casefold()), quote)
 
 
-def _marked_estimate(row: str, value: str, body: str) -> bool:
+def marked_estimate(row: str, value: str, body: str) -> bool:
     """A footnote sign on the row, or on the heading of the value's own column, that a note explains as an estimate."""
 
     lines = [line.strip() for line in body.splitlines() if line.strip()]
@@ -198,6 +201,8 @@ def _deadlines(record, facts, snapshots) -> list[str]:
     for entry in record.rounds:
         name = f'round:{entry.id}'
         deadline, stage_fact = facts.find(f'{name}.deadline'), facts.find(f'{name}.stage')
+        if stage_fact and stage_fact.value not in (None, 'nomination') and re.search(r'\bnominat', entry.label, re.I):
+            held.append(f'{name}.stage: the label names a nomination, so the stage must be "nomination"')
         if deadline is None or deadline.state is not FactState.STATED or not deadline.value:
             continue
         stage = stage_fact.value if stage_fact and stage_fact.state is FactState.STATED else None
@@ -211,7 +216,7 @@ def _deadlines(record, facts, snapshots) -> list[str]:
             page = snapshots.get(reading.snapshot_id)
             row = _row_of(value, reading.excerpt)
             before = row[:row.casefold().find(value.casefold())] if value.casefold() in row.casefold() else row
-            if not SAYS_ESTIMATE.search(shown) and (ESTIMATE.search(row) or (page and _marked_estimate(row, value, page.body))):
+            if not SAYS_ESTIMATE.search(shown) and (ESTIMATE.search(row) or (page and marked_estimate(row, value, page.body))):
                 held.append(f'{name}.label: the source marks this date as an estimate; the label must end with "(estimated date)"')
             if LATER_STAGE.search(row) and not LATER_STAGE.search(label):
                 held.append(f'{name}.label: the source gives this date for a later step, not the first application; the label must name that step')
@@ -260,4 +265,4 @@ def _eligibility(record, facts) -> list[str]:
     return held
 
 
-__all__ = ['LATER_PAPERS', 'LATER_STAGE', 'semantic_problems', 'sentences']
+__all__ = ['LATER_PAPERS', 'LATER_STAGE', 'marked_estimate', 'semantic_problems', 'sentences']

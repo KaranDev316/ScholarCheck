@@ -27,9 +27,12 @@ from app.domain.enums import (
 from app.domain.models import Programme
 from app.publication.contracts import SourceSnapshot
 from app.publication.facts import COMPONENT_FACT_KINDS, DeadlineStage, programme_value
+from app.publication.tidy import tidy
 from app.publication.values import number
 
 MAX_QUOTE_LINES = 40
+# Prose drawn from a whole section. Fields a student acts on keep the short limit.
+MAX_PROSE_LINES = 80
 MAX_ROUTE = 200
 
 
@@ -107,6 +110,30 @@ class Draft(_Draft):
     eligibility: list[DraftRule]
 
 
+class DraftPatch(_Draft):
+    """Only what a repair changes. Items replace the ones with the same id."""
+
+    summary: Stated | None = None
+    programmes: list[DraftProgramme] = []
+    funding: list[DraftFunding] = []
+    rounds: list[DraftRound] = []
+    eligibility: list[DraftRule] = []
+    remove: list[str] = Field(default=[], description='ids of items to delete, as section:id, for example funding:travel')
+
+
+def apply_patch(draft: dict, patch: DraftPatch) -> dict:
+    """The earlier draft with the repaired items in place; everything else stays as it was."""
+
+    merged = {**draft}
+    if patch.summary is not None:
+        merged['summary'] = patch.summary.model_dump(mode='json')
+    for section in ('programmes', 'funding', 'rounds', 'eligibility'):
+        items = {item['id']: item for item in draft.get(section) or [] if f"{section}:{item['id']}" not in patch.remove}
+        items.update({item.id: item.model_dump(mode='json') for item in getattr(patch, section)})
+        merged[section] = list(items.values())
+    return merged
+
+
 Identity = dict  # id, scheme_name, funder, destinations, links
 
 
@@ -158,8 +185,9 @@ class _Compiler:
         if not 0 <= first <= last < len(self.lines):
             self.problems.append(f'{label}: lines {first}-{last} do not exist')
             return None
-        if last - first >= MAX_QUOTE_LINES:
-            self.problems.append(f'{label}: quote at most {MAX_QUOTE_LINES} lines')
+        limit = MAX_PROSE_LINES if label.endswith(('.summary', '.conditions')) else MAX_QUOTE_LINES
+        if last - first >= limit:
+            self.problems.append(f'{label}: quote at most {limit} lines')
             return None
         rows = self.lines[first:last + 1]
         if len({snapshot.id for snapshot, _ in rows}) != 1:
@@ -220,6 +248,7 @@ def compile_draft(draft: Draft, snapshots: list[SourceSnapshot], identity: Ident
     if not draft.award_described:
         raise DraftRefused(['the source does not describe the named award'])
     c = _Compiler(snapshots)
+    draft = tidy(draft, c.lines)
     if not draft.programmes:
         c.problems.append('programmes: name the degree level(s) the award funds')
     if not draft.funding:
@@ -317,5 +346,9 @@ eligibility: every stated requirement or exclusion for this award, one each, res
 Use short lower-case hyphenated ids. When `previous_record` is given, reuse its ids for the same items and keep its wording wherever the source still supports it."""
 
 
-__all__ = ['Draft', 'DraftRefused', 'EXTRACT_INSTRUCTIONS', 'Stated', 'compile_draft',
+REPAIR_INSTRUCTIONS = """This is a repair. `previous_attempt` is an earlier draft and `problems` lists why it was refused; `component:x` means the funding item x, `round:x` the round x, `rule:x` the eligibility item x.
+Return ONLY what has to change: each changed or added item complete, with the same id as before, in its section; leave unchanged sections empty and summary null. To delete an item, put its section and id in `remove`, for example "funding:travel". Fix every problem from the source and touch nothing that is not named in a problem. Mark a value not stated only when the source is silent."""
+
+
+__all__ = ['Draft', 'DraftPatch', 'DraftRefused', 'REPAIR_INSTRUCTIONS', 'apply_patch', 'EXTRACT_INSTRUCTIONS', 'Stated', 'compile_draft',
            'identity_of', 'numbered_lines', 'plain_amount', 'source_view']

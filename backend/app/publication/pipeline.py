@@ -20,6 +20,7 @@ from pydantic import TypeAdapter
 from app.collect.snapshot import load_artifact
 from app.publication.approval import ApprovalRequired, current_revision, save_pending
 from app.publication.candidate import ExtractionProposal, extract_candidate
+from app.publication.checklist import settled_claims
 from app.publication.contracts import DecisionType, OmissionCheck
 from app.publication.evidence_check import Adjudication, check_candidate
 from app.publication.gates import evaluate, PublicationBlocked
@@ -78,7 +79,7 @@ def validate(snapshots, extractor: JsonPass, checker: JsonPass, audit: Path, pre
     request.update({key: value for key, value in (('target_award', target), ('identity', identity),
                                                   ('study_levels', study_levels)) if value})
     by_id = {s.id: s for s in snapshots}
-    current, number = request, 0
+    current, number, settled = request, 0, {}
     while True:
         number += 1
         if number > 1:
@@ -99,7 +100,7 @@ def validate(snapshots, extractor: JsonPass, checker: JsonPass, audit: Path, pre
             save('attempts.json', tried)
             return result
         answers = call('checking', number, checker, {
-            'task': 'check', 'instructions': CHECK_TASK, 'candidate': candidate.model_dump(mode='json'),
+            'task': 'check', 'instructions': CHECK_TASK, 'candidate': candidate.model_dump(mode='json'), 'settled': settled,
             'snapshots': pages, 'schema': TypeAdapter(list[Adjudication]).json_schema()})
         save('checking-output.json', answers)
         verdicts_raw, omissions_raw = (answers['adjudications'], answers['omissions']) if isinstance(answers, dict) else (answers, [])
@@ -107,6 +108,7 @@ def validate(snapshots, extractor: JsonPass, checker: JsonPass, audit: Path, pre
         omissions = TypeAdapter(list[OmissionCheck]).validate_python(omissions_raw)
         save('adjudications.json', [v.model_dump(mode='json') for v in verdicts])
         save('omissions.json', [o.model_dump(mode='json') for o in omissions])
+        settled = settled_claims(candidate.model_dump(mode='json'), [v.model_dump(mode='json') for v in verdicts])
         report = check_candidate(candidate, verdicts, checked_at=datetime.now(UTC), omissions=omissions)
         save('report.json', report.model_dump(mode='json'))
         decision = evaluate(candidate.opportunity, report, by_id, register=load_register())

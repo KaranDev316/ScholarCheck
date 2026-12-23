@@ -35,6 +35,12 @@ def rule(line, requirement, *, blocking=True, kind='other'):
     return {'id': 'rule-one', 'requirement': requirement, 'kind': kind, 'blocking': blocking, 'first_line': line, 'last_line': line}
 
 
+@pytest.fixture(autouse=True)
+def gate_alone(monkeypatch):
+    """Judge the claims as written, without the tidying that would repair some first."""
+    monkeypatch.setattr('app.publication.draft.tidy', lambda draft, lines: draft)
+
+
 def problems(lines, *, retrieved=datetime(2026, 12, 23, tzinfo=UTC), **parts):
     """What the gate says about a proposal over these lines, whatever the checker thinks."""
     page = SourceSnapshot(id='snap-page', url=URL, body='\n'.join(['Example Award for doctoral students', *lines]),
@@ -93,6 +99,15 @@ def test_money_that_reaches_the_student_is_a_student_benefit(line):
 def test_fees_paid_to_the_university_for_the_student_are_a_student_benefit():
     line = 'Tuition fees are paid directly to the university.'
     assert not problems([line], funding=[funding(1, 'Tuition fees are paid.', relationship='tuition_reduction', kind='tuition')])
+
+
+def test_real_a_cost_the_student_pays_is_not_a_benefit():
+    line = ('The cost of UHIP (University Health Insurance Plan) coverage is in addition to the cost of tuition and incidental fees and '
+            'should be factored into the program’s funding for international Connaught Doctoral Scholars;')
+    benefit = {**funding(1, 'UHIP coverage.', kind='insurance'), 'funding_relationship': silent()}
+    assert 'a cost that is extra' in problems([line], funding=[funding(0, 'An award.'), {**benefit, 'id': 'uhip'}])
+    covered = 'Your health insurance is covered by the award.'
+    assert not problems([covered], funding=[funding(1, 'Health insurance.', kind='insurance')])
 
 
 def test_a_research_allowance_is_not_living_money():
@@ -177,6 +192,13 @@ def test_a_date_for_transcripts_or_references_says_so():
     line = 'Referees must submit their reports by 15 December 2026.'
     assert 'later step' in problems([line], rounds=[round_(1, 'Applications', '15 December 2026')])
     assert not problems([line], rounds=[round_(1, 'Referee reports', '15 December 2026')])
+
+
+def test_real_a_nomination_round_without_a_date_has_the_nomination_stage():
+    line = 'Nominations are made by graduate units in the Winter session based on admission applications.'
+    rounds = lambda stage: [round_(1, 'Nominations by graduate units', None, stage=stage)]
+    assert 'nomination' in problems([line], rounds=rounds('admission'))
+    assert not problems([line], rounds=rounds('nomination'))
 
 
 def test_an_admission_date_is_not_a_scholarship_date():

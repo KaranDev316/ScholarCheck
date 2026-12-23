@@ -296,7 +296,7 @@ CREATE UNIQUE INDEX IF NOT EXISTS pending_revisions_open ON pending_revisions(op
 CREATE TABLE IF NOT EXISTS revision_provenance (
  opportunity_id text NOT NULL,
  revision integer NOT NULL,
- origin text NOT NULL CHECK (origin IN ('automatic','operator_approved','operator_assisted','rules_revalidated','imported')),
+ origin text NOT NULL CHECK (origin IN ('automatic','operator_approved','operator_assisted','rules_revalidated','imported','hand_authored')),
  action_id uuid,
  note text,
  recorded_at timestamptz NOT NULL DEFAULT now(),
@@ -323,3 +323,6 @@ ALTER TABLE operator_actions DROP CONSTRAINT IF EXISTS operator_actions_action_c
 ALTER TABLE operator_actions ADD CONSTRAINT operator_actions_action_check
  CHECK (action IN ('retry_candidate','recheck_record','approve_revision','reject_revision'));
 ALTER TABLE operator_actions ADD COLUMN IF NOT EXISTS detail jsonb NOT NULL DEFAULT '{}';
+ALTER TABLE revision_provenance DROP CONSTRAINT IF EXISTS revision_provenance_origin_check;
+ALTER TABLE revision_provenance ADD CONSTRAINT revision_provenance_origin_check CHECK (origin IN
+ ('automatic','operator_approved','operator_assisted','rules_revalidated','imported','hand_authored'));
