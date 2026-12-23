@@ -162,7 +162,19 @@ class ModelPass:
                 'Pre-declare every cited block in opportunity.evidence (including blocks used for record.summary, programmes, and rounds) so every reading.evidence_id already exists in opportunity.evidence with url and retrieved_at matching snapshot_id.',
                 'Never infer currency from bare "$", never infer a rate year or intake year, and never infer coverage unless explicitly designated. '
                 'When a field is not explicitly stated, set nullable opportunity fields to null and emit a fact with readings=[] and a non-empty reason.',
+                'Code rejects a proposal unless: each subject and kind pair appears once; every displayed opportunity field equals its fact value; '
+                'every opportunity.evidence entry is cited by at least one reading; all three opportunity.links are non-empty URLs, using a snapshot URL when no other official URL is known; '
+                'application_route, intake, deadline and rate_year values are copied word for word from their excerpt, in the source language; '
+                'period is copied from the excerpt, or is "per year" or "per month" when the excerpt says p.a., annually, monthly or an equivalent; '
+                'an amount, its currency, period and rate year all occur in one source line, otherwise leave the opportunity amount, currency and period null and describe the figures in the description.',
+                'funding_relationship is grant (excerpt names a scholarship, stipend, award, grant or bourse), tuition_reduction (excerpt names tuition, a fee offset or an exemption), loan or employment. '
+                'coverage is only "full tuition" on a tuition component, "living costs" on a living_support component, or "flights" on a travel component, and only when the excerpt explicitly states it. '
+                'stage is one of eoi, admission, scholarship, nomination, university; a deadline fact needs a stated stage supported by the surrounding source.',
             ])
+            if payload.get('problems'):
+                parts.append('previous_attempt was refused by the deterministic checks listed in problems. Return a complete corrected proposal that fixes every listed problem '
+                             'and keeps what was right. Correct a claim only from the source; when the source does not state it, mark the fact unspecified instead. '
+                             'previous_attempt shows restored source text, but your output must still follow the wire protocol.')
         elif task == 'check':
             parts.extend([
                 'Return result as a JSON array with exactly one Adjudication per reading of every fact in candidate.facts.facts whose state is "stated". '

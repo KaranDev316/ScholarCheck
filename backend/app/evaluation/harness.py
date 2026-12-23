@@ -38,15 +38,10 @@ from decimal import Decimal, InvalidOperation
 from pathlib import Path
 from typing import Callable
 
-from pydantic import ValidationError
-
 from app.collect.snapshot import load_artifact
-from app.publication.candidate import ExtractionProposal, ExtractionRefused, extract_candidate
+from app.publication.candidate import ExtractionRefused
 from app.publication.contracts import SourceSnapshot
-from app.publication.evidence_check import Adjudication, EvidenceCheckRefused, check_candidate
-from app.publication.facts import FactState
-from app.publication.gates import evaluate
-from app.publication.register import load_register
+from app.publication.self_check import SelfCorrecting, describe, mechanical
 
 ROOT = Path(__file__).resolve().parents[3]
 CASES_FILE = ROOT / 'content/benchmark/cases.json'
@@ -74,51 +69,6 @@ def reference_proposal(case: dict) -> dict | None:
 
 
 # ------------------------------------------------------------ offline checks
-def _first_line(error: BaseException) -> str:
-    text = str(error).strip().splitlines()
-    head = text[0] if text else ''
-    if isinstance(error, ValidationError):
-        # The useful part of a pydantic error is the field path and message.
-        head = '; '.join(f"{'.'.join(map(str, e['loc']))}: {e['msg']}" for e in error.errors()[:5])
-    return f'{type(error).__name__}: {head}'[:500]
-
-
-def mechanical(proposal_raw: dict, snapshots: list[SourceSnapshot]) -> dict:
-    """Code-gate outcome assuming every claim were supported (no model call)."""
-    try:
-        proposal = ExtractionProposal.model_validate(proposal_raw)
-    except ValidationError as error:
-        return {'ok': False, 'stage': 'proposal_schema', 'reasons': [_first_line(error)]}
-    try:
-        candidate = extract_candidate(proposal, {s.id: s for s in snapshots})
-    except (ExtractionRefused, ValidationError, ValueError) as error:
-        return {'ok': False, 'stage': 'candidate', 'reasons': [_first_line(error)]}
-    record = candidate.opportunity
-
-    def year(subject):
-        fact = candidate.facts.find(subject + '.rate_year')
-        return fact.value if fact and fact.state is FactState.STATED else None
-
-    verdicts = []
-    for fact in candidate.facts.stated:
-        route = next((r.route for r in record.rounds if fact.subject == f'round:{r.id}'), None)
-        rounds = (fact.subject.split(':', 1)[1],) if fact.subject.startswith('round:') else ()
-        for reading in fact.readings:
-            verdicts.append(Adjudication(
-                fact=fact.key, snapshot_id=reading.snapshot_id, evidence_id=reading.evidence_id,
-                excerpt=reading.excerpt, result='supported',
-                applies_to={'scholarship': record.scheme_name, 'rounds': rounds,
-                            'rate_year': year(fact.subject), 'application_route': route,
-                            'note': 'mechanical check: support assumed'}))
-    try:
-        report = check_candidate(candidate, verdicts, checked_at=datetime.now(UTC))
-    except (EvidenceCheckRefused, ValidationError, ValueError) as error:
-        return {'ok': False, 'stage': 'evidence_check', 'reasons': [_first_line(error)]}
-    decision = evaluate(record, report, {s.id: s for s in snapshots}, register=load_register())
-    return {'ok': decision.decision.value == 'publish', 'stage': 'decided',
-            'decision': decision.decision.value, 'reasons': list(decision.reasons)}
-
-
 def _norm(kind: str, value: str) -> str:
     if kind == 'amount':
         try:
@@ -196,13 +146,15 @@ def run_case(case: dict, extractor: JsonPass, checker: JsonPass, audit: Path) ->
         'case': case['id'], 'expected': case['expected'], 'stage': stage,
         'decision': decision.decision.value if decision else None,
         'reasons': list(decision.reasons) if decision else [],
-        'error': _first_line(error) if error else None,
+        'error': describe(error) if error else None,
         'seconds': round((datetime.now(UTC) - started).total_seconds(), 1),
         'audit': str(audit),
     }
     result['correct'] = result['decision'] == case['expected']
     usage = audit / 'usage.json'
     result['tokens'] = json.loads(usage.read_text()).get('totals', {}).get('total_tokens') if usage.exists() else None
+    call = audit / 'extraction-call.json'
+    result['attempts'] = json.loads(call.read_text()).get('attempts', 1) if call.exists() else None
     result.update(offline_measures(case, audit, snapshots))
     return result
 
@@ -238,6 +190,7 @@ def summarise(results: list[dict]) -> dict:
     return {
         'runs': len(results),
         'unassisted_publish_rate': rate(publish_cases, lambda r: r['decision'] == 'publish'),
+        'first_try_publish_rate': rate(publish_cases, lambda r: r['decision'] == 'publish' and (r.get('attempts') or 1) == 1),
         'correct_hold_rate': rate(hold_cases, lambda r: r['decision'] == 'hold'),
         'correct_outcome_rate': rate(results, lambda r: r['correct']),
         'mechanical_pass_rate': rate(publish_cases, lambda r: bool(r.get('mechanical') and r['mechanical']['ok'])),
@@ -253,7 +206,7 @@ def markdown(summary: dict, label: str) -> str:
     lines = [f'# Extraction benchmark — {label}', '',
              f"Runs: {summary['runs']}", '',
              '| Measure | Value |', '|---|---|']
-    for key in ('unassisted_publish_rate', 'correct_hold_rate', 'correct_outcome_rate',
+    for key in ('unassisted_publish_rate', 'first_try_publish_rate', 'correct_hold_rate', 'correct_outcome_rate',
                 'mechanical_pass_rate', 'mean_value_recall', 'mean_tokens'):
         lines.append(f'| {key.replace("_", " ")} | {summary[key]} |')
     lines += ['', '## Funnel (stage reached)', '', '| Stage | Runs |', '|---|---|']
@@ -290,6 +243,7 @@ def main(argv=None):
     run.add_argument('--repeats', type=int, default=1)
     run.add_argument('--case', action='append', help='limit to these case ids')
     run.add_argument('--out', type=Path)
+    run.add_argument('--retries', type=int, default=1, help='automatic extraction retries (0 = first try only)')
     rescore = sub.add_parser('rescore', help='recompute offline measures and summary of a saved run')
     rescore.add_argument('directory', type=Path)
     sub.add_parser('offline', help='mechanical check and self-score of every reference proposal')
@@ -319,6 +273,8 @@ def main(argv=None):
         return
 
     extractor, checker = _live_adapters()
+    if args.retries:
+        extractor = SelfCorrecting(extractor, args.retries)
     selected = [c for c in cases if not args.case or c['id'] in args.case]
     label = datetime.now(UTC).strftime('%Y%m%dT%H%M%SZ')
     out = args.out or ROOT / 'var/eval' / label

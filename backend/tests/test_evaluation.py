@@ -114,3 +114,39 @@ def test_summary_separates_publish_rate_from_holds():
     assert summary['funnel']['candidate'] == 1
     assert summary['top_failures'] == [('ExtractionRefused: x', 1)]
     assert '| unassisted publish rate | 0.5 |' in harness.markdown(summary, 't')
+
+
+def _broken_reference():
+    broken = harness.reference_proposal(CASES['usyd-rtp-stipend'])
+    amount = next(f for f in broken['facts'] if f['kind'] == 'amount' and f['readings'])
+    amount['readings'][0]['value'] = '99999'
+    broken['facts'] = [f for f in broken['facts'] if f['kind'] != 'summary']
+    return broken
+
+
+def test_self_correction_lists_every_problem_and_retries_once(tmp_path):
+    calls = []
+
+    def extractor(payload):
+        calls.append(payload)
+        return _broken_reference() if len(calls) == 1 else harness.reference_proposal(CASES['usyd-rtp-stipend'])
+
+    result = harness.run_case(CASES['usyd-rtp-stipend'], harness.SelfCorrecting(extractor), supported_checker,
+                              tmp_path / 'run')
+    assert result['decision'] == 'publish' and result['attempts'] == 2
+    assert 'problems' not in calls[0]
+    assert any('99999' in p for p in calls[1]['problems'])
+    assert any(p.startswith('record.summary') for p in calls[1]['problems'])
+    assert harness.summarise([result])['first_try_publish_rate'] == 0
+
+
+def test_self_correction_stops_after_its_retry_and_never_hides_the_failure(tmp_path):
+    result = harness.run_case(CASES['usyd-rtp-stipend'], harness.SelfCorrecting(lambda _: _broken_reference()),
+                              supported_checker, tmp_path / 'run')
+    assert result['stage'] == 'candidate' and result['attempts'] == 2
+
+
+def test_a_good_first_attempt_is_not_retried(tmp_path):
+    result = harness.run_case(CASES['cgrs-d'], harness.SelfCorrecting(reference_extractor('cgrs-d')),
+                              supported_checker, tmp_path / 'run')
+    assert result['decision'] == 'publish' and result['attempts'] == 1

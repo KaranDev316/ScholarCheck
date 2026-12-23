@@ -75,6 +75,7 @@ def main():
     parser.add_argument('--adjudications', type=Path)
     parser.add_argument('--audit', type=Path, default=Path('var/audits') / str(uuid4()))
     parser.add_argument('--publish', action='store_true')
+    parser.add_argument('--retries', type=int, default=1, help='automatic extraction retries after a failed self-check')
     args = parser.parse_args()
     def adapter(path, variable):
         if path:
@@ -85,7 +86,11 @@ def main():
             raise ValueError(f"Configure {variable} or its model and OPENAI_API_KEY")
         return result
     snapshots = [load_artifact(p).snapshot for p in args.snapshot]
-    candidate, report, decision = validate(snapshots, adapter(args.proposal, 'EXTRACT_COMMAND'), adapter(args.adjudications, 'CHECK_COMMAND'), args.audit)
+    extractor = adapter(args.proposal, 'EXTRACT_COMMAND')
+    if args.retries and not args.proposal:
+        from app.publication.self_check import SelfCorrecting
+        extractor = SelfCorrecting(extractor, args.retries)
+    candidate, report, decision = validate(snapshots, extractor, adapter(args.adjudications, 'CHECK_COMMAND'), args.audit)
     print(decision.model_dump_json(indent=2))
     if args.publish:
         with psycopg.connect(os.environ['DATABASE_URL']) as conn:
