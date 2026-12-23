@@ -1,0 +1,153 @@
+{
+ "what": "Hand grades by one assistant against the saved page; the models' own verdicts were not used. \"minor\": one wrong but not dangerous fact, not counted as accurate.",
+ "code": "cd86c06",
+ "cost_usd": 0.39,
+ "model_calls": 103,
+ "tokens": 1219165,
+ "accurate_first_attempt": 1,
+ "grades": {
+  "utoronto-connaught-phds-for-public-impact-fellowship-program": {
+   "grade": "accurate",
+   "note": "",
+   "attempts": 2,
+   "settled": false
+  },
+  "utoronto-rhodes-scholarship": {
+   "grade": "critical",
+   "note": "Shows Canada as the country of study; the award is for the University of Oxford",
+   "attempts": 1,
+   "settled": false
+  },
+  "edinburgh-msc-education-early-childhood-practice-and-froebel-scholarship": {
+   "grade": "minor",
+   "note": "Names the funder as provider; 100% of UK tuition shown as partial",
+   "attempts": 1,
+   "settled": true
+  },
+  "auckland-university-of-auckland-transnational-education-partner-high-achiever-aw": {
+   "grade": "held",
+   "note": "",
+   "attempts": 1,
+   "settled": false
+  },
+  "auckland-waste-management-nz-taumata-hangarau-technology-scholarship": {
+   "grade": "minor",
+   "note": "Names the donor, Waste Management NZ Ltd, as provider; students apply to the University",
+   "attempts": 1,
+   "settled": false
+  },
+  "utoronto-vanier-canada-graduate-scholarship": {
+   "grade": "held",
+   "note": "",
+   "attempts": 1,
+   "settled": false
+  },
+  "edinburgh-the-leverhulme-trade-charities-trust-undergraduate-bursaries": {
+   "grade": "minor",
+   "note": "Says the deadline is set by the institution; the page prints 1 March to 15 October (also in the summary)",
+   "attempts": 1,
+   "settled": false
+  },
+  "utoronto-google-phd-fellowship": {
+   "grade": "minor",
+   "note": "Names Toronto as provider, Google gives it; travel shown as flights",
+   "attempts": 1,
+   "settled": true
+  },
+  "edinburgh-edinburgh-surgery-online-global-scholarships": {
+   "grade": "minor",
+   "note": "Provider shown as \"The University\"; a round that ended in May 2026 is labelled \"now open\"",
+   "attempts": 2,
+   "settled": false
+  },
+  "edinburgh-llm-european-law-scholarship": {
+   "grade": "held",
+   "note": "",
+   "attempts": 2,
+   "settled": false
+  },
+  "edinburgh-carnegie-morgan-scholarships": {
+   "grade": "held",
+   "note": "",
+   "attempts": 4,
+   "settled": false
+  },
+  "edinburgh-scotland-scholarship": {
+   "grade": "held",
+   "note": "",
+   "attempts": 2,
+   "settled": false
+  },
+  "auckland-edmund-crampin-bioengineering-masters-scholarship": {
+   "grade": "minor",
+   "note": "Says that compulsory fees are covered but shows tuition cover as not stated",
+   "attempts": 4,
+   "settled": false
+  },
+  "auckland-auea-m-ori-engineering-pathway-award": {
+   "grade": "accurate",
+   "note": "",
+   "attempts": 1,
+   "settled": true
+  },
+  "auckland-toi-uru-roa-paul-kelly-m-ori-undergraduate-scholarship": {
+   "grade": "minor",
+   "note": "Names the donor, Paul Kelly, as provider; the University awards it",
+   "attempts": 1,
+   "settled": false
+  },
+  "utoronto-ghana-scholarship-secretariat-scholarships": {
+   "grade": "held",
+   "note": "",
+   "attempts": 2,
+   "settled": false
+  },
+  "edinburgh-philosophy-psychology-and-language-sciences-awards": {
+   "grade": "held",
+   "note": "",
+   "attempts": 0
+  },
+  "ubc-graduate-support-initiative-gsi-awards": {
+   "grade": "critical",
+   "note": "Out of scope and accepted: a budget that faculties divide into many awards",
+   "attempts": 1,
+   "settled": false
+  },
+  "auckland-gwr-ardley-philosophy-masters-research-award": {
+   "grade": "minor",
+   "note": "Names the donor, Quentin Maxwell-Jackson, as provider; the University awards it",
+   "attempts": 2,
+   "settled": false
+  },
+  "utoronto-canada-research-training-awards-suite": {
+   "grade": "held",
+   "note": "",
+   "attempts": 1,
+   "settled": false
+  },
+  "auckland-douglas-goodfellow-award-in-engineering": {
+   "grade": "held",
+   "note": "",
+   "attempts": 1,
+   "settled": false
+  },
+  "auckland-edna-and-denis-moloney-scholarship": {
+   "grade": "held",
+   "note": "",
+   "attempts": 1,
+   "settled": false
+  },
+  "auckland-allan-robertson-memorial-scholarship": {
+   "grade": "accurate",
+   "note": "",
+   "attempts": 1,
+   "settled": false
+  },
+  "edinburgh-the-alistair-henderson-bursary": {
+   "grade": "minor",
+   "note": "Shows a list of alternative backgrounds as separate requirements",
+   "attempts": 3,
+   "settled": false
+  }
+ }
+}
