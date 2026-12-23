@@ -1,0 +1,1497 @@
+{
+ "record": {
+  "id": "carlos-quijano-scholarship",
+  "links": {
+   "portal_url": "https://www.gub.uy/ministerio-educacion-cultura/BCQ",
+   "summary_url": "https://www.gub.uy/ministerio-educacion-cultura/BCQ",
+   "requirements_url": "https://www.gub.uy/ministerio-educacion-cultura/BCQ"
+  },
+  "funder": "Ministry of Education and Culture, Uruguay",
+  "rounds": [
+   {
+    "id": "annual-online-call",
+    "label": "convocatoria anual",
+    "route": "La beca se solicita exclusivamente a través de formulario en línea que se encuentra disponible en la sección Convocatorias del sitio del Ministerio de Educación y Cultura.",
+    "intake": null
+   }
+  ],
+  "summary": "The Beca Carlos Quijano supports postgraduate study for students with Uruguayan citizenship who have a tertiary qualification and have been admitted to a postgraduate programme. It provides funding for justified expenses related to the postgraduate programme, with a maximum award of 120.000 pesos uruguayos. It covers master's and doctoral programmes, as well as specialisations and diplomas, which are outside the requested study levels, and programmes may be taken in person or virtually in institutions in Uruguay or abroad.",
+  "evidence": [
+   {
+    "id": "ev-1",
+    "url": "https://www.gub.uy/ministerio-educacion-cultura/BCQ-FAQ",
+    "passage": "Tener ciudadanía uruguaya;\nPoseer título terciario. Excepcionalmente se podrá considerar acreditación de formación equivalente;\nEstar al día con el Fondo de Solidaridad (ver a quienes les corresponde).\nHaber sido admitido en un programa de posgrado;\nNo mantener vínculo laboral directo con la Dirección Nacional de Educación del Ministerio de Educación y Cultura (MEC), cualquiera sea su modalidad (presupuestados, contratos laborales o contratos con horas docentes);\nCompletar en tiempo y forma el formulario de solicitud de beca.\n¿Cómo se solicita la beca?\nLa beca se solicita exclusivamente a través de formulario en línea que se encuentra disponible en la sección Convocatorias del sitio del Ministerio de Educación y Cultura.\n¿Cuándo es el período de inscripción?\nLas inscripciones generalmente son entre octubre y febrero del año siguiente (confirmar las fechas para cada período). Se trata de una convocatoria anual.\n¿Cuáles son los criterios de selección?\nLa selección estará a cargo del Consejo Administrador (CA) de la beca Carlos Quijano en base a criterios de excelencia, interés de la temática para el MEC y es sistema educativo, equidad institucional, territorial y de género, requerimientos de las leyes 19.122 y 19.684. Eventualmente, mediante sorteo entre candidatos de iguales méritos.\nAsimismo, las prioridades actuales son:\nActividades nacionales y en la región (Argentina, Brasil, Bolivia, Paraguay y Chile).\nDisciplinas sobre estudios asociados a las Ciencias de la Educación (abarcando temas de inclusión educativa y nuevos modelos pedagógicos) y formación disciplinar de posgrado para educadores.\nPropuestas que involucren la elaboración de una tesis con producción de conocimiento original en el área educativa.\nSolicitudes que no cuenten con apoyo económico vigente para la realización del posgrado.\nPersonas que no perciban el beneficio jubilatorio.\nPersonas que becarias de la beca Carlos Quijano que deseen renovar. Deberán estar al día con la presentación del informe de avance, de acuerdo con la Cláusula Sexta (Obligaciones del beneficiario) del contrato firmado.\nAsimismo, para el otorgamiento de la beca se cumple con los porcentajes establecidos para las poblaciones afrodescendientes y trans, acorde a las Leyes: Nº19.122 y Nº19.684 respectivamente.\n¿Qué requisitos deben cumplir los posgrados?\nLos posgrados podrán ser Especializaciones, Maestrías o Doctorados.\nLos posgrados podrán ser cursados de manera presencial o virtual, tanto en instituciones que se encuentren en Uruguay como en el exterior. También se aceptan aquellos programas que se realicen parcialmente en un centro académico o laboratorio de excelencia en el exterior (programa sándwich o SAN).\nLa duración máxima de la beca será, según cada caso:\nDoctorados: hasta 36 meses.\nMaestrías: hasta 24 meses.\nEspecializaciones y diplomas: hasta 12 meses.\n¿Cuál es el monto máximo puede otorgar la beca?\nEl máximo otorgable es de 120.000 pesos uruguayos.\n¿Cómo se realiza el pago?\nEl pago se realiza en dos etapas. El 90% del monto asignado se paga al inicio cuando se firma el contrato a través de depósito bancario. El Fondo de Solidaridad es el encargado de hacerlo.\nEl saldo restante se paga al finalizar el posgrado y presentar comprobante de dicha finalización. El pago se realiza de la misma manera que al inicio.\nPor posgrado finalizado se entiende al haber obtenido todos los créditos necesarios y tesis defendida en caso que correspondiera.\n¿En qué puede ser utilizado el dinero de la beca?\nEl dinero de la beca se puede utilizar en todo gasto relativo al posgrado y que se justifique:\npago de matrícula, cuota, viáticos (comida, transporte, pasajes, alojamiento), materiales de estudio (papelería, electrónica, libros), congresos.",
+    "retrieved_at": "2026-12-23T13:54:46Z"
+   },
+   {
+    "id": "ev-2",
+    "url": "https://www.gub.uy/ministerio-educacion-cultura/BCQ",
+    "passage": "Los posgrados podrán ser especializaciones, maestrías o doctorados.\nLos posgrados podrán ser cursados de manera presencial o virtual, tanto en instituciones que se encuentren en Uruguay como en el exterior. También se aceptan aquellos programas que se realicen parcialmente en un centro académico o laboratorio de excelencia en el exterior (programa sándwich – SAN).",
+    "retrieved_at": "2026-12-23T13:54:41Z"
+   },
+   {
+    "id": "ev-3",
+    "url": "https://www.gub.uy/ministerio-educacion-cultura/BCQ-FAQ",
+    "passage": "El máximo otorgable es de 120.000 pesos uruguayos.\n¿Cómo se realiza el pago?\nEl pago se realiza en dos etapas. El 90% del monto asignado se paga al inicio cuando se firma el contrato a través de depósito bancario. El Fondo de Solidaridad es el encargado de hacerlo.\nEl saldo restante se paga al finalizar el posgrado y presentar comprobante de dicha finalización. El pago se realiza de la misma manera que al inicio.\nPor posgrado finalizado se entiende al haber obtenido todos los créditos necesarios y tesis defendida en caso que correspondiera.\n¿En qué puede ser utilizado el dinero de la beca?\nEl dinero de la beca se puede utilizar en todo gasto relativo al posgrado y que se justifique:\npago de matrícula, cuota, viáticos (comida, transporte, pasajes, alojamiento), materiales de estudio (papelería, electrónica, libros), congresos.",
+    "retrieved_at": "2026-12-23T13:54:46Z"
+   },
+   {
+    "id": "ev-4",
+    "url": "https://www.gub.uy/ministerio-educacion-cultura/BCQ-FAQ",
+    "passage": "La duración máxima de la beca será, según cada caso:\nDoctorados: hasta 36 meses.\nMaestrías: hasta 24 meses.\nEspecializaciones y diplomas: hasta 12 meses.\n¿Cuál es el monto máximo puede otorgar la beca?\nEl máximo otorgable es de 120.000 pesos uruguayos.\n¿Cómo se realiza el pago?\nEl pago se realiza en dos etapas. El 90% del monto asignado se paga al inicio cuando se firma el contrato a través de depósito bancario. El Fondo de Solidaridad es el encargado de hacerlo.\nEl saldo restante se paga al finalizar el posgrado y presentar comprobante de dicha finalización. El pago se realiza de la misma manera que al inicio.\nPor posgrado finalizado se entiende al haber obtenido todos los créditos necesarios y tesis defendida en caso que correspondiera.\n¿En qué puede ser utilizado el dinero de la beca?\nEl dinero de la beca se puede utilizar en todo gasto relativo al posgrado y que se justifique:\npago de matrícula, cuota, viáticos (comida, transporte, pasajes, alojamiento), materiales de estudio (papelería, electrónica, libros), congresos.\n¿Cuáles son mis obligaciones como becaria?\nSe detallan a continuación:\nCumplir con las cláusulas contractuales acordadas con el Consejo Administrador (CA) previamente al inicio de la beca.\nDesarrollar las tareas indicadas en el plan de trabajo aprobado.\nMantener una comunicación fluida con el CA (responder a consultas, solicitudes) a lo largo del vínculo contractual, para lo cual se deberá mantener la dirección electrónica actualizada.\nInformar al CA en un plazo máximo de treinta (30) días corridos sobre cualquier cambio sustancial en los datos proporcionados al inicio del vínculo.\nNotificar cualquier modificación mayor introducida al Plan de Actividades presentado.\nNotificar al CA en caso de accidente, enfermedad o causas de fuerza mayor que lo imposibilite para realizar las actividades vinculadas a la beca por un período mayor a 30 días.\nInformar inmediatamente y por escrito, dentro de los diez (10) días siguientes, la finalización del posgrado.\nPresentar la tesis o trabajo final en un plazo no mayor a los ciento veinte (120) días de defendido el mismo.\n¿Qué informes debo entregar?\nSe debe compartir una actualización de los avances académicos del posgrado, al menos una vez al año.\n¿En qué período se deben entregar?\nNo hay una fecha específica, pero si solicitarás renovación deberá ser antes del período de postulación.\n¿En qué formato se presentan?\nLa escolaridad debe ser emitida por el centro de estudio.\nLas aclaraciones que se quieran adjuntar, así como notas emitidas por el centro de estudio o equipos docentes, deben estar firmadas y ser dirigidas al Consejo Administrador de la Beca Carlos Quijano. El formato puede ser word o PDF. No hay una extensión determinada.\n¿A dónde debo enviar los informes?\nLos informes deben ser enviados vía correo electrónico a becas@mec.gub.uy\n2. Prórroga y renovación\n¿Se puede solicitar prórroga?\nSí. Se puede solicitar por única vez, una prórroga de hasta un máximo de un año de extensión de la fecha fijada (para la aprobación de la tesis o finalización del posgrado) acordada en el contrato.\nPara solicitarla se debe mandar una nota dirigida al CA en un plazo máximo de un mes antes de que se cumpla la fecha de finalización indicada en el formulario de solicitud y posterior contrato.\nPasado ese plazo la solicitud deberá ser analizada por el CA.\nNo se podrá prorrogar si no se ha enviado la información actualizada del avance en el posgrado.\n¿La beca se puede renovar?\nSí. La beca se puede renovar acorde al tipo de posgrado:\nDoctorados: hasta dos veces.\nMaestrías: una sola vez.\nEspecializaciones y diplomas: no son renovables.\n¿Cómo se renueva la beca?\nPara renovar la beca se debe completar nuevamente el formulario de solicitud durante el período de convocatoria; la renovación no es automática.\nEl Consejo Administrador sabrá que es una renovación por las preguntas del formulario que así lo indican: si se ha solicitado la beca Carlos Quijano anteriormente, en qué año y si se le otorgó. Sin perjuicio de lo dicho, quien postula podrá aclarar la información que crea pertinente en el campo destinado para eso.\nPara ser considerada la solicitud, la persona becaria deberá estar al día con el envío de la información actualizada sobre el avance del posgrado.",
+    "retrieved_at": "2026-12-23T13:54:46Z"
+   },
+   {
+    "id": "ev-5",
+    "url": "https://www.gub.uy/ministerio-educacion-cultura/BCQ",
+    "passage": "La Beca Carlos Quijano (BCQ) fue creada por Ley N° 18.046, Artículo N° 32 con el objetivo de contribuir en la subvención de gastos que conlleva la formación de posgrado en el estudiantado con ciudadanía uruguaya.",
+    "retrieved_at": "2026-12-23T13:54:41Z"
+   },
+   {
+    "id": "ev-6",
+    "url": "https://www.gub.uy/ministerio-educacion-cultura/BCQ-FAQ",
+    "passage": "Las inscripciones generalmente son entre octubre y febrero del año siguiente (confirmar las fechas para cada período). Se trata de una convocatoria anual.",
+    "retrieved_at": "2026-12-23T13:54:46Z"
+   },
+   {
+    "id": "ev-7",
+    "url": "https://www.gub.uy/ministerio-educacion-cultura/BCQ-FAQ",
+    "passage": "La beca se solicita exclusivamente a través de formulario en línea que se encuentra disponible en la sección Convocatorias del sitio del Ministerio de Educación y Cultura.",
+    "retrieved_at": "2026-12-23T13:54:46Z"
+   },
+   {
+    "id": "ev-8",
+    "url": "https://www.gub.uy/ministerio-educacion-cultura/BCQ-FAQ",
+    "passage": "¿Cuándo es el período de inscripción?\nLas inscripciones generalmente son entre octubre y febrero del año siguiente (confirmar las fechas para cada período). Se trata de una convocatoria anual.",
+    "retrieved_at": "2026-12-23T13:54:46Z"
+   },
+   {
+    "id": "ev-9",
+    "url": "https://www.gub.uy/ministerio-educacion-cultura/BCQ",
+    "passage": "Tener ciudadanía uruguaya",
+    "retrieved_at": "2026-12-23T13:54:41Z"
+   },
+   {
+    "id": "ev-10",
+    "url": "https://www.gub.uy/ministerio-educacion-cultura/BCQ",
+    "passage": "Poseer título terciario. Excepcionalmente se podrá considerar acreditación de formación equivalente.",
+    "retrieved_at": "2026-12-23T13:54:41Z"
+   },
+   {
+    "id": "ev-11",
+    "url": "https://www.gub.uy/ministerio-educacion-cultura/BCQ",
+    "passage": "Estar al día con el Fondo de Solidaridad (si corresponde).",
+    "retrieved_at": "2026-12-23T13:54:41Z"
+   },
+   {
+    "id": "ev-12",
+    "url": "https://www.gub.uy/ministerio-educacion-cultura/BCQ",
+    "passage": "Tener admisión en un programa de posgrado.",
+    "retrieved_at": "2026-12-23T13:54:41Z"
+   },
+   {
+    "id": "ev-13",
+    "url": "https://www.gub.uy/ministerio-educacion-cultura/BCQ",
+    "passage": "Carecer de vínculo laboral directo con la Dirección Nacional de Educación del Ministerio de Educación y Cultura (presupuestado, pasantía, contrato laboral, de función pública o con horas docentes).",
+    "retrieved_at": "2026-12-23T13:54:41Z"
+   },
+   {
+    "id": "ev-14",
+    "url": "https://www.gub.uy/ministerio-educacion-cultura/BCQ",
+    "passage": "Completar en tiempo y forma el formulario de solicitud de beca",
+    "retrieved_at": "2026-12-23T13:54:41Z"
+   },
+   {
+    "id": "ev-15",
+    "url": "https://www.gub.uy/ministerio-educacion-cultura/BCQ",
+    "passage": "Estudiantes de un curso de posgrado, ya sea actuales o futuros;\nBecarios de la Carlos Quijano actuales y que deseen renovarla.",
+    "retrieved_at": "2026-12-23T13:54:41Z"
+   },
+   {
+    "id": "ev-16",
+    "url": "https://www.gub.uy/ministerio-educacion-cultura/BCQ",
+    "passage": "Los posgrados podrán ser especializaciones, maestrías o doctorados.",
+    "retrieved_at": "2026-12-23T13:54:41Z"
+   },
+   {
+    "id": "ev-17",
+    "url": "https://www.gub.uy/ministerio-educacion-cultura/BCQ-FAQ",
+    "passage": "Personas que becarias de la beca Carlos Quijano que deseen renovar. Deberán estar al día con la presentación del informe de avance, de acuerdo con la Cláusula Sexta (Obligaciones del beneficiario) del contrato firmado.",
+    "retrieved_at": "2026-12-23T13:54:46Z"
+   },
+   {
+    "id": "ev-18",
+    "url": "https://www.gub.uy/ministerio-educacion-cultura/BCQ",
+    "passage": "Personas en situación de discapacidad: de conformidad con lo establecido por la Ley N° 18.651 de 19 de febrero de 2010, deberán estar inscriptos en el Registro Nacional de Personas con Discapacidad del Ministerio de Desarrollo Social o recibir una prestación del Banco de Previsión Social (BPS) otorgada por este motivo.",
+    "retrieved_at": "2026-12-23T13:54:41Z"
+   },
+   {
+    "id": "ev-19",
+    "url": "https://www.gub.uy/ministerio-educacion-cultura/BCQ",
+    "passage": "Para el otorgamiento de la beca se cumple con los porcentajes establecidos para las poblaciones afrodescendientes y trans, acorde a las Leyes: Nº19.122 y Nº19.684 respectivamente.",
+    "retrieved_at": "2026-12-23T13:54:41Z"
+   },
+   {
+    "id": "ev-20",
+    "url": "https://www.gub.uy/ministerio-educacion-cultura/BCQ",
+    "passage": "La asignación de la beca tenderá a cubrir equitativamente a postulantes que residan o trabajen fuera del área metropolitana y postulantes de Montevideo y área metropolitana.",
+    "retrieved_at": "2026-12-23T13:54:41Z"
+   },
+   {
+    "id": "ev-21",
+    "url": "https://www.gub.uy/ministerio-educacion-cultura/BCQ-FAQ",
+    "passage": "La selección estará a cargo del Consejo Administrador (CA) de la beca Carlos Quijano en base a criterios de excelencia, interés de la temática para el MEC y es sistema educativo, equidad institucional, territorial y de género, requerimientos de las leyes 19.122 y 19.684. Eventualmente, mediante sorteo entre candidatos de iguales méritos.",
+    "retrieved_at": "2026-12-23T13:54:46Z"
+   },
+   {
+    "id": "ev-22",
+    "url": "https://www.gub.uy/ministerio-educacion-cultura/BCQ-FAQ",
+    "passage": "Actividades nacionales y en la región (Argentina, Brasil, Bolivia, Paraguay y Chile).",
+    "retrieved_at": "2026-12-23T13:54:46Z"
+   },
+   {
+    "id": "ev-23",
+    "url": "https://www.gub.uy/ministerio-educacion-cultura/BCQ-FAQ",
+    "passage": "Disciplinas sobre estudios asociados a las Ciencias de la Educación (abarcando temas de inclusión educativa y nuevos modelos pedagógicos) y formación disciplinar de posgrado para educadores.",
+    "retrieved_at": "2026-12-23T13:54:46Z"
+   },
+   {
+    "id": "ev-24",
+    "url": "https://www.gub.uy/ministerio-educacion-cultura/BCQ-FAQ",
+    "passage": "Propuestas que involucren la elaboración de una tesis con producción de conocimiento original en el área educativa.",
+    "retrieved_at": "2026-12-23T13:54:46Z"
+   },
+   {
+    "id": "ev-25",
+    "url": "https://www.gub.uy/ministerio-educacion-cultura/BCQ-FAQ",
+    "passage": "Solicitudes que no cuenten con apoyo económico vigente para la realización del posgrado.",
+    "retrieved_at": "2026-12-23T13:54:46Z"
+   },
+   {
+    "id": "ev-26",
+    "url": "https://www.gub.uy/ministerio-educacion-cultura/BCQ-FAQ",
+    "passage": "Personas que no perciban el beneficio jubilatorio.",
+    "retrieved_at": "2026-12-23T13:54:46Z"
+   }
+  ],
+  "programmes": [
+   {
+    "id": "taught-master",
+    "name": "Taught master's study",
+    "country": "XX",
+    "institution": null,
+    "degree_level": "taught_master",
+    "duration_years": null,
+    "research_component": true
+   },
+   {
+    "id": "research-master",
+    "name": "Research master's study",
+    "country": "XX",
+    "institution": null,
+    "degree_level": "research_master",
+    "duration_years": null,
+    "research_component": true
+   },
+   {
+    "id": "doctoral",
+    "name": "Doctoral study",
+    "country": "XX",
+    "institution": null,
+    "degree_level": "doctoral",
+    "duration_years": null,
+    "research_component": true
+   }
+  ],
+  "scheme_name": "Beca Carlos Quijano",
+  "destinations": [
+   "XX"
+  ],
+  "eligibility_rules": [
+   {
+    "id": "uruguayan-citizenship",
+    "kind": "nationality",
+    "blocking": true,
+    "requirement": "Have Uruguayan citizenship.",
+    "evidence_refs": [
+     "ev-9"
+    ]
+   },
+   {
+    "id": "tertiary-degree",
+    "kind": "degree_type",
+    "blocking": true,
+    "requirement": "Hold a tertiary qualification; exceptionally, accreditation of equivalent training may be considered.",
+    "evidence_refs": [
+     "ev-10"
+    ]
+   },
+   {
+    "id": "fondo-solidaridad-up-to-date",
+    "kind": "other",
+    "blocking": true,
+    "requirement": "Be up to date with the Fondo de Solidaridad (if applicable).",
+    "evidence_refs": [
+     "ev-11"
+    ]
+   },
+   {
+    "id": "postgraduate-admission",
+    "kind": "enrolment_status",
+    "blocking": true,
+    "requirement": "Have admission to a postgraduate programme.",
+    "evidence_refs": [
+     "ev-12"
+    ]
+   },
+   {
+    "id": "no-mec-employment-link",
+    "kind": "other",
+    "blocking": true,
+    "requirement": "Have no direct employment relationship with the Dirección Nacional de Educación of the Ministry of Education and Culture, whether as a budgeted post, internship, employment contract, public-service contract or teaching hours.",
+    "evidence_refs": [
+     "ev-13"
+    ]
+   },
+   {
+    "id": "complete-application-form",
+    "kind": "other",
+    "blocking": true,
+    "requirement": "Complete the scholarship application form in time and in the required form.",
+    "evidence_refs": [
+     "ev-14"
+    ]
+   },
+   {
+    "id": "postgraduate-student-or-renewal",
+    "kind": "other",
+    "blocking": true,
+    "requirement": "Be a current or future student of a postgraduate course, or a current Carlos Quijano fellow seeking renewal.",
+    "evidence_refs": [
+     "ev-15"
+    ]
+   },
+   {
+    "id": "eligible-postgraduate-level",
+    "kind": "degree_level",
+    "blocking": true,
+    "requirement": "The postgraduate programme must be a specialisation, master's or doctoral programme.",
+    "evidence_refs": [
+     "ev-16"
+    ]
+   },
+   {
+    "id": "renewal-progress-report-up-to-date",
+    "kind": "other",
+    "blocking": true,
+    "requirement": "Renewal applicants must be up to date with submission of the progress report required under Clause Six of the signed contract.",
+    "evidence_refs": [
+     "ev-17"
+    ]
+   },
+   {
+    "id": "disability-registry-or-bps-benefit",
+    "kind": "other",
+    "blocking": true,
+    "requirement": "Applicants relying on the disability provision must be registered in the National Registry of Persons with Disabilities of the Ministry of Social Development or receive a Banco de Previsión Social benefit granted for that reason.",
+    "evidence_refs": [
+     "ev-18"
+    ]
+   },
+   {
+    "id": "affirmative-action-quotas",
+    "kind": "other",
+    "blocking": false,
+    "requirement": "For award allocation, the percentages established for Afro-descendant and trans populations under Laws 19.122 and 19.684 are applied.",
+    "evidence_refs": [
+     "ev-19"
+    ]
+   },
+   {
+    "id": "equitable-geographic-allocation",
+    "kind": "other",
+    "blocking": false,
+    "requirement": "The award allocation tends to cover applicants who reside or work outside the metropolitan area and applicants from Montevideo and the metropolitan area equitably.",
+    "evidence_refs": [
+     "ev-20"
+    ]
+   },
+   {
+    "id": "selection-criteria",
+    "kind": "other",
+    "blocking": false,
+    "requirement": "Selection is based on excellence, thematic interest for the Ministry of Education and Culture and the education system, institutional, territorial and gender equity, and the requirements of Laws 19.122 and 19.684.",
+    "evidence_refs": [
+     "ev-21"
+    ]
+   },
+   {
+    "id": "priority-national-and-regional-activities",
+    "kind": "other",
+    "blocking": false,
+    "requirement": "A current selection priority is activities in Uruguay and in the region (Argentina, Brazil, Bolivia, Paraguay and Chile); this is a preference, not a blocking requirement.",
+    "evidence_refs": [
+     "ev-22"
+    ]
+   },
+   {
+    "id": "priority-education-disciplines",
+    "kind": "other",
+    "blocking": false,
+    "requirement": "A current selection priority is study in disciplines associated with Educational Sciences, including educational inclusion and new pedagogical models, and postgraduate disciplinary training for educators; this is a preference, not a blocking requirement.",
+    "evidence_refs": [
+     "ev-23"
+    ]
+   },
+   {
+    "id": "priority-thesis-original-knowledge",
+    "kind": "other",
+    "blocking": false,
+    "requirement": "A current selection priority is proposals involving a thesis producing original knowledge in education; this is a preference, not a blocking requirement.",
+    "evidence_refs": [
+     "ev-24"
+    ]
+   },
+   {
+    "id": "priority-no-current-financial-support",
+    "kind": "other",
+    "blocking": false,
+    "requirement": "A current selection priority is applications without current financial support for the postgraduate study; this is a preference, not a blocking requirement.",
+    "evidence_refs": [
+     "ev-25"
+    ]
+   },
+   {
+    "id": "priority-no-retirement-benefit",
+    "kind": "other",
+    "blocking": false,
+    "requirement": "A current selection priority is people who do not receive a retirement benefit; this is a preference, not a blocking requirement.",
+    "evidence_refs": [
+     "ev-26"
+    ]
+   },
+   {
+    "id": "priority-current-fellows-renewal",
+    "kind": "other",
+    "blocking": false,
+    "requirement": "A current selection priority is current Carlos Quijano fellows who wish to renew; this is a preference, not a blocking requirement.",
+    "evidence_refs": [
+     "ev-17"
+    ]
+   }
+  ],
+  "last_retrieved_at": "2026-12-23T13:54:46Z",
+  "funding_components": [
+   {
+    "id": "postgraduate-support-grant",
+    "kind": "other",
+    "amount": null,
+    "period": null,
+    "status": "partial",
+    "currency": null,
+    "conditions": [
+     "Maximum award duration: doctoral up to 36 months; master's up to 24 months; specialisations and diplomas up to 12 months.",
+     "Payment is made in two stages: 90% of the assigned amount at the start, when the contract is signed, by bank deposit through the Fondo de Solidaridad; the remaining balance is paid after completion of the postgraduate programme and presentation of proof of completion.",
+     "Completion means all necessary credits obtained and the final thesis defended where applicable.",
+     "Award money may be used for any justified postgraduate expense: enrolment, fees, per diem (food, transport, tickets, accommodation), study materials (stationery, electronics, books) and conferences.",
+     "Doctoral awards may be renewed up to twice and master's awards once; specialisation and diploma awards are not renewable.",
+     "Renewal is not automatic: the application form must be completed again during the call period and updated progress information must be up to date.",
+     "A one-time extension of up to one year may be requested by note to the Consejo Administrador within a maximum of one month before the contract end date; late requests are analysed by the Consejo Administrador, and no extension may be granted without updated progress information."
+    ],
+    "description": "Money from the scholarship may be used for any justified expense related to the postgraduate programme, including enrolment, fees, per diem (food, transport, tickets, accommodation), study materials and conferences; the maximum amount that may be awarded is 120.000 pesos uruguayos.",
+    "relationship": "grant",
+    "evidence_refs": [
+     "ev-3",
+     "ev-4",
+     "ev-5"
+    ]
+   }
+  ]
+ },
+ "report": {
+  "facts": {
+   "facts": [
+    {
+     "kind": "summary",
+     "state": "stated",
+     "value": "The Beca Carlos Quijano supports postgraduate study for students with Uruguayan citizenship who have a tertiary qualification and have been admitted to a postgraduate programme. It provides funding for justified expenses related to the postgraduate programme, with a maximum award of 120.000 pesos uruguayos. It covers master's and doctoral programmes, as well as specialisations and diplomas, which are outside the requested study levels, and programmes may be taken in person or virtually in institutions in Uruguay or abroad.",
+     "reason": null,
+     "subject": "record",
+     "readings": [
+      {
+       "value": "The Beca Carlos Quijano supports postgraduate study for students with Uruguayan citizenship who have a tertiary qualification and have been admitted to a postgraduate programme. It provides funding for justified expenses related to the postgraduate programme, with a maximum award of 120.000 pesos uruguayos. It covers master's and doctoral programmes, as well as specialisations and diplomas, which are outside the requested study levels, and programmes may be taken in person or virtually in institutions in Uruguay or abroad.",
+       "excerpt": "Tener ciudadanía uruguaya;\nPoseer título terciario. Excepcionalmente se podrá considerar acreditación de formación equivalente;\nEstar al día con el Fondo de Solidaridad (ver a quienes les corresponde).\nHaber sido admitido en un programa de posgrado;\nNo mantener vínculo laboral directo con la Dirección Nacional de Educación del Ministerio de Educación y Cultura (MEC), cualquiera sea su modalidad (presupuestados, contratos laborales o contratos con horas docentes);\nCompletar en tiempo y forma el formulario de solicitud de beca.\n¿Cómo se solicita la beca?\nLa beca se solicita exclusivamente a través de formulario en línea que se encuentra disponible en la sección Convocatorias del sitio del Ministerio de Educación y Cultura.\n¿Cuándo es el período de inscripción?\nLas inscripciones generalmente son entre octubre y febrero del año siguiente (confirmar las fechas para cada período). Se trata de una convocatoria anual.\n¿Cuáles son los criterios de selección?\nLa selección estará a cargo del Consejo Administrador (CA) de la beca Carlos Quijano en base a criterios de excelencia, interés de la temática para el MEC y es sistema educativo, equidad institucional, territorial y de género, requerimientos de las leyes 19.122 y 19.684. Eventualmente, mediante sorteo entre candidatos de iguales méritos.\nAsimismo, las prioridades actuales son:\nActividades nacionales y en la región (Argentina, Brasil, Bolivia, Paraguay y Chile).\nDisciplinas sobre estudios asociados a las Ciencias de la Educación (abarcando temas de inclusión educativa y nuevos modelos pedagógicos) y formación disciplinar de posgrado para educadores.\nPropuestas que involucren la elaboración de una tesis con producción de conocimiento original en el área educativa.\nSolicitudes que no cuenten con apoyo económico vigente para la realización del posgrado.\nPersonas que no perciban el beneficio jubilatorio.\nPersonas que becarias de la beca Carlos Quijano que deseen renovar. Deberán estar al día con la presentación del informe de avance, de acuerdo con la Cláusula Sexta (Obligaciones del beneficiario) del contrato firmado.\nAsimismo, para el otorgamiento de la beca se cumple con los porcentajes establecidos para las poblaciones afrodescendientes y trans, acorde a las Leyes: Nº19.122 y Nº19.684 respectivamente.\n¿Qué requisitos deben cumplir los posgrados?\nLos posgrados podrán ser Especializaciones, Maestrías o Doctorados.\nLos posgrados podrán ser cursados de manera presencial o virtual, tanto en instituciones que se encuentren en Uruguay como en el exterior. También se aceptan aquellos programas que se realicen parcialmente en un centro académico o laboratorio de excelencia en el exterior (programa sándwich o SAN).\nLa duración máxima de la beca será, según cada caso:\nDoctorados: hasta 36 meses.\nMaestrías: hasta 24 meses.\nEspecializaciones y diplomas: hasta 12 meses.\n¿Cuál es el monto máximo puede otorgar la beca?\nEl máximo otorgable es de 120.000 pesos uruguayos.\n¿Cómo se realiza el pago?\nEl pago se realiza en dos etapas. El 90% del monto asignado se paga al inicio cuando se firma el contrato a través de depósito bancario. El Fondo de Solidaridad es el encargado de hacerlo.\nEl saldo restante se paga al finalizar el posgrado y presentar comprobante de dicha finalización. El pago se realiza de la misma manera que al inicio.\nPor posgrado finalizado se entiende al haber obtenido todos los créditos necesarios y tesis defendida en caso que correspondiera.\n¿En qué puede ser utilizado el dinero de la beca?\nEl dinero de la beca se puede utilizar en todo gasto relativo al posgrado y que se justifique:\npago de matrícula, cuota, viáticos (comida, transporte, pasajes, alojamiento), materiales de estudio (papelería, electrónica, libros), congresos.",
+       "evidence_id": "ev-1",
+       "snapshot_id": "www-gub-uy-ministerio-educacion-cultura-ab777102"
+      }
+     ]
+    },
+    {
+     "kind": "programme",
+     "state": "stated",
+     "value": "{\"name\":\"Taught master's study\",\"degree_level\":\"taught_master\",\"institution\":null,\"country\":\"XX\",\"duration_years\":null,\"research_component\":true}",
+     "reason": null,
+     "subject": "programme:taught-master",
+     "readings": [
+      {
+       "value": "{\"name\":\"Taught master's study\",\"degree_level\":\"taught_master\",\"institution\":null,\"country\":\"XX\",\"duration_years\":null,\"research_component\":true}",
+       "excerpt": "Los posgrados podrán ser especializaciones, maestrías o doctorados.\nLos posgrados podrán ser cursados de manera presencial o virtual, tanto en instituciones que se encuentren en Uruguay como en el exterior. También se aceptan aquellos programas que se realicen parcialmente en un centro académico o laboratorio de excelencia en el exterior (programa sándwich – SAN).",
+       "evidence_id": "ev-2",
+       "snapshot_id": "www-gub-uy-ministerio-educacion-cultura-9227299f"
+      }
+     ]
+    },
+    {
+     "kind": "programme",
+     "state": "stated",
+     "value": "{\"name\":\"Research master's study\",\"degree_level\":\"research_master\",\"institution\":null,\"country\":\"XX\",\"duration_years\":null,\"research_component\":true}",
+     "reason": null,
+     "subject": "programme:research-master",
+     "readings": [
+      {
+       "value": "{\"name\":\"Research master's study\",\"degree_level\":\"research_master\",\"institution\":null,\"country\":\"XX\",\"duration_years\":null,\"research_component\":true}",
+       "excerpt": "Los posgrados podrán ser especializaciones, maestrías o doctorados.\nLos posgrados podrán ser cursados de manera presencial o virtual, tanto en instituciones que se encuentren en Uruguay como en el exterior. También se aceptan aquellos programas que se realicen parcialmente en un centro académico o laboratorio de excelencia en el exterior (programa sándwich – SAN).",
+       "evidence_id": "ev-2",
+       "snapshot_id": "www-gub-uy-ministerio-educacion-cultura-9227299f"
+      }
+     ]
+    },
+    {
+     "kind": "programme",
+     "state": "stated",
+     "value": "{\"name\":\"Doctoral study\",\"degree_level\":\"doctoral\",\"institution\":null,\"country\":\"XX\",\"duration_years\":null,\"research_component\":true}",
+     "reason": null,
+     "subject": "programme:doctoral",
+     "readings": [
+      {
+       "value": "{\"name\":\"Doctoral study\",\"degree_level\":\"doctoral\",\"institution\":null,\"country\":\"XX\",\"duration_years\":null,\"research_component\":true}",
+       "excerpt": "Los posgrados podrán ser especializaciones, maestrías o doctorados.\nLos posgrados podrán ser cursados de manera presencial o virtual, tanto en instituciones que se encuentren en Uruguay como en el exterior. También se aceptan aquellos programas que se realicen parcialmente en un centro académico o laboratorio de excelencia en el exterior (programa sándwich – SAN).",
+       "evidence_id": "ev-2",
+       "snapshot_id": "www-gub-uy-ministerio-educacion-cultura-9227299f"
+      }
+     ]
+    },
+    {
+     "kind": "description",
+     "state": "stated",
+     "value": "Money from the scholarship may be used for any justified expense related to the postgraduate programme, including enrolment, fees, per diem (food, transport, tickets, accommodation), study materials and conferences; the maximum amount that may be awarded is 120.000 pesos uruguayos.",
+     "reason": null,
+     "subject": "component:postgraduate-support-grant",
+     "readings": [
+      {
+       "value": "Money from the scholarship may be used for any justified expense related to the postgraduate programme, including enrolment, fees, per diem (food, transport, tickets, accommodation), study materials and conferences; the maximum amount that may be awarded is 120.000 pesos uruguayos.",
+       "excerpt": "El máximo otorgable es de 120.000 pesos uruguayos.\n¿Cómo se realiza el pago?\nEl pago se realiza en dos etapas. El 90% del monto asignado se paga al inicio cuando se firma el contrato a través de depósito bancario. El Fondo de Solidaridad es el encargado de hacerlo.\nEl saldo restante se paga al finalizar el posgrado y presentar comprobante de dicha finalización. El pago se realiza de la misma manera que al inicio.\nPor posgrado finalizado se entiende al haber obtenido todos los créditos necesarios y tesis defendida en caso que correspondiera.\n¿En qué puede ser utilizado el dinero de la beca?\nEl dinero de la beca se puede utilizar en todo gasto relativo al posgrado y que se justifique:\npago de matrícula, cuota, viáticos (comida, transporte, pasajes, alojamiento), materiales de estudio (papelería, electrónica, libros), congresos.",
+       "evidence_id": "ev-3",
+       "snapshot_id": "www-gub-uy-ministerio-educacion-cultura-ab777102"
+      }
+     ]
+    },
+    {
+     "kind": "conditions",
+     "state": "stated",
+     "value": "Maximum award duration: doctoral up to 36 months; master's up to 24 months; specialisations and diplomas up to 12 months.\nPayment is made in two stages: 90% of the assigned amount at the start, when the contract is signed, by bank deposit through the Fondo de Solidaridad; the remaining balance is paid after completion of the postgraduate programme and presentation of proof of completion.\nCompletion means all necessary credits obtained and the final thesis defended where applicable.\nAward money may be used for any justified postgraduate expense: enrolment, fees, per diem (food, transport, tickets, accommodation), study materials (stationery, electronics, books) and conferences.\nDoctoral awards may be renewed up to twice and master's awards once; specialisation and diploma awards are not renewable.\nRenewal is not automatic: the application form must be completed again during the call period and updated progress information must be up to date.\nA one-time extension of up to one year may be requested by note to the Consejo Administrador within a maximum of one month before the contract end date; late requests are analysed by the Consejo Administrador, and no extension may be granted without updated progress information.",
+     "reason": null,
+     "subject": "component:postgraduate-support-grant",
+     "readings": [
+      {
+       "value": "Maximum award duration: doctoral up to 36 months; master's up to 24 months; specialisations and diplomas up to 12 months.\nPayment is made in two stages: 90% of the assigned amount at the start, when the contract is signed, by bank deposit through the Fondo de Solidaridad; the remaining balance is paid after completion of the postgraduate programme and presentation of proof of completion.\nCompletion means all necessary credits obtained and the final thesis defended where applicable.\nAward money may be used for any justified postgraduate expense: enrolment, fees, per diem (food, transport, tickets, accommodation), study materials (stationery, electronics, books) and conferences.\nDoctoral awards may be renewed up to twice and master's awards once; specialisation and diploma awards are not renewable.\nRenewal is not automatic: the application form must be completed again during the call period and updated progress information must be up to date.\nA one-time extension of up to one year may be requested by note to the Consejo Administrador within a maximum of one month before the contract end date; late requests are analysed by the Consejo Administrador, and no extension may be granted without updated progress information.",
+       "excerpt": "La duración máxima de la beca será, según cada caso:\nDoctorados: hasta 36 meses.\nMaestrías: hasta 24 meses.\nEspecializaciones y diplomas: hasta 12 meses.\n¿Cuál es el monto máximo puede otorgar la beca?\nEl máximo otorgable es de 120.000 pesos uruguayos.\n¿Cómo se realiza el pago?\nEl pago se realiza en dos etapas. El 90% del monto asignado se paga al inicio cuando se firma el contrato a través de depósito bancario. El Fondo de Solidaridad es el encargado de hacerlo.\nEl saldo restante se paga al finalizar el posgrado y presentar comprobante de dicha finalización. El pago se realiza de la misma manera que al inicio.\nPor posgrado finalizado se entiende al haber obtenido todos los créditos necesarios y tesis defendida en caso que correspondiera.\n¿En qué puede ser utilizado el dinero de la beca?\nEl dinero de la beca se puede utilizar en todo gasto relativo al posgrado y que se justifique:\npago de matrícula, cuota, viáticos (comida, transporte, pasajes, alojamiento), materiales de estudio (papelería, electrónica, libros), congresos.\n¿Cuáles son mis obligaciones como becaria?\nSe detallan a continuación:\nCumplir con las cláusulas contractuales acordadas con el Consejo Administrador (CA) previamente al inicio de la beca.\nDesarrollar las tareas indicadas en el plan de trabajo aprobado.\nMantener una comunicación fluida con el CA (responder a consultas, solicitudes) a lo largo del vínculo contractual, para lo cual se deberá mantener la dirección electrónica actualizada.\nInformar al CA en un plazo máximo de treinta (30) días corridos sobre cualquier cambio sustancial en los datos proporcionados al inicio del vínculo.\nNotificar cualquier modificación mayor introducida al Plan de Actividades presentado.\nNotificar al CA en caso de accidente, enfermedad o causas de fuerza mayor que lo imposibilite para realizar las actividades vinculadas a la beca por un período mayor a 30 días.\nInformar inmediatamente y por escrito, dentro de los diez (10) días siguientes, la finalización del posgrado.\nPresentar la tesis o trabajo final en un plazo no mayor a los ciento veinte (120) días de defendido el mismo.\n¿Qué informes debo entregar?\nSe debe compartir una actualización de los avances académicos del posgrado, al menos una vez al año.\n¿En qué período se deben entregar?\nNo hay una fecha específica, pero si solicitarás renovación deberá ser antes del período de postulación.\n¿En qué formato se presentan?\nLa escolaridad debe ser emitida por el centro de estudio.\nLas aclaraciones que se quieran adjuntar, así como notas emitidas por el centro de estudio o equipos docentes, deben estar firmadas y ser dirigidas al Consejo Administrador de la Beca Carlos Quijano. El formato puede ser word o PDF. No hay una extensión determinada.\n¿A dónde debo enviar los informes?\nLos informes deben ser enviados vía correo electrónico a becas@mec.gub.uy\n2. Prórroga y renovación\n¿Se puede solicitar prórroga?\nSí. Se puede solicitar por única vez, una prórroga de hasta un máximo de un año de extensión de la fecha fijada (para la aprobación de la tesis o finalización del posgrado) acordada en el contrato.\nPara solicitarla se debe mandar una nota dirigida al CA en un plazo máximo de un mes antes de que se cumpla la fecha de finalización indicada en el formulario de solicitud y posterior contrato.\nPasado ese plazo la solicitud deberá ser analizada por el CA.\nNo se podrá prorrogar si no se ha enviado la información actualizada del avance en el posgrado.\n¿La beca se puede renovar?\nSí. La beca se puede renovar acorde al tipo de posgrado:\nDoctorados: hasta dos veces.\nMaestrías: una sola vez.\nEspecializaciones y diplomas: no son renovables.\n¿Cómo se renueva la beca?\nPara renovar la beca se debe completar nuevamente el formulario de solicitud durante el período de convocatoria; la renovación no es automática.\nEl Consejo Administrador sabrá que es una renovación por las preguntas del formulario que así lo indican: si se ha solicitado la beca Carlos Quijano anteriormente, en qué año y si se le otorgó. Sin perjuicio de lo dicho, quien postula podrá aclarar la información que crea pertinente en el campo destinado para eso.\nPara ser considerada la solicitud, la persona becaria deberá estar al día con el envío de la información actualizada sobre el avance del posgrado.",
+       "evidence_id": "ev-4",
+       "snapshot_id": "www-gub-uy-ministerio-educacion-cultura-ab777102"
+      }
+     ]
+    },
+    {
+     "kind": "period",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No periodic rate is stated; the support is paid in two stages.",
+     "subject": "component:postgraduate-support-grant",
+     "readings": []
+    },
+    {
+     "kind": "coverage",
+     "state": "unspecified",
+     "value": null,
+     "reason": "The funds may be used for several postgraduate costs, so no single coverage category is stated.",
+     "subject": "component:postgraduate-support-grant",
+     "readings": []
+    },
+    {
+     "kind": "amount",
+     "state": "unspecified",
+     "value": null,
+     "reason": "The source states only maximum figures ('no es mayor a $120.000'; 'El máximo otorgable es de 120.000 pesos uruguayos'), not an exact or unqualified amount.",
+     "subject": "component:postgraduate-support-grant",
+     "readings": []
+    },
+    {
+     "kind": "currency",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No single amount is stated.",
+     "subject": "component:postgraduate-support-grant",
+     "readings": []
+    },
+    {
+     "kind": "funding_relationship",
+     "state": "stated",
+     "value": "grant",
+     "reason": null,
+     "subject": "component:postgraduate-support-grant",
+     "readings": [
+      {
+       "value": "grant",
+       "excerpt": "La Beca Carlos Quijano (BCQ) fue creada por Ley N° 18.046, Artículo N° 32 con el objetivo de contribuir en la subvención de gastos que conlleva la formación de posgrado en el estudiantado con ciudadanía uruguaya.",
+       "evidence_id": "ev-5",
+       "snapshot_id": "www-gub-uy-ministerio-educacion-cultura-9227299f"
+      }
+     ]
+    },
+    {
+     "kind": "rate_year",
+     "state": "unspecified",
+     "value": null,
+     "reason": "The amount is null and the lines giving the maximum carry no year.",
+     "subject": "component:postgraduate-support-grant",
+     "readings": []
+    },
+    {
+     "kind": "label",
+     "state": "stated",
+     "value": "convocatoria anual",
+     "reason": null,
+     "subject": "round:annual-online-call",
+     "readings": [
+      {
+       "value": "convocatoria anual",
+       "excerpt": "Las inscripciones generalmente son entre octubre y febrero del año siguiente (confirmar las fechas para cada período). Se trata de una convocatoria anual.",
+       "evidence_id": "ev-6",
+       "snapshot_id": "www-gub-uy-ministerio-educacion-cultura-ab777102"
+      }
+     ]
+    },
+    {
+     "kind": "intake",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No specific intake or cohort year is named; the call is described as annual.",
+     "subject": "round:annual-online-call",
+     "readings": []
+    },
+    {
+     "kind": "application_route",
+     "state": "stated",
+     "value": "La beca se solicita exclusivamente a través de formulario en línea que se encuentra disponible en la sección Convocatorias del sitio del Ministerio de Educación y Cultura.",
+     "reason": null,
+     "subject": "round:annual-online-call",
+     "readings": [
+      {
+       "value": "La beca se solicita exclusivamente a través de formulario en línea que se encuentra disponible en la sección Convocatorias del sitio del Ministerio de Educación y Cultura.",
+       "excerpt": "La beca se solicita exclusivamente a través de formulario en línea que se encuentra disponible en la sección Convocatorias del sitio del Ministerio de Educación y Cultura.",
+       "evidence_id": "ev-7",
+       "snapshot_id": "www-gub-uy-ministerio-educacion-cultura-ab777102"
+      }
+     ]
+    },
+    {
+     "kind": "deadline",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No exact deadline is given; inscriptions are generally between October and February of the following year, with dates to be confirmed for each period.",
+     "subject": "round:annual-online-call",
+     "readings": []
+    },
+    {
+     "kind": "stage",
+     "state": "stated",
+     "value": "scholarship",
+     "reason": null,
+     "subject": "round:annual-online-call",
+     "readings": [
+      {
+       "value": "scholarship",
+       "excerpt": "¿Cuándo es el período de inscripción?\nLas inscripciones generalmente son entre octubre y febrero del año siguiente (confirmar las fechas para cada período). Se trata de una convocatoria anual.",
+       "evidence_id": "ev-8",
+       "snapshot_id": "www-gub-uy-ministerio-educacion-cultura-ab777102"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Have Uruguayan citizenship.",
+     "reason": null,
+     "subject": "rule:uruguayan-citizenship",
+     "readings": [
+      {
+       "value": "Have Uruguayan citizenship.",
+       "excerpt": "Tener ciudadanía uruguaya",
+       "evidence_id": "ev-9",
+       "snapshot_id": "www-gub-uy-ministerio-educacion-cultura-9227299f"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Hold a tertiary qualification; exceptionally, accreditation of equivalent training may be considered.",
+     "reason": null,
+     "subject": "rule:tertiary-degree",
+     "readings": [
+      {
+       "value": "Hold a tertiary qualification; exceptionally, accreditation of equivalent training may be considered.",
+       "excerpt": "Poseer título terciario. Excepcionalmente se podrá considerar acreditación de formación equivalente.",
+       "evidence_id": "ev-10",
+       "snapshot_id": "www-gub-uy-ministerio-educacion-cultura-9227299f"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Be up to date with the Fondo de Solidaridad (if applicable).",
+     "reason": null,
+     "subject": "rule:fondo-solidaridad-up-to-date",
+     "readings": [
+      {
+       "value": "Be up to date with the Fondo de Solidaridad (if applicable).",
+       "excerpt": "Estar al día con el Fondo de Solidaridad (si corresponde).",
+       "evidence_id": "ev-11",
+       "snapshot_id": "www-gub-uy-ministerio-educacion-cultura-9227299f"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Have admission to a postgraduate programme.",
+     "reason": null,
+     "subject": "rule:postgraduate-admission",
+     "readings": [
+      {
+       "value": "Have admission to a postgraduate programme.",
+       "excerpt": "Tener admisión en un programa de posgrado.",
+       "evidence_id": "ev-12",
+       "snapshot_id": "www-gub-uy-ministerio-educacion-cultura-9227299f"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Have no direct employment relationship with the Dirección Nacional de Educación of the Ministry of Education and Culture, whether as a budgeted post, internship, employment contract, public-service contract or teaching hours.",
+     "reason": null,
+     "subject": "rule:no-mec-employment-link",
+     "readings": [
+      {
+       "value": "Have no direct employment relationship with the Dirección Nacional de Educación of the Ministry of Education and Culture, whether as a budgeted post, internship, employment contract, public-service contract or teaching hours.",
+       "excerpt": "Carecer de vínculo laboral directo con la Dirección Nacional de Educación del Ministerio de Educación y Cultura (presupuestado, pasantía, contrato laboral, de función pública o con horas docentes).",
+       "evidence_id": "ev-13",
+       "snapshot_id": "www-gub-uy-ministerio-educacion-cultura-9227299f"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Complete the scholarship application form in time and in the required form.",
+     "reason": null,
+     "subject": "rule:complete-application-form",
+     "readings": [
+      {
+       "value": "Complete the scholarship application form in time and in the required form.",
+       "excerpt": "Completar en tiempo y forma el formulario de solicitud de beca",
+       "evidence_id": "ev-14",
+       "snapshot_id": "www-gub-uy-ministerio-educacion-cultura-9227299f"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Be a current or future student of a postgraduate course, or a current Carlos Quijano fellow seeking renewal.",
+     "reason": null,
+     "subject": "rule:postgraduate-student-or-renewal",
+     "readings": [
+      {
+       "value": "Be a current or future student of a postgraduate course, or a current Carlos Quijano fellow seeking renewal.",
+       "excerpt": "Estudiantes de un curso de posgrado, ya sea actuales o futuros;\nBecarios de la Carlos Quijano actuales y que deseen renovarla.",
+       "evidence_id": "ev-15",
+       "snapshot_id": "www-gub-uy-ministerio-educacion-cultura-9227299f"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "The postgraduate programme must be a specialisation, master's or doctoral programme.",
+     "reason": null,
+     "subject": "rule:eligible-postgraduate-level",
+     "readings": [
+      {
+       "value": "The postgraduate programme must be a specialisation, master's or doctoral programme.",
+       "excerpt": "Los posgrados podrán ser especializaciones, maestrías o doctorados.",
+       "evidence_id": "ev-16",
+       "snapshot_id": "www-gub-uy-ministerio-educacion-cultura-9227299f"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Renewal applicants must be up to date with submission of the progress report required under Clause Six of the signed contract.",
+     "reason": null,
+     "subject": "rule:renewal-progress-report-up-to-date",
+     "readings": [
+      {
+       "value": "Renewal applicants must be up to date with submission of the progress report required under Clause Six of the signed contract.",
+       "excerpt": "Personas que becarias de la beca Carlos Quijano que deseen renovar. Deberán estar al día con la presentación del informe de avance, de acuerdo con la Cláusula Sexta (Obligaciones del beneficiario) del contrato firmado.",
+       "evidence_id": "ev-17",
+       "snapshot_id": "www-gub-uy-ministerio-educacion-cultura-ab777102"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Applicants relying on the disability provision must be registered in the National Registry of Persons with Disabilities of the Ministry of Social Development or receive a Banco de Previsión Social benefit granted for that reason.",
+     "reason": null,
+     "subject": "rule:disability-registry-or-bps-benefit",
+     "readings": [
+      {
+       "value": "Applicants relying on the disability provision must be registered in the National Registry of Persons with Disabilities of the Ministry of Social Development or receive a Banco de Previsión Social benefit granted for that reason.",
+       "excerpt": "Personas en situación de discapacidad: de conformidad con lo establecido por la Ley N° 18.651 de 19 de febrero de 2010, deberán estar inscriptos en el Registro Nacional de Personas con Discapacidad del Ministerio de Desarrollo Social o recibir una prestación del Banco de Previsión Social (BPS) otorgada por este motivo.",
+       "evidence_id": "ev-18",
+       "snapshot_id": "www-gub-uy-ministerio-educacion-cultura-9227299f"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "For award allocation, the percentages established for Afro-descendant and trans populations under Laws 19.122 and 19.684 are applied.",
+     "reason": null,
+     "subject": "rule:affirmative-action-quotas",
+     "readings": [
+      {
+       "value": "For award allocation, the percentages established for Afro-descendant and trans populations under Laws 19.122 and 19.684 are applied.",
+       "excerpt": "Para el otorgamiento de la beca se cumple con los porcentajes establecidos para las poblaciones afrodescendientes y trans, acorde a las Leyes: Nº19.122 y Nº19.684 respectivamente.",
+       "evidence_id": "ev-19",
+       "snapshot_id": "www-gub-uy-ministerio-educacion-cultura-9227299f"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "The award allocation tends to cover applicants who reside or work outside the metropolitan area and applicants from Montevideo and the metropolitan area equitably.",
+     "reason": null,
+     "subject": "rule:equitable-geographic-allocation",
+     "readings": [
+      {
+       "value": "The award allocation tends to cover applicants who reside or work outside the metropolitan area and applicants from Montevideo and the metropolitan area equitably.",
+       "excerpt": "La asignación de la beca tenderá a cubrir equitativamente a postulantes que residan o trabajen fuera del área metropolitana y postulantes de Montevideo y área metropolitana.",
+       "evidence_id": "ev-20",
+       "snapshot_id": "www-gub-uy-ministerio-educacion-cultura-9227299f"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Selection is based on excellence, thematic interest for the Ministry of Education and Culture and the education system, institutional, territorial and gender equity, and the requirements of Laws 19.122 and 19.684.",
+     "reason": null,
+     "subject": "rule:selection-criteria",
+     "readings": [
+      {
+       "value": "Selection is based on excellence, thematic interest for the Ministry of Education and Culture and the education system, institutional, territorial and gender equity, and the requirements of Laws 19.122 and 19.684.",
+       "excerpt": "La selección estará a cargo del Consejo Administrador (CA) de la beca Carlos Quijano en base a criterios de excelencia, interés de la temática para el MEC y es sistema educativo, equidad institucional, territorial y de género, requerimientos de las leyes 19.122 y 19.684. Eventualmente, mediante sorteo entre candidatos de iguales méritos.",
+       "evidence_id": "ev-21",
+       "snapshot_id": "www-gub-uy-ministerio-educacion-cultura-ab777102"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "A current selection priority is activities in Uruguay and in the region (Argentina, Brazil, Bolivia, Paraguay and Chile); this is a preference, not a blocking requirement.",
+     "reason": null,
+     "subject": "rule:priority-national-and-regional-activities",
+     "readings": [
+      {
+       "value": "A current selection priority is activities in Uruguay and in the region (Argentina, Brazil, Bolivia, Paraguay and Chile); this is a preference, not a blocking requirement.",
+       "excerpt": "Actividades nacionales y en la región (Argentina, Brasil, Bolivia, Paraguay y Chile).",
+       "evidence_id": "ev-22",
+       "snapshot_id": "www-gub-uy-ministerio-educacion-cultura-ab777102"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "A current selection priority is study in disciplines associated with Educational Sciences, including educational inclusion and new pedagogical models, and postgraduate disciplinary training for educators; this is a preference, not a blocking requirement.",
+     "reason": null,
+     "subject": "rule:priority-education-disciplines",
+     "readings": [
+      {
+       "value": "A current selection priority is study in disciplines associated with Educational Sciences, including educational inclusion and new pedagogical models, and postgraduate disciplinary training for educators; this is a preference, not a blocking requirement.",
+       "excerpt": "Disciplinas sobre estudios asociados a las Ciencias de la Educación (abarcando temas de inclusión educativa y nuevos modelos pedagógicos) y formación disciplinar de posgrado para educadores.",
+       "evidence_id": "ev-23",
+       "snapshot_id": "www-gub-uy-ministerio-educacion-cultura-ab777102"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "A current selection priority is proposals involving a thesis producing original knowledge in education; this is a preference, not a blocking requirement.",
+     "reason": null,
+     "subject": "rule:priority-thesis-original-knowledge",
+     "readings": [
+      {
+       "value": "A current selection priority is proposals involving a thesis producing original knowledge in education; this is a preference, not a blocking requirement.",
+       "excerpt": "Propuestas que involucren la elaboración de una tesis con producción de conocimiento original en el área educativa.",
+       "evidence_id": "ev-24",
+       "snapshot_id": "www-gub-uy-ministerio-educacion-cultura-ab777102"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "A current selection priority is applications without current financial support for the postgraduate study; this is a preference, not a blocking requirement.",
+     "reason": null,
+     "subject": "rule:priority-no-current-financial-support",
+     "readings": [
+      {
+       "value": "A current selection priority is applications without current financial support for the postgraduate study; this is a preference, not a blocking requirement.",
+       "excerpt": "Solicitudes que no cuenten con apoyo económico vigente para la realización del posgrado.",
+       "evidence_id": "ev-25",
+       "snapshot_id": "www-gub-uy-ministerio-educacion-cultura-ab777102"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "A current selection priority is people who do not receive a retirement benefit; this is a preference, not a blocking requirement.",
+     "reason": null,
+     "subject": "rule:priority-no-retirement-benefit",
+     "readings": [
+      {
+       "value": "A current selection priority is people who do not receive a retirement benefit; this is a preference, not a blocking requirement.",
+       "excerpt": "Personas que no perciban el beneficio jubilatorio.",
+       "evidence_id": "ev-26",
+       "snapshot_id": "www-gub-uy-ministerio-educacion-cultura-ab777102"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "A current selection priority is current Carlos Quijano fellows who wish to renew; this is a preference, not a blocking requirement.",
+     "reason": null,
+     "subject": "rule:priority-current-fellows-renewal",
+     "readings": [
+      {
+       "value": "A current selection priority is current Carlos Quijano fellows who wish to renew; this is a preference, not a blocking requirement.",
+       "excerpt": "Personas que becarias de la beca Carlos Quijano que deseen renovar. Deberán estar al día con la presentación del informe de avance, de acuerdo con la Cláusula Sexta (Obligaciones del beneficiario) del contrato firmado.",
+       "evidence_id": "ev-17",
+       "snapshot_id": "www-gub-uy-ministerio-educacion-cultura-ab777102"
+      }
+     ]
+    }
+   ]
+  },
+  "checks": [
+   {
+    "fact": "record.summary",
+    "claim": "summary for record",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Tener ciudadanía uruguaya;\nPoseer título terciario. Excepcionalmente se podrá considerar acreditación de formación equivalente;\nEstar al día con el Fondo de Solidaridad (ver a quienes les corresponde).\nHaber sido admitido en un programa de posgrado;\nNo mantener vínculo laboral directo con la Dirección Nacional de Educación del Ministerio de Educación y Cultura (MEC), cualquiera sea su modalidad (presupuestados, contratos laborales o contratos con horas docentes);\nCompletar en tiempo y forma el formulario de solicitud de beca.\n¿Cómo se solicita la beca?\nLa beca se solicita exclusivamente a través de formulario en línea que se encuentra disponible en la sección Convocatorias del sitio del Ministerio de Educación y Cultura.\n¿Cuándo es el período de inscripción?\nLas inscripciones generalmente son entre octubre y febrero del año siguiente (confirmar las fechas para cada período). Se trata de una convocatoria anual.\n¿Cuáles son los criterios de selección?\nLa selección estará a cargo del Consejo Administrador (CA) de la beca Carlos Quijano en base a criterios de excelencia, interés de la temática para el MEC y es sistema educativo, equidad institucional, territorial y de género, requerimientos de las leyes 19.122 y 19.684. Eventualmente, mediante sorteo entre candidatos de iguales méritos.\nAsimismo, las prioridades actuales son:\nActividades nacionales y en la región (Argentina, Brasil, Bolivia, Paraguay y Chile).\nDisciplinas sobre estudios asociados a las Ciencias de la Educación (abarcando temas de inclusión educativa y nuevos modelos pedagógicos) y formación disciplinar de posgrado para educadores.\nPropuestas que involucren la elaboración de una tesis con producción de conocimiento original en el área educativa.\nSolicitudes que no cuenten con apoyo económico vigente para la realización del posgrado.\nPersonas que no perciban el beneficio jubilatorio.\nPersonas que becarias de la beca Carlos Quijano que deseen renovar. Deberán estar al día con la presentación del informe de avance, de acuerdo con la Cláusula Sexta (Obligaciones del beneficiario) del contrato firmado.\nAsimismo, para el otorgamiento de la beca se cumple con los porcentajes establecidos para las poblaciones afrodescendientes y trans, acorde a las Leyes: Nº19.122 y Nº19.684 respectivamente.\n¿Qué requisitos deben cumplir los posgrados?\nLos posgrados podrán ser Especializaciones, Maestrías o Doctorados.\nLos posgrados podrán ser cursados de manera presencial o virtual, tanto en instituciones que se encuentren en Uruguay como en el exterior. También se aceptan aquellos programas que se realicen parcialmente en un centro académico o laboratorio de excelencia en el exterior (programa sándwich o SAN).\nLa duración máxima de la beca será, según cada caso:\nDoctorados: hasta 36 meses.\nMaestrías: hasta 24 meses.\nEspecializaciones y diplomas: hasta 12 meses.\n¿Cuál es el monto máximo puede otorgar la beca?\nEl máximo otorgable es de 120.000 pesos uruguayos.\n¿Cómo se realiza el pago?\nEl pago se realiza en dos etapas. El 90% del monto asignado se paga al inicio cuando se firma el contrato a través de depósito bancario. El Fondo de Solidaridad es el encargado de hacerlo.\nEl saldo restante se paga al finalizar el posgrado y presentar comprobante de dicha finalización. El pago se realiza de la misma manera que al inicio.\nPor posgrado finalizado se entiende al haber obtenido todos los créditos necesarios y tesis defendida en caso que correspondiera.\n¿En qué puede ser utilizado el dinero de la beca?\nEl dinero de la beca se puede utilizar en todo gasto relativo al posgrado y que se justifique:\npago de matrícula, cuota, viáticos (comida, transporte, pasajes, alojamiento), materiales de estudio (papelería, electrónica, libros), congresos.",
+    "applies_to": {
+     "note": "The eligibility lines require Uruguayan citizenship, a tertiary qualification (exceptionally equivalent training may be considered), being up to date with the Fondo de Solidaridad, having been admitted to a postgraduate programme, having no direct employment relationship with the Ministry of Education and Culture's National Directorate of Education, and completing the application form. Other lines",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Beca Carlos Quijano",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-1",
+    "snapshot_id": "www-gub-uy-ministerio-educacion-cultura-ab777102"
+   },
+   {
+    "fact": "component:postgraduate-support-grant.description",
+    "claim": "description for component:postgraduate-support-grant",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "El máximo otorgable es de 120.000 pesos uruguayos.\n¿Cómo se realiza el pago?\nEl pago se realiza en dos etapas. El 90% del monto asignado se paga al inicio cuando se firma el contrato a través de depósito bancario. El Fondo de Solidaridad es el encargado de hacerlo.\nEl saldo restante se paga al finalizar el posgrado y presentar comprobante de dicha finalización. El pago se realiza de la misma manera que al inicio.\nPor posgrado finalizado se entiende al haber obtenido todos los créditos necesarios y tesis defendida en caso que correspondiera.\n¿En qué puede ser utilizado el dinero de la beca?\nEl dinero de la beca se puede utilizar en todo gasto relativo al posgrado y que se justifique:\npago de matrícula, cuota, viáticos (comida, transporte, pasajes, alojamiento), materiales de estudio (papelería, electrónica, libros), congresos.",
+    "applies_to": {
+     "note": "The maximum award is 120,000 Uruguayan pesos; it is paid in two stages, with 90% at contract signing and the balance after completion and proof thereof. Scholarship money may be used for any justified expense related to the postgraduate programme, including enrolment, fees, per diem for food, transport, travel tickets and accommodation, study materials and conferences.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Beca Carlos Quijano",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-3",
+    "snapshot_id": "www-gub-uy-ministerio-educacion-cultura-ab777102"
+   },
+   {
+    "fact": "component:postgraduate-support-grant.conditions",
+    "claim": "conditions for component:postgraduate-support-grant",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "La duración máxima de la beca será, según cada caso:\nDoctorados: hasta 36 meses.\nMaestrías: hasta 24 meses.\nEspecializaciones y diplomas: hasta 12 meses.\n¿Cuál es el monto máximo puede otorgar la beca?\nEl máximo otorgable es de 120.000 pesos uruguayos.\n¿Cómo se realiza el pago?\nEl pago se realiza en dos etapas. El 90% del monto asignado se paga al inicio cuando se firma el contrato a través de depósito bancario. El Fondo de Solidaridad es el encargado de hacerlo.\nEl saldo restante se paga al finalizar el posgrado y presentar comprobante de dicha finalización. El pago se realiza de la misma manera que al inicio.\nPor posgrado finalizado se entiende al haber obtenido todos los créditos necesarios y tesis defendida en caso que correspondiera.\n¿En qué puede ser utilizado el dinero de la beca?\nEl dinero de la beca se puede utilizar en todo gasto relativo al posgrado y que se justifique:\npago de matrícula, cuota, viáticos (comida, transporte, pasajes, alojamiento), materiales de estudio (papelería, electrónica, libros), congresos.\n¿Cuáles son mis obligaciones como becaria?\nSe detallan a continuación:\nCumplir con las cláusulas contractuales acordadas con el Consejo Administrador (CA) previamente al inicio de la beca.\nDesarrollar las tareas indicadas en el plan de trabajo aprobado.\nMantener una comunicación fluida con el CA (responder a consultas, solicitudes) a lo largo del vínculo contractual, para lo cual se deberá mantener la dirección electrónica actualizada.\nInformar al CA en un plazo máximo de treinta (30) días corridos sobre cualquier cambio sustancial en los datos proporcionados al inicio del vínculo.\nNotificar cualquier modificación mayor introducida al Plan de Actividades presentado.\nNotificar al CA en caso de accidente, enfermedad o causas de fuerza mayor que lo imposibilite para realizar las actividades vinculadas a la beca por un período mayor a 30 días.\nInformar inmediatamente y por escrito, dentro de los diez (10) días siguientes, la finalización del posgrado.\nPresentar la tesis o trabajo final en un plazo no mayor a los ciento veinte (120) días de defendido el mismo.\n¿Qué informes debo entregar?\nSe debe compartir una actualización de los avances académicos del posgrado, al menos una vez al año.\n¿En qué período se deben entregar?\nNo hay una fecha específica, pero si solicitarás renovación deberá ser antes del período de postulación.\n¿En qué formato se presentan?\nLa escolaridad debe ser emitida por el centro de estudio.\nLas aclaraciones que se quieran adjuntar, así como notas emitidas por el centro de estudio o equipos docentes, deben estar firmadas y ser dirigidas al Consejo Administrador de la Beca Carlos Quijano. El formato puede ser word o PDF. No hay una extensión determinada.\n¿A dónde debo enviar los informes?\nLos informes deben ser enviados vía correo electrónico a becas@mec.gub.uy\n2. Prórroga y renovación\n¿Se puede solicitar prórroga?\nSí. Se puede solicitar por única vez, una prórroga de hasta un máximo de un año de extensión de la fecha fijada (para la aprobación de la tesis o finalización del posgrado) acordada en el contrato.\nPara solicitarla se debe mandar una nota dirigida al CA en un plazo máximo de un mes antes de que se cumpla la fecha de finalización indicada en el formulario de solicitud y posterior contrato.\nPasado ese plazo la solicitud deberá ser analizada por el CA.\nNo se podrá prorrogar si no se ha enviado la información actualizada del avance en el posgrado.\n¿La beca se puede renovar?\nSí. La beca se puede renovar acorde al tipo de posgrado:\nDoctorados: hasta dos veces.\nMaestrías: una sola vez.\nEspecializaciones y diplomas: no son renovables.\n¿Cómo se renueva la beca?\nPara renovar la beca se debe completar nuevamente el formulario de solicitud durante el período de convocatoria; la renovación no es automática.\nEl Consejo Administrador sabrá que es una renovación por las preguntas del formulario que así lo indican: si se ha solicitado la beca Carlos Quijano anteriormente, en qué año y si se le otorgó. Sin perjuicio de lo dicho, quien postula podrá aclarar la información que crea pertinente en el campo destinado para eso.\nPara ser considerada la solicitud, la persona becaria deberá estar al día con el envío de la información actualizada sobre el avance del posgrado.",
+    "applies_to": {
+     "note": "Maximum durations are up to 36 months for doctorates, 24 for master's and 12 for specialisations and diplomas. Payment is 90% at contract signing through a bank deposit made by the Fondo de Solidaridad and the balance after completion and proof; completion means having all required credits and, where applicable, a defended thesis. Money may be used for justified postgraduate expenses. Doctorates m",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Beca Carlos Quijano",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-4",
+    "snapshot_id": "www-gub-uy-ministerio-educacion-cultura-ab777102"
+   },
+   {
+    "fact": "component:postgraduate-support-grant.funding_relationship",
+    "claim": "funding relationship for component:postgraduate-support-grant",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "La Beca Carlos Quijano (BCQ) fue creada por Ley N° 18.046, Artículo N° 32 con el objetivo de contribuir en la subvención de gastos que conlleva la formación de posgrado en el estudiantado con ciudadanía uruguaya.",
+    "applies_to": {
+     "note": "The Beca Carlos Quijano was created by Law 18.046, Article 32 to help subsidise the costs of postgraduate formation for students with Uruguayan citizenship. This is scholarship funding rather than a loan.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Beca Carlos Quijano",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-5",
+    "snapshot_id": "www-gub-uy-ministerio-educacion-cultura-9227299f"
+   },
+   {
+    "fact": "programme:taught-master.programme",
+    "claim": "programme for programme:taught-master",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Los posgrados podrán ser especializaciones, maestrías o doctorados.\nLos posgrados podrán ser cursados de manera presencial o virtual, tanto en instituciones que se encuentren en Uruguay como en el exterior. También se aceptan aquellos programas que se realicen parcialmente en un centro académico o laboratorio de excelencia en el exterior (programa sándwich – SAN).",
+    "applies_to": {
+     "note": "The lines say postgraduate programmes may include master's programmes and may be taken in person or virtually at institutions in Uruguay or abroad, including sandwich programmes partly undertaken abroad. The source does not distinguish taught from research master's programmes.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Beca Carlos Quijano",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-2",
+    "snapshot_id": "www-gub-uy-ministerio-educacion-cultura-9227299f"
+   },
+   {
+    "fact": "programme:research-master.programme",
+    "claim": "programme for programme:research-master",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Los posgrados podrán ser especializaciones, maestrías o doctorados.\nLos posgrados podrán ser cursados de manera presencial o virtual, tanto en instituciones que se encuentren en Uruguay como en el exterior. También se aceptan aquellos programas que se realicen parcialmente en un centro académico o laboratorio de excelencia en el exterior (programa sándwich – SAN).",
+    "applies_to": {
+     "note": "The lines say postgraduate programmes may include master's programmes and may be taken in person or virtually at institutions in Uruguay or abroad, including sandwich programmes partly undertaken abroad. The source does not distinguish taught from research master's programmes.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Beca Carlos Quijano",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-2",
+    "snapshot_id": "www-gub-uy-ministerio-educacion-cultura-9227299f"
+   },
+   {
+    "fact": "programme:doctoral.programme",
+    "claim": "programme for programme:doctoral",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Los posgrados podrán ser especializaciones, maestrías o doctorados.\nLos posgrados podrán ser cursados de manera presencial o virtual, tanto en instituciones que se encuentren en Uruguay como en el exterior. También se aceptan aquellos programas que se realicen parcialmente en un centro académico o laboratorio de excelencia en el exterior (programa sándwich – SAN).",
+    "applies_to": {
+     "note": "The lines say postgraduate programmes may include doctoral programmes and may be taken in person or virtually at institutions in Uruguay or abroad, including sandwich programmes partly undertaken abroad.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Beca Carlos Quijano",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-2",
+    "snapshot_id": "www-gub-uy-ministerio-educacion-cultura-9227299f"
+   },
+   {
+    "fact": "round:annual-online-call.label",
+    "claim": "label for round:annual-online-call",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Las inscripciones generalmente son entre octubre y febrero del año siguiente (confirmar las fechas para cada período). Se trata de una convocatoria anual.",
+    "applies_to": {
+     "note": "The FAQ says registration is generally between October and February of the following year, with dates to be confirmed for each period, and that this is an annual call.",
+     "rounds": [
+      "annual-online-call"
+     ],
+     "rate_year": null,
+     "scholarship": "Beca Carlos Quijano",
+     "degree_level": null,
+     "application_route": "La beca se solicita exclusivamente a través de formulario en línea que se encuentra disponible en la sección Convocatorias del sitio del Ministerio de Educación y Cultura.",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-6",
+    "snapshot_id": "www-gub-uy-ministerio-educacion-cultura-ab777102"
+   },
+   {
+    "fact": "round:annual-online-call.application_route",
+    "claim": "application route for round:annual-online-call",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "La beca se solicita exclusivamente a través de formulario en línea que se encuentra disponible en la sección Convocatorias del sitio del Ministerio de Educación y Cultura.",
+    "applies_to": {
+     "note": "The source says the scholarship is requested exclusively through the online form available in the Convocatorias section of the Ministry of Education and Culture website.",
+     "rounds": [
+      "annual-online-call"
+     ],
+     "rate_year": null,
+     "scholarship": "Beca Carlos Quijano",
+     "degree_level": null,
+     "application_route": "La beca se solicita exclusivamente a través de formulario en línea que se encuentra disponible en la sección Convocatorias del sitio del Ministerio de Educación y Cultura.",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-7",
+    "snapshot_id": "www-gub-uy-ministerio-educacion-cultura-ab777102"
+   },
+   {
+    "fact": "round:annual-online-call.stage",
+    "claim": "stage for round:annual-online-call",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "¿Cuándo es el período de inscripción?\nLas inscripciones generalmente son entre octubre y febrero del año siguiente (confirmar las fechas para cada período). Se trata de una convocatoria anual.",
+    "applies_to": {
+     "note": "The lines describe the annual inscription period for applying for the scholarship, generally between October and February of the following year, subject to confirmation for each period.",
+     "rounds": [
+      "annual-online-call"
+     ],
+     "rate_year": null,
+     "scholarship": "Beca Carlos Quijano",
+     "degree_level": null,
+     "application_route": "La beca se solicita exclusivamente a través de formulario en línea que se encuentra disponible en la sección Convocatorias del sitio del Ministerio de Educación y Cultura.",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-8",
+    "snapshot_id": "www-gub-uy-ministerio-educacion-cultura-ab777102"
+   },
+   {
+    "fact": "rule:uruguayan-citizenship.eligibility_restriction",
+    "claim": "eligibility restriction for rule:uruguayan-citizenship",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Tener ciudadanía uruguaya",
+    "applies_to": {
+     "note": "The source lists having Uruguayan citizenship as an obligatory requirement.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Beca Carlos Quijano",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-9",
+    "snapshot_id": "www-gub-uy-ministerio-educacion-cultura-9227299f"
+   },
+   {
+    "fact": "rule:tertiary-degree.eligibility_restriction",
+    "claim": "eligibility restriction for rule:tertiary-degree",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Poseer título terciario. Excepcionalmente se podrá considerar acreditación de formación equivalente.",
+    "applies_to": {
+     "note": "The source requires a tertiary qualification and says that exceptionally accreditation of equivalent training may be considered.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Beca Carlos Quijano",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-10",
+    "snapshot_id": "www-gub-uy-ministerio-educacion-cultura-9227299f"
+   },
+   {
+    "fact": "rule:fondo-solidaridad-up-to-date.eligibility_restriction",
+    "claim": "eligibility restriction for rule:fondo-solidaridad-up-to-date",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Estar al día con el Fondo de Solidaridad (si corresponde).",
+    "applies_to": {
+     "note": "The source requires applicants to be up to date with the Fondo de Solidaridad, where applicable.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Beca Carlos Quijano",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-11",
+    "snapshot_id": "www-gub-uy-ministerio-educacion-cultura-9227299f"
+   },
+   {
+    "fact": "rule:postgraduate-admission.eligibility_restriction",
+    "claim": "eligibility restriction for rule:postgraduate-admission",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Tener admisión en un programa de posgrado.",
+    "applies_to": {
+     "note": "The source requires admission to a postgraduate programme.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Beca Carlos Quijano",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-12",
+    "snapshot_id": "www-gub-uy-ministerio-educacion-cultura-9227299f"
+   },
+   {
+    "fact": "rule:no-mec-employment-link.eligibility_restriction",
+    "claim": "eligibility restriction for rule:no-mec-employment-link",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Carecer de vínculo laboral directo con la Dirección Nacional de Educación del Ministerio de Educación y Cultura (presupuestado, pasantía, contrato laboral, de función pública o con horas docentes).",
+    "applies_to": {
+     "note": "The source requires applicants to have no direct employment relationship with the Dirección Nacional de Educación of the Ministry of Education and Culture, including a budgeted post, internship, employment contract, public-service contract or teaching hours.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Beca Carlos Quijano",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-13",
+    "snapshot_id": "www-gub-uy-ministerio-educacion-cultura-9227299f"
+   },
+   {
+    "fact": "rule:complete-application-form.eligibility_restriction",
+    "claim": "eligibility restriction for rule:complete-application-form",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Completar en tiempo y forma el formulario de solicitud de beca",
+    "applies_to": {
+     "note": "The source requires completion of the scholarship application form in time and in the required manner.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Beca Carlos Quijano",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-14",
+    "snapshot_id": "www-gub-uy-ministerio-educacion-cultura-9227299f"
+   },
+   {
+    "fact": "rule:postgraduate-student-or-renewal.eligibility_restriction",
+    "claim": "eligibility restriction for rule:postgraduate-student-or-renewal",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Estudiantes de un curso de posgrado, ya sea actuales o futuros;\nBecarios de la Carlos Quijano actuales y que deseen renovarla.",
+    "applies_to": {
+     "note": "The target public is students on a postgraduate course, whether current or future, and current Carlos Quijano fellows who wish to renew the award.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Beca Carlos Quijano",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-15",
+    "snapshot_id": "www-gub-uy-ministerio-educacion-cultura-9227299f"
+   },
+   {
+    "fact": "rule:eligible-postgraduate-level.eligibility_restriction",
+    "claim": "eligibility restriction for rule:eligible-postgraduate-level",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Los posgrados podrán ser especializaciones, maestrías o doctorados.",
+    "applies_to": {
+     "note": "The source says postgraduate programmes may be specialisations, master's or doctoral programmes.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Beca Carlos Quijano",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-16",
+    "snapshot_id": "www-gub-uy-ministerio-educacion-cultura-9227299f"
+   },
+   {
+    "fact": "rule:renewal-progress-report-up-to-date.eligibility_restriction",
+    "claim": "eligibility restriction for rule:renewal-progress-report-up-to-date",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Personas que becarias de la beca Carlos Quijano que deseen renovar. Deberán estar al día con la presentación del informe de avance, de acuerdo con la Cláusula Sexta (Obligaciones del beneficiario) del contrato firmado.",
+    "applies_to": {
+     "note": "The source says current Carlos Quijano fellows wishing to renew must be up to date with submission of the progress report, under Clause Six on the beneficiary's obligations in the signed contract.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Beca Carlos Quijano",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-17",
+    "snapshot_id": "www-gub-uy-ministerio-educacion-cultura-ab777102"
+   },
+   {
+    "fact": "rule:disability-registry-or-bps-benefit.eligibility_restriction",
+    "claim": "eligibility restriction for rule:disability-registry-or-bps-benefit",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Personas en situación de discapacidad: de conformidad con lo establecido por la Ley N° 18.651 de 19 de febrero de 2010, deberán estar inscriptos en el Registro Nacional de Personas con Discapacidad del Ministerio de Desarrollo Social o recibir una prestación del Banco de Previsión Social (BPS) otorgada por este motivo.",
+    "applies_to": {
+     "note": "For persons with disabilities, the source requires registration in the National Registry of Persons with Disabilities of the Ministry of Social Development or receipt of a Banco de Previsión Social benefit granted for that reason.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Beca Carlos Quijano",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-18",
+    "snapshot_id": "www-gub-uy-ministerio-educacion-cultura-9227299f"
+   },
+   {
+    "fact": "rule:affirmative-action-quotas.eligibility_restriction",
+    "claim": "eligibility restriction for rule:affirmative-action-quotas",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Para el otorgamiento de la beca se cumple con los porcentajes establecidos para las poblaciones afrodescendientes y trans, acorde a las Leyes: Nº19.122 y Nº19.684 respectivamente.",
+    "applies_to": {
+     "note": "The source says the award allocation complies with the percentages established for Afro-descendant and trans populations under Laws 19.122 and 19.684 respectively.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Beca Carlos Quijano",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-19",
+    "snapshot_id": "www-gub-uy-ministerio-educacion-cultura-9227299f"
+   },
+   {
+    "fact": "rule:equitable-geographic-allocation.eligibility_restriction",
+    "claim": "eligibility restriction for rule:equitable-geographic-allocation",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "La asignación de la beca tenderá a cubrir equitativamente a postulantes que residan o trabajen fuera del área metropolitana y postulantes de Montevideo y área metropolitana.",
+    "applies_to": {
+     "note": "The source says award allocation tends to cover applicants residing or working outside the metropolitan area and applicants from Montevideo and the metropolitan area equitably.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Beca Carlos Quijano",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-20",
+    "snapshot_id": "www-gub-uy-ministerio-educacion-cultura-9227299f"
+   },
+   {
+    "fact": "rule:selection-criteria.eligibility_restriction",
+    "claim": "eligibility restriction for rule:selection-criteria",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "La selección estará a cargo del Consejo Administrador (CA) de la beca Carlos Quijano en base a criterios de excelencia, interés de la temática para el MEC y es sistema educativo, equidad institucional, territorial y de género, requerimientos de las leyes 19.122 y 19.684. Eventualmente, mediante sorteo entre candidatos de iguales méritos.",
+    "applies_to": {
+     "note": "The source says selection is in the hands of the Consejo Administrador and based on excellence, thematic interest for the Ministry and educational system, institutional, territorial and gender equity, and the requirements of Laws 19.122 and 19.684; in a tie, a draw may be held.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Beca Carlos Quijano",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-21",
+    "snapshot_id": "www-gub-uy-ministerio-educacion-cultura-ab777102"
+   },
+   {
+    "fact": "rule:priority-national-and-regional-activities.eligibility_restriction",
+    "claim": "eligibility restriction for rule:priority-national-and-regional-activities",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Actividades nacionales y en la región (Argentina, Brasil, Bolivia, Paraguay y Chile).",
+    "applies_to": {
+     "note": "The source lists as a current priority activities at national level and in the region: Argentina, Brazil, Bolivia, Paraguay and Chile.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Beca Carlos Quijano",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-22",
+    "snapshot_id": "www-gub-uy-ministerio-educacion-cultura-ab777102"
+   },
+   {
+    "fact": "rule:priority-education-disciplines.eligibility_restriction",
+    "claim": "eligibility restriction for rule:priority-education-disciplines",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Disciplinas sobre estudios asociados a las Ciencias de la Educación (abarcando temas de inclusión educativa y nuevos modelos pedagógicos) y formación disciplinar de posgrado para educadores.",
+    "applies_to": {
+     "note": "The source lists as a current priority disciplines associated with Educational Sciences, including educational inclusion and new pedagogical models, and postgraduate disciplinary training for educators.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Beca Carlos Quijano",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-23",
+    "snapshot_id": "www-gub-uy-ministerio-educacion-cultura-ab777102"
+   },
+   {
+    "fact": "rule:priority-thesis-original-knowledge.eligibility_restriction",
+    "claim": "eligibility restriction for rule:priority-thesis-original-knowledge",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Propuestas que involucren la elaboración de una tesis con producción de conocimiento original en el área educativa.",
+    "applies_to": {
+     "note": "The source lists as a current priority proposals involving a thesis producing original knowledge in education.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Beca Carlos Quijano",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-24",
+    "snapshot_id": "www-gub-uy-ministerio-educacion-cultura-ab777102"
+   },
+   {
+    "fact": "rule:priority-no-current-financial-support.eligibility_restriction",
+    "claim": "eligibility restriction for rule:priority-no-current-financial-support",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Solicitudes que no cuenten con apoyo económico vigente para la realización del posgrado.",
+    "applies_to": {
+     "note": "The source lists as a current priority applications that do not have current financial support for carrying out the postgraduate programme.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Beca Carlos Quijano",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-25",
+    "snapshot_id": "www-gub-uy-ministerio-educacion-cultura-ab777102"
+   },
+   {
+    "fact": "rule:priority-no-retirement-benefit.eligibility_restriction",
+    "claim": "eligibility restriction for rule:priority-no-retirement-benefit",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Personas que no perciban el beneficio jubilatorio.",
+    "applies_to": {
+     "note": "The source lists as a current priority persons who do not receive a retirement benefit.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Beca Carlos Quijano",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-26",
+    "snapshot_id": "www-gub-uy-ministerio-educacion-cultura-ab777102"
+   },
+   {
+    "fact": "rule:priority-current-fellows-renewal.eligibility_restriction",
+    "claim": "eligibility restriction for rule:priority-current-fellows-renewal",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Personas que becarias de la beca Carlos Quijano que deseen renovar. Deberán estar al día con la presentación del informe de avance, de acuerdo con la Cláusula Sexta (Obligaciones del beneficiario) del contrato firmado.",
+    "applies_to": {
+     "note": "The source lists as a current priority current Carlos Quijano fellows who wish to renew; it adds that they must be up to date with submission of the progress report under Clause Six of the signed contract.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Beca Carlos Quijano",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-17",
+    "snapshot_id": "www-gub-uy-ministerio-educacion-cultura-ab777102"
+   }
+  ],
+  "omissions": [
+   {
+    "fact": "component:postgraduate-support-grant.coverage",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:postgraduate-support-grant.amount",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "round:annual-online-call.intake",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "round:annual-online-call.deadline",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   }
+  ],
+  "checked_at": "2026-12-23T15:15:48.980683Z",
+  "facts_hash": "9beaa55c5272e53fdce880db6071a5c8cfbb86f0049e0f39b2e02b175d2d37d3",
+  "content_hash": "1fe8d635d4c3df285845b40b985e23d410e000cd000b7d6efcd97647a61d56a1",
+  "opportunity_id": "carlos-quijano-scholarship",
+  "policy_version": "s01.publication.12",
+  "snapshot_hashes": {
+   "www-gub-uy-ministerio-educacion-cultura-9227299f": "e0cc386d4416eb1910d4c1ef7a3fb72c9ed272a0093a1c6feecc44174082de22",
+   "www-gub-uy-ministerio-educacion-cultura-ab777102": "ef04bc5387e24292365439c2f6738d768137c0185eeaef75190ea082d9cc9cc8"
+  }
+ },
+ "sources": [
+  {
+   "id": "www-gub-uy-ministerio-educacion-cultura-9227299f",
+   "url": "https://www.gub.uy/ministerio-educacion-cultura/BCQ",
+   "response_status": 200,
+   "retrieved_at": "2026-12-23T13:54:41Z",
+   "parser_version": "html-text/3",
+   "text_sha256": "9227299fbf8a84e87b2719d3a85c09f285f9aae171425f5a706f498ae9326252",
+   "fingerprint": "e0cc386d4416eb1910d4c1ef7a3fb72c9ed272a0093a1c6feecc44174082de22"
+  },
+  {
+   "id": "www-gub-uy-ministerio-educacion-cultura-ab777102",
+   "url": "https://www.gub.uy/ministerio-educacion-cultura/BCQ-FAQ",
+   "response_status": 200,
+   "retrieved_at": "2026-12-23T13:54:46Z",
+   "parser_version": "html-text/3",
+   "text_sha256": "ab7771029f3653bea47c9c51a6950220111c73de56094ead0c9529fd17fc36ee",
+   "fingerprint": "ef04bc5387e24292365439c2f6738d768137c0185eeaef75190ea082d9cc9cc8"
+  }
+ ]
+}

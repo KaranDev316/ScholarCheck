@@ -1,0 +1,2513 @@
+{
+ "record": {
+  "id": "chevening-scholarships",
+  "links": {
+   "portal_url": "https://www.chevening.org/scholarships/",
+   "summary_url": "https://www.chevening.org/scholarships/",
+   "requirements_url": "https://www.chevening.org/scholarships/"
+  },
+  "funder": "UK Foreign, Commonwealth & Development Office",
+  "rounds": [
+   {
+    "id": "scholarship-application",
+    "label": "Chevening Scholarship application",
+    "route": "Using the online application system",
+    "intake": null
+   }
+  ],
+  "summary": "Chevening Scholarships enable emerging leaders from all over the world to pursue one-year master's degrees in the UK. The scholarships are fully funded, and recipients live and study in the UK for a year.",
+  "evidence": [
+   {
+    "id": "ev-1",
+    "url": "https://www.chevening.org/scholarships/",
+    "passage": "Chevening Scholarships enable outstanding emerging leaders from all over the world to pursue one-year master’s degrees in the UK. If you have the passion and influence to solve pressing local, national, or global challenges, we strongly encourage you to apply.\nChevening Scholarships are fully-funded, leaving you free to focus on achieving your professional goals and maximising the experience of a lifetime. You will live and study in the UK for a year, during which time you will develop professionally and academically, network extensively, experience UK culture, and build lasting positive relationships with the UK.",
+    "retrieved_at": "2026-12-23T12:21:55Z"
+   },
+   {
+    "id": "ev-2",
+    "url": "https://www.chevening.org/scholarships/",
+    "passage": "Chevening Scholarships enable outstanding emerging leaders from all over the world to pursue one-year master’s degrees in the UK. If you have the passion and influence to solve pressing local, national, or global challenges, we strongly encourage you to apply.",
+    "retrieved_at": "2026-12-23T12:21:55Z"
+   },
+   {
+    "id": "ev-3",
+    "url": "https://www.chevening.org/faqs/what-does-a-chevening-scholarship-cover/",
+    "passage": "Payment of tuition fees",
+    "retrieved_at": "2026-12-23T12:22:02Z"
+   },
+   {
+    "id": "ev-4",
+    "url": "https://www.chevening.org/faqs/what-does-a-chevening-scholarship-cover/",
+    "passage": "Economy travel to and from your country of residence by an approved route for you only",
+    "retrieved_at": "2026-12-23T12:22:02Z"
+   },
+   {
+    "id": "ev-5",
+    "url": "https://www.chevening.org/faqs/what-does-a-chevening-scholarship-cover/",
+    "passage": "An arrival allowance",
+    "retrieved_at": "2026-12-23T12:22:02Z"
+   },
+   {
+    "id": "ev-6",
+    "url": "https://www.chevening.org/faqs/what-does-a-chevening-scholarship-cover/",
+    "passage": "The cost of an entry clearance (visa) application for you only",
+    "retrieved_at": "2026-12-23T12:22:02Z"
+   },
+   {
+    "id": "ev-7",
+    "url": "https://www.chevening.org/faqs/what-does-a-chevening-scholarship-cover/",
+    "passage": "A departure allowance",
+    "retrieved_at": "2026-12-23T12:22:02Z"
+   },
+   {
+    "id": "ev-8",
+    "url": "https://www.chevening.org/faqs/what-does-a-chevening-scholarship-cover/",
+    "passage": "A contribution of up to £75 for TB testing, where this is required",
+    "retrieved_at": "2026-12-23T12:22:02Z"
+   },
+   {
+    "id": "ev-9",
+    "url": "https://www.chevening.org/faqs/what-does-a-chevening-scholarship-cover/",
+    "passage": "A travel top up allowance",
+    "retrieved_at": "2026-12-23T12:22:02Z"
+   },
+   {
+    "id": "ev-10",
+    "url": "https://www.chevening.org/faqs/what-does-a-chevening-scholarship-cover/",
+    "passage": "A monthly personal living allowance (stipend) to cover accommodation and living expenses. The monthly stipend will depend on whether you are studying inside or outside London. These rates are subject to annual review.",
+    "retrieved_at": "2026-12-23T12:22:02Z"
+   },
+   {
+    "id": "ev-11",
+    "url": "https://www.chevening.org/resource-hub/guidance/eligibility/",
+    "passage": "Preparing your Chevening Scholarship application",
+    "retrieved_at": "2026-12-23T12:22:10Z"
+   },
+   {
+    "id": "ev-12",
+    "url": "https://www.chevening.org/resource-hub/guidance/eligibility/",
+    "passage": "Using the online application system",
+    "retrieved_at": "2026-12-23T12:22:10Z"
+   },
+   {
+    "id": "ev-13",
+    "url": "https://www.chevening.org/resource-hub/guidance/eligibility/",
+    "passage": "Be a citizen of a Chevening-eligible country or territory.",
+    "retrieved_at": "2026-12-23T12:22:10Z"
+   },
+   {
+    "id": "ev-14",
+    "url": "https://www.chevening.org/resource-hub/guidance/eligibility/",
+    "passage": "If applying for an award from an ODA-eligible country, be resident in an ODA-eligible country. This does not have to be the country of citizenship, but all applicants must show a clear intention to support their country of award.",
+    "retrieved_at": "2026-12-23T12:22:10Z"
+   },
+   {
+    "id": "ev-15",
+    "url": "https://www.chevening.org/resource-hub/guidance/eligibility/",
+    "passage": "If you live in a European overseas territory, you may apply through the relevant Chevening award scheme for the European country of which you are a citizen.",
+    "retrieved_at": "2026-12-23T12:22:10Z"
+   },
+   {
+    "id": "ev-16",
+    "url": "https://www.chevening.org/resource-hub/guidance/eligibility/",
+    "passage": "Commit to returning to your home country (country of award) for at least two years after your scholarship ends.",
+    "retrieved_at": "2026-12-23T12:22:10Z"
+   },
+   {
+    "id": "ev-17",
+    "url": "https://www.chevening.org/resource-hub/guidance/eligibility/",
+    "passage": "Have at least two years’ work experience, acquired after completing your undergraduate degree, equivalent to 2,800 hours.",
+    "retrieved_at": "2026-12-23T12:22:10Z"
+   },
+   {
+    "id": "ev-18",
+    "url": "https://www.chevening.org/resource-hub/guidance/eligibility/",
+    "passage": "Hold an undergraduate degree that qualifies you for a UK master’s programme. You must have finished your undergraduate studies at least two years before our application deadline, even if you have not yet received your certificate. However, you will need to have your certificate by the time of your interview.",
+    "retrieved_at": "2026-12-23T12:22:10Z"
+   },
+   {
+    "id": "ev-19",
+    "url": "https://www.chevening.org/resource-hub/guidance/eligibility/",
+    "passage": "Apply to three different and eligible UK university courses. You must have received an unconditional offer from at least one of these course choices by the deadline listed on the application timeline.",
+    "retrieved_at": "2026-12-23T12:22:10Z"
+   },
+   {
+    "id": "ev-20",
+    "url": "https://www.chevening.org/resource-hub/guidance/eligibility/",
+    "passage": "Hold British or dual British citizenship (unless you are a citizen of a British Overseas Territory or hold BN(O) and are applying from Hong Kong).",
+    "retrieved_at": "2026-12-23T12:22:10Z"
+   },
+   {
+    "id": "ev-21",
+    "url": "https://www.chevening.org/resource-hub/guidance/eligibility/",
+    "passage": "Hold refugee status in a country not eligible for Chevening. However, if you are a citizen of an eligible country and hold refugee status in another eligible country, you are eligible for a scholarship.",
+    "retrieved_at": "2026-12-23T12:22:10Z"
+   },
+   {
+    "id": "ev-22",
+    "url": "https://www.chevening.org/resource-hub/guidance/eligibility/",
+    "passage": "Are resident in the UK at the time of application (excluding the British Overseas Territories).",
+    "retrieved_at": "2026-12-23T12:22:10Z"
+   },
+   {
+    "id": "ev-23",
+    "url": "https://www.chevening.org/resource-hub/guidance/eligibility/",
+    "passage": "Are an employee, an immediate relative* of an employee, or a former employee (within the last two years, from the opening of Chevening applications) of a government department, the British Council, a partner UK university, or any of their wholly owned subsidiaries. Individuals contracted to work on any British Council programme or project, and their relatives, are ineligible.",
+    "retrieved_at": "2026-12-23T12:22:10Z"
+   },
+   {
+    "id": "ev-24",
+    "url": "https://www.chevening.org/resource-hub/guidance/eligibility/",
+    "passage": "Have previously studied in the UK on a UK government-funded scholarship (Applicants for a Chevening Scholarship who have previously received UK Government funding through a Chevening Fellowship may apply for a scholarship only after five years have passed since completing their fellowship).",
+    "retrieved_at": "2026-12-23T12:22:10Z"
+   },
+   {
+    "id": "ev-25",
+    "url": "https://www.chevening.org/resource-hub/guidance/eligibility/",
+    "passage": "Please note that having a master’s degree does not prevent you from applying for a second master’s degree in the UK.",
+    "retrieved_at": "2026-12-23T12:22:10Z"
+   },
+   {
+    "id": "ev-26",
+    "url": "https://www.chevening.org/resource-hub/guidance/eligibility/",
+    "passage": "*Immediate relatives are defined as parents or step-parents, siblings or step-siblings, children or step-children, spouse, civil partner or unmarried (where the couple have been in a relationship akin to marriage or civil partnership for at least two years).",
+    "retrieved_at": "2026-12-23T12:22:10Z"
+   }
+  ],
+  "programmes": [
+   {
+    "id": "one-year-masters-uk",
+    "name": "One-year master's degrees in the UK",
+    "country": "GB",
+    "institution": null,
+    "degree_level": "taught_master",
+    "duration_years": 1.0,
+    "research_component": null
+   }
+  ],
+  "scheme_name": "Chevening Scholarships",
+  "destinations": [
+   "GB"
+  ],
+  "eligibility_rules": [
+   {
+    "id": "eligible-country-citizen",
+    "kind": "nationality",
+    "blocking": true,
+    "requirement": "Must be a citizen of a Chevening-eligible country or territory.",
+    "evidence_refs": [
+     "ev-13"
+    ]
+   },
+   {
+    "id": "oda-country-residence",
+    "kind": "residence",
+    "blocking": true,
+    "requirement": "If applying for an award from an ODA-eligible country, must be resident in an ODA-eligible country; this need not be the country of citizenship.",
+    "evidence_refs": [
+     "ev-14"
+    ]
+   },
+   {
+    "id": "support-country-of-award",
+    "kind": "other",
+    "blocking": true,
+    "requirement": "All applicants must show a clear intention to support their country of award.",
+    "evidence_refs": [
+     "ev-14"
+    ]
+   },
+   {
+    "id": "european-overseas-territory-route",
+    "kind": "other",
+    "blocking": false,
+    "requirement": "If living in a European overseas territory, may apply through the relevant Chevening award scheme for the European country of which they are a citizen.",
+    "evidence_refs": [
+     "ev-15"
+    ]
+   },
+   {
+    "id": "return-home-two-years",
+    "kind": "other",
+    "blocking": true,
+    "requirement": "Must commit to returning to the home country (country of award) for at least two years after the scholarship ends.",
+    "evidence_refs": [
+     "ev-16"
+    ]
+   },
+   {
+    "id": "work-experience",
+    "kind": "other",
+    "blocking": true,
+    "requirement": "Must have at least two years' work experience, acquired after completing an undergraduate degree, equivalent to 2,800 hours.",
+    "evidence_refs": [
+     "ev-17"
+    ]
+   },
+   {
+    "id": "undergraduate-degree",
+    "kind": "degree_type",
+    "blocking": true,
+    "requirement": "Must hold an undergraduate degree that qualifies for a UK master's programme.",
+    "evidence_refs": [
+     "ev-18"
+    ]
+   },
+   {
+    "id": "undergraduate-completion-two-years",
+    "kind": "degree_status",
+    "blocking": true,
+    "requirement": "Must have finished undergraduate studies at least two years before the application deadline, even if the certificate has not yet been received.",
+    "evidence_refs": [
+     "ev-18"
+    ]
+   },
+   {
+    "id": "undergraduate-certificate-by-interview",
+    "kind": "degree_status",
+    "blocking": true,
+    "requirement": "Must have the undergraduate certificate by the time of the interview.",
+    "evidence_refs": [
+     "ev-18"
+    ]
+   },
+   {
+    "id": "three-uk-courses",
+    "kind": "other",
+    "blocking": true,
+    "requirement": "Must apply to three different and eligible UK university courses.",
+    "evidence_refs": [
+     "ev-19"
+    ]
+   },
+   {
+    "id": "unconditional-offer-by-deadline",
+    "kind": "other",
+    "blocking": true,
+    "requirement": "Must have received an unconditional offer from at least one of the three course choices by the deadline listed on the application timeline.",
+    "evidence_refs": [
+     "ev-19"
+    ]
+   },
+   {
+    "id": "british-citizenship-exclusion",
+    "kind": "nationality",
+    "blocking": true,
+    "requirement": "Ineligible if holding British or dual British citizenship, unless a citizen of a British Overseas Territory or holding BN(O) and applying from Hong Kong.",
+    "evidence_refs": [
+     "ev-20"
+    ]
+   },
+   {
+    "id": "refugee-status-exclusion",
+    "kind": "other",
+    "blocking": true,
+    "requirement": "Ineligible if holding refugee status in a country not eligible for Chevening; however, a citizen of an eligible country who holds refugee status in another eligible country is eligible.",
+    "evidence_refs": [
+     "ev-21"
+    ]
+   },
+   {
+    "id": "uk-residence-exclusion",
+    "kind": "residence",
+    "blocking": true,
+    "requirement": "Ineligible if resident in the UK at the time of application, excluding the British Overseas Territories.",
+    "evidence_refs": [
+     "ev-22"
+    ]
+   },
+   {
+    "id": "employment-connection-exclusion",
+    "kind": "other",
+    "blocking": true,
+    "requirement": "Ineligible if an employee, an immediate relative of an employee, or a former employee (within the last two years, from the opening of Chevening applications) of a government department, the British Council, a partner UK university, or any of their wholly owned subsidiaries.",
+    "evidence_refs": [
+     "ev-23"
+    ]
+   },
+   {
+    "id": "british-council-contract-exclusion",
+    "kind": "other",
+    "blocking": true,
+    "requirement": "Ineligible if contracted to work on any British Council programme or project, or if a relative of such a person.",
+    "evidence_refs": [
+     "ev-23"
+    ]
+   },
+   {
+    "id": "prior-uk-government-scholarship-exclusion",
+    "kind": "other",
+    "blocking": true,
+    "requirement": "Ineligible if previously studied in the UK on a UK government-funded scholarship; applicants who previously received UK Government funding through a Chevening Fellowship may apply for a scholarship only after five years have passed since completing their fellowship.",
+    "evidence_refs": [
+     "ev-24"
+    ]
+   },
+   {
+    "id": "second-masters-allowed",
+    "kind": "degree_level",
+    "blocking": false,
+    "requirement": "Having a master's degree does not prevent applying for a second master's degree in the UK.",
+    "evidence_refs": [
+     "ev-25"
+    ]
+   },
+   {
+    "id": "immediate-relative-definition",
+    "kind": "other",
+    "blocking": false,
+    "requirement": "For the employment-connection exclusion, immediate relatives are parents or step-parents, siblings or step-siblings, children or step-children, spouse, civil partner or an unmarried partner where the couple have been in a relationship akin to marriage or civil partnership for at least two years.",
+    "evidence_refs": [
+     "ev-26"
+    ]
+   }
+  ],
+  "last_retrieved_at": "2026-12-23T12:22:10Z",
+  "funding_components": [
+   {
+    "id": "tuition-fees",
+    "kind": "tuition",
+    "amount": null,
+    "period": null,
+    "status": "specified",
+    "currency": null,
+    "conditions": [],
+    "description": "Payment of tuition fees.",
+    "relationship": "tuition_reduction",
+    "evidence_refs": [
+     "ev-3"
+    ]
+   },
+   {
+    "id": "economy-travel",
+    "kind": "travel",
+    "amount": null,
+    "period": null,
+    "status": "specified",
+    "currency": null,
+    "conditions": [],
+    "description": "Economy travel to and from your country of residence by an approved route for you only.",
+    "relationship": "grant",
+    "evidence_refs": [
+     "ev-4"
+    ]
+   },
+   {
+    "id": "arrival-allowance",
+    "kind": "other",
+    "amount": null,
+    "period": null,
+    "status": "unspecified",
+    "currency": null,
+    "conditions": [],
+    "description": "An arrival allowance.",
+    "relationship": "grant",
+    "evidence_refs": [
+     "ev-5"
+    ]
+   },
+   {
+    "id": "entry-clearance-cost",
+    "kind": "other",
+    "amount": null,
+    "period": null,
+    "status": "specified",
+    "currency": null,
+    "conditions": [],
+    "description": "The cost of an entry clearance (visa) application for you only.",
+    "relationship": "grant",
+    "evidence_refs": [
+     "ev-6"
+    ]
+   },
+   {
+    "id": "departure-allowance",
+    "kind": "other",
+    "amount": null,
+    "period": null,
+    "status": "unspecified",
+    "currency": null,
+    "conditions": [],
+    "description": "A departure allowance.",
+    "relationship": "grant",
+    "evidence_refs": [
+     "ev-7"
+    ]
+   },
+   {
+    "id": "tb-testing-contribution",
+    "kind": "other",
+    "amount": null,
+    "period": null,
+    "status": "partial",
+    "currency": null,
+    "conditions": [
+     "Where this is required."
+    ],
+    "description": "A contribution of up to £75 for TB testing, where this is required.",
+    "relationship": "grant",
+    "evidence_refs": [
+     "ev-8"
+    ]
+   },
+   {
+    "id": "travel-top-up-allowance",
+    "kind": "travel",
+    "amount": null,
+    "period": null,
+    "status": "unspecified",
+    "currency": null,
+    "conditions": [],
+    "description": "A travel top up allowance.",
+    "relationship": "grant",
+    "evidence_refs": [
+     "ev-9"
+    ]
+   },
+   {
+    "id": "monthly-living-allowance",
+    "kind": "living_support",
+    "amount": null,
+    "period": "monthly",
+    "status": "specified",
+    "currency": null,
+    "conditions": [
+     "The monthly stipend will depend on whether you are studying inside or outside London.",
+     "These rates are subject to annual review."
+    ],
+    "description": "A monthly personal living allowance (stipend) to cover accommodation and living expenses. The monthly stipend will depend on whether you are studying inside or outside London; these rates are subject to annual review.",
+    "relationship": "grant",
+    "evidence_refs": [
+     "ev-10"
+    ]
+   }
+  ]
+ },
+ "report": {
+  "facts": {
+   "facts": [
+    {
+     "kind": "summary",
+     "state": "stated",
+     "value": "Chevening Scholarships enable emerging leaders from all over the world to pursue one-year master's degrees in the UK. The scholarships are fully funded, and recipients live and study in the UK for a year.",
+     "reason": null,
+     "subject": "record",
+     "readings": [
+      {
+       "value": "Chevening Scholarships enable emerging leaders from all over the world to pursue one-year master's degrees in the UK. The scholarships are fully funded, and recipients live and study in the UK for a year.",
+       "excerpt": "Chevening Scholarships enable outstanding emerging leaders from all over the world to pursue one-year master’s degrees in the UK. If you have the passion and influence to solve pressing local, national, or global challenges, we strongly encourage you to apply.\nChevening Scholarships are fully-funded, leaving you free to focus on achieving your professional goals and maximising the experience of a lifetime. You will live and study in the UK for a year, during which time you will develop professionally and academically, network extensively, experience UK culture, and build lasting positive relationships with the UK.",
+       "evidence_id": "ev-1",
+       "snapshot_id": "www-chevening-org-scholarships-0ba84773"
+      }
+     ]
+    },
+    {
+     "kind": "programme",
+     "state": "stated",
+     "value": "{\"name\":\"One-year master's degrees in the UK\",\"degree_level\":\"taught_master\",\"institution\":null,\"country\":\"GB\",\"duration_years\":1.0,\"research_component\":null}",
+     "reason": null,
+     "subject": "programme:one-year-masters-uk",
+     "readings": [
+      {
+       "value": "{\"name\":\"One-year master's degrees in the UK\",\"degree_level\":\"taught_master\",\"institution\":null,\"country\":\"GB\",\"duration_years\":1.0,\"research_component\":null}",
+       "excerpt": "Chevening Scholarships enable outstanding emerging leaders from all over the world to pursue one-year master’s degrees in the UK. If you have the passion and influence to solve pressing local, national, or global challenges, we strongly encourage you to apply.",
+       "evidence_id": "ev-2",
+       "snapshot_id": "www-chevening-org-scholarships-0ba84773"
+      }
+     ]
+    },
+    {
+     "kind": "description",
+     "state": "stated",
+     "value": "Payment of tuition fees.",
+     "reason": null,
+     "subject": "component:tuition-fees",
+     "readings": [
+      {
+       "value": "Payment of tuition fees.",
+       "excerpt": "Payment of tuition fees",
+       "evidence_id": "ev-3",
+       "snapshot_id": "www-chevening-org-faqs-what-does-a-chevening-scholarship-cover-7ebcf96b"
+      }
+     ]
+    },
+    {
+     "kind": "conditions",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No duration, renewal, payment or loss conditions are stated.",
+     "subject": "component:tuition-fees",
+     "readings": []
+    },
+    {
+     "kind": "period",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No period is stated for the tuition payment.",
+     "subject": "component:tuition-fees",
+     "readings": []
+    },
+    {
+     "kind": "coverage",
+     "state": "unspecified",
+     "value": null,
+     "reason": "The source states that tuition fees are paid but does not state that the whole tuition fee is covered.",
+     "subject": "component:tuition-fees",
+     "readings": []
+    },
+    {
+     "kind": "amount",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No tuition fee amount is stated.",
+     "subject": "component:tuition-fees",
+     "readings": []
+    },
+    {
+     "kind": "currency",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No currency is stated for the tuition payment.",
+     "subject": "component:tuition-fees",
+     "readings": []
+    },
+    {
+     "kind": "funding_relationship",
+     "state": "stated",
+     "value": "tuition_reduction",
+     "reason": null,
+     "subject": "component:tuition-fees",
+     "readings": [
+      {
+       "value": "tuition_reduction",
+       "excerpt": "Payment of tuition fees",
+       "evidence_id": "ev-3",
+       "snapshot_id": "www-chevening-org-faqs-what-does-a-chevening-scholarship-cover-7ebcf96b"
+      }
+     ]
+    },
+    {
+     "kind": "rate_year",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No rate year is stated.",
+     "subject": "component:tuition-fees",
+     "readings": []
+    },
+    {
+     "kind": "description",
+     "state": "stated",
+     "value": "Economy travel to and from your country of residence by an approved route for you only.",
+     "reason": null,
+     "subject": "component:economy-travel",
+     "readings": [
+      {
+       "value": "Economy travel to and from your country of residence by an approved route for you only.",
+       "excerpt": "Economy travel to and from your country of residence by an approved route for you only",
+       "evidence_id": "ev-4",
+       "snapshot_id": "www-chevening-org-faqs-what-does-a-chevening-scholarship-cover-7ebcf96b"
+      }
+     ]
+    },
+    {
+     "kind": "conditions",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No separate duration, renewal, payment or loss conditions are stated.",
+     "subject": "component:economy-travel",
+     "readings": []
+    },
+    {
+     "kind": "period",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No period is stated for the travel.",
+     "subject": "component:economy-travel",
+     "readings": []
+    },
+    {
+     "kind": "coverage",
+     "state": "stated",
+     "value": "flights",
+     "reason": null,
+     "subject": "component:economy-travel",
+     "readings": [
+      {
+       "value": "flights",
+       "excerpt": "Economy travel to and from your country of residence by an approved route for you only",
+       "evidence_id": "ev-4",
+       "snapshot_id": "www-chevening-org-faqs-what-does-a-chevening-scholarship-cover-7ebcf96b"
+      }
+     ]
+    },
+    {
+     "kind": "amount",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No travel amount is stated.",
+     "subject": "component:economy-travel",
+     "readings": []
+    },
+    {
+     "kind": "currency",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No currency is stated for the travel.",
+     "subject": "component:economy-travel",
+     "readings": []
+    },
+    {
+     "kind": "funding_relationship",
+     "state": "stated",
+     "value": "grant",
+     "reason": null,
+     "subject": "component:economy-travel",
+     "readings": [
+      {
+       "value": "grant",
+       "excerpt": "Economy travel to and from your country of residence by an approved route for you only",
+       "evidence_id": "ev-4",
+       "snapshot_id": "www-chevening-org-faqs-what-does-a-chevening-scholarship-cover-7ebcf96b"
+      }
+     ]
+    },
+    {
+     "kind": "rate_year",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No rate year is stated.",
+     "subject": "component:economy-travel",
+     "readings": []
+    },
+    {
+     "kind": "description",
+     "state": "stated",
+     "value": "An arrival allowance.",
+     "reason": null,
+     "subject": "component:arrival-allowance",
+     "readings": [
+      {
+       "value": "An arrival allowance.",
+       "excerpt": "An arrival allowance",
+       "evidence_id": "ev-5",
+       "snapshot_id": "www-chevening-org-faqs-what-does-a-chevening-scholarship-cover-7ebcf96b"
+      }
+     ]
+    },
+    {
+     "kind": "conditions",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No duration, renewal, payment or loss conditions are stated.",
+     "subject": "component:arrival-allowance",
+     "readings": []
+    },
+    {
+     "kind": "period",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No period is stated.",
+     "subject": "component:arrival-allowance",
+     "readings": []
+    },
+    {
+     "kind": "coverage",
+     "state": "unspecified",
+     "value": null,
+     "reason": "The allowance's coverage is not stated.",
+     "subject": "component:arrival-allowance",
+     "readings": []
+    },
+    {
+     "kind": "amount",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No amount is stated.",
+     "subject": "component:arrival-allowance",
+     "readings": []
+    },
+    {
+     "kind": "currency",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No currency is stated.",
+     "subject": "component:arrival-allowance",
+     "readings": []
+    },
+    {
+     "kind": "funding_relationship",
+     "state": "stated",
+     "value": "grant",
+     "reason": null,
+     "subject": "component:arrival-allowance",
+     "readings": [
+      {
+       "value": "grant",
+       "excerpt": "An arrival allowance",
+       "evidence_id": "ev-5",
+       "snapshot_id": "www-chevening-org-faqs-what-does-a-chevening-scholarship-cover-7ebcf96b"
+      }
+     ]
+    },
+    {
+     "kind": "rate_year",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No rate year is stated.",
+     "subject": "component:arrival-allowance",
+     "readings": []
+    },
+    {
+     "kind": "description",
+     "state": "stated",
+     "value": "The cost of an entry clearance (visa) application for you only.",
+     "reason": null,
+     "subject": "component:entry-clearance-cost",
+     "readings": [
+      {
+       "value": "The cost of an entry clearance (visa) application for you only.",
+       "excerpt": "The cost of an entry clearance (visa) application for you only",
+       "evidence_id": "ev-6",
+       "snapshot_id": "www-chevening-org-faqs-what-does-a-chevening-scholarship-cover-7ebcf96b"
+      }
+     ]
+    },
+    {
+     "kind": "conditions",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No duration, renewal, payment or loss conditions are stated.",
+     "subject": "component:entry-clearance-cost",
+     "readings": []
+    },
+    {
+     "kind": "period",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No period is stated.",
+     "subject": "component:entry-clearance-cost",
+     "readings": []
+    },
+    {
+     "kind": "coverage",
+     "state": "unspecified",
+     "value": null,
+     "reason": "The lines do not use the required coverage categories.",
+     "subject": "component:entry-clearance-cost",
+     "readings": []
+    },
+    {
+     "kind": "amount",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No visa application cost is stated.",
+     "subject": "component:entry-clearance-cost",
+     "readings": []
+    },
+    {
+     "kind": "currency",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No currency is stated for the visa cost.",
+     "subject": "component:entry-clearance-cost",
+     "readings": []
+    },
+    {
+     "kind": "funding_relationship",
+     "state": "stated",
+     "value": "grant",
+     "reason": null,
+     "subject": "component:entry-clearance-cost",
+     "readings": [
+      {
+       "value": "grant",
+       "excerpt": "The cost of an entry clearance (visa) application for you only",
+       "evidence_id": "ev-6",
+       "snapshot_id": "www-chevening-org-faqs-what-does-a-chevening-scholarship-cover-7ebcf96b"
+      }
+     ]
+    },
+    {
+     "kind": "rate_year",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No rate year is stated.",
+     "subject": "component:entry-clearance-cost",
+     "readings": []
+    },
+    {
+     "kind": "description",
+     "state": "stated",
+     "value": "A departure allowance.",
+     "reason": null,
+     "subject": "component:departure-allowance",
+     "readings": [
+      {
+       "value": "A departure allowance.",
+       "excerpt": "A departure allowance",
+       "evidence_id": "ev-7",
+       "snapshot_id": "www-chevening-org-faqs-what-does-a-chevening-scholarship-cover-7ebcf96b"
+      }
+     ]
+    },
+    {
+     "kind": "conditions",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No duration, renewal, payment or loss conditions are stated.",
+     "subject": "component:departure-allowance",
+     "readings": []
+    },
+    {
+     "kind": "period",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No period is stated.",
+     "subject": "component:departure-allowance",
+     "readings": []
+    },
+    {
+     "kind": "coverage",
+     "state": "unspecified",
+     "value": null,
+     "reason": "The allowance's coverage is not stated.",
+     "subject": "component:departure-allowance",
+     "readings": []
+    },
+    {
+     "kind": "amount",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No amount is stated.",
+     "subject": "component:departure-allowance",
+     "readings": []
+    },
+    {
+     "kind": "currency",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No currency is stated.",
+     "subject": "component:departure-allowance",
+     "readings": []
+    },
+    {
+     "kind": "funding_relationship",
+     "state": "stated",
+     "value": "grant",
+     "reason": null,
+     "subject": "component:departure-allowance",
+     "readings": [
+      {
+       "value": "grant",
+       "excerpt": "A departure allowance",
+       "evidence_id": "ev-7",
+       "snapshot_id": "www-chevening-org-faqs-what-does-a-chevening-scholarship-cover-7ebcf96b"
+      }
+     ]
+    },
+    {
+     "kind": "rate_year",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No rate year is stated.",
+     "subject": "component:departure-allowance",
+     "readings": []
+    },
+    {
+     "kind": "description",
+     "state": "stated",
+     "value": "A contribution of up to £75 for TB testing, where this is required.",
+     "reason": null,
+     "subject": "component:tb-testing-contribution",
+     "readings": [
+      {
+       "value": "A contribution of up to £75 for TB testing, where this is required.",
+       "excerpt": "A contribution of up to £75 for TB testing, where this is required",
+       "evidence_id": "ev-8",
+       "snapshot_id": "www-chevening-org-faqs-what-does-a-chevening-scholarship-cover-7ebcf96b"
+      }
+     ]
+    },
+    {
+     "kind": "conditions",
+     "state": "stated",
+     "value": "Where this is required.",
+     "reason": null,
+     "subject": "component:tb-testing-contribution",
+     "readings": [
+      {
+       "value": "Where this is required.",
+       "excerpt": "A contribution of up to £75 for TB testing, where this is required",
+       "evidence_id": "ev-8",
+       "snapshot_id": "www-chevening-org-faqs-what-does-a-chevening-scholarship-cover-7ebcf96b"
+      }
+     ]
+    },
+    {
+     "kind": "period",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No period is stated.",
+     "subject": "component:tb-testing-contribution",
+     "readings": []
+    },
+    {
+     "kind": "coverage",
+     "state": "unspecified",
+     "value": null,
+     "reason": "The lines do not use the required coverage categories.",
+     "subject": "component:tb-testing-contribution",
+     "readings": []
+    },
+    {
+     "kind": "amount",
+     "state": "unspecified",
+     "value": null,
+     "reason": "The figure is qualified as 'up to £75', so it is not an exact sum.",
+     "subject": "component:tb-testing-contribution",
+     "readings": []
+    },
+    {
+     "kind": "currency",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No single amount is stated.",
+     "subject": "component:tb-testing-contribution",
+     "readings": []
+    },
+    {
+     "kind": "funding_relationship",
+     "state": "stated",
+     "value": "grant",
+     "reason": null,
+     "subject": "component:tb-testing-contribution",
+     "readings": [
+      {
+       "value": "grant",
+       "excerpt": "A contribution of up to £75 for TB testing, where this is required",
+       "evidence_id": "ev-8",
+       "snapshot_id": "www-chevening-org-faqs-what-does-a-chevening-scholarship-cover-7ebcf96b"
+      }
+     ]
+    },
+    {
+     "kind": "rate_year",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No rate year is stated.",
+     "subject": "component:tb-testing-contribution",
+     "readings": []
+    },
+    {
+     "kind": "description",
+     "state": "stated",
+     "value": "A travel top up allowance.",
+     "reason": null,
+     "subject": "component:travel-top-up-allowance",
+     "readings": [
+      {
+       "value": "A travel top up allowance.",
+       "excerpt": "A travel top up allowance",
+       "evidence_id": "ev-9",
+       "snapshot_id": "www-chevening-org-faqs-what-does-a-chevening-scholarship-cover-7ebcf96b"
+      }
+     ]
+    },
+    {
+     "kind": "conditions",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No duration, renewal, payment or loss conditions are stated.",
+     "subject": "component:travel-top-up-allowance",
+     "readings": []
+    },
+    {
+     "kind": "period",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No period is stated.",
+     "subject": "component:travel-top-up-allowance",
+     "readings": []
+    },
+    {
+     "kind": "coverage",
+     "state": "unspecified",
+     "value": null,
+     "reason": "The source only names a travel top up allowance and does not state that air travel is covered.",
+     "subject": "component:travel-top-up-allowance",
+     "readings": []
+    },
+    {
+     "kind": "amount",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No amount is stated.",
+     "subject": "component:travel-top-up-allowance",
+     "readings": []
+    },
+    {
+     "kind": "currency",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No currency is stated.",
+     "subject": "component:travel-top-up-allowance",
+     "readings": []
+    },
+    {
+     "kind": "funding_relationship",
+     "state": "stated",
+     "value": "grant",
+     "reason": null,
+     "subject": "component:travel-top-up-allowance",
+     "readings": [
+      {
+       "value": "grant",
+       "excerpt": "A travel top up allowance",
+       "evidence_id": "ev-9",
+       "snapshot_id": "www-chevening-org-faqs-what-does-a-chevening-scholarship-cover-7ebcf96b"
+      }
+     ]
+    },
+    {
+     "kind": "rate_year",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No rate year is stated.",
+     "subject": "component:travel-top-up-allowance",
+     "readings": []
+    },
+    {
+     "kind": "description",
+     "state": "stated",
+     "value": "A monthly personal living allowance (stipend) to cover accommodation and living expenses. The monthly stipend will depend on whether you are studying inside or outside London; these rates are subject to annual review.",
+     "reason": null,
+     "subject": "component:monthly-living-allowance",
+     "readings": [
+      {
+       "value": "A monthly personal living allowance (stipend) to cover accommodation and living expenses. The monthly stipend will depend on whether you are studying inside or outside London; these rates are subject to annual review.",
+       "excerpt": "A monthly personal living allowance (stipend) to cover accommodation and living expenses. The monthly stipend will depend on whether you are studying inside or outside London. These rates are subject to annual review.",
+       "evidence_id": "ev-10",
+       "snapshot_id": "www-chevening-org-faqs-what-does-a-chevening-scholarship-cover-7ebcf96b"
+      }
+     ]
+    },
+    {
+     "kind": "conditions",
+     "state": "stated",
+     "value": "The monthly stipend will depend on whether you are studying inside or outside London.\nThese rates are subject to annual review.",
+     "reason": null,
+     "subject": "component:monthly-living-allowance",
+     "readings": [
+      {
+       "value": "The monthly stipend will depend on whether you are studying inside or outside London.\nThese rates are subject to annual review.",
+       "excerpt": "A monthly personal living allowance (stipend) to cover accommodation and living expenses. The monthly stipend will depend on whether you are studying inside or outside London. These rates are subject to annual review.",
+       "evidence_id": "ev-10",
+       "snapshot_id": "www-chevening-org-faqs-what-does-a-chevening-scholarship-cover-7ebcf96b"
+      }
+     ]
+    },
+    {
+     "kind": "period",
+     "state": "stated",
+     "value": "monthly",
+     "reason": null,
+     "subject": "component:monthly-living-allowance",
+     "readings": [
+      {
+       "value": "monthly",
+       "excerpt": "A monthly personal living allowance (stipend) to cover accommodation and living expenses. The monthly stipend will depend on whether you are studying inside or outside London. These rates are subject to annual review.",
+       "evidence_id": "ev-10",
+       "snapshot_id": "www-chevening-org-faqs-what-does-a-chevening-scholarship-cover-7ebcf96b"
+      }
+     ]
+    },
+    {
+     "kind": "coverage",
+     "state": "stated",
+     "value": "living costs",
+     "reason": null,
+     "subject": "component:monthly-living-allowance",
+     "readings": [
+      {
+       "value": "living costs",
+       "excerpt": "A monthly personal living allowance (stipend) to cover accommodation and living expenses. The monthly stipend will depend on whether you are studying inside or outside London. These rates are subject to annual review.",
+       "evidence_id": "ev-10",
+       "snapshot_id": "www-chevening-org-faqs-what-does-a-chevening-scholarship-cover-7ebcf96b"
+      }
+     ]
+    },
+    {
+     "kind": "amount",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No monthly stipend amount is stated.",
+     "subject": "component:monthly-living-allowance",
+     "readings": []
+    },
+    {
+     "kind": "currency",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No currency is stated for the stipend.",
+     "subject": "component:monthly-living-allowance",
+     "readings": []
+    },
+    {
+     "kind": "funding_relationship",
+     "state": "stated",
+     "value": "grant",
+     "reason": null,
+     "subject": "component:monthly-living-allowance",
+     "readings": [
+      {
+       "value": "grant",
+       "excerpt": "A monthly personal living allowance (stipend) to cover accommodation and living expenses. The monthly stipend will depend on whether you are studying inside or outside London. These rates are subject to annual review.",
+       "evidence_id": "ev-10",
+       "snapshot_id": "www-chevening-org-faqs-what-does-a-chevening-scholarship-cover-7ebcf96b"
+      }
+     ]
+    },
+    {
+     "kind": "rate_year",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No rate year is stated.",
+     "subject": "component:monthly-living-allowance",
+     "readings": []
+    },
+    {
+     "kind": "label",
+     "state": "stated",
+     "value": "Chevening Scholarship application",
+     "reason": null,
+     "subject": "round:scholarship-application",
+     "readings": [
+      {
+       "value": "Chevening Scholarship application",
+       "excerpt": "Preparing your Chevening Scholarship application",
+       "evidence_id": "ev-11",
+       "snapshot_id": "www-chevening-org-resource-hub-guidance-eligibility-cab34b9b"
+      }
+     ]
+    },
+    {
+     "kind": "intake",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No intake or start year is stated in the supplied lines.",
+     "subject": "round:scholarship-application",
+     "readings": []
+    },
+    {
+     "kind": "application_route",
+     "state": "stated",
+     "value": "Using the online application system",
+     "reason": null,
+     "subject": "round:scholarship-application",
+     "readings": [
+      {
+       "value": "Using the online application system",
+       "excerpt": "Using the online application system",
+       "evidence_id": "ev-12",
+       "snapshot_id": "www-chevening-org-resource-hub-guidance-eligibility-cab34b9b"
+      }
+     ]
+    },
+    {
+     "kind": "deadline",
+     "state": "unspecified",
+     "value": null,
+     "reason": "The source refers to a deadline listed on the application timeline but the supplied lines give no date.",
+     "subject": "round:scholarship-application",
+     "readings": []
+    },
+    {
+     "kind": "stage",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No deadline is stated, so no deadline stage is stated.",
+     "subject": "round:scholarship-application",
+     "readings": []
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Must be a citizen of a Chevening-eligible country or territory.",
+     "reason": null,
+     "subject": "rule:eligible-country-citizen",
+     "readings": [
+      {
+       "value": "Must be a citizen of a Chevening-eligible country or territory.",
+       "excerpt": "Be a citizen of a Chevening-eligible country or territory.",
+       "evidence_id": "ev-13",
+       "snapshot_id": "www-chevening-org-resource-hub-guidance-eligibility-cab34b9b"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "If applying for an award from an ODA-eligible country, must be resident in an ODA-eligible country; this need not be the country of citizenship.",
+     "reason": null,
+     "subject": "rule:oda-country-residence",
+     "readings": [
+      {
+       "value": "If applying for an award from an ODA-eligible country, must be resident in an ODA-eligible country; this need not be the country of citizenship.",
+       "excerpt": "If applying for an award from an ODA-eligible country, be resident in an ODA-eligible country. This does not have to be the country of citizenship, but all applicants must show a clear intention to support their country of award.",
+       "evidence_id": "ev-14",
+       "snapshot_id": "www-chevening-org-resource-hub-guidance-eligibility-cab34b9b"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "All applicants must show a clear intention to support their country of award.",
+     "reason": null,
+     "subject": "rule:support-country-of-award",
+     "readings": [
+      {
+       "value": "All applicants must show a clear intention to support their country of award.",
+       "excerpt": "If applying for an award from an ODA-eligible country, be resident in an ODA-eligible country. This does not have to be the country of citizenship, but all applicants must show a clear intention to support their country of award.",
+       "evidence_id": "ev-14",
+       "snapshot_id": "www-chevening-org-resource-hub-guidance-eligibility-cab34b9b"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "If living in a European overseas territory, may apply through the relevant Chevening award scheme for the European country of which they are a citizen.",
+     "reason": null,
+     "subject": "rule:european-overseas-territory-route",
+     "readings": [
+      {
+       "value": "If living in a European overseas territory, may apply through the relevant Chevening award scheme for the European country of which they are a citizen.",
+       "excerpt": "If you live in a European overseas territory, you may apply through the relevant Chevening award scheme for the European country of which you are a citizen.",
+       "evidence_id": "ev-15",
+       "snapshot_id": "www-chevening-org-resource-hub-guidance-eligibility-cab34b9b"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Must commit to returning to the home country (country of award) for at least two years after the scholarship ends.",
+     "reason": null,
+     "subject": "rule:return-home-two-years",
+     "readings": [
+      {
+       "value": "Must commit to returning to the home country (country of award) for at least two years after the scholarship ends.",
+       "excerpt": "Commit to returning to your home country (country of award) for at least two years after your scholarship ends.",
+       "evidence_id": "ev-16",
+       "snapshot_id": "www-chevening-org-resource-hub-guidance-eligibility-cab34b9b"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Must have at least two years' work experience, acquired after completing an undergraduate degree, equivalent to 2,800 hours.",
+     "reason": null,
+     "subject": "rule:work-experience",
+     "readings": [
+      {
+       "value": "Must have at least two years' work experience, acquired after completing an undergraduate degree, equivalent to 2,800 hours.",
+       "excerpt": "Have at least two years’ work experience, acquired after completing your undergraduate degree, equivalent to 2,800 hours.",
+       "evidence_id": "ev-17",
+       "snapshot_id": "www-chevening-org-resource-hub-guidance-eligibility-cab34b9b"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Must hold an undergraduate degree that qualifies for a UK master's programme.",
+     "reason": null,
+     "subject": "rule:undergraduate-degree",
+     "readings": [
+      {
+       "value": "Must hold an undergraduate degree that qualifies for a UK master's programme.",
+       "excerpt": "Hold an undergraduate degree that qualifies you for a UK master’s programme. You must have finished your undergraduate studies at least two years before our application deadline, even if you have not yet received your certificate. However, you will need to have your certificate by the time of your interview.",
+       "evidence_id": "ev-18",
+       "snapshot_id": "www-chevening-org-resource-hub-guidance-eligibility-cab34b9b"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Must have finished undergraduate studies at least two years before the application deadline, even if the certificate has not yet been received.",
+     "reason": null,
+     "subject": "rule:undergraduate-completion-two-years",
+     "readings": [
+      {
+       "value": "Must have finished undergraduate studies at least two years before the application deadline, even if the certificate has not yet been received.",
+       "excerpt": "Hold an undergraduate degree that qualifies you for a UK master’s programme. You must have finished your undergraduate studies at least two years before our application deadline, even if you have not yet received your certificate. However, you will need to have your certificate by the time of your interview.",
+       "evidence_id": "ev-18",
+       "snapshot_id": "www-chevening-org-resource-hub-guidance-eligibility-cab34b9b"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Must have the undergraduate certificate by the time of the interview.",
+     "reason": null,
+     "subject": "rule:undergraduate-certificate-by-interview",
+     "readings": [
+      {
+       "value": "Must have the undergraduate certificate by the time of the interview.",
+       "excerpt": "Hold an undergraduate degree that qualifies you for a UK master’s programme. You must have finished your undergraduate studies at least two years before our application deadline, even if you have not yet received your certificate. However, you will need to have your certificate by the time of your interview.",
+       "evidence_id": "ev-18",
+       "snapshot_id": "www-chevening-org-resource-hub-guidance-eligibility-cab34b9b"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Must apply to three different and eligible UK university courses.",
+     "reason": null,
+     "subject": "rule:three-uk-courses",
+     "readings": [
+      {
+       "value": "Must apply to three different and eligible UK university courses.",
+       "excerpt": "Apply to three different and eligible UK university courses. You must have received an unconditional offer from at least one of these course choices by the deadline listed on the application timeline.",
+       "evidence_id": "ev-19",
+       "snapshot_id": "www-chevening-org-resource-hub-guidance-eligibility-cab34b9b"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Must have received an unconditional offer from at least one of the three course choices by the deadline listed on the application timeline.",
+     "reason": null,
+     "subject": "rule:unconditional-offer-by-deadline",
+     "readings": [
+      {
+       "value": "Must have received an unconditional offer from at least one of the three course choices by the deadline listed on the application timeline.",
+       "excerpt": "Apply to three different and eligible UK university courses. You must have received an unconditional offer from at least one of these course choices by the deadline listed on the application timeline.",
+       "evidence_id": "ev-19",
+       "snapshot_id": "www-chevening-org-resource-hub-guidance-eligibility-cab34b9b"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Ineligible if holding British or dual British citizenship, unless a citizen of a British Overseas Territory or holding BN(O) and applying from Hong Kong.",
+     "reason": null,
+     "subject": "rule:british-citizenship-exclusion",
+     "readings": [
+      {
+       "value": "Ineligible if holding British or dual British citizenship, unless a citizen of a British Overseas Territory or holding BN(O) and applying from Hong Kong.",
+       "excerpt": "Hold British or dual British citizenship (unless you are a citizen of a British Overseas Territory or hold BN(O) and are applying from Hong Kong).",
+       "evidence_id": "ev-20",
+       "snapshot_id": "www-chevening-org-resource-hub-guidance-eligibility-cab34b9b"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Ineligible if holding refugee status in a country not eligible for Chevening; however, a citizen of an eligible country who holds refugee status in another eligible country is eligible.",
+     "reason": null,
+     "subject": "rule:refugee-status-exclusion",
+     "readings": [
+      {
+       "value": "Ineligible if holding refugee status in a country not eligible for Chevening; however, a citizen of an eligible country who holds refugee status in another eligible country is eligible.",
+       "excerpt": "Hold refugee status in a country not eligible for Chevening. However, if you are a citizen of an eligible country and hold refugee status in another eligible country, you are eligible for a scholarship.",
+       "evidence_id": "ev-21",
+       "snapshot_id": "www-chevening-org-resource-hub-guidance-eligibility-cab34b9b"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Ineligible if resident in the UK at the time of application, excluding the British Overseas Territories.",
+     "reason": null,
+     "subject": "rule:uk-residence-exclusion",
+     "readings": [
+      {
+       "value": "Ineligible if resident in the UK at the time of application, excluding the British Overseas Territories.",
+       "excerpt": "Are resident in the UK at the time of application (excluding the British Overseas Territories).",
+       "evidence_id": "ev-22",
+       "snapshot_id": "www-chevening-org-resource-hub-guidance-eligibility-cab34b9b"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Ineligible if an employee, an immediate relative of an employee, or a former employee (within the last two years, from the opening of Chevening applications) of a government department, the British Council, a partner UK university, or any of their wholly owned subsidiaries.",
+     "reason": null,
+     "subject": "rule:employment-connection-exclusion",
+     "readings": [
+      {
+       "value": "Ineligible if an employee, an immediate relative of an employee, or a former employee (within the last two years, from the opening of Chevening applications) of a government department, the British Council, a partner UK university, or any of their wholly owned subsidiaries.",
+       "excerpt": "Are an employee, an immediate relative* of an employee, or a former employee (within the last two years, from the opening of Chevening applications) of a government department, the British Council, a partner UK university, or any of their wholly owned subsidiaries. Individuals contracted to work on any British Council programme or project, and their relatives, are ineligible.",
+       "evidence_id": "ev-23",
+       "snapshot_id": "www-chevening-org-resource-hub-guidance-eligibility-cab34b9b"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Ineligible if contracted to work on any British Council programme or project, or if a relative of such a person.",
+     "reason": null,
+     "subject": "rule:british-council-contract-exclusion",
+     "readings": [
+      {
+       "value": "Ineligible if contracted to work on any British Council programme or project, or if a relative of such a person.",
+       "excerpt": "Are an employee, an immediate relative* of an employee, or a former employee (within the last two years, from the opening of Chevening applications) of a government department, the British Council, a partner UK university, or any of their wholly owned subsidiaries. Individuals contracted to work on any British Council programme or project, and their relatives, are ineligible.",
+       "evidence_id": "ev-23",
+       "snapshot_id": "www-chevening-org-resource-hub-guidance-eligibility-cab34b9b"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Ineligible if previously studied in the UK on a UK government-funded scholarship; applicants who previously received UK Government funding through a Chevening Fellowship may apply for a scholarship only after five years have passed since completing their fellowship.",
+     "reason": null,
+     "subject": "rule:prior-uk-government-scholarship-exclusion",
+     "readings": [
+      {
+       "value": "Ineligible if previously studied in the UK on a UK government-funded scholarship; applicants who previously received UK Government funding through a Chevening Fellowship may apply for a scholarship only after five years have passed since completing their fellowship.",
+       "excerpt": "Have previously studied in the UK on a UK government-funded scholarship (Applicants for a Chevening Scholarship who have previously received UK Government funding through a Chevening Fellowship may apply for a scholarship only after five years have passed since completing their fellowship).",
+       "evidence_id": "ev-24",
+       "snapshot_id": "www-chevening-org-resource-hub-guidance-eligibility-cab34b9b"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Having a master's degree does not prevent applying for a second master's degree in the UK.",
+     "reason": null,
+     "subject": "rule:second-masters-allowed",
+     "readings": [
+      {
+       "value": "Having a master's degree does not prevent applying for a second master's degree in the UK.",
+       "excerpt": "Please note that having a master’s degree does not prevent you from applying for a second master’s degree in the UK.",
+       "evidence_id": "ev-25",
+       "snapshot_id": "www-chevening-org-resource-hub-guidance-eligibility-cab34b9b"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "For the employment-connection exclusion, immediate relatives are parents or step-parents, siblings or step-siblings, children or step-children, spouse, civil partner or an unmarried partner where the couple have been in a relationship akin to marriage or civil partnership for at least two years.",
+     "reason": null,
+     "subject": "rule:immediate-relative-definition",
+     "readings": [
+      {
+       "value": "For the employment-connection exclusion, immediate relatives are parents or step-parents, siblings or step-siblings, children or step-children, spouse, civil partner or an unmarried partner where the couple have been in a relationship akin to marriage or civil partnership for at least two years.",
+       "excerpt": "*Immediate relatives are defined as parents or step-parents, siblings or step-siblings, children or step-children, spouse, civil partner or unmarried (where the couple have been in a relationship akin to marriage or civil partnership for at least two years).",
+       "evidence_id": "ev-26",
+       "snapshot_id": "www-chevening-org-resource-hub-guidance-eligibility-cab34b9b"
+      }
+     ]
+    }
+   ]
+  },
+  "checks": [
+   {
+    "fact": "component:tb-testing-contribution.description",
+    "claim": "description for component:tb-testing-contribution",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "A contribution of up to £75 for TB testing, where this is required",
+    "applies_to": {
+     "note": "Award recipients receive a contribution of up to £75 toward TB testing where such testing is required.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Chevening Scholarships",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-8",
+    "snapshot_id": "www-chevening-org-faqs-what-does-a-chevening-scholarship-cover-7ebcf96b"
+   },
+   {
+    "fact": "component:travel-top-up-allowance.description",
+    "claim": "description for component:travel-top-up-allowance",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "A travel top up allowance",
+    "applies_to": {
+     "note": "Award recipients receive a travel top up allowance.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Chevening Scholarships",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-9",
+    "snapshot_id": "www-chevening-org-faqs-what-does-a-chevening-scholarship-cover-7ebcf96b"
+   },
+   {
+    "fact": "component:travel-top-up-allowance.funding_relationship",
+    "claim": "funding relationship for component:travel-top-up-allowance",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "A travel top up allowance",
+    "applies_to": {
+     "note": "The source lists a travel top up allowance among the benefits recipients receive; it is an allowance rather than a repayable loan.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Chevening Scholarships",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-9",
+    "snapshot_id": "www-chevening-org-faqs-what-does-a-chevening-scholarship-cover-7ebcf96b"
+   },
+   {
+    "fact": "component:monthly-living-allowance.description",
+    "claim": "description for component:monthly-living-allowance",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "A monthly personal living allowance (stipend) to cover accommodation and living expenses. The monthly stipend will depend on whether you are studying inside or outside London. These rates are subject to annual review.",
+    "applies_to": {
+     "note": "Award recipients receive a monthly personal living allowance (stipend) covering accommodation and living expenses. Its monthly rate depends on whether study is inside or outside London, and the rates are subject to annual review.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Chevening Scholarships",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-10",
+    "snapshot_id": "www-chevening-org-faqs-what-does-a-chevening-scholarship-cover-7ebcf96b"
+   },
+   {
+    "fact": "rule:european-overseas-territory-route.eligibility_restriction",
+    "claim": "eligibility restriction for rule:european-overseas-territory-route",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "If you live in a European overseas territory, you may apply through the relevant Chevening award scheme for the European country of which you are a citizen.",
+    "applies_to": {
+     "note": "Someone living in a European overseas territory may apply through the relevant Chevening award scheme for the European country of which they are a citizen.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Chevening Scholarships",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-15",
+    "snapshot_id": "www-chevening-org-resource-hub-guidance-eligibility-cab34b9b"
+   },
+   {
+    "fact": "rule:work-experience.eligibility_restriction",
+    "claim": "eligibility restriction for rule:work-experience",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Have at least two years’ work experience, acquired after completing your undergraduate degree, equivalent to 2,800 hours.",
+    "applies_to": {
+     "note": "Applicants must have at least two years' work experience acquired after completing their undergraduate degree, equivalent to 2,800 hours.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Chevening Scholarships",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-17",
+    "snapshot_id": "www-chevening-org-resource-hub-guidance-eligibility-cab34b9b"
+   },
+   {
+    "fact": "rule:employment-connection-exclusion.eligibility_restriction",
+    "claim": "eligibility restriction for rule:employment-connection-exclusion",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Are an employee, an immediate relative* of an employee, or a former employee (within the last two years, from the opening of Chevening applications) of a government department, the British Council, a partner UK university, or any of their wholly owned subsidiaries. Individuals contracted to work on any British Council programme or project, and their relatives, are ineligible.",
+    "applies_to": {
+     "note": "Applicants are ineligible if they are an employee, an immediate relative of an employee, or a former employee within the last two years from the opening of Chevening applications of a government department, the British Council, a partner UK university, or a wholly owned subsidiary of any of these. The lines also separately make ineligible people contracted to work on any British Council programme",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Chevening Scholarships",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-23",
+    "snapshot_id": "www-chevening-org-resource-hub-guidance-eligibility-cab34b9b"
+   },
+   {
+    "fact": "rule:prior-uk-government-scholarship-exclusion.eligibility_restriction",
+    "claim": "eligibility restriction for rule:prior-uk-government-scholarship-exclusion",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Have previously studied in the UK on a UK government-funded scholarship (Applicants for a Chevening Scholarship who have previously received UK Government funding through a Chevening Fellowship may apply for a scholarship only after five years have passed since completing their fellowship).",
+    "applies_to": {
+     "note": "Applicants are ineligible if they previously studied in the UK on a UK government-funded scholarship. Those who previously received UK Government funding through a Chevening Fellowship may apply only after five years have passed since completing the fellowship.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Chevening Scholarships",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-24",
+    "snapshot_id": "www-chevening-org-resource-hub-guidance-eligibility-cab34b9b"
+   },
+   {
+    "fact": "record.summary",
+    "claim": "summary for record",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Chevening Scholarships enable outstanding emerging leaders from all over the world to pursue one-year master’s degrees in the UK. If you have the passion and influence to solve pressing local, national, or global challenges, we strongly encourage you to apply.\nChevening Scholarships are fully-funded, leaving you free to focus on achieving your professional goals and maximising the experience of a lifetime. You will live and study in the UK for a year, during which time you will develop professionally and academically, network extensively, experience UK culture, and build lasting positive relationships with the UK.",
+    "applies_to": {
+     "note": "Chevening Scholarships enable outstanding emerging leaders from around the world to pursue one-year master's degrees in the UK. They are fully funded, and recipients will live and study in the UK for a year while developing professionally and academically, networking and building relationships with the UK.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Chevening Scholarships",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-1",
+    "snapshot_id": "www-chevening-org-scholarships-0ba84773"
+   },
+   {
+    "fact": "programme:one-year-masters-uk.programme",
+    "claim": "programme for programme:one-year-masters-uk",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Chevening Scholarships enable outstanding emerging leaders from all over the world to pursue one-year master’s degrees in the UK. If you have the passion and influence to solve pressing local, national, or global challenges, we strongly encourage you to apply.",
+    "applies_to": {
+     "note": "The award funds one-year master's degrees taken in the UK.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Chevening Scholarships",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-2",
+    "snapshot_id": "www-chevening-org-scholarships-0ba84773"
+   },
+   {
+    "fact": "component:tuition-fees.description",
+    "claim": "description for component:tuition-fees",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Payment of tuition fees",
+    "applies_to": {
+     "note": "Award recipients receive payment of tuition fees.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Chevening Scholarships",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-3",
+    "snapshot_id": "www-chevening-org-faqs-what-does-a-chevening-scholarship-cover-7ebcf96b"
+   },
+   {
+    "fact": "component:tuition-fees.funding_relationship",
+    "claim": "funding relationship for component:tuition-fees",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Payment of tuition fees",
+    "applies_to": {
+     "note": "Award recipients receive payment of tuition fees.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Chevening Scholarships",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-3",
+    "snapshot_id": "www-chevening-org-faqs-what-does-a-chevening-scholarship-cover-7ebcf96b"
+   },
+   {
+    "fact": "component:economy-travel.description",
+    "claim": "description for component:economy-travel",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Economy travel to and from your country of residence by an approved route for you only",
+    "applies_to": {
+     "note": "Award recipients receive economy travel to and from their country of residence, by an approved route, for the recipient only.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Chevening Scholarships",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-4",
+    "snapshot_id": "www-chevening-org-faqs-what-does-a-chevening-scholarship-cover-7ebcf96b"
+   },
+   {
+    "fact": "component:economy-travel.coverage",
+    "claim": "coverage for component:economy-travel",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Economy travel to and from your country of residence by an approved route for you only",
+    "applies_to": {
+     "note": "Award recipients receive economy travel to and from their country of residence by an approved route, for the recipient only. Economy travel is airfare, and no cap or partial contribution is mentioned.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Chevening Scholarships",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-4",
+    "snapshot_id": "www-chevening-org-faqs-what-does-a-chevening-scholarship-cover-7ebcf96b"
+   },
+   {
+    "fact": "component:economy-travel.funding_relationship",
+    "claim": "funding relationship for component:economy-travel",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Economy travel to and from your country of residence by an approved route for you only",
+    "applies_to": {
+     "note": "Award recipients receive economy travel to and from their country of residence by an approved route, for the recipient only.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Chevening Scholarships",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-4",
+    "snapshot_id": "www-chevening-org-faqs-what-does-a-chevening-scholarship-cover-7ebcf96b"
+   },
+   {
+    "fact": "component:arrival-allowance.description",
+    "claim": "description for component:arrival-allowance",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "An arrival allowance",
+    "applies_to": {
+     "note": "Award recipients receive an arrival allowance.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Chevening Scholarships",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-5",
+    "snapshot_id": "www-chevening-org-faqs-what-does-a-chevening-scholarship-cover-7ebcf96b"
+   },
+   {
+    "fact": "component:arrival-allowance.funding_relationship",
+    "claim": "funding relationship for component:arrival-allowance",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "An arrival allowance",
+    "applies_to": {
+     "note": "Award recipients receive an arrival allowance.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Chevening Scholarships",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-5",
+    "snapshot_id": "www-chevening-org-faqs-what-does-a-chevening-scholarship-cover-7ebcf96b"
+   },
+   {
+    "fact": "component:entry-clearance-cost.description",
+    "claim": "description for component:entry-clearance-cost",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "The cost of an entry clearance (visa) application for you only",
+    "applies_to": {
+     "note": "Award recipients receive the cost of an entry clearance (visa) application, for the recipient only.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Chevening Scholarships",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-6",
+    "snapshot_id": "www-chevening-org-faqs-what-does-a-chevening-scholarship-cover-7ebcf96b"
+   },
+   {
+    "fact": "component:entry-clearance-cost.funding_relationship",
+    "claim": "funding relationship for component:entry-clearance-cost",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "The cost of an entry clearance (visa) application for you only",
+    "applies_to": {
+     "note": "Award recipients receive the cost of an entry clearance (visa) application, for the recipient only.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Chevening Scholarships",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-6",
+    "snapshot_id": "www-chevening-org-faqs-what-does-a-chevening-scholarship-cover-7ebcf96b"
+   },
+   {
+    "fact": "component:departure-allowance.description",
+    "claim": "description for component:departure-allowance",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "A departure allowance",
+    "applies_to": {
+     "note": "Award recipients receive a departure allowance.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Chevening Scholarships",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-7",
+    "snapshot_id": "www-chevening-org-faqs-what-does-a-chevening-scholarship-cover-7ebcf96b"
+   },
+   {
+    "fact": "component:departure-allowance.funding_relationship",
+    "claim": "funding relationship for component:departure-allowance",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "A departure allowance",
+    "applies_to": {
+     "note": "Award recipients receive a departure allowance.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Chevening Scholarships",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-7",
+    "snapshot_id": "www-chevening-org-faqs-what-does-a-chevening-scholarship-cover-7ebcf96b"
+   },
+   {
+    "fact": "component:tb-testing-contribution.conditions",
+    "claim": "conditions for component:tb-testing-contribution",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "A contribution of up to £75 for TB testing, where this is required",
+    "applies_to": {
+     "note": "Award recipients receive a contribution of up to £75 for TB testing, where this is required.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Chevening Scholarships",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-8",
+    "snapshot_id": "www-chevening-org-faqs-what-does-a-chevening-scholarship-cover-7ebcf96b"
+   },
+   {
+    "fact": "component:tb-testing-contribution.funding_relationship",
+    "claim": "funding relationship for component:tb-testing-contribution",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "A contribution of up to £75 for TB testing, where this is required",
+    "applies_to": {
+     "note": "Award recipients receive a contribution of up to £75 for TB testing, where this is required.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Chevening Scholarships",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-8",
+    "snapshot_id": "www-chevening-org-faqs-what-does-a-chevening-scholarship-cover-7ebcf96b"
+   },
+   {
+    "fact": "component:monthly-living-allowance.conditions",
+    "claim": "conditions for component:monthly-living-allowance",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "A monthly personal living allowance (stipend) to cover accommodation and living expenses. The monthly stipend will depend on whether you are studying inside or outside London. These rates are subject to annual review.",
+    "applies_to": {
+     "note": "The monthly stipend depends on whether the recipient studies inside or outside London, and the rates are subject to annual review.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Chevening Scholarships",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-10",
+    "snapshot_id": "www-chevening-org-faqs-what-does-a-chevening-scholarship-cover-7ebcf96b"
+   },
+   {
+    "fact": "component:monthly-living-allowance.period",
+    "claim": "period for component:monthly-living-allowance",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "A monthly personal living allowance (stipend) to cover accommodation and living expenses. The monthly stipend will depend on whether you are studying inside or outside London. These rates are subject to annual review.",
+    "applies_to": {
+     "note": "The living allowance is a monthly personal allowance (stipend).",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Chevening Scholarships",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-10",
+    "snapshot_id": "www-chevening-org-faqs-what-does-a-chevening-scholarship-cover-7ebcf96b"
+   },
+   {
+    "fact": "component:monthly-living-allowance.coverage",
+    "claim": "coverage for component:monthly-living-allowance",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "A monthly personal living allowance (stipend) to cover accommodation and living expenses. The monthly stipend will depend on whether you are studying inside or outside London. These rates are subject to annual review.",
+    "applies_to": {
+     "note": "Award recipients receive a monthly personal living allowance (stipend) to cover accommodation and living expenses; it is a stipend in its own right.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Chevening Scholarships",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-10",
+    "snapshot_id": "www-chevening-org-faqs-what-does-a-chevening-scholarship-cover-7ebcf96b"
+   },
+   {
+    "fact": "component:monthly-living-allowance.funding_relationship",
+    "claim": "funding relationship for component:monthly-living-allowance",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "A monthly personal living allowance (stipend) to cover accommodation and living expenses. The monthly stipend will depend on whether you are studying inside or outside London. These rates are subject to annual review.",
+    "applies_to": {
+     "note": "Award recipients receive a monthly personal living allowance (stipend) to cover accommodation and living expenses, depending on study inside or outside London, with rates subject to annual review.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Chevening Scholarships",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-10",
+    "snapshot_id": "www-chevening-org-faqs-what-does-a-chevening-scholarship-cover-7ebcf96b"
+   },
+   {
+    "fact": "round:scholarship-application.label",
+    "claim": "label for round:scholarship-application",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Preparing your Chevening Scholarship application",
+    "applies_to": {
+     "note": "There is a heading 'Preparing your Chevening Scholarship application'.",
+     "rounds": [
+      "scholarship-application"
+     ],
+     "rate_year": null,
+     "scholarship": "Chevening Scholarships",
+     "degree_level": null,
+     "application_route": "Using the online application system",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-11",
+    "snapshot_id": "www-chevening-org-resource-hub-guidance-eligibility-cab34b9b"
+   },
+   {
+    "fact": "round:scholarship-application.application_route",
+    "claim": "application route for round:scholarship-application",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Using the online application system",
+    "applies_to": {
+     "note": "A guidance item is 'Using the online application system'.",
+     "rounds": [
+      "scholarship-application"
+     ],
+     "rate_year": null,
+     "scholarship": "Chevening Scholarships",
+     "degree_level": null,
+     "application_route": "Using the online application system",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-12",
+    "snapshot_id": "www-chevening-org-resource-hub-guidance-eligibility-cab34b9b"
+   },
+   {
+    "fact": "rule:eligible-country-citizen.eligibility_restriction",
+    "claim": "eligibility restriction for rule:eligible-country-citizen",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Be a citizen of a Chevening-eligible country or territory.",
+    "applies_to": {
+     "note": "To be eligible you must be a citizen of a Chevening-eligible country or territory.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Chevening Scholarships",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-13",
+    "snapshot_id": "www-chevening-org-resource-hub-guidance-eligibility-cab34b9b"
+   },
+   {
+    "fact": "rule:oda-country-residence.eligibility_restriction",
+    "claim": "eligibility restriction for rule:oda-country-residence",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "If applying for an award from an ODA-eligible country, be resident in an ODA-eligible country. This does not have to be the country of citizenship, but all applicants must show a clear intention to support their country of award.",
+    "applies_to": {
+     "note": "If applying for an award from an ODA-eligible country, you must be resident in an ODA-eligible country; this need not be your country of citizenship.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Chevening Scholarships",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-14",
+    "snapshot_id": "www-chevening-org-resource-hub-guidance-eligibility-cab34b9b"
+   },
+   {
+    "fact": "rule:support-country-of-award.eligibility_restriction",
+    "claim": "eligibility restriction for rule:support-country-of-award",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "If applying for an award from an ODA-eligible country, be resident in an ODA-eligible country. This does not have to be the country of citizenship, but all applicants must show a clear intention to support their country of award.",
+    "applies_to": {
+     "note": "All applicants must show a clear intention to support their country of award.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Chevening Scholarships",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-14",
+    "snapshot_id": "www-chevening-org-resource-hub-guidance-eligibility-cab34b9b"
+   },
+   {
+    "fact": "rule:return-home-two-years.eligibility_restriction",
+    "claim": "eligibility restriction for rule:return-home-two-years",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Commit to returning to your home country (country of award) for at least two years after your scholarship ends.",
+    "applies_to": {
+     "note": "You must commit to returning to your home country (country of award) for at least two years after your scholarship ends.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Chevening Scholarships",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-16",
+    "snapshot_id": "www-chevening-org-resource-hub-guidance-eligibility-cab34b9b"
+   },
+   {
+    "fact": "rule:undergraduate-degree.eligibility_restriction",
+    "claim": "eligibility restriction for rule:undergraduate-degree",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Hold an undergraduate degree that qualifies you for a UK master’s programme. You must have finished your undergraduate studies at least two years before our application deadline, even if you have not yet received your certificate. However, you will need to have your certificate by the time of your interview.",
+    "applies_to": {
+     "note": "You must hold an undergraduate degree that qualifies you for a UK master's programme.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Chevening Scholarships",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-18",
+    "snapshot_id": "www-chevening-org-resource-hub-guidance-eligibility-cab34b9b"
+   },
+   {
+    "fact": "rule:undergraduate-completion-two-years.eligibility_restriction",
+    "claim": "eligibility restriction for rule:undergraduate-completion-two-years",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Hold an undergraduate degree that qualifies you for a UK master’s programme. You must have finished your undergraduate studies at least two years before our application deadline, even if you have not yet received your certificate. However, you will need to have your certificate by the time of your interview.",
+    "applies_to": {
+     "note": "You must have finished your undergraduate studies at least two years before the application deadline, even if you have not yet received your certificate.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Chevening Scholarships",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-18",
+    "snapshot_id": "www-chevening-org-resource-hub-guidance-eligibility-cab34b9b"
+   },
+   {
+    "fact": "rule:undergraduate-certificate-by-interview.eligibility_restriction",
+    "claim": "eligibility restriction for rule:undergraduate-certificate-by-interview",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Hold an undergraduate degree that qualifies you for a UK master’s programme. You must have finished your undergraduate studies at least two years before our application deadline, even if you have not yet received your certificate. However, you will need to have your certificate by the time of your interview.",
+    "applies_to": {
+     "note": "You will need to have your undergraduate certificate by the time of your interview.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Chevening Scholarships",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-18",
+    "snapshot_id": "www-chevening-org-resource-hub-guidance-eligibility-cab34b9b"
+   },
+   {
+    "fact": "rule:three-uk-courses.eligibility_restriction",
+    "claim": "eligibility restriction for rule:three-uk-courses",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Apply to three different and eligible UK university courses. You must have received an unconditional offer from at least one of these course choices by the deadline listed on the application timeline.",
+    "applies_to": {
+     "note": "You must apply to three different and eligible UK university courses.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Chevening Scholarships",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-19",
+    "snapshot_id": "www-chevening-org-resource-hub-guidance-eligibility-cab34b9b"
+   },
+   {
+    "fact": "rule:unconditional-offer-by-deadline.eligibility_restriction",
+    "claim": "eligibility restriction for rule:unconditional-offer-by-deadline",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Apply to three different and eligible UK university courses. You must have received an unconditional offer from at least one of these course choices by the deadline listed on the application timeline.",
+    "applies_to": {
+     "note": "You must have received an unconditional offer from at least one of your three course choices by the deadline listed on the application timeline.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Chevening Scholarships",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-19",
+    "snapshot_id": "www-chevening-org-resource-hub-guidance-eligibility-cab34b9b"
+   },
+   {
+    "fact": "rule:british-citizenship-exclusion.eligibility_restriction",
+    "claim": "eligibility restriction for rule:british-citizenship-exclusion",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Hold British or dual British citizenship (unless you are a citizen of a British Overseas Territory or hold BN(O) and are applying from Hong Kong).",
+    "applies_to": {
+     "note": "You are not eligible if you hold British or dual British citizenship, unless you are a citizen of a British Overseas Territory or hold BN(O) and are applying from Hong Kong.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Chevening Scholarships",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-20",
+    "snapshot_id": "www-chevening-org-resource-hub-guidance-eligibility-cab34b9b"
+   },
+   {
+    "fact": "rule:refugee-status-exclusion.eligibility_restriction",
+    "claim": "eligibility restriction for rule:refugee-status-exclusion",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Hold refugee status in a country not eligible for Chevening. However, if you are a citizen of an eligible country and hold refugee status in another eligible country, you are eligible for a scholarship.",
+    "applies_to": {
+     "note": "You are not eligible if you hold refugee status in a country not eligible for Chevening; however, a citizen of an eligible country who holds refugee status in another eligible country is eligible.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Chevening Scholarships",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-21",
+    "snapshot_id": "www-chevening-org-resource-hub-guidance-eligibility-cab34b9b"
+   },
+   {
+    "fact": "rule:uk-residence-exclusion.eligibility_restriction",
+    "claim": "eligibility restriction for rule:uk-residence-exclusion",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Are resident in the UK at the time of application (excluding the British Overseas Territories).",
+    "applies_to": {
+     "note": "You are not eligible if you are resident in the UK at the time of application (excluding the British Overseas Territories).",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Chevening Scholarships",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-22",
+    "snapshot_id": "www-chevening-org-resource-hub-guidance-eligibility-cab34b9b"
+   },
+   {
+    "fact": "rule:british-council-contract-exclusion.eligibility_restriction",
+    "claim": "eligibility restriction for rule:british-council-contract-exclusion",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Are an employee, an immediate relative* of an employee, or a former employee (within the last two years, from the opening of Chevening applications) of a government department, the British Council, a partner UK university, or any of their wholly owned subsidiaries. Individuals contracted to work on any British Council programme or project, and their relatives, are ineligible.",
+    "applies_to": {
+     "note": "Individuals contracted to work on any British Council programme or project, and their relatives, are ineligible.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Chevening Scholarships",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-23",
+    "snapshot_id": "www-chevening-org-resource-hub-guidance-eligibility-cab34b9b"
+   },
+   {
+    "fact": "rule:second-masters-allowed.eligibility_restriction",
+    "claim": "eligibility restriction for rule:second-masters-allowed",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Please note that having a master’s degree does not prevent you from applying for a second master’s degree in the UK.",
+    "applies_to": {
+     "note": "Having a master's degree does not prevent you from applying for a second master's degree in the UK.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Chevening Scholarships",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-25",
+    "snapshot_id": "www-chevening-org-resource-hub-guidance-eligibility-cab34b9b"
+   },
+   {
+    "fact": "rule:immediate-relative-definition.eligibility_restriction",
+    "claim": "eligibility restriction for rule:immediate-relative-definition",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "*Immediate relatives are defined as parents or step-parents, siblings or step-siblings, children or step-children, spouse, civil partner or unmarried (where the couple have been in a relationship akin to marriage or civil partnership for at least two years).",
+    "applies_to": {
+     "note": "Immediate relatives are defined as parents or step-parents, siblings or step-siblings, children or step-children, spouse, civil partner, or an unmarried person where the couple have been in a relationship akin to marriage or civil partnership for at least two years.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Chevening Scholarships",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-26",
+    "snapshot_id": "www-chevening-org-resource-hub-guidance-eligibility-cab34b9b"
+   }
+  ],
+  "omissions": [
+   {
+    "fact": "component:tuition-fees.conditions",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:tuition-fees.coverage",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:tuition-fees.amount",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:economy-travel.conditions",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:economy-travel.amount",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:arrival-allowance.conditions",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:arrival-allowance.coverage",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:arrival-allowance.amount",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:entry-clearance-cost.conditions",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:entry-clearance-cost.coverage",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:entry-clearance-cost.amount",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:departure-allowance.conditions",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:departure-allowance.coverage",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:departure-allowance.amount",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:tb-testing-contribution.coverage",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:tb-testing-contribution.amount",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:travel-top-up-allowance.conditions",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:travel-top-up-allowance.coverage",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:travel-top-up-allowance.amount",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:monthly-living-allowance.amount",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "round:scholarship-application.intake",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "round:scholarship-application.deadline",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   }
+  ],
+  "checked_at": "2026-12-23T14:33:40.404897Z",
+  "facts_hash": "580723bd79183e97d1f7ace285149da36a6548f1ff79ffee1949869a57c9320c",
+  "content_hash": "8b345ea9492741970d10e31534dc760306dfc80fff38537ca55ed9312c7c26cc",
+  "opportunity_id": "chevening-scholarships",
+  "policy_version": "s01.publication.12",
+  "snapshot_hashes": {
+   "www-chevening-org-scholarships-0ba84773": "fe7fcd0b33a0eaebfcd6908221a7df3d2b720543a9205dc50720e4a4627400f9",
+   "www-chevening-org-resource-hub-guidance-eligibility-cab34b9b": "411601ea09c1401a287c36c72fc007a44a3aa63cad5ba0d95509412366542fe4",
+   "www-chevening-org-faqs-what-does-a-chevening-scholarship-cover-7ebcf96b": "c129a277d95ef4e4db5679f57215b2d75d3cb90d925e5d1c5a41ece7e6c59a42"
+  }
+ },
+ "sources": [
+  {
+   "id": "www-chevening-org-faqs-what-does-a-chevening-scholarship-cover-7ebcf96b",
+   "url": "https://www.chevening.org/faqs/what-does-a-chevening-scholarship-cover/",
+   "response_status": 200,
+   "retrieved_at": "2026-12-23T12:22:02Z",
+   "parser_version": "html-text/3",
+   "text_sha256": "7ebcf96b10c347f3657383fa37eeeaa6a9706b239f8da425c9295c9ff8928aed",
+   "fingerprint": "c129a277d95ef4e4db5679f57215b2d75d3cb90d925e5d1c5a41ece7e6c59a42"
+  },
+  {
+   "id": "www-chevening-org-resource-hub-guidance-eligibility-cab34b9b",
+   "url": "https://www.chevening.org/resource-hub/guidance/eligibility/",
+   "response_status": 200,
+   "retrieved_at": "2026-12-23T12:22:10Z",
+   "parser_version": "html-text/3",
+   "text_sha256": "cab34b9b9ef4275f14fd33ec86d2ce90be0ddd96943407ab3453cd4dba8b1441",
+   "fingerprint": "411601ea09c1401a287c36c72fc007a44a3aa63cad5ba0d95509412366542fe4"
+  },
+  {
+   "id": "www-chevening-org-scholarships-0ba84773",
+   "url": "https://www.chevening.org/scholarships/",
+   "response_status": 200,
+   "retrieved_at": "2026-12-23T12:21:55Z",
+   "parser_version": "html-text/3",
+   "text_sha256": "0ba84773c6b68c530ca77ff0235918e14ede693d6a590602798f9b3dd767fbfd",
+   "fingerprint": "fe7fcd0b33a0eaebfcd6908221a7df3d2b720543a9205dc50720e4a4627400f9"
+  }
+ ]
+}

@@ -1,0 +1,1452 @@
+{
+ "record": {
+  "id": "chile-agcid-horizontal-cooperation-scholarships",
+  "links": {
+   "portal_url": "https://www.agcid.gob.cl/index.php/becas/becas-para-extranjeros",
+   "summary_url": "https://www.agcid.gob.cl/index.php/becas/becas-para-extranjeros",
+   "requirements_url": "https://www.agcid.gob.cl/index.php/becas/becas-para-extranjeros"
+  },
+  "funder": "Chilean Agency for International Development Cooperation (AGCID)",
+  "rounds": [
+   {
+    "id": "annual-call",
+    "label": "Convocatoria anual",
+    "route": "presentar su candidatura ante el Punto Focal de su país de origen",
+    "intake": null
+   }
+  ],
+  "summary": "This scholarship is for professionals from a listed set of Latin American and Caribbean countries, including CARICOM member states, to undertake master's study in Chile. It provides financing for tuition and titling costs, medical insurance with coverage in Chile, and a monthly stipend for accommodation, transport, food and personal expenses, while the holder meets the requirements and conditions of the call. It does not cover air travel to or from Chile or student visa costs.",
+  "evidence": [
+   {
+    "id": "ev-1",
+    "url": "https://www.agcid.gob.cl/index.php/becas/becas-para-extranjeros",
+    "passage": "El programa es dirigido a profesionales de: Argentina, Bolivia, Brasil, Costa Rica, Cuba, Ecuador, El Salvador, Guatemala, Haití, Honduras, República Dominicana, Panamá, Paraguay, Uruguay; y de los países miembros de CARICOM: Antigua y Barbuda, Bahamas, Barbados, Belice, Dominica, Granada, Guyana, Jamaica, Montserrat, Santa Lucía, San Cristóbal y Nieves, San Vicente y las Granadinas, Surinam y Trinidad y Tobago.\nAl momento de postular, se debe contar con toda la documentación y requisitos señalados en la convocatoria, con especial énfasis en la acreditación del grado académico y/o título profesional, y la carta de aceptación definitiva por parte de la universidad receptora en Chile. Las personas postulantes de países que no sean de habla hispana, deberán acreditar dominio del idioma español, ya que la beca no considera el estudio del idioma o de módulos de nivelación del mismo.\nLa beca es dirigida principalmente a profesionales que se desempeñen en el sector público, instituciones de la educación superior y organismos no gubernamentales en su país de origen, y que cuenten con experiencia laboral previa en el ámbito temático al cual quieren acceder a una formación académica conducente al grado de magíster.\nSon admisibles para esta beca exclusivamente los programas de magíster que aparecen en el listado que se publica anexo en la convocatoria, priorizando los programas presenciales y/o híbridos. No se financian MBA y especializaciones médicas.\nLa beca y sus beneficios son exclusivos para el titular de la beca, que incluyen el financiamiento del arancel y costos de titulación, seguro médico con cobertura en el territorio nacional, un estipendio mensual para alojamiento, transporte, alimentación y gastos personales, entre otros beneficios, mientras se cumplan los requisitos y exigencias estipuladas en la convocatoria.\nLa beca no incluye el financiamiento de pasajes para el traslado a Chile y la ciudad donde realizarán los estudios, y tampoco para el retorno al país de origen. Tampoco incluye los gastos para la tramitación de la visa de estudiante para la residencia temporal en Chile.",
+    "retrieved_at": "2026-12-23T12:34:54Z"
+   },
+   {
+    "id": "ev-2",
+    "url": "https://www.agcid.gob.cl/index.php/becas/becas-para-extranjeros",
+    "passage": "Programa de Becas República de Chile para estudios de Magíster",
+    "retrieved_at": "2026-12-23T12:34:54Z"
+   },
+   {
+    "id": "ev-3",
+    "url": "https://www.agcid.gob.cl/index.php/becas/becas-para-extranjeros",
+    "passage": "La beca y sus beneficios son exclusivos para el titular de la beca, que incluyen el financiamiento del arancel y costos de titulación, seguro médico con cobertura en el territorio nacional, un estipendio mensual para alojamiento, transporte, alimentación y gastos personales, entre otros beneficios, mientras se cumplan los requisitos y exigencias estipuladas en la convocatoria.",
+    "retrieved_at": "2026-12-23T12:34:54Z"
+   },
+   {
+    "id": "ev-4",
+    "url": "https://www.agcid.gob.cl/index.php/becas/becas-para-extranjeros",
+    "passage": "La convocatoria anual del programa se publica en el mes de junio y su postulación se extiende hasta noviembre de cada año. Esto, de no presentarse contingencias sanitarias o similares que puedan afectar su regularidad.",
+    "retrieved_at": "2026-12-23T12:34:54Z"
+   },
+   {
+    "id": "ev-5",
+    "url": "https://www.agcid.gob.cl/index.php/becas/becas-para-extranjeros",
+    "passage": "Las personas interesadas deben presentar su candidatura ante el Punto Focal de su país de origen, cuyos datos de contacto se encuentran en el anexo que se publica adjunto en cada convocatoria.",
+    "retrieved_at": "2026-12-23T12:34:54Z"
+   },
+   {
+    "id": "ev-6",
+    "url": "https://www.agcid.gob.cl/index.php/becas/becas-para-extranjeros",
+    "passage": "El programa es dirigido a profesionales de: Argentina, Bolivia, Brasil, Costa Rica, Cuba, Ecuador, El Salvador, Guatemala, Haití, Honduras, República Dominicana, Panamá, Paraguay, Uruguay; y de los países miembros de CARICOM: Antigua y Barbuda, Bahamas, Barbados, Belice, Dominica, Granada, Guyana, Jamaica, Montserrat, Santa Lucía, San Cristóbal y Nieves, San Vicente y las Granadinas, Surinam y Trinidad y Tobago.",
+    "retrieved_at": "2026-12-23T12:34:54Z"
+   },
+   {
+    "id": "ev-7",
+    "url": "https://www.agcid.gob.cl/index.php/becas/becas-para-extranjeros",
+    "passage": "Son admisibles para esta beca exclusivamente los programas de magíster que aparecen en el listado que se publica anexo en la convocatoria, priorizando los programas presenciales y/o híbridos. No se financian MBA y especializaciones médicas.",
+    "retrieved_at": "2026-12-23T12:34:54Z"
+   },
+   {
+    "id": "ev-8",
+    "url": "https://www.agcid.gob.cl/index.php/becas/becas-para-extranjeros",
+    "passage": "Al momento de postular, se debe contar con toda la documentación y requisitos señalados en la convocatoria, con especial énfasis en la acreditación del grado académico y/o título profesional, y la carta de aceptación definitiva por parte de la universidad receptora en Chile. Las personas postulantes de países que no sean de habla hispana, deberán acreditar dominio del idioma español, ya que la beca no considera el estudio del idioma o de módulos de nivelación del mismo.",
+    "retrieved_at": "2026-12-23T12:34:54Z"
+   },
+   {
+    "id": "ev-9",
+    "url": "https://www.agcid.gob.cl/index.php/becas/becas-para-extranjeros",
+    "passage": "La beca es dirigida principalmente a profesionales que se desempeñen en el sector público, instituciones de la educación superior y organismos no gubernamentales en su país de origen, y que cuenten con experiencia laboral previa en el ámbito temático al cual quieren acceder a una formación académica conducente al grado de magíster.",
+    "retrieved_at": "2026-12-23T12:34:54Z"
+   },
+   {
+    "id": "ev-10",
+    "url": "https://www.agcid.gob.cl/index.php/becas/becas-para-extranjeros",
+    "passage": "Las personas interesadas deben presentar su candidatura ante el Punto Focal de su país de origen, cuyos datos de contacto se encuentran en el anexo que se publica adjunto en cada convocatoria.\nEs importante señalar que AGCID no recibe postulaciones individuales ni directas, solo se consideran admisibles las postulaciones que son oficializadas por parte del Punto Focal de cada país, no existiendo cupos preestablecidos por país.",
+    "retrieved_at": "2026-12-23T12:34:54Z"
+   }
+  ],
+  "programmes": [
+   {
+    "id": "taught-master",
+    "name": "Master's study (Magíster)",
+    "country": "CL",
+    "institution": null,
+    "degree_level": "taught_master",
+    "duration_years": null,
+    "research_component": null
+   },
+   {
+    "id": "research-master",
+    "name": "Master's study (Magíster)",
+    "country": "CL",
+    "institution": null,
+    "degree_level": "research_master",
+    "duration_years": null,
+    "research_component": null
+   }
+  ],
+  "scheme_name": "Chile AGCID Horizontal Cooperation Scholarships",
+  "destinations": [
+   "CL"
+  ],
+  "eligibility_rules": [
+   {
+    "id": "listed-nationalities",
+    "kind": "nationality",
+    "blocking": true,
+    "requirement": "Applicant must be a professional from one of the following countries: Argentina, Bolivia, Brazil, Costa Rica, Cuba, Ecuador, El Salvador, Guatemala, Haiti, Honduras, Dominican Republic, Panama, Paraguay or Uruguay; or from a CARICOM member country: Antigua and Barbuda, Bahamas, Barbados, Belize, Dominica, Grenada, Guyana, Jamaica, Montserrat, Saint Lucia, Saint Kitts and Nevis, Saint Vincent and the Grenadines, Suriname or Trinidad and Tobago.",
+    "evidence_refs": [
+     "ev-6"
+    ]
+   },
+   {
+    "id": "master-level-only",
+    "kind": "degree_level",
+    "blocking": true,
+    "requirement": "Only master's (magíster) programmes are admissible.",
+    "evidence_refs": [
+     "ev-7"
+    ]
+   },
+   {
+    "id": "application-documentation",
+    "kind": "other",
+    "blocking": true,
+    "requirement": "At the time of application, the applicant must have all documentation and meet all requirements set out in the call.",
+    "evidence_refs": [
+     "ev-8"
+    ]
+   },
+   {
+    "id": "degree-accreditation",
+    "kind": "degree_status",
+    "blocking": true,
+    "requirement": "Applicant must accredit an academic degree and/or professional title.",
+    "evidence_refs": [
+     "ev-8"
+    ]
+   },
+   {
+    "id": "definitive-acceptance",
+    "kind": "other",
+    "blocking": true,
+    "requirement": "Applicant must have a definitive acceptance letter from the receiving university in Chile.",
+    "evidence_refs": [
+     "ev-8"
+    ]
+   },
+   {
+    "id": "spanish-proficiency",
+    "kind": "other",
+    "blocking": true,
+    "requirement": "Applicants from countries that are not Spanish-speaking must prove proficiency in Spanish.",
+    "evidence_refs": [
+     "ev-8"
+    ]
+   },
+   {
+    "id": "no-language-study-funding",
+    "kind": "other",
+    "blocking": false,
+    "requirement": "The scholarship does not cover Spanish-language study or leveling modules.",
+    "evidence_refs": [
+     "ev-8"
+    ]
+   },
+   {
+    "id": "public-sector-ngo-experience-preference",
+    "kind": "other",
+    "blocking": false,
+    "requirement": "The scholarship is aimed primarily at professionals working in the public sector, higher-education institutions or NGOs in their home country, with prior work experience in the thematic area of the intended master's programme.",
+    "evidence_refs": [
+     "ev-9"
+    ]
+   },
+   {
+    "id": "listed-master-programmes",
+    "kind": "other",
+    "blocking": true,
+    "requirement": "Only master's programmes on the list published with the call are admissible.",
+    "evidence_refs": [
+     "ev-7"
+    ]
+   },
+   {
+    "id": "in-person-hybrid-preference",
+    "kind": "other",
+    "blocking": false,
+    "requirement": "In-person and/or hybrid programmes are prioritized.",
+    "evidence_refs": [
+     "ev-7"
+    ]
+   },
+   {
+    "id": "mba-medical-excluded",
+    "kind": "other",
+    "blocking": true,
+    "requirement": "MBA programmes and medical specializations are not funded.",
+    "evidence_refs": [
+     "ev-7"
+    ]
+   },
+   {
+    "id": "punto-focal-application",
+    "kind": "other",
+    "blocking": true,
+    "requirement": "The application must be submitted to the applicant's country Punto Focal and officialized by it; AGCID does not accept individual or direct applications.",
+    "evidence_refs": [
+     "ev-10"
+    ]
+   }
+  ],
+  "last_retrieved_at": "2026-12-23T12:34:54Z",
+  "funding_components": [
+   {
+    "id": "tuition-and-titling",
+    "kind": "tuition",
+    "amount": null,
+    "period": null,
+    "status": "specified",
+    "currency": null,
+    "conditions": [
+     "Exclusive to the scholarship holder.",
+     "Continues while the requirements and conditions of the call are met."
+    ],
+    "description": "Covers tuition fees (arancel) and degree/titling costs (costos de titulación).",
+    "relationship": "tuition_reduction",
+    "evidence_refs": [
+     "ev-3"
+    ]
+   },
+   {
+    "id": "monthly-stipend",
+    "kind": "living_support",
+    "amount": null,
+    "period": "mensual",
+    "status": "specified",
+    "currency": null,
+    "conditions": [
+     "Paid monthly.",
+     "Exclusive to the scholarship holder.",
+     "Continues while the requirements and conditions of the call are met."
+    ],
+    "description": "Monthly stipend for accommodation, transport, food and personal expenses.",
+    "relationship": "grant",
+    "evidence_refs": [
+     "ev-3"
+    ]
+   },
+   {
+    "id": "medical-insurance",
+    "kind": "insurance",
+    "amount": null,
+    "period": null,
+    "status": "specified",
+    "currency": null,
+    "conditions": [
+     "Exclusive to the scholarship holder.",
+     "Continues while the requirements and conditions of the call are met."
+    ],
+    "description": "Medical insurance with coverage in the national territory.",
+    "relationship": "grant",
+    "evidence_refs": [
+     "ev-3"
+    ]
+   }
+  ]
+ },
+ "report": {
+  "facts": {
+   "facts": [
+    {
+     "kind": "summary",
+     "state": "stated",
+     "value": "This scholarship is for professionals from a listed set of Latin American and Caribbean countries, including CARICOM member states, to undertake master's study in Chile. It provides financing for tuition and titling costs, medical insurance with coverage in Chile, and a monthly stipend for accommodation, transport, food and personal expenses, while the holder meets the requirements and conditions of the call. It does not cover air travel to or from Chile or student visa costs.",
+     "reason": null,
+     "subject": "record",
+     "readings": [
+      {
+       "value": "This scholarship is for professionals from a listed set of Latin American and Caribbean countries, including CARICOM member states, to undertake master's study in Chile. It provides financing for tuition and titling costs, medical insurance with coverage in Chile, and a monthly stipend for accommodation, transport, food and personal expenses, while the holder meets the requirements and conditions of the call. It does not cover air travel to or from Chile or student visa costs.",
+       "excerpt": "El programa es dirigido a profesionales de: Argentina, Bolivia, Brasil, Costa Rica, Cuba, Ecuador, El Salvador, Guatemala, Haití, Honduras, República Dominicana, Panamá, Paraguay, Uruguay; y de los países miembros de CARICOM: Antigua y Barbuda, Bahamas, Barbados, Belice, Dominica, Granada, Guyana, Jamaica, Montserrat, Santa Lucía, San Cristóbal y Nieves, San Vicente y las Granadinas, Surinam y Trinidad y Tobago.\nAl momento de postular, se debe contar con toda la documentación y requisitos señalados en la convocatoria, con especial énfasis en la acreditación del grado académico y/o título profesional, y la carta de aceptación definitiva por parte de la universidad receptora en Chile. Las personas postulantes de países que no sean de habla hispana, deberán acreditar dominio del idioma español, ya que la beca no considera el estudio del idioma o de módulos de nivelación del mismo.\nLa beca es dirigida principalmente a profesionales que se desempeñen en el sector público, instituciones de la educación superior y organismos no gubernamentales en su país de origen, y que cuenten con experiencia laboral previa en el ámbito temático al cual quieren acceder a una formación académica conducente al grado de magíster.\nSon admisibles para esta beca exclusivamente los programas de magíster que aparecen en el listado que se publica anexo en la convocatoria, priorizando los programas presenciales y/o híbridos. No se financian MBA y especializaciones médicas.\nLa beca y sus beneficios son exclusivos para el titular de la beca, que incluyen el financiamiento del arancel y costos de titulación, seguro médico con cobertura en el territorio nacional, un estipendio mensual para alojamiento, transporte, alimentación y gastos personales, entre otros beneficios, mientras se cumplan los requisitos y exigencias estipuladas en la convocatoria.\nLa beca no incluye el financiamiento de pasajes para el traslado a Chile y la ciudad donde realizarán los estudios, y tampoco para el retorno al país de origen. Tampoco incluye los gastos para la tramitación de la visa de estudiante para la residencia temporal en Chile.",
+       "evidence_id": "ev-1",
+       "snapshot_id": "www-agcid-gob-cl-index-php-becas-becas-para-extranjeros-f63c3f7f"
+      }
+     ]
+    },
+    {
+     "kind": "programme",
+     "state": "stated",
+     "value": "{\"name\":\"Master's study (Magíster)\",\"degree_level\":\"taught_master\",\"institution\":null,\"country\":\"CL\",\"duration_years\":null,\"research_component\":null}",
+     "reason": null,
+     "subject": "programme:taught-master",
+     "readings": [
+      {
+       "value": "{\"name\":\"Master's study (Magíster)\",\"degree_level\":\"taught_master\",\"institution\":null,\"country\":\"CL\",\"duration_years\":null,\"research_component\":null}",
+       "excerpt": "Programa de Becas República de Chile para estudios de Magíster",
+       "evidence_id": "ev-2",
+       "snapshot_id": "www-agcid-gob-cl-index-php-becas-becas-para-extranjeros-f63c3f7f"
+      }
+     ]
+    },
+    {
+     "kind": "programme",
+     "state": "stated",
+     "value": "{\"name\":\"Master's study (Magíster)\",\"degree_level\":\"research_master\",\"institution\":null,\"country\":\"CL\",\"duration_years\":null,\"research_component\":null}",
+     "reason": null,
+     "subject": "programme:research-master",
+     "readings": [
+      {
+       "value": "{\"name\":\"Master's study (Magíster)\",\"degree_level\":\"research_master\",\"institution\":null,\"country\":\"CL\",\"duration_years\":null,\"research_component\":null}",
+       "excerpt": "Programa de Becas República de Chile para estudios de Magíster",
+       "evidence_id": "ev-2",
+       "snapshot_id": "www-agcid-gob-cl-index-php-becas-becas-para-extranjeros-f63c3f7f"
+      }
+     ]
+    },
+    {
+     "kind": "description",
+     "state": "stated",
+     "value": "Covers tuition fees (arancel) and degree/titling costs (costos de titulación).",
+     "reason": null,
+     "subject": "component:tuition-and-titling",
+     "readings": [
+      {
+       "value": "Covers tuition fees (arancel) and degree/titling costs (costos de titulación).",
+       "excerpt": "La beca y sus beneficios son exclusivos para el titular de la beca, que incluyen el financiamiento del arancel y costos de titulación, seguro médico con cobertura en el territorio nacional, un estipendio mensual para alojamiento, transporte, alimentación y gastos personales, entre otros beneficios, mientras se cumplan los requisitos y exigencias estipuladas en la convocatoria.",
+       "evidence_id": "ev-3",
+       "snapshot_id": "www-agcid-gob-cl-index-php-becas-becas-para-extranjeros-f63c3f7f"
+      }
+     ]
+    },
+    {
+     "kind": "conditions",
+     "state": "stated",
+     "value": "Exclusive to the scholarship holder.\nContinues while the requirements and conditions of the call are met.",
+     "reason": null,
+     "subject": "component:tuition-and-titling",
+     "readings": [
+      {
+       "value": "Exclusive to the scholarship holder.\nContinues while the requirements and conditions of the call are met.",
+       "excerpt": "La beca y sus beneficios son exclusivos para el titular de la beca, que incluyen el financiamiento del arancel y costos de titulación, seguro médico con cobertura en el territorio nacional, un estipendio mensual para alojamiento, transporte, alimentación y gastos personales, entre otros beneficios, mientras se cumplan los requisitos y exigencias estipuladas en la convocatoria.",
+       "evidence_id": "ev-3",
+       "snapshot_id": "www-agcid-gob-cl-index-php-becas-becas-para-extranjeros-f63c3f7f"
+      }
+     ]
+    },
+    {
+     "kind": "period",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No period is stated for tuition or titling costs.",
+     "subject": "component:tuition-and-titling",
+     "readings": []
+    },
+    {
+     "kind": "coverage",
+     "state": "unspecified",
+     "value": null,
+     "reason": "The lines do not state that the full, whole or 100% tuition fee is covered.",
+     "subject": "component:tuition-and-titling",
+     "readings": []
+    },
+    {
+     "kind": "amount",
+     "state": "unspecified",
+     "value": null,
+     "reason": "The page does not state a sum for tuition or titling costs.",
+     "subject": "component:tuition-and-titling",
+     "readings": []
+    },
+    {
+     "kind": "currency",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No amount or currency is stated.",
+     "subject": "component:tuition-and-titling",
+     "readings": []
+    },
+    {
+     "kind": "funding_relationship",
+     "state": "stated",
+     "value": "tuition_reduction",
+     "reason": null,
+     "subject": "component:tuition-and-titling",
+     "readings": [
+      {
+       "value": "tuition_reduction",
+       "excerpt": "La beca y sus beneficios son exclusivos para el titular de la beca, que incluyen el financiamiento del arancel y costos de titulación, seguro médico con cobertura en el territorio nacional, un estipendio mensual para alojamiento, transporte, alimentación y gastos personales, entre otros beneficios, mientras se cumplan los requisitos y exigencias estipuladas en la convocatoria.",
+       "evidence_id": "ev-3",
+       "snapshot_id": "www-agcid-gob-cl-index-php-becas-becas-para-extranjeros-f63c3f7f"
+      }
+     ]
+    },
+    {
+     "kind": "rate_year",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No amount is stated, so no rate year is given.",
+     "subject": "component:tuition-and-titling",
+     "readings": []
+    },
+    {
+     "kind": "description",
+     "state": "stated",
+     "value": "Monthly stipend for accommodation, transport, food and personal expenses.",
+     "reason": null,
+     "subject": "component:monthly-stipend",
+     "readings": [
+      {
+       "value": "Monthly stipend for accommodation, transport, food and personal expenses.",
+       "excerpt": "La beca y sus beneficios son exclusivos para el titular de la beca, que incluyen el financiamiento del arancel y costos de titulación, seguro médico con cobertura en el territorio nacional, un estipendio mensual para alojamiento, transporte, alimentación y gastos personales, entre otros beneficios, mientras se cumplan los requisitos y exigencias estipuladas en la convocatoria.",
+       "evidence_id": "ev-3",
+       "snapshot_id": "www-agcid-gob-cl-index-php-becas-becas-para-extranjeros-f63c3f7f"
+      }
+     ]
+    },
+    {
+     "kind": "conditions",
+     "state": "stated",
+     "value": "Paid monthly.\nExclusive to the scholarship holder.\nContinues while the requirements and conditions of the call are met.",
+     "reason": null,
+     "subject": "component:monthly-stipend",
+     "readings": [
+      {
+       "value": "Paid monthly.\nExclusive to the scholarship holder.\nContinues while the requirements and conditions of the call are met.",
+       "excerpt": "La beca y sus beneficios son exclusivos para el titular de la beca, que incluyen el financiamiento del arancel y costos de titulación, seguro médico con cobertura en el territorio nacional, un estipendio mensual para alojamiento, transporte, alimentación y gastos personales, entre otros beneficios, mientras se cumplan los requisitos y exigencias estipuladas en la convocatoria.",
+       "evidence_id": "ev-3",
+       "snapshot_id": "www-agcid-gob-cl-index-php-becas-becas-para-extranjeros-f63c3f7f"
+      }
+     ]
+    },
+    {
+     "kind": "period",
+     "state": "stated",
+     "value": "mensual",
+     "reason": null,
+     "subject": "component:monthly-stipend",
+     "readings": [
+      {
+       "value": "mensual",
+       "excerpt": "La beca y sus beneficios son exclusivos para el titular de la beca, que incluyen el financiamiento del arancel y costos de titulación, seguro médico con cobertura en el territorio nacional, un estipendio mensual para alojamiento, transporte, alimentación y gastos personales, entre otros beneficios, mientras se cumplan los requisitos y exigencias estipuladas en la convocatoria.",
+       "evidence_id": "ev-3",
+       "snapshot_id": "www-agcid-gob-cl-index-php-becas-becas-para-extranjeros-f63c3f7f"
+      }
+     ]
+    },
+    {
+     "kind": "coverage",
+     "state": "stated",
+     "value": "living costs",
+     "reason": null,
+     "subject": "component:monthly-stipend",
+     "readings": [
+      {
+       "value": "living costs",
+       "excerpt": "La beca y sus beneficios son exclusivos para el titular de la beca, que incluyen el financiamiento del arancel y costos de titulación, seguro médico con cobertura en el territorio nacional, un estipendio mensual para alojamiento, transporte, alimentación y gastos personales, entre otros beneficios, mientras se cumplan los requisitos y exigencias estipuladas en la convocatoria.",
+       "evidence_id": "ev-3",
+       "snapshot_id": "www-agcid-gob-cl-index-php-becas-becas-para-extranjeros-f63c3f7f"
+      }
+     ]
+    },
+    {
+     "kind": "amount",
+     "state": "unspecified",
+     "value": null,
+     "reason": "The page states a monthly stipend but gives no sum.",
+     "subject": "component:monthly-stipend",
+     "readings": []
+    },
+    {
+     "kind": "currency",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No amount or currency is stated.",
+     "subject": "component:monthly-stipend",
+     "readings": []
+    },
+    {
+     "kind": "funding_relationship",
+     "state": "stated",
+     "value": "grant",
+     "reason": null,
+     "subject": "component:monthly-stipend",
+     "readings": [
+      {
+       "value": "grant",
+       "excerpt": "La beca y sus beneficios son exclusivos para el titular de la beca, que incluyen el financiamiento del arancel y costos de titulación, seguro médico con cobertura en el territorio nacional, un estipendio mensual para alojamiento, transporte, alimentación y gastos personales, entre otros beneficios, mientras se cumplan los requisitos y exigencias estipuladas en la convocatoria.",
+       "evidence_id": "ev-3",
+       "snapshot_id": "www-agcid-gob-cl-index-php-becas-becas-para-extranjeros-f63c3f7f"
+      }
+     ]
+    },
+    {
+     "kind": "rate_year",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No amount is stated, so no rate year is given.",
+     "subject": "component:monthly-stipend",
+     "readings": []
+    },
+    {
+     "kind": "description",
+     "state": "stated",
+     "value": "Medical insurance with coverage in the national territory.",
+     "reason": null,
+     "subject": "component:medical-insurance",
+     "readings": [
+      {
+       "value": "Medical insurance with coverage in the national territory.",
+       "excerpt": "La beca y sus beneficios son exclusivos para el titular de la beca, que incluyen el financiamiento del arancel y costos de titulación, seguro médico con cobertura en el territorio nacional, un estipendio mensual para alojamiento, transporte, alimentación y gastos personales, entre otros beneficios, mientras se cumplan los requisitos y exigencias estipuladas en la convocatoria.",
+       "evidence_id": "ev-3",
+       "snapshot_id": "www-agcid-gob-cl-index-php-becas-becas-para-extranjeros-f63c3f7f"
+      }
+     ]
+    },
+    {
+     "kind": "conditions",
+     "state": "stated",
+     "value": "Exclusive to the scholarship holder.\nContinues while the requirements and conditions of the call are met.",
+     "reason": null,
+     "subject": "component:medical-insurance",
+     "readings": [
+      {
+       "value": "Exclusive to the scholarship holder.\nContinues while the requirements and conditions of the call are met.",
+       "excerpt": "La beca y sus beneficios son exclusivos para el titular de la beca, que incluyen el financiamiento del arancel y costos de titulación, seguro médico con cobertura en el territorio nacional, un estipendio mensual para alojamiento, transporte, alimentación y gastos personales, entre otros beneficios, mientras se cumplan los requisitos y exigencias estipuladas en la convocatoria.",
+       "evidence_id": "ev-3",
+       "snapshot_id": "www-agcid-gob-cl-index-php-becas-becas-para-extranjeros-f63c3f7f"
+      }
+     ]
+    },
+    {
+     "kind": "period",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No period is stated for the insurance.",
+     "subject": "component:medical-insurance",
+     "readings": []
+    },
+    {
+     "kind": "coverage",
+     "state": "unspecified",
+     "value": null,
+     "reason": "The coverage value is only used for full tuition, living costs or flights.",
+     "subject": "component:medical-insurance",
+     "readings": []
+    },
+    {
+     "kind": "amount",
+     "state": "unspecified",
+     "value": null,
+     "reason": "The page does not state a sum for the insurance.",
+     "subject": "component:medical-insurance",
+     "readings": []
+    },
+    {
+     "kind": "currency",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No amount or currency is stated.",
+     "subject": "component:medical-insurance",
+     "readings": []
+    },
+    {
+     "kind": "funding_relationship",
+     "state": "stated",
+     "value": "grant",
+     "reason": null,
+     "subject": "component:medical-insurance",
+     "readings": [
+      {
+       "value": "grant",
+       "excerpt": "La beca y sus beneficios son exclusivos para el titular de la beca, que incluyen el financiamiento del arancel y costos de titulación, seguro médico con cobertura en el territorio nacional, un estipendio mensual para alojamiento, transporte, alimentación y gastos personales, entre otros beneficios, mientras se cumplan los requisitos y exigencias estipuladas en la convocatoria.",
+       "evidence_id": "ev-3",
+       "snapshot_id": "www-agcid-gob-cl-index-php-becas-becas-para-extranjeros-f63c3f7f"
+      }
+     ]
+    },
+    {
+     "kind": "rate_year",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No amount is stated, so no rate year is given.",
+     "subject": "component:medical-insurance",
+     "readings": []
+    },
+    {
+     "kind": "label",
+     "state": "stated",
+     "value": "Convocatoria anual",
+     "reason": null,
+     "subject": "round:annual-call",
+     "readings": [
+      {
+       "value": "Convocatoria anual",
+       "excerpt": "La convocatoria anual del programa se publica en el mes de junio y su postulación se extiende hasta noviembre de cada año. Esto, de no presentarse contingencias sanitarias o similares que puedan afectar su regularidad.",
+       "evidence_id": "ev-4",
+       "snapshot_id": "www-agcid-gob-cl-index-php-becas-becas-para-extranjeros-f63c3f7f"
+      }
+     ]
+    },
+    {
+     "kind": "intake",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No intake or study-start date is stated; the page only describes an annual call.",
+     "subject": "round:annual-call",
+     "readings": []
+    },
+    {
+     "kind": "application_route",
+     "state": "stated",
+     "value": "presentar su candidatura ante el Punto Focal de su país de origen",
+     "reason": null,
+     "subject": "round:annual-call",
+     "readings": [
+      {
+       "value": "presentar su candidatura ante el Punto Focal de su país de origen",
+       "excerpt": "Las personas interesadas deben presentar su candidatura ante el Punto Focal de su país de origen, cuyos datos de contacto se encuentran en el anexo que se publica adjunto en cada convocatoria.",
+       "evidence_id": "ev-5",
+       "snapshot_id": "www-agcid-gob-cl-index-php-becas-becas-para-extranjeros-f63c3f7f"
+      }
+     ]
+    },
+    {
+     "kind": "deadline",
+     "state": "stated",
+     "value": "noviembre de cada año",
+     "reason": null,
+     "subject": "round:annual-call",
+     "readings": [
+      {
+       "value": "noviembre de cada año",
+       "excerpt": "La convocatoria anual del programa se publica en el mes de junio y su postulación se extiende hasta noviembre de cada año. Esto, de no presentarse contingencias sanitarias o similares que puedan afectar su regularidad.",
+       "evidence_id": "ev-4",
+       "snapshot_id": "www-agcid-gob-cl-index-php-becas-becas-para-extranjeros-f63c3f7f"
+      }
+     ]
+    },
+    {
+     "kind": "stage",
+     "state": "stated",
+     "value": "scholarship",
+     "reason": null,
+     "subject": "round:annual-call",
+     "readings": [
+      {
+       "value": "scholarship",
+       "excerpt": "La convocatoria anual del programa se publica en el mes de junio y su postulación se extiende hasta noviembre de cada año. Esto, de no presentarse contingencias sanitarias o similares que puedan afectar su regularidad.",
+       "evidence_id": "ev-4",
+       "snapshot_id": "www-agcid-gob-cl-index-php-becas-becas-para-extranjeros-f63c3f7f"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Applicant must be a professional from one of the following countries: Argentina, Bolivia, Brazil, Costa Rica, Cuba, Ecuador, El Salvador, Guatemala, Haiti, Honduras, Dominican Republic, Panama, Paraguay or Uruguay; or from a CARICOM member country: Antigua and Barbuda, Bahamas, Barbados, Belize, Dominica, Grenada, Guyana, Jamaica, Montserrat, Saint Lucia, Saint Kitts and Nevis, Saint Vincent and the Grenadines, Suriname or Trinidad and Tobago.",
+     "reason": null,
+     "subject": "rule:listed-nationalities",
+     "readings": [
+      {
+       "value": "Applicant must be a professional from one of the following countries: Argentina, Bolivia, Brazil, Costa Rica, Cuba, Ecuador, El Salvador, Guatemala, Haiti, Honduras, Dominican Republic, Panama, Paraguay or Uruguay; or from a CARICOM member country: Antigua and Barbuda, Bahamas, Barbados, Belize, Dominica, Grenada, Guyana, Jamaica, Montserrat, Saint Lucia, Saint Kitts and Nevis, Saint Vincent and the Grenadines, Suriname or Trinidad and Tobago.",
+       "excerpt": "El programa es dirigido a profesionales de: Argentina, Bolivia, Brasil, Costa Rica, Cuba, Ecuador, El Salvador, Guatemala, Haití, Honduras, República Dominicana, Panamá, Paraguay, Uruguay; y de los países miembros de CARICOM: Antigua y Barbuda, Bahamas, Barbados, Belice, Dominica, Granada, Guyana, Jamaica, Montserrat, Santa Lucía, San Cristóbal y Nieves, San Vicente y las Granadinas, Surinam y Trinidad y Tobago.",
+       "evidence_id": "ev-6",
+       "snapshot_id": "www-agcid-gob-cl-index-php-becas-becas-para-extranjeros-f63c3f7f"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Only master's (magíster) programmes are admissible.",
+     "reason": null,
+     "subject": "rule:master-level-only",
+     "readings": [
+      {
+       "value": "Only master's (magíster) programmes are admissible.",
+       "excerpt": "Son admisibles para esta beca exclusivamente los programas de magíster que aparecen en el listado que se publica anexo en la convocatoria, priorizando los programas presenciales y/o híbridos. No se financian MBA y especializaciones médicas.",
+       "evidence_id": "ev-7",
+       "snapshot_id": "www-agcid-gob-cl-index-php-becas-becas-para-extranjeros-f63c3f7f"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "At the time of application, the applicant must have all documentation and meet all requirements set out in the call.",
+     "reason": null,
+     "subject": "rule:application-documentation",
+     "readings": [
+      {
+       "value": "At the time of application, the applicant must have all documentation and meet all requirements set out in the call.",
+       "excerpt": "Al momento de postular, se debe contar con toda la documentación y requisitos señalados en la convocatoria, con especial énfasis en la acreditación del grado académico y/o título profesional, y la carta de aceptación definitiva por parte de la universidad receptora en Chile. Las personas postulantes de países que no sean de habla hispana, deberán acreditar dominio del idioma español, ya que la beca no considera el estudio del idioma o de módulos de nivelación del mismo.",
+       "evidence_id": "ev-8",
+       "snapshot_id": "www-agcid-gob-cl-index-php-becas-becas-para-extranjeros-f63c3f7f"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Applicant must accredit an academic degree and/or professional title.",
+     "reason": null,
+     "subject": "rule:degree-accreditation",
+     "readings": [
+      {
+       "value": "Applicant must accredit an academic degree and/or professional title.",
+       "excerpt": "Al momento de postular, se debe contar con toda la documentación y requisitos señalados en la convocatoria, con especial énfasis en la acreditación del grado académico y/o título profesional, y la carta de aceptación definitiva por parte de la universidad receptora en Chile. Las personas postulantes de países que no sean de habla hispana, deberán acreditar dominio del idioma español, ya que la beca no considera el estudio del idioma o de módulos de nivelación del mismo.",
+       "evidence_id": "ev-8",
+       "snapshot_id": "www-agcid-gob-cl-index-php-becas-becas-para-extranjeros-f63c3f7f"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Applicant must have a definitive acceptance letter from the receiving university in Chile.",
+     "reason": null,
+     "subject": "rule:definitive-acceptance",
+     "readings": [
+      {
+       "value": "Applicant must have a definitive acceptance letter from the receiving university in Chile.",
+       "excerpt": "Al momento de postular, se debe contar con toda la documentación y requisitos señalados en la convocatoria, con especial énfasis en la acreditación del grado académico y/o título profesional, y la carta de aceptación definitiva por parte de la universidad receptora en Chile. Las personas postulantes de países que no sean de habla hispana, deberán acreditar dominio del idioma español, ya que la beca no considera el estudio del idioma o de módulos de nivelación del mismo.",
+       "evidence_id": "ev-8",
+       "snapshot_id": "www-agcid-gob-cl-index-php-becas-becas-para-extranjeros-f63c3f7f"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Applicants from countries that are not Spanish-speaking must prove proficiency in Spanish.",
+     "reason": null,
+     "subject": "rule:spanish-proficiency",
+     "readings": [
+      {
+       "value": "Applicants from countries that are not Spanish-speaking must prove proficiency in Spanish.",
+       "excerpt": "Al momento de postular, se debe contar con toda la documentación y requisitos señalados en la convocatoria, con especial énfasis en la acreditación del grado académico y/o título profesional, y la carta de aceptación definitiva por parte de la universidad receptora en Chile. Las personas postulantes de países que no sean de habla hispana, deberán acreditar dominio del idioma español, ya que la beca no considera el estudio del idioma o de módulos de nivelación del mismo.",
+       "evidence_id": "ev-8",
+       "snapshot_id": "www-agcid-gob-cl-index-php-becas-becas-para-extranjeros-f63c3f7f"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "The scholarship does not cover Spanish-language study or leveling modules.",
+     "reason": null,
+     "subject": "rule:no-language-study-funding",
+     "readings": [
+      {
+       "value": "The scholarship does not cover Spanish-language study or leveling modules.",
+       "excerpt": "Al momento de postular, se debe contar con toda la documentación y requisitos señalados en la convocatoria, con especial énfasis en la acreditación del grado académico y/o título profesional, y la carta de aceptación definitiva por parte de la universidad receptora en Chile. Las personas postulantes de países que no sean de habla hispana, deberán acreditar dominio del idioma español, ya que la beca no considera el estudio del idioma o de módulos de nivelación del mismo.",
+       "evidence_id": "ev-8",
+       "snapshot_id": "www-agcid-gob-cl-index-php-becas-becas-para-extranjeros-f63c3f7f"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "The scholarship is aimed primarily at professionals working in the public sector, higher-education institutions or NGOs in their home country, with prior work experience in the thematic area of the intended master's programme.",
+     "reason": null,
+     "subject": "rule:public-sector-ngo-experience-preference",
+     "readings": [
+      {
+       "value": "The scholarship is aimed primarily at professionals working in the public sector, higher-education institutions or NGOs in their home country, with prior work experience in the thematic area of the intended master's programme.",
+       "excerpt": "La beca es dirigida principalmente a profesionales que se desempeñen en el sector público, instituciones de la educación superior y organismos no gubernamentales en su país de origen, y que cuenten con experiencia laboral previa en el ámbito temático al cual quieren acceder a una formación académica conducente al grado de magíster.",
+       "evidence_id": "ev-9",
+       "snapshot_id": "www-agcid-gob-cl-index-php-becas-becas-para-extranjeros-f63c3f7f"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Only master's programmes on the list published with the call are admissible.",
+     "reason": null,
+     "subject": "rule:listed-master-programmes",
+     "readings": [
+      {
+       "value": "Only master's programmes on the list published with the call are admissible.",
+       "excerpt": "Son admisibles para esta beca exclusivamente los programas de magíster que aparecen en el listado que se publica anexo en la convocatoria, priorizando los programas presenciales y/o híbridos. No se financian MBA y especializaciones médicas.",
+       "evidence_id": "ev-7",
+       "snapshot_id": "www-agcid-gob-cl-index-php-becas-becas-para-extranjeros-f63c3f7f"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "In-person and/or hybrid programmes are prioritized.",
+     "reason": null,
+     "subject": "rule:in-person-hybrid-preference",
+     "readings": [
+      {
+       "value": "In-person and/or hybrid programmes are prioritized.",
+       "excerpt": "Son admisibles para esta beca exclusivamente los programas de magíster que aparecen en el listado que se publica anexo en la convocatoria, priorizando los programas presenciales y/o híbridos. No se financian MBA y especializaciones médicas.",
+       "evidence_id": "ev-7",
+       "snapshot_id": "www-agcid-gob-cl-index-php-becas-becas-para-extranjeros-f63c3f7f"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "MBA programmes and medical specializations are not funded.",
+     "reason": null,
+     "subject": "rule:mba-medical-excluded",
+     "readings": [
+      {
+       "value": "MBA programmes and medical specializations are not funded.",
+       "excerpt": "Son admisibles para esta beca exclusivamente los programas de magíster que aparecen en el listado que se publica anexo en la convocatoria, priorizando los programas presenciales y/o híbridos. No se financian MBA y especializaciones médicas.",
+       "evidence_id": "ev-7",
+       "snapshot_id": "www-agcid-gob-cl-index-php-becas-becas-para-extranjeros-f63c3f7f"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "The application must be submitted to the applicant's country Punto Focal and officialized by it; AGCID does not accept individual or direct applications.",
+     "reason": null,
+     "subject": "rule:punto-focal-application",
+     "readings": [
+      {
+       "value": "The application must be submitted to the applicant's country Punto Focal and officialized by it; AGCID does not accept individual or direct applications.",
+       "excerpt": "Las personas interesadas deben presentar su candidatura ante el Punto Focal de su país de origen, cuyos datos de contacto se encuentran en el anexo que se publica adjunto en cada convocatoria.\nEs importante señalar que AGCID no recibe postulaciones individuales ni directas, solo se consideran admisibles las postulaciones que son oficializadas por parte del Punto Focal de cada país, no existiendo cupos preestablecidos por país.",
+       "evidence_id": "ev-10",
+       "snapshot_id": "www-agcid-gob-cl-index-php-becas-becas-para-extranjeros-f63c3f7f"
+      }
+     ]
+    }
+   ]
+  },
+  "checks": [
+   {
+    "fact": "record.summary",
+    "claim": "summary for record",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "El programa es dirigido a profesionales de: Argentina, Bolivia, Brasil, Costa Rica, Cuba, Ecuador, El Salvador, Guatemala, Haití, Honduras, República Dominicana, Panamá, Paraguay, Uruguay; y de los países miembros de CARICOM: Antigua y Barbuda, Bahamas, Barbados, Belice, Dominica, Granada, Guyana, Jamaica, Montserrat, Santa Lucía, San Cristóbal y Nieves, San Vicente y las Granadinas, Surinam y Trinidad y Tobago.\nAl momento de postular, se debe contar con toda la documentación y requisitos señalados en la convocatoria, con especial énfasis en la acreditación del grado académico y/o título profesional, y la carta de aceptación definitiva por parte de la universidad receptora en Chile. Las personas postulantes de países que no sean de habla hispana, deberán acreditar dominio del idioma español, ya que la beca no considera el estudio del idioma o de módulos de nivelación del mismo.\nLa beca es dirigida principalmente a profesionales que se desempeñen en el sector público, instituciones de la educación superior y organismos no gubernamentales en su país de origen, y que cuenten con experiencia laboral previa en el ámbito temático al cual quieren acceder a una formación académica conducente al grado de magíster.\nSon admisibles para esta beca exclusivamente los programas de magíster que aparecen en el listado que se publica anexo en la convocatoria, priorizando los programas presenciales y/o híbridos. No se financian MBA y especializaciones médicas.\nLa beca y sus beneficios son exclusivos para el titular de la beca, que incluyen el financiamiento del arancel y costos de titulación, seguro médico con cobertura en el territorio nacional, un estipendio mensual para alojamiento, transporte, alimentación y gastos personales, entre otros beneficios, mientras se cumplan los requisitos y exigencias estipuladas en la convocatoria.\nLa beca no incluye el financiamiento de pasajes para el traslado a Chile y la ciudad donde realizarán los estudios, y tampoco para el retorno al país de origen. Tampoco incluye los gastos para la tramitación de la visa de estudiante para la residencia temporal en Chile.",
+    "applies_to": {
+     "note": "The programme is aimed at professionals from a listed set of Latin American countries and CARICOM member states; at application they must have all documentation and requirements in the call, especially degree/title accreditation and a definitive acceptance letter from the receiving university in Chile, and non-Spanish-speaking applicants must prove Spanish proficiency since language study and leve",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Chile AGCID Horizontal Cooperation Scholarships",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-1",
+    "snapshot_id": "www-agcid-gob-cl-index-php-becas-becas-para-extranjeros-f63c3f7f"
+   },
+   {
+    "fact": "programme:taught-master.programme",
+    "claim": "programme for programme:taught-master",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Programa de Becas República de Chile para estudios de Magíster",
+    "applies_to": {
+     "note": "The heading names the Programme of Scholarships of the Republic of Chile for Magíster studies; the surrounding programme section targets Latin American and CARICOM professionals for master's study in Chile.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Chile AGCID Horizontal Cooperation Scholarships",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-2",
+    "snapshot_id": "www-agcid-gob-cl-index-php-becas-becas-para-extranjeros-f63c3f7f"
+   },
+   {
+    "fact": "programme:research-master.programme",
+    "claim": "programme for programme:research-master",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Programa de Becas República de Chile para estudios de Magíster",
+    "applies_to": {
+     "note": "The heading names the Programme of Scholarships of the Republic of Chile for Magíster studies; the surrounding programme section targets Latin American and CARICOM professionals for master's study in Chile.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Chile AGCID Horizontal Cooperation Scholarships",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-2",
+    "snapshot_id": "www-agcid-gob-cl-index-php-becas-becas-para-extranjeros-f63c3f7f"
+   },
+   {
+    "fact": "component:tuition-and-titling.description",
+    "claim": "description for component:tuition-and-titling",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "La beca y sus beneficios son exclusivos para el titular de la beca, que incluyen el financiamiento del arancel y costos de titulación, seguro médico con cobertura en el territorio nacional, un estipendio mensual para alojamiento, transporte, alimentación y gastos personales, entre otros beneficios, mientras se cumplan los requisitos y exigencias estipuladas en la convocatoria.",
+    "applies_to": {
+     "note": "Line 13 says the benefits include financing of the arancel (tuition) and titling costs, along with medical insurance and a monthly stipend.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Chile AGCID Horizontal Cooperation Scholarships",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-3",
+    "snapshot_id": "www-agcid-gob-cl-index-php-becas-becas-para-extranjeros-f63c3f7f"
+   },
+   {
+    "fact": "component:tuition-and-titling.conditions",
+    "claim": "conditions for component:tuition-and-titling",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "La beca y sus beneficios son exclusivos para el titular de la beca, que incluyen el financiamiento del arancel y costos de titulación, seguro médico con cobertura en el territorio nacional, un estipendio mensual para alojamiento, transporte, alimentación y gastos personales, entre otros beneficios, mientras se cumplan los requisitos y exigencias estipuladas en la convocatoria.",
+    "applies_to": {
+     "note": "Line 13 says the scholarship and its benefits are exclusive to the holder and continue while the requirements and conditions set out in the call are met.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Chile AGCID Horizontal Cooperation Scholarships",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-3",
+    "snapshot_id": "www-agcid-gob-cl-index-php-becas-becas-para-extranjeros-f63c3f7f"
+   },
+   {
+    "fact": "component:tuition-and-titling.funding_relationship",
+    "claim": "funding relationship for component:tuition-and-titling",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "La beca y sus beneficios son exclusivos para el titular de la beca, que incluyen el financiamiento del arancel y costos de titulación, seguro médico con cobertura en el territorio nacional, un estipendio mensual para alojamiento, transporte, alimentación y gastos personales, entre otros beneficios, mientras se cumplan los requisitos y exigencias estipuladas en la convocatoria.",
+    "applies_to": {
+     "note": "Line 13 says the benefit includes the financing of the tuition fee (arancel).",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Chile AGCID Horizontal Cooperation Scholarships",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-3",
+    "snapshot_id": "www-agcid-gob-cl-index-php-becas-becas-para-extranjeros-f63c3f7f"
+   },
+   {
+    "fact": "component:monthly-stipend.description",
+    "claim": "description for component:monthly-stipend",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "La beca y sus beneficios son exclusivos para el titular de la beca, que incluyen el financiamiento del arancel y costos de titulación, seguro médico con cobertura en el territorio nacional, un estipendio mensual para alojamiento, transporte, alimentación y gastos personales, entre otros beneficios, mientras se cumplan los requisitos y exigencias estipuladas en la convocatoria.",
+    "applies_to": {
+     "note": "Line 13 says the benefits include a monthly stipend for accommodation, transport, food and personal expenses.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Chile AGCID Horizontal Cooperation Scholarships",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-3",
+    "snapshot_id": "www-agcid-gob-cl-index-php-becas-becas-para-extranjeros-f63c3f7f"
+   },
+   {
+    "fact": "component:monthly-stipend.conditions",
+    "claim": "conditions for component:monthly-stipend",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "La beca y sus beneficios son exclusivos para el titular de la beca, que incluyen el financiamiento del arancel y costos de titulación, seguro médico con cobertura en el territorio nacional, un estipendio mensual para alojamiento, transporte, alimentación y gastos personales, entre otros beneficios, mientras se cumplan los requisitos y exigencias estipuladas en la convocatoria.",
+    "applies_to": {
+     "note": "Line 13 describes a monthly stipend, and says all benefits are exclusive to the holder and continue while the call's requirements and conditions are met.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Chile AGCID Horizontal Cooperation Scholarships",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-3",
+    "snapshot_id": "www-agcid-gob-cl-index-php-becas-becas-para-extranjeros-f63c3f7f"
+   },
+   {
+    "fact": "component:monthly-stipend.period",
+    "claim": "period for component:monthly-stipend",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "La beca y sus beneficios son exclusivos para el titular de la beca, que incluyen el financiamiento del arancel y costos de titulación, seguro médico con cobertura en el territorio nacional, un estipendio mensual para alojamiento, transporte, alimentación y gastos personales, entre otros beneficios, mientras se cumplan los requisitos y exigencias estipuladas en la convocatoria.",
+    "applies_to": {
+     "note": "Line 13 describes the stipend as monthly ('estipendio mensual').",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Chile AGCID Horizontal Cooperation Scholarships",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-3",
+    "snapshot_id": "www-agcid-gob-cl-index-php-becas-becas-para-extranjeros-f63c3f7f"
+   },
+   {
+    "fact": "component:monthly-stipend.coverage",
+    "claim": "coverage for component:monthly-stipend",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "La beca y sus beneficios son exclusivos para el titular de la beca, que incluyen el financiamiento del arancel y costos de titulación, seguro médico con cobertura en el territorio nacional, un estipendio mensual para alojamiento, transporte, alimentación y gastos personales, entre otros beneficios, mientras se cumplan los requisitos y exigencias estipuladas en la convocatoria.",
+    "applies_to": {
+     "note": "Line 13 lists a monthly stipend for accommodation, transport, food and personal expenses as a benefit in its own right, not a top-up.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Chile AGCID Horizontal Cooperation Scholarships",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-3",
+    "snapshot_id": "www-agcid-gob-cl-index-php-becas-becas-para-extranjeros-f63c3f7f"
+   },
+   {
+    "fact": "component:monthly-stipend.funding_relationship",
+    "claim": "funding relationship for component:monthly-stipend",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "La beca y sus beneficios son exclusivos para el titular de la beca, que incluyen el financiamiento del arancel y costos de titulación, seguro médico con cobertura en el territorio nacional, un estipendio mensual para alojamiento, transporte, alimentación y gastos personales, entre otros beneficios, mientras se cumplan los requisitos y exigencias estipuladas en la convocatoria.",
+    "applies_to": {
+     "note": "Line 13 lists a monthly stipend for accommodation, transport, food and personal expenses among the scholarship's benefits; nothing indicates repayment.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Chile AGCID Horizontal Cooperation Scholarships",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-3",
+    "snapshot_id": "www-agcid-gob-cl-index-php-becas-becas-para-extranjeros-f63c3f7f"
+   },
+   {
+    "fact": "component:medical-insurance.description",
+    "claim": "description for component:medical-insurance",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "La beca y sus beneficios son exclusivos para el titular de la beca, que incluyen el financiamiento del arancel y costos de titulación, seguro médico con cobertura en el territorio nacional, un estipendio mensual para alojamiento, transporte, alimentación y gastos personales, entre otros beneficios, mientras se cumplan los requisitos y exigencias estipuladas en la convocatoria.",
+    "applies_to": {
+     "note": "Line 13 says the benefits include medical insurance with coverage in the national territory.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Chile AGCID Horizontal Cooperation Scholarships",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-3",
+    "snapshot_id": "www-agcid-gob-cl-index-php-becas-becas-para-extranjeros-f63c3f7f"
+   },
+   {
+    "fact": "component:medical-insurance.conditions",
+    "claim": "conditions for component:medical-insurance",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "La beca y sus beneficios son exclusivos para el titular de la beca, que incluyen el financiamiento del arancel y costos de titulación, seguro médico con cobertura en el territorio nacional, un estipendio mensual para alojamiento, transporte, alimentación y gastos personales, entre otros beneficios, mientras se cumplan los requisitos y exigencias estipuladas en la convocatoria.",
+    "applies_to": {
+     "note": "Line 13 says the scholarship and its benefits, including medical insurance, are exclusive to the holder and continue while the call's requirements and conditions are met.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Chile AGCID Horizontal Cooperation Scholarships",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-3",
+    "snapshot_id": "www-agcid-gob-cl-index-php-becas-becas-para-extranjeros-f63c3f7f"
+   },
+   {
+    "fact": "component:medical-insurance.funding_relationship",
+    "claim": "funding relationship for component:medical-insurance",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "La beca y sus beneficios son exclusivos para el titular de la beca, que incluyen el financiamiento del arancel y costos de titulación, seguro médico con cobertura en el territorio nacional, un estipendio mensual para alojamiento, transporte, alimentación y gastos personales, entre otros beneficios, mientras se cumplan los requisitos y exigencias estipuladas en la convocatoria.",
+    "applies_to": {
+     "note": "Line 13 lists medical insurance with national-territory coverage among the scholarship's benefits; nothing indicates repayment.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Chile AGCID Horizontal Cooperation Scholarships",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-3",
+    "snapshot_id": "www-agcid-gob-cl-index-php-becas-becas-para-extranjeros-f63c3f7f"
+   },
+   {
+    "fact": "round:annual-call.label",
+    "claim": "label for round:annual-call",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "La convocatoria anual del programa se publica en el mes de junio y su postulación se extiende hasta noviembre de cada año. Esto, de no presentarse contingencias sanitarias o similares que puedan afectar su regularidad.",
+    "applies_to": {
+     "note": "Line 8 refers to the programme's annual call ('convocatoria anual'), published in June with applications extending to November each year, barring health or similar contingencies.",
+     "rounds": [
+      "annual-call"
+     ],
+     "rate_year": null,
+     "scholarship": "Chile AGCID Horizontal Cooperation Scholarships",
+     "degree_level": null,
+     "application_route": "presentar su candidatura ante el Punto Focal de su país de origen",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-4",
+    "snapshot_id": "www-agcid-gob-cl-index-php-becas-becas-para-extranjeros-f63c3f7f"
+   },
+   {
+    "fact": "round:annual-call.application_route",
+    "claim": "application route for round:annual-call",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Las personas interesadas deben presentar su candidatura ante el Punto Focal de su país de origen, cuyos datos de contacto se encuentran en el anexo que se publica adjunto en cada convocatoria.",
+    "applies_to": {
+     "note": "Line 15 says interested persons must submit their candidacy to the Punto Focal of their country of origin, whose contact details are in the annex published with each call.",
+     "rounds": [
+      "annual-call"
+     ],
+     "rate_year": null,
+     "scholarship": "Chile AGCID Horizontal Cooperation Scholarships",
+     "degree_level": null,
+     "application_route": "presentar su candidatura ante el Punto Focal de su país de origen",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-5",
+    "snapshot_id": "www-agcid-gob-cl-index-php-becas-becas-para-extranjeros-f63c3f7f"
+   },
+   {
+    "fact": "round:annual-call.deadline",
+    "claim": "deadline for round:annual-call",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "La convocatoria anual del programa se publica en el mes de junio y su postulación se extiende hasta noviembre de cada año. Esto, de no presentarse contingencias sanitarias o similares que puedan afectar su regularidad.",
+    "applies_to": {
+     "note": "Line 8 says the annual call's application period extends until November each year, barring health or similar contingencies.",
+     "rounds": [
+      "annual-call"
+     ],
+     "rate_year": null,
+     "scholarship": "Chile AGCID Horizontal Cooperation Scholarships",
+     "degree_level": null,
+     "application_route": "presentar su candidatura ante el Punto Focal de su país de origen",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-4",
+    "snapshot_id": "www-agcid-gob-cl-index-php-becas-becas-para-extranjeros-f63c3f7f"
+   },
+   {
+    "fact": "round:annual-call.stage",
+    "claim": "stage for round:annual-call",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "La convocatoria anual del programa se publica en el mes de junio y su postulación se extiende hasta noviembre de cada año. Esto, de no presentarse contingencias sanitarias o similares que puedan afectar su regularidad.",
+    "applies_to": {
+     "note": "Line 8 describes the postulación (application) for the annual call of the scholarship programme; it is the application to the award itself.",
+     "rounds": [
+      "annual-call"
+     ],
+     "rate_year": null,
+     "scholarship": "Chile AGCID Horizontal Cooperation Scholarships",
+     "degree_level": null,
+     "application_route": "presentar su candidatura ante el Punto Focal de su país de origen",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-4",
+    "snapshot_id": "www-agcid-gob-cl-index-php-becas-becas-para-extranjeros-f63c3f7f"
+   },
+   {
+    "fact": "rule:listed-nationalities.eligibility_restriction",
+    "claim": "eligibility restriction for rule:listed-nationalities",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "El programa es dirigido a profesionales de: Argentina, Bolivia, Brasil, Costa Rica, Cuba, Ecuador, El Salvador, Guatemala, Haití, Honduras, República Dominicana, Panamá, Paraguay, Uruguay; y de los países miembros de CARICOM: Antigua y Barbuda, Bahamas, Barbados, Belice, Dominica, Granada, Guyana, Jamaica, Montserrat, Santa Lucía, San Cristóbal y Nieves, San Vicente y las Granadinas, Surinam y Trinidad y Tobago.",
+    "applies_to": {
+     "note": "Line 9 lists the countries whose professionals the programme is aimed at: Argentina, Bolivia, Brazil, Costa Rica, Cuba, Ecuador, El Salvador, Guatemala, Haiti, Honduras, Dominican Republic, Panama, Paraguay, Uruguay, and the CARICOM members Antigua and Barbuda, Bahamas, Barbados, Belize, Dominica, Grenada, Guyana, Jamaica, Montserrat, Saint Lucia, Saint Kitts and Nevis, Saint Vincent and the Grena",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Chile AGCID Horizontal Cooperation Scholarships",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-6",
+    "snapshot_id": "www-agcid-gob-cl-index-php-becas-becas-para-extranjeros-f63c3f7f"
+   },
+   {
+    "fact": "rule:master-level-only.eligibility_restriction",
+    "claim": "eligibility restriction for rule:master-level-only",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Son admisibles para esta beca exclusivamente los programas de magíster que aparecen en el listado que se publica anexo en la convocatoria, priorizando los programas presenciales y/o híbridos. No se financian MBA y especializaciones médicas.",
+    "applies_to": {
+     "note": "Line 12 says only magíster programmes are admissible for this scholarship.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Chile AGCID Horizontal Cooperation Scholarships",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-7",
+    "snapshot_id": "www-agcid-gob-cl-index-php-becas-becas-para-extranjeros-f63c3f7f"
+   },
+   {
+    "fact": "rule:application-documentation.eligibility_restriction",
+    "claim": "eligibility restriction for rule:application-documentation",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Al momento de postular, se debe contar con toda la documentación y requisitos señalados en la convocatoria, con especial énfasis en la acreditación del grado académico y/o título profesional, y la carta de aceptación definitiva por parte de la universidad receptora en Chile. Las personas postulantes de países que no sean de habla hispana, deberán acreditar dominio del idioma español, ya que la beca no considera el estudio del idioma o de módulos de nivelación del mismo.",
+    "applies_to": {
+     "note": "Line 10 says that at the time of applying, applicants must have all documentation and requirements indicated in the call.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Chile AGCID Horizontal Cooperation Scholarships",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-8",
+    "snapshot_id": "www-agcid-gob-cl-index-php-becas-becas-para-extranjeros-f63c3f7f"
+   },
+   {
+    "fact": "rule:degree-accreditation.eligibility_restriction",
+    "claim": "eligibility restriction for rule:degree-accreditation",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Al momento de postular, se debe contar con toda la documentación y requisitos señalados en la convocatoria, con especial énfasis en la acreditación del grado académico y/o título profesional, y la carta de aceptación definitiva por parte de la universidad receptora en Chile. Las personas postulantes de países que no sean de habla hispana, deberán acreditar dominio del idioma español, ya que la beca no considera el estudio del idioma o de módulos de nivelación del mismo.",
+    "applies_to": {
+     "note": "Line 10 says special emphasis is placed on accrediting the academic degree and/or professional title.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Chile AGCID Horizontal Cooperation Scholarships",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-8",
+    "snapshot_id": "www-agcid-gob-cl-index-php-becas-becas-para-extranjeros-f63c3f7f"
+   },
+   {
+    "fact": "rule:definitive-acceptance.eligibility_restriction",
+    "claim": "eligibility restriction for rule:definitive-acceptance",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Al momento de postular, se debe contar con toda la documentación y requisitos señalados en la convocatoria, con especial énfasis en la acreditación del grado académico y/o título profesional, y la carta de aceptación definitiva por parte de la universidad receptora en Chile. Las personas postulantes de países que no sean de habla hispana, deberán acreditar dominio del idioma español, ya que la beca no considera el estudio del idioma o de módulos de nivelación del mismo.",
+    "applies_to": {
+     "note": "Line 10 says applicants must have the definitive acceptance letter from the receiving university in Chile.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Chile AGCID Horizontal Cooperation Scholarships",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-8",
+    "snapshot_id": "www-agcid-gob-cl-index-php-becas-becas-para-extranjeros-f63c3f7f"
+   },
+   {
+    "fact": "rule:spanish-proficiency.eligibility_restriction",
+    "claim": "eligibility restriction for rule:spanish-proficiency",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Al momento de postular, se debe contar con toda la documentación y requisitos señalados en la convocatoria, con especial énfasis en la acreditación del grado académico y/o título profesional, y la carta de aceptación definitiva por parte de la universidad receptora en Chile. Las personas postulantes de países que no sean de habla hispana, deberán acreditar dominio del idioma español, ya que la beca no considera el estudio del idioma o de módulos de nivelación del mismo.",
+    "applies_to": {
+     "note": "Line 10 says applicants from countries that are not Spanish-speaking must accredit Spanish-language proficiency.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Chile AGCID Horizontal Cooperation Scholarships",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-8",
+    "snapshot_id": "www-agcid-gob-cl-index-php-becas-becas-para-extranjeros-f63c3f7f"
+   },
+   {
+    "fact": "rule:no-language-study-funding.eligibility_restriction",
+    "claim": "eligibility restriction for rule:no-language-study-funding",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Al momento de postular, se debe contar con toda la documentación y requisitos señalados en la convocatoria, con especial énfasis en la acreditación del grado académico y/o título profesional, y la carta de aceptación definitiva por parte de la universidad receptora en Chile. Las personas postulantes de países que no sean de habla hispana, deberán acreditar dominio del idioma español, ya que la beca no considera el estudio del idioma o de módulos de nivelación del mismo.",
+    "applies_to": {
+     "note": "Line 10 says the scholarship does not consider Spanish-language study or leveling modules.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Chile AGCID Horizontal Cooperation Scholarships",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-8",
+    "snapshot_id": "www-agcid-gob-cl-index-php-becas-becas-para-extranjeros-f63c3f7f"
+   },
+   {
+    "fact": "rule:public-sector-ngo-experience-preference.eligibility_restriction",
+    "claim": "eligibility restriction for rule:public-sector-ngo-experience-preference",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "La beca es dirigida principalmente a profesionales que se desempeñen en el sector público, instituciones de la educación superior y organismos no gubernamentales en su país de origen, y que cuenten con experiencia laboral previa en el ámbito temático al cual quieren acceder a una formación académica conducente al grado de magíster.",
+    "applies_to": {
+     "note": "Line 11 says the scholarship is aimed primarily at professionals working in the public sector, higher-education institutions and NGOs in their home country with prior work experience in the thematic area of the intended master's study.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Chile AGCID Horizontal Cooperation Scholarships",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-9",
+    "snapshot_id": "www-agcid-gob-cl-index-php-becas-becas-para-extranjeros-f63c3f7f"
+   },
+   {
+    "fact": "rule:listed-master-programmes.eligibility_restriction",
+    "claim": "eligibility restriction for rule:listed-master-programmes",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Son admisibles para esta beca exclusivamente los programas de magíster que aparecen en el listado que se publica anexo en la convocatoria, priorizando los programas presenciales y/o híbridos. No se financian MBA y especializaciones médicas.",
+    "applies_to": {
+     "note": "Line 12 says only magíster programmes appearing in the list published as an annex to the call are admissible.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Chile AGCID Horizontal Cooperation Scholarships",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-7",
+    "snapshot_id": "www-agcid-gob-cl-index-php-becas-becas-para-extranjeros-f63c3f7f"
+   },
+   {
+    "fact": "rule:in-person-hybrid-preference.eligibility_restriction",
+    "claim": "eligibility restriction for rule:in-person-hybrid-preference",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Son admisibles para esta beca exclusivamente los programas de magíster que aparecen en el listado que se publica anexo en la convocatoria, priorizando los programas presenciales y/o híbridos. No se financian MBA y especializaciones médicas.",
+    "applies_to": {
+     "note": "Line 12 says in-person and/or hybrid programmes are prioritised.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Chile AGCID Horizontal Cooperation Scholarships",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-7",
+    "snapshot_id": "www-agcid-gob-cl-index-php-becas-becas-para-extranjeros-f63c3f7f"
+   },
+   {
+    "fact": "rule:mba-medical-excluded.eligibility_restriction",
+    "claim": "eligibility restriction for rule:mba-medical-excluded",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Son admisibles para esta beca exclusivamente los programas de magíster que aparecen en el listado que se publica anexo en la convocatoria, priorizando los programas presenciales y/o híbridos. No se financian MBA y especializaciones médicas.",
+    "applies_to": {
+     "note": "Line 12 says MBA programmes and medical specializations are not funded.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Chile AGCID Horizontal Cooperation Scholarships",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-7",
+    "snapshot_id": "www-agcid-gob-cl-index-php-becas-becas-para-extranjeros-f63c3f7f"
+   },
+   {
+    "fact": "rule:punto-focal-application.eligibility_restriction",
+    "claim": "eligibility restriction for rule:punto-focal-application",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Las personas interesadas deben presentar su candidatura ante el Punto Focal de su país de origen, cuyos datos de contacto se encuentran en el anexo que se publica adjunto en cada convocatoria.\nEs importante señalar que AGCID no recibe postulaciones individuales ni directas, solo se consideran admisibles las postulaciones que son oficializadas por parte del Punto Focal de cada país, no existiendo cupos preestablecidos por país.",
+    "applies_to": {
+     "note": "Line 15 says interested persons must apply to the Punto Focal of their country of origin, and line 16 says AGCID does not receive individual or direct applications; only applications officialised by each country's Punto Focal are admissible.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Chile AGCID Horizontal Cooperation Scholarships",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-10",
+    "snapshot_id": "www-agcid-gob-cl-index-php-becas-becas-para-extranjeros-f63c3f7f"
+   }
+  ],
+  "omissions": [
+   {
+    "fact": "component:tuition-and-titling.coverage",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:tuition-and-titling.amount",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:monthly-stipend.amount",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:medical-insurance.coverage",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:medical-insurance.amount",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "round:annual-call.intake",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   }
+  ],
+  "checked_at": "2026-12-23T14:46:28.951770Z",
+  "facts_hash": "4f480a48726b73d4f2de4156ada3d81dcdfa961fb7845ad162b98462b01fb23f",
+  "content_hash": "845b7068c9b5aa5224594e532a66794636a68ff446e8fe4e2ae3273f1187a4f6",
+  "opportunity_id": "chile-agcid-horizontal-cooperation-scholarships",
+  "policy_version": "s01.publication.12",
+  "snapshot_hashes": {
+   "www-agcid-gob-cl-index-php-becas-becas-para-extranjeros-f63c3f7f": "7c5aa6a850aef696b60297bcf3ad31a42e212d2917f92d7803c4787be1aec984"
+  }
+ },
+ "sources": [
+  {
+   "id": "www-agcid-gob-cl-index-php-becas-becas-para-extranjeros-f63c3f7f",
+   "url": "https://www.agcid.gob.cl/index.php/becas/becas-para-extranjeros",
+   "response_status": 200,
+   "retrieved_at": "2026-12-23T12:34:54Z",
+   "parser_version": "html-text/3",
+   "text_sha256": "f63c3f7f755ab23a6977bd028307a0c29eb2acb04cdbe4d875d101d349781c11",
+   "fingerprint": "7c5aa6a850aef696b60297bcf3ad31a42e212d2917f92d7803c4787be1aec984"
+  }
+ ]
+}

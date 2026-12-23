@@ -1,0 +1,2334 @@
+{
+ "record": {
+  "id": "pec-g-brazil-undergraduate-agreement-programme",
+  "links": {
+   "portal_url": "https://www.gov.br/mre/pt-br/assuntos/cultura-e-educacao/temas-educacionais/programas-de-estudo-para-estrangeiros/pec-g/processo-seletivo",
+   "summary_url": "https://www.gov.br/mre/pt-br/assuntos/cultura-e-educacao/temas-educacionais/programas-de-estudo-para-estrangeiros/pec-g/processo-seletivo",
+   "requirements_url": "https://www.gov.br/mre/pt-br/assuntos/cultura-e-educacao/temas-educacionais/programas-de-estudo-para-estrangeiros/pec-g/processo-seletivo"
+  },
+  "funder": "Ministry of Foreign Affairs, Brazil",
+  "rounds": [
+   {
+    "id": "pre-registration-2027",
+    "label": "Prazo para que o candidato preencha o formulário de pré-inscrição online (closed)",
+    "route": "Preencha o formulário de pré-inscrição online",
+    "intake": "ingresso em 2027/1 ou 2027/2"
+   },
+   {
+    "id": "documents-pre-classified-2027",
+    "label": "Prazo para que os pré-classificados entreguem os documentos de inscrição (closed)",
+    "route": "entregue os documentos necessários na embaixada ou consulado do Brasil",
+    "intake": "ingresso em 2027/1 ou 2027/2"
+   },
+   {
+    "id": "first-call-interest-confirmation-2027",
+    "label": "Prazo para que os selecionados na primeira chamada confirmem interesse nas vagas; preenchimento de vagas abertas por desistências (closed)",
+    "route": "confirmem interesse nas vagas",
+    "intake": "ingresso em 2027/1 ou 2027/2"
+   },
+   {
+    "id": "first-call-waitlist-decision-2027",
+    "label": "Se você estava na lista de espera e foi selecionado, contate o posto onde se inscreveu até 6 de novembro de 2026 (closed)",
+    "route": "contate o posto onde se inscreveu",
+    "intake": "ingresso em 2027/1 ou 2027/2"
+   },
+   {
+    "id": "second-call-decision-2027",
+    "label": "Se você foi selecionado na segunda chamada, contate o posto onde se inscreveu até 16 de novembro de 2026 (closed)",
+    "route": "contate o posto onde se inscreveu",
+    "intake": "ingresso em 2027/1 ou 2027/2"
+   },
+   {
+    "id": "third-call-decision-2027",
+    "label": "Se você foi selecionado na terceira chamada, contate o posto onde se inscreveu até 30 de novembro de 2026 (closed)",
+    "route": "contate o posto onde se inscreveu",
+    "intake": "ingresso em 2027/1 ou 2027/2"
+   }
+  ],
+  "summary": "PEC-G selects up to 700 students for undergraduate places at Brazilian higher education institutions, with entry in 2027/1 or 2027/2. It is for nationals of participating countries who live outside Brazil, have completed or are completing secondary school outside Brazil, are at least 18 years old by the date set in the Edital, have a secondary-school average of at least 60%, and have one or more financial sponsors able to send funds for their maintenance in Brazil. Programme places are free, but every candidate must prove means to maintain themselves in Brazil and commit to returning home after graduation.",
+  "evidence": [
+   {
+    "id": "ev-1",
+    "url": "https://www.gov.br/mre/pt-br/assuntos/cultura-e-educacao/temas-educacionais/programas-de-estudo-para-estrangeiros/pec-g/processo-seletivo",
+    "passage": "ATENÇÃO: Independentemente do número de vagas, o número de pessoas selecionadas será de no máximo 700 para o PEC-G (ingresso em 2027/1 ou 2027/2) e no máximo 700 para o PEC-PLE (ingresso em 2027/1).\nPlanilha de vagas de graduação do PEC-G 2027 (atualizada em 20/05/2026): clique aqui.\nPlanilha de vagas de curso de português do PEC-PLE 2027 (atualizada em 15/06/2026): clique aqui.\nInformações sobre os cursos de graduação (em português, espanhol, francês e inglês): clique aqui.\nTopo da página\nQuem pode participar\nVocê precisa:\nSer nacional de país participante do PEC-G.\nMorar fora do Brasil.\nNão ser brasileiro nem ter pai ou mãe brasileiros.\nNão ter visto ou Autorização de Residência para o Brasil, exceto visto de turista.\nTer no mínimo 18 anos completos até a data definida no Edital.\nTer concluído ou estar concluindo o ensino médio (secundário) fora do Brasil.\nObs.: Se você estiver concluindo o ensino médio, deverá apresentar o Certificado de Conclusão no momento da matrícula na IES brasileira, caso selecionado.\nTer média geral do ensino médio (secundário) igual ou maior que 60%.\nContar com um ou mais responsáveis financeiros que comprovem condições de enviar recursos para sua manutenção no Brasil. As vagas no Programa são gratuitas, mas todo candidato deve comprovar meios para se manter no Brasil.\nComprometer-se a retornar ao seu país após a graduação.",
+    "retrieved_at": "2026-12-23T11:49:12Z"
+   },
+   {
+    "id": "ev-2",
+    "url": "https://www.gov.br/mre/pt-br/assuntos/cultura-e-educacao/temas-educacionais/programas-de-estudo-para-estrangeiros/pec-g/processo-seletivo",
+    "passage": "Planilha de vagas de graduação do PEC-G 2027 (atualizada em 20/05/2026): clique aqui.",
+    "retrieved_at": "2026-12-23T11:49:12Z"
+   },
+   {
+    "id": "ev-3",
+    "url": "https://www.gov.br/mre/pt-br/assuntos/cultura-e-educacao/temas-educacionais/programas-de-estudo-para-estrangeiros/pec-g/processo-seletivo",
+    "passage": "Contar com um ou mais responsáveis financeiros que comprovem condições de enviar recursos para sua manutenção no Brasil. As vagas no Programa são gratuitas, mas todo candidato deve comprovar meios para se manter no Brasil.",
+    "retrieved_at": "2026-12-23T11:49:12Z"
+   },
+   {
+    "id": "ev-4",
+    "url": "https://www.gov.br/mre/pt-br/assuntos/cultura-e-educacao/temas-educacionais/programas-de-estudo-para-estrangeiros/pec-g/processo-seletivo",
+    "passage": "Prazo para que o candidato preencha o formulário de pré-inscrição online | 31 de março a 9 de maio de 2026",
+    "retrieved_at": "2026-12-23T11:49:12Z"
+   },
+   {
+    "id": "ev-5",
+    "url": "https://www.gov.br/mre/pt-br/assuntos/cultura-e-educacao/temas-educacionais/programas-de-estudo-para-estrangeiros/pec-g/processo-seletivo",
+    "passage": "ATENÇÃO: Independentemente do número de vagas, o número de pessoas selecionadas será de no máximo 700 para o PEC-G (ingresso em 2027/1 ou 2027/2) e no máximo 700 para o PEC-PLE (ingresso em 2027/1).",
+    "retrieved_at": "2026-12-23T11:49:12Z"
+   },
+   {
+    "id": "ev-6",
+    "url": "https://www.gov.br/mre/pt-br/assuntos/cultura-e-educacao/temas-educacionais/programas-de-estudo-para-estrangeiros/pec-g/processo-seletivo",
+    "passage": "Passo 1: Preencha o formulário de pré-inscrição online (veja aqui como preencher).",
+    "retrieved_at": "2026-12-23T11:49:12Z"
+   },
+   {
+    "id": "ev-7",
+    "url": "https://www.gov.br/mre/pt-br/assuntos/cultura-e-educacao/temas-educacionais/programas-de-estudo-para-estrangeiros/pec-g/processo-seletivo",
+    "passage": "Prazo para que os pré-classificados entreguem os documentos de inscrição | 2 de junho a 17 de julho de 2026",
+    "retrieved_at": "2026-12-23T11:49:12Z"
+   },
+   {
+    "id": "ev-8",
+    "url": "https://www.gov.br/mre/pt-br/assuntos/cultura-e-educacao/temas-educacionais/programas-de-estudo-para-estrangeiros/pec-g/processo-seletivo",
+    "passage": "Passo 4: Caso você tenha sido pré-classificado, entregue os documentos necessários na embaixada ou consulado do Brasil.",
+    "retrieved_at": "2026-12-23T11:49:12Z"
+   },
+   {
+    "id": "ev-9",
+    "url": "https://www.gov.br/mre/pt-br/assuntos/cultura-e-educacao/temas-educacionais/programas-de-estudo-para-estrangeiros/pec-g/processo-seletivo",
+    "passage": "Prazo para que os selecionados na primeira chamada confirmem interesse nas vagas; preenchimento de vagas abertas por desistências | A partir da divulgação da primeira chamada até 13 de outubro de 2026",
+    "retrieved_at": "2026-12-23T11:49:12Z"
+   },
+   {
+    "id": "ev-10",
+    "url": "https://www.gov.br/mre/pt-br/assuntos/cultura-e-educacao/temas-educacionais/programas-de-estudo-para-estrangeiros/pec-g/processo-seletivo",
+    "passage": "Se você estava na lista de espera e foi selecionado, contate o posto onde se inscreveu até 6 de novembro, para informar sua decisão sobre a vaga que recebeu.",
+    "retrieved_at": "2026-12-23T11:49:12Z"
+   },
+   {
+    "id": "ev-11",
+    "url": "https://www.gov.br/mre/pt-br/assuntos/cultura-e-educacao/temas-educacionais/programas-de-estudo-para-estrangeiros/pec-g/processo-seletivo",
+    "passage": "Se você foi selecionado na segunda chamada, contate o posto onde se inscreveu até 16 de novembro, para informar sua decisão sobre a vaga que recebeu.",
+    "retrieved_at": "2026-12-23T11:49:12Z"
+   },
+   {
+    "id": "ev-12",
+    "url": "https://www.gov.br/mre/pt-br/assuntos/cultura-e-educacao/temas-educacionais/programas-de-estudo-para-estrangeiros/pec-g/processo-seletivo",
+    "passage": "Se você foi selecionado na terceira chamada, contate o posto onde se inscreveu até 30 de novembro, para informar sua decisão sobre a vaga que recebeu.",
+    "retrieved_at": "2026-12-23T11:49:12Z"
+   },
+   {
+    "id": "ev-13",
+    "url": "https://www.gov.br/mre/pt-br/assuntos/cultura-e-educacao/temas-educacionais/programas-de-estudo-para-estrangeiros/pec-g/processo-seletivo",
+    "passage": "Ser nacional de país participante do PEC-G.",
+    "retrieved_at": "2026-12-23T11:49:12Z"
+   },
+   {
+    "id": "ev-14",
+    "url": "https://www.gov.br/mre/pt-br/assuntos/cultura-e-educacao/temas-educacionais/programas-de-estudo-para-estrangeiros/pec-g/processo-seletivo",
+    "passage": "Morar fora do Brasil.",
+    "retrieved_at": "2026-12-23T11:49:12Z"
+   },
+   {
+    "id": "ev-15",
+    "url": "https://www.gov.br/mre/pt-br/assuntos/cultura-e-educacao/temas-educacionais/programas-de-estudo-para-estrangeiros/pec-g/processo-seletivo",
+    "passage": "Você NÃO pode participar se:\nfor cidadão brasileiro, mesmo que tenha dupla nacionalidade.",
+    "retrieved_at": "2026-12-23T11:49:12Z"
+   },
+   {
+    "id": "ev-16",
+    "url": "https://www.gov.br/mre/pt-br/assuntos/cultura-e-educacao/temas-educacionais/programas-de-estudo-para-estrangeiros/pec-g/processo-seletivo",
+    "passage": "Não ser brasileiro nem ter pai ou mãe brasileiros.",
+    "retrieved_at": "2026-12-23T11:49:12Z"
+   },
+   {
+    "id": "ev-17",
+    "url": "https://www.gov.br/mre/pt-br/assuntos/cultura-e-educacao/temas-educacionais/programas-de-estudo-para-estrangeiros/pec-g/processo-seletivo",
+    "passage": "Não ter visto ou Autorização de Residência para o Brasil, exceto visto de turista.",
+    "retrieved_at": "2026-12-23T11:49:12Z"
+   },
+   {
+    "id": "ev-18",
+    "url": "https://www.gov.br/mre/pt-br/assuntos/cultura-e-educacao/temas-educacionais/programas-de-estudo-para-estrangeiros/pec-g/processo-seletivo",
+    "passage": "Ter no mínimo 18 anos completos até a data definida no Edital.",
+    "retrieved_at": "2026-12-23T11:49:12Z"
+   },
+   {
+    "id": "ev-19",
+    "url": "https://www.gov.br/mre/pt-br/assuntos/cultura-e-educacao/temas-educacionais/programas-de-estudo-para-estrangeiros/pec-g/processo-seletivo",
+    "passage": "Ter concluído ou estar concluindo o ensino médio (secundário) fora do Brasil.",
+    "retrieved_at": "2026-12-23T11:49:12Z"
+   },
+   {
+    "id": "ev-20",
+    "url": "https://www.gov.br/mre/pt-br/assuntos/cultura-e-educacao/temas-educacionais/programas-de-estudo-para-estrangeiros/pec-g/processo-seletivo",
+    "passage": "Obs.: Se você estiver concluindo o ensino médio, deverá apresentar o Certificado de Conclusão no momento da matrícula na IES brasileira, caso selecionado.",
+    "retrieved_at": "2026-12-23T11:49:12Z"
+   },
+   {
+    "id": "ev-21",
+    "url": "https://www.gov.br/mre/pt-br/assuntos/cultura-e-educacao/temas-educacionais/programas-de-estudo-para-estrangeiros/pec-g/processo-seletivo",
+    "passage": "Ter média geral do ensino médio (secundário) igual ou maior que 60%.",
+    "retrieved_at": "2026-12-23T11:49:12Z"
+   },
+   {
+    "id": "ev-22",
+    "url": "https://www.gov.br/mre/pt-br/assuntos/cultura-e-educacao/temas-educacionais/programas-de-estudo-para-estrangeiros/pec-g/processo-seletivo",
+    "passage": "Comprometer-se a retornar ao seu país após a graduação.",
+    "retrieved_at": "2026-12-23T11:49:12Z"
+   },
+   {
+    "id": "ev-23",
+    "url": "https://www.gov.br/mre/pt-br/assuntos/cultura-e-educacao/temas-educacionais/programas-de-estudo-para-estrangeiros/pec-g/processo-seletivo",
+    "passage": "CASO 1: Se você cursou disciplina de língua portuguesa como idioma oficial durante todo o ensino médio (secundário), você deve:\nter o certiﬁcado do Celpe-Bras, OU\nter o certificado de curso de língua portuguesa de nível intermediário do Instituto Guimarães Rosa (IGR), OU\nter média global da disciplina de língua portuguesa do ensino médio/secundário de no mínimo 65% (13 valores).",
+    "retrieved_at": "2026-12-23T11:49:12Z"
+   },
+   {
+    "id": "ev-24",
+    "url": "https://www.gov.br/mre/pt-br/assuntos/cultura-e-educacao/temas-educacionais/programas-de-estudo-para-estrangeiros/pec-g/processo-seletivo",
+    "passage": "CASO 2: Se você NÃO cursou disciplina de língua portuguesa como idioma oficial no ensino médio (secundário), você deve:\nter o certiﬁcado do Celpe-Bras, OU\nter o certificado de curso de língua portuguesa de nível intermediário do Instituto Guimarães Rosa (IGR).",
+    "retrieved_at": "2026-12-23T11:49:12Z"
+   },
+   {
+    "id": "ev-25",
+    "url": "https://www.gov.br/mre/pt-br/assuntos/cultura-e-educacao/temas-educacionais/programas-de-estudo-para-estrangeiros/pec-g/processo-seletivo",
+    "passage": "CASO 3: Se você NÃO cursou disciplina de língua portuguesa como idioma oficial no ensino médio (secundário) e NÃO TEM os documentos acima, você deve:\nter média global da disciplina do idioma oficial do seu país no ensino médio/secundário de no mínimo 60%, E\nse inscrever para o PEC-PLE, além do PEC-G.",
+    "retrieved_at": "2026-12-23T11:49:12Z"
+   },
+   {
+    "id": "ev-26",
+    "url": "https://www.gov.br/mre/pt-br/assuntos/cultura-e-educacao/temas-educacionais/programas-de-estudo-para-estrangeiros/pec-g/processo-seletivo",
+    "passage": "Obs.: Você também pode se inscrever para o PEC-G 2027 com o comprovante de inscrição no Celpe-Bras 2026/1. Você deverá ser aprovado no exame para poder ingressar no Programa.",
+    "retrieved_at": "2026-12-23T11:49:12Z"
+   },
+   {
+    "id": "ev-27",
+    "url": "https://www.gov.br/mre/pt-br/assuntos/cultura-e-educacao/temas-educacionais/programas-de-estudo-para-estrangeiros/pec-g/processo-seletivo",
+    "passage": "Você NÃO pode participar se:\nfor cidadão brasileiro, mesmo que tenha dupla nacionalidade.\ntiver visto ou Autorização de Residência de classificação temporária ou permanente para o Brasil.\ncursou o ensino médio no Brasil, no todo ou em parte.",
+    "retrieved_at": "2026-12-23T11:49:12Z"
+   },
+   {
+    "id": "ev-28",
+    "url": "https://www.gov.br/mre/pt-br/assuntos/cultura-e-educacao/temas-educacionais/programas-de-estudo-para-estrangeiros/pec-g/processo-seletivo",
+    "passage": "Você NÃO pode participar se:\nfor cidadão brasileiro, mesmo que tenha dupla nacionalidade.\ntiver visto ou Autorização de Residência de classificação temporária ou permanente para o Brasil.\ncursou o ensino médio no Brasil, no todo ou em parte.\nfoi selecionado em outros processos seletivos do PEC-G e foi desligado do Programa.",
+    "retrieved_at": "2026-12-23T11:49:12Z"
+   },
+   {
+    "id": "ev-29",
+    "url": "https://www.gov.br/mre/pt-br/assuntos/cultura-e-educacao/temas-educacionais/programas-de-estudo-para-estrangeiros/pec-g/processo-seletivo",
+    "passage": "Você NÃO pode participar se:\nfor cidadão brasileiro, mesmo que tenha dupla nacionalidade.\ntiver visto ou Autorização de Residência de classificação temporária ou permanente para o Brasil.\ncursou o ensino médio no Brasil, no todo ou em parte.\nfoi selecionado em outros processos seletivos do PEC-G e foi desligado do Programa.\nfoi selecionado em outros processos seletivos do PEC-G, não fez matrícula inicial na IES e não apresentou justificativa.",
+    "retrieved_at": "2026-12-23T11:49:12Z"
+   }
+  ],
+  "programmes": [
+   {
+    "id": "pec-g-undergraduate",
+    "name": "Undergraduate study (graduação)",
+    "country": "BR",
+    "institution": null,
+    "degree_level": "bachelor",
+    "duration_years": null,
+    "research_component": null
+   }
+  ],
+  "scheme_name": "PEC-G (Brazil undergraduate agreement programme)",
+  "destinations": [
+   "BR"
+  ],
+  "eligibility_rules": [
+   {
+    "id": "participating-country-national",
+    "kind": "nationality",
+    "blocking": true,
+    "requirement": "Must be a national of a country participating in PEC-G.",
+    "evidence_refs": [
+     "ev-13"
+    ]
+   },
+   {
+    "id": "reside-outside-brazil",
+    "kind": "residence",
+    "blocking": true,
+    "requirement": "Must live outside Brazil.",
+    "evidence_refs": [
+     "ev-14"
+    ]
+   },
+   {
+    "id": "no-brazilian-citizenship",
+    "kind": "nationality",
+    "blocking": true,
+    "requirement": "Must not be a Brazilian citizen, even if holding dual nationality.",
+    "evidence_refs": [
+     "ev-15"
+    ]
+   },
+   {
+    "id": "no-brazilian-parents",
+    "kind": "nationality",
+    "blocking": true,
+    "requirement": "Must not have a Brazilian father or mother.",
+    "evidence_refs": [
+     "ev-16"
+    ]
+   },
+   {
+    "id": "no-brazilian-visa-or-residence",
+    "kind": "residence",
+    "blocking": true,
+    "requirement": "Must not have a visa or residence authorization for Brazil, except a tourist visa.",
+    "evidence_refs": [
+     "ev-17"
+    ]
+   },
+   {
+    "id": "minimum-age-18",
+    "kind": "other",
+    "blocking": true,
+    "requirement": "Must be at least 18 years old by the date set in the Edital.",
+    "evidence_refs": [
+     "ev-18"
+    ]
+   },
+   {
+    "id": "secondary-school-outside-brazil",
+    "kind": "degree_status",
+    "blocking": true,
+    "requirement": "Must have completed or be completing secondary school outside Brazil.",
+    "evidence_refs": [
+     "ev-19"
+    ]
+   },
+   {
+    "id": "completion-certificate-if-completing",
+    "kind": "degree_status",
+    "blocking": true,
+    "requirement": "If still completing secondary school, must present the completion certificate when enrolling at the Brazilian higher education institution if selected.",
+    "evidence_refs": [
+     "ev-20"
+    ]
+   },
+   {
+    "id": "secondary-average-60",
+    "kind": "grade",
+    "blocking": true,
+    "requirement": "Must have an overall secondary-school average equal to or greater than 60%.",
+    "evidence_refs": [
+     "ev-21"
+    ]
+   },
+   {
+    "id": "financial-sponsor",
+    "kind": "other",
+    "blocking": true,
+    "requirement": "Must have one or more financial sponsors who can prove they are able to send funds for the applicant's maintenance in Brazil; programme places are free, but every candidate must prove means to support themselves in Brazil.",
+    "evidence_refs": [
+     "ev-3"
+    ]
+   },
+   {
+    "id": "return-commitment",
+    "kind": "other",
+    "blocking": true,
+    "requirement": "Must commit to returning to their home country after graduation.",
+    "evidence_refs": [
+     "ev-22"
+    ]
+   },
+   {
+    "id": "portuguese-case-1",
+    "kind": "other",
+    "blocking": true,
+    "requirement": "If Portuguese was studied as an official-language subject throughout secondary school, must have a Celpe-Bras certificate, OR an Instituto Guimarães Rosa intermediate Portuguese certificate, OR a secondary-school Portuguese average of at least 65% (13 values).",
+    "evidence_refs": [
+     "ev-23"
+    ]
+   },
+   {
+    "id": "portuguese-case-2",
+    "kind": "other",
+    "blocking": true,
+    "requirement": "If Portuguese was not studied as an official-language subject in secondary school, must have a Celpe-Bras certificate OR an Instituto Guimarães Rosa intermediate Portuguese certificate.",
+    "evidence_refs": [
+     "ev-24"
+    ]
+   },
+   {
+    "id": "portuguese-case-3",
+    "kind": "other",
+    "blocking": true,
+    "requirement": "If Portuguese was not studied and neither certificate is held, must have a secondary-school average of at least 60% in the official language of the applicant's country AND also apply to PEC-PLE.",
+    "evidence_refs": [
+     "ev-25"
+    ]
+   },
+   {
+    "id": "celpe-registration-provisional",
+    "kind": "other",
+    "blocking": true,
+    "requirement": "If applying with proof of registration for Celpe-Bras 2026/1, must be approved in the exam to enter the programme.",
+    "evidence_refs": [
+     "ev-26"
+    ]
+   },
+   {
+    "id": "no-secondary-in-brazil",
+    "kind": "degree_status",
+    "blocking": true,
+    "requirement": "Applicants who studied secondary school in Brazil, in whole or in part, cannot participate.",
+    "evidence_refs": [
+     "ev-27"
+    ]
+   },
+   {
+    "id": "no-prior-pec-g-termination",
+    "kind": "enrolment_status",
+    "blocking": true,
+    "requirement": "Applicants selected in previous PEC-G selection processes who were terminated from the programme cannot participate.",
+    "evidence_refs": [
+     "ev-28"
+    ]
+   },
+   {
+    "id": "no-prior-pec-g-no-enrolment",
+    "kind": "enrolment_status",
+    "blocking": true,
+    "requirement": "Applicants selected in previous PEC-G selection processes who did not make initial enrollment at the higher education institution and did not present justification cannot participate.",
+    "evidence_refs": [
+     "ev-29"
+    ]
+   }
+  ],
+  "last_retrieved_at": "2026-12-23T11:49:12Z",
+  "funding_components": [
+   {
+    "id": "free-programme-place",
+    "kind": "tuition",
+    "amount": null,
+    "period": null,
+    "status": "specified",
+    "currency": null,
+    "conditions": [
+     "Every candidate must prove means to support themselves in Brazil."
+    ],
+    "description": "Programme places are free.",
+    "relationship": "tuition_reduction",
+    "evidence_refs": [
+     "ev-3"
+    ]
+   }
+  ]
+ },
+ "report": {
+  "facts": {
+   "facts": [
+    {
+     "kind": "summary",
+     "state": "stated",
+     "value": "PEC-G selects up to 700 students for undergraduate places at Brazilian higher education institutions, with entry in 2027/1 or 2027/2. It is for nationals of participating countries who live outside Brazil, have completed or are completing secondary school outside Brazil, are at least 18 years old by the date set in the Edital, have a secondary-school average of at least 60%, and have one or more financial sponsors able to send funds for their maintenance in Brazil. Programme places are free, but every candidate must prove means to maintain themselves in Brazil and commit to returning home after graduation.",
+     "reason": null,
+     "subject": "record",
+     "readings": [
+      {
+       "value": "PEC-G selects up to 700 students for undergraduate places at Brazilian higher education institutions, with entry in 2027/1 or 2027/2. It is for nationals of participating countries who live outside Brazil, have completed or are completing secondary school outside Brazil, are at least 18 years old by the date set in the Edital, have a secondary-school average of at least 60%, and have one or more financial sponsors able to send funds for their maintenance in Brazil. Programme places are free, but every candidate must prove means to maintain themselves in Brazil and commit to returning home after graduation.",
+       "excerpt": "ATENÇÃO: Independentemente do número de vagas, o número de pessoas selecionadas será de no máximo 700 para o PEC-G (ingresso em 2027/1 ou 2027/2) e no máximo 700 para o PEC-PLE (ingresso em 2027/1).\nPlanilha de vagas de graduação do PEC-G 2027 (atualizada em 20/05/2026): clique aqui.\nPlanilha de vagas de curso de português do PEC-PLE 2027 (atualizada em 15/06/2026): clique aqui.\nInformações sobre os cursos de graduação (em português, espanhol, francês e inglês): clique aqui.\nTopo da página\nQuem pode participar\nVocê precisa:\nSer nacional de país participante do PEC-G.\nMorar fora do Brasil.\nNão ser brasileiro nem ter pai ou mãe brasileiros.\nNão ter visto ou Autorização de Residência para o Brasil, exceto visto de turista.\nTer no mínimo 18 anos completos até a data definida no Edital.\nTer concluído ou estar concluindo o ensino médio (secundário) fora do Brasil.\nObs.: Se você estiver concluindo o ensino médio, deverá apresentar o Certificado de Conclusão no momento da matrícula na IES brasileira, caso selecionado.\nTer média geral do ensino médio (secundário) igual ou maior que 60%.\nContar com um ou mais responsáveis financeiros que comprovem condições de enviar recursos para sua manutenção no Brasil. As vagas no Programa são gratuitas, mas todo candidato deve comprovar meios para se manter no Brasil.\nComprometer-se a retornar ao seu país após a graduação.",
+       "evidence_id": "ev-1",
+       "snapshot_id": "www-gov-br-pec-g-processo-seletivo-3675b06f"
+      }
+     ]
+    },
+    {
+     "kind": "programme",
+     "state": "stated",
+     "value": "{\"name\":\"Undergraduate study (graduação)\",\"degree_level\":\"bachelor\",\"institution\":null,\"country\":\"BR\",\"duration_years\":null,\"research_component\":null}",
+     "reason": null,
+     "subject": "programme:pec-g-undergraduate",
+     "readings": [
+      {
+       "value": "{\"name\":\"Undergraduate study (graduação)\",\"degree_level\":\"bachelor\",\"institution\":null,\"country\":\"BR\",\"duration_years\":null,\"research_component\":null}",
+       "excerpt": "Planilha de vagas de graduação do PEC-G 2027 (atualizada em 20/05/2026): clique aqui.",
+       "evidence_id": "ev-2",
+       "snapshot_id": "www-gov-br-pec-g-processo-seletivo-3675b06f"
+      }
+     ]
+    },
+    {
+     "kind": "description",
+     "state": "stated",
+     "value": "Programme places are free.",
+     "reason": null,
+     "subject": "component:free-programme-place",
+     "readings": [
+      {
+       "value": "Programme places are free.",
+       "excerpt": "Contar com um ou mais responsáveis financeiros que comprovem condições de enviar recursos para sua manutenção no Brasil. As vagas no Programa são gratuitas, mas todo candidato deve comprovar meios para se manter no Brasil.",
+       "evidence_id": "ev-3",
+       "snapshot_id": "www-gov-br-pec-g-processo-seletivo-3675b06f"
+      }
+     ]
+    },
+    {
+     "kind": "conditions",
+     "state": "stated",
+     "value": "Every candidate must prove means to support themselves in Brazil.",
+     "reason": null,
+     "subject": "component:free-programme-place",
+     "readings": [
+      {
+       "value": "Every candidate must prove means to support themselves in Brazil.",
+       "excerpt": "Contar com um ou mais responsáveis financeiros que comprovem condições de enviar recursos para sua manutenção no Brasil. As vagas no Programa são gratuitas, mas todo candidato deve comprovar meios para se manter no Brasil.",
+       "evidence_id": "ev-3",
+       "snapshot_id": "www-gov-br-pec-g-processo-seletivo-3675b06f"
+      }
+     ]
+    },
+    {
+     "kind": "period",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No payment period is stated.",
+     "subject": "component:free-programme-place",
+     "readings": []
+    },
+    {
+     "kind": "coverage",
+     "state": "stated",
+     "value": "full tuition",
+     "reason": null,
+     "subject": "component:free-programme-place",
+     "readings": [
+      {
+       "value": "full tuition",
+       "excerpt": "Contar com um ou mais responsáveis financeiros que comprovem condições de enviar recursos para sua manutenção no Brasil. As vagas no Programa são gratuitas, mas todo candidato deve comprovar meios para se manter no Brasil.",
+       "evidence_id": "ev-3",
+       "snapshot_id": "www-gov-br-pec-g-processo-seletivo-3675b06f"
+      }
+     ]
+    },
+    {
+     "kind": "amount",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No monetary amount is stated.",
+     "subject": "component:free-programme-place",
+     "readings": []
+    },
+    {
+     "kind": "currency",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No currency is stated.",
+     "subject": "component:free-programme-place",
+     "readings": []
+    },
+    {
+     "kind": "funding_relationship",
+     "state": "stated",
+     "value": "tuition_reduction",
+     "reason": null,
+     "subject": "component:free-programme-place",
+     "readings": [
+      {
+       "value": "tuition_reduction",
+       "excerpt": "Contar com um ou mais responsáveis financeiros que comprovem condições de enviar recursos para sua manutenção no Brasil. As vagas no Programa são gratuitas, mas todo candidato deve comprovar meios para se manter no Brasil.",
+       "evidence_id": "ev-3",
+       "snapshot_id": "www-gov-br-pec-g-processo-seletivo-3675b06f"
+      }
+     ]
+    },
+    {
+     "kind": "rate_year",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No rate year is stated because no amount is given.",
+     "subject": "component:free-programme-place",
+     "readings": []
+    },
+    {
+     "kind": "label",
+     "state": "stated",
+     "value": "Prazo para que o candidato preencha o formulário de pré-inscrição online (closed)",
+     "reason": null,
+     "subject": "round:pre-registration-2027",
+     "readings": [
+      {
+       "value": "Prazo para que o candidato preencha o formulário de pré-inscrição online (closed)",
+       "excerpt": "Prazo para que o candidato preencha o formulário de pré-inscrição online | 31 de março a 9 de maio de 2026",
+       "evidence_id": "ev-4",
+       "snapshot_id": "www-gov-br-pec-g-processo-seletivo-3675b06f"
+      }
+     ]
+    },
+    {
+     "kind": "intake",
+     "state": "stated",
+     "value": "ingresso em 2027/1 ou 2027/2",
+     "reason": null,
+     "subject": "round:pre-registration-2027",
+     "readings": [
+      {
+       "value": "ingresso em 2027/1 ou 2027/2",
+       "excerpt": "ATENÇÃO: Independentemente do número de vagas, o número de pessoas selecionadas será de no máximo 700 para o PEC-G (ingresso em 2027/1 ou 2027/2) e no máximo 700 para o PEC-PLE (ingresso em 2027/1).",
+       "evidence_id": "ev-5",
+       "snapshot_id": "www-gov-br-pec-g-processo-seletivo-3675b06f"
+      }
+     ]
+    },
+    {
+     "kind": "application_route",
+     "state": "stated",
+     "value": "Preencha o formulário de pré-inscrição online",
+     "reason": null,
+     "subject": "round:pre-registration-2027",
+     "readings": [
+      {
+       "value": "Preencha o formulário de pré-inscrição online",
+       "excerpt": "Passo 1: Preencha o formulário de pré-inscrição online (veja aqui como preencher).",
+       "evidence_id": "ev-6",
+       "snapshot_id": "www-gov-br-pec-g-processo-seletivo-3675b06f"
+      }
+     ]
+    },
+    {
+     "kind": "deadline",
+     "state": "stated",
+     "value": "31 de março a 9 de maio de 2026",
+     "reason": null,
+     "subject": "round:pre-registration-2027",
+     "readings": [
+      {
+       "value": "31 de março a 9 de maio de 2026",
+       "excerpt": "Prazo para que o candidato preencha o formulário de pré-inscrição online | 31 de março a 9 de maio de 2026",
+       "evidence_id": "ev-4",
+       "snapshot_id": "www-gov-br-pec-g-processo-seletivo-3675b06f"
+      }
+     ]
+    },
+    {
+     "kind": "stage",
+     "state": "stated",
+     "value": "scholarship",
+     "reason": null,
+     "subject": "round:pre-registration-2027",
+     "readings": [
+      {
+       "value": "scholarship",
+       "excerpt": "Prazo para que o candidato preencha o formulário de pré-inscrição online | 31 de março a 9 de maio de 2026",
+       "evidence_id": "ev-4",
+       "snapshot_id": "www-gov-br-pec-g-processo-seletivo-3675b06f"
+      }
+     ]
+    },
+    {
+     "kind": "label",
+     "state": "stated",
+     "value": "Prazo para que os pré-classificados entreguem os documentos de inscrição (closed)",
+     "reason": null,
+     "subject": "round:documents-pre-classified-2027",
+     "readings": [
+      {
+       "value": "Prazo para que os pré-classificados entreguem os documentos de inscrição (closed)",
+       "excerpt": "Prazo para que os pré-classificados entreguem os documentos de inscrição | 2 de junho a 17 de julho de 2026",
+       "evidence_id": "ev-7",
+       "snapshot_id": "www-gov-br-pec-g-processo-seletivo-3675b06f"
+      }
+     ]
+    },
+    {
+     "kind": "intake",
+     "state": "stated",
+     "value": "ingresso em 2027/1 ou 2027/2",
+     "reason": null,
+     "subject": "round:documents-pre-classified-2027",
+     "readings": [
+      {
+       "value": "ingresso em 2027/1 ou 2027/2",
+       "excerpt": "ATENÇÃO: Independentemente do número de vagas, o número de pessoas selecionadas será de no máximo 700 para o PEC-G (ingresso em 2027/1 ou 2027/2) e no máximo 700 para o PEC-PLE (ingresso em 2027/1).",
+       "evidence_id": "ev-5",
+       "snapshot_id": "www-gov-br-pec-g-processo-seletivo-3675b06f"
+      }
+     ]
+    },
+    {
+     "kind": "application_route",
+     "state": "stated",
+     "value": "entregue os documentos necessários na embaixada ou consulado do Brasil",
+     "reason": null,
+     "subject": "round:documents-pre-classified-2027",
+     "readings": [
+      {
+       "value": "entregue os documentos necessários na embaixada ou consulado do Brasil",
+       "excerpt": "Passo 4: Caso você tenha sido pré-classificado, entregue os documentos necessários na embaixada ou consulado do Brasil.",
+       "evidence_id": "ev-8",
+       "snapshot_id": "www-gov-br-pec-g-processo-seletivo-3675b06f"
+      }
+     ]
+    },
+    {
+     "kind": "deadline",
+     "state": "stated",
+     "value": "2 de junho a 17 de julho de 2026",
+     "reason": null,
+     "subject": "round:documents-pre-classified-2027",
+     "readings": [
+      {
+       "value": "2 de junho a 17 de julho de 2026",
+       "excerpt": "Prazo para que os pré-classificados entreguem os documentos de inscrição | 2 de junho a 17 de julho de 2026",
+       "evidence_id": "ev-7",
+       "snapshot_id": "www-gov-br-pec-g-processo-seletivo-3675b06f"
+      }
+     ]
+    },
+    {
+     "kind": "stage",
+     "state": "stated",
+     "value": "scholarship",
+     "reason": null,
+     "subject": "round:documents-pre-classified-2027",
+     "readings": [
+      {
+       "value": "scholarship",
+       "excerpt": "Prazo para que os pré-classificados entreguem os documentos de inscrição | 2 de junho a 17 de julho de 2026",
+       "evidence_id": "ev-7",
+       "snapshot_id": "www-gov-br-pec-g-processo-seletivo-3675b06f"
+      }
+     ]
+    },
+    {
+     "kind": "label",
+     "state": "stated",
+     "value": "Prazo para que os selecionados na primeira chamada confirmem interesse nas vagas; preenchimento de vagas abertas por desistências (closed)",
+     "reason": null,
+     "subject": "round:first-call-interest-confirmation-2027",
+     "readings": [
+      {
+       "value": "Prazo para que os selecionados na primeira chamada confirmem interesse nas vagas; preenchimento de vagas abertas por desistências (closed)",
+       "excerpt": "Prazo para que os selecionados na primeira chamada confirmem interesse nas vagas; preenchimento de vagas abertas por desistências | A partir da divulgação da primeira chamada até 13 de outubro de 2026",
+       "evidence_id": "ev-9",
+       "snapshot_id": "www-gov-br-pec-g-processo-seletivo-3675b06f"
+      }
+     ]
+    },
+    {
+     "kind": "intake",
+     "state": "stated",
+     "value": "ingresso em 2027/1 ou 2027/2",
+     "reason": null,
+     "subject": "round:first-call-interest-confirmation-2027",
+     "readings": [
+      {
+       "value": "ingresso em 2027/1 ou 2027/2",
+       "excerpt": "ATENÇÃO: Independentemente do número de vagas, o número de pessoas selecionadas será de no máximo 700 para o PEC-G (ingresso em 2027/1 ou 2027/2) e no máximo 700 para o PEC-PLE (ingresso em 2027/1).",
+       "evidence_id": "ev-5",
+       "snapshot_id": "www-gov-br-pec-g-processo-seletivo-3675b06f"
+      }
+     ]
+    },
+    {
+     "kind": "application_route",
+     "state": "stated",
+     "value": "confirmem interesse nas vagas",
+     "reason": null,
+     "subject": "round:first-call-interest-confirmation-2027",
+     "readings": [
+      {
+       "value": "confirmem interesse nas vagas",
+       "excerpt": "Prazo para que os selecionados na primeira chamada confirmem interesse nas vagas; preenchimento de vagas abertas por desistências | A partir da divulgação da primeira chamada até 13 de outubro de 2026",
+       "evidence_id": "ev-9",
+       "snapshot_id": "www-gov-br-pec-g-processo-seletivo-3675b06f"
+      }
+     ]
+    },
+    {
+     "kind": "deadline",
+     "state": "stated",
+     "value": "A partir da divulgação da primeira chamada até 13 de outubro de 2026",
+     "reason": null,
+     "subject": "round:first-call-interest-confirmation-2027",
+     "readings": [
+      {
+       "value": "A partir da divulgação da primeira chamada até 13 de outubro de 2026",
+       "excerpt": "Prazo para que os selecionados na primeira chamada confirmem interesse nas vagas; preenchimento de vagas abertas por desistências | A partir da divulgação da primeira chamada até 13 de outubro de 2026",
+       "evidence_id": "ev-9",
+       "snapshot_id": "www-gov-br-pec-g-processo-seletivo-3675b06f"
+      }
+     ]
+    },
+    {
+     "kind": "stage",
+     "state": "stated",
+     "value": "scholarship",
+     "reason": null,
+     "subject": "round:first-call-interest-confirmation-2027",
+     "readings": [
+      {
+       "value": "scholarship",
+       "excerpt": "Prazo para que os selecionados na primeira chamada confirmem interesse nas vagas; preenchimento de vagas abertas por desistências | A partir da divulgação da primeira chamada até 13 de outubro de 2026",
+       "evidence_id": "ev-9",
+       "snapshot_id": "www-gov-br-pec-g-processo-seletivo-3675b06f"
+      }
+     ]
+    },
+    {
+     "kind": "label",
+     "state": "stated",
+     "value": "Se você estava na lista de espera e foi selecionado, contate o posto onde se inscreveu até 6 de novembro de 2026 (closed)",
+     "reason": null,
+     "subject": "round:first-call-waitlist-decision-2027",
+     "readings": [
+      {
+       "value": "Se você estava na lista de espera e foi selecionado, contate o posto onde se inscreveu até 6 de novembro de 2026 (closed)",
+       "excerpt": "Se você estava na lista de espera e foi selecionado, contate o posto onde se inscreveu até 6 de novembro, para informar sua decisão sobre a vaga que recebeu.",
+       "evidence_id": "ev-10",
+       "snapshot_id": "www-gov-br-pec-g-processo-seletivo-3675b06f"
+      }
+     ]
+    },
+    {
+     "kind": "intake",
+     "state": "stated",
+     "value": "ingresso em 2027/1 ou 2027/2",
+     "reason": null,
+     "subject": "round:first-call-waitlist-decision-2027",
+     "readings": [
+      {
+       "value": "ingresso em 2027/1 ou 2027/2",
+       "excerpt": "ATENÇÃO: Independentemente do número de vagas, o número de pessoas selecionadas será de no máximo 700 para o PEC-G (ingresso em 2027/1 ou 2027/2) e no máximo 700 para o PEC-PLE (ingresso em 2027/1).",
+       "evidence_id": "ev-5",
+       "snapshot_id": "www-gov-br-pec-g-processo-seletivo-3675b06f"
+      }
+     ]
+    },
+    {
+     "kind": "application_route",
+     "state": "stated",
+     "value": "contate o posto onde se inscreveu",
+     "reason": null,
+     "subject": "round:first-call-waitlist-decision-2027",
+     "readings": [
+      {
+       "value": "contate o posto onde se inscreveu",
+       "excerpt": "Se você estava na lista de espera e foi selecionado, contate o posto onde se inscreveu até 6 de novembro, para informar sua decisão sobre a vaga que recebeu.",
+       "evidence_id": "ev-10",
+       "snapshot_id": "www-gov-br-pec-g-processo-seletivo-3675b06f"
+      }
+     ]
+    },
+    {
+     "kind": "deadline",
+     "state": "stated",
+     "value": "6 de novembro",
+     "reason": null,
+     "subject": "round:first-call-waitlist-decision-2027",
+     "readings": [
+      {
+       "value": "6 de novembro",
+       "excerpt": "Se você estava na lista de espera e foi selecionado, contate o posto onde se inscreveu até 6 de novembro, para informar sua decisão sobre a vaga que recebeu.",
+       "evidence_id": "ev-10",
+       "snapshot_id": "www-gov-br-pec-g-processo-seletivo-3675b06f"
+      }
+     ]
+    },
+    {
+     "kind": "stage",
+     "state": "stated",
+     "value": "scholarship",
+     "reason": null,
+     "subject": "round:first-call-waitlist-decision-2027",
+     "readings": [
+      {
+       "value": "scholarship",
+       "excerpt": "Se você estava na lista de espera e foi selecionado, contate o posto onde se inscreveu até 6 de novembro, para informar sua decisão sobre a vaga que recebeu.",
+       "evidence_id": "ev-10",
+       "snapshot_id": "www-gov-br-pec-g-processo-seletivo-3675b06f"
+      }
+     ]
+    },
+    {
+     "kind": "label",
+     "state": "stated",
+     "value": "Se você foi selecionado na segunda chamada, contate o posto onde se inscreveu até 16 de novembro de 2026 (closed)",
+     "reason": null,
+     "subject": "round:second-call-decision-2027",
+     "readings": [
+      {
+       "value": "Se você foi selecionado na segunda chamada, contate o posto onde se inscreveu até 16 de novembro de 2026 (closed)",
+       "excerpt": "Se você foi selecionado na segunda chamada, contate o posto onde se inscreveu até 16 de novembro, para informar sua decisão sobre a vaga que recebeu.",
+       "evidence_id": "ev-11",
+       "snapshot_id": "www-gov-br-pec-g-processo-seletivo-3675b06f"
+      }
+     ]
+    },
+    {
+     "kind": "intake",
+     "state": "stated",
+     "value": "ingresso em 2027/1 ou 2027/2",
+     "reason": null,
+     "subject": "round:second-call-decision-2027",
+     "readings": [
+      {
+       "value": "ingresso em 2027/1 ou 2027/2",
+       "excerpt": "ATENÇÃO: Independentemente do número de vagas, o número de pessoas selecionadas será de no máximo 700 para o PEC-G (ingresso em 2027/1 ou 2027/2) e no máximo 700 para o PEC-PLE (ingresso em 2027/1).",
+       "evidence_id": "ev-5",
+       "snapshot_id": "www-gov-br-pec-g-processo-seletivo-3675b06f"
+      }
+     ]
+    },
+    {
+     "kind": "application_route",
+     "state": "stated",
+     "value": "contate o posto onde se inscreveu",
+     "reason": null,
+     "subject": "round:second-call-decision-2027",
+     "readings": [
+      {
+       "value": "contate o posto onde se inscreveu",
+       "excerpt": "Se você foi selecionado na segunda chamada, contate o posto onde se inscreveu até 16 de novembro, para informar sua decisão sobre a vaga que recebeu.",
+       "evidence_id": "ev-11",
+       "snapshot_id": "www-gov-br-pec-g-processo-seletivo-3675b06f"
+      }
+     ]
+    },
+    {
+     "kind": "deadline",
+     "state": "stated",
+     "value": "16 de novembro",
+     "reason": null,
+     "subject": "round:second-call-decision-2027",
+     "readings": [
+      {
+       "value": "16 de novembro",
+       "excerpt": "Se você foi selecionado na segunda chamada, contate o posto onde se inscreveu até 16 de novembro, para informar sua decisão sobre a vaga que recebeu.",
+       "evidence_id": "ev-11",
+       "snapshot_id": "www-gov-br-pec-g-processo-seletivo-3675b06f"
+      }
+     ]
+    },
+    {
+     "kind": "stage",
+     "state": "stated",
+     "value": "scholarship",
+     "reason": null,
+     "subject": "round:second-call-decision-2027",
+     "readings": [
+      {
+       "value": "scholarship",
+       "excerpt": "Se você foi selecionado na segunda chamada, contate o posto onde se inscreveu até 16 de novembro, para informar sua decisão sobre a vaga que recebeu.",
+       "evidence_id": "ev-11",
+       "snapshot_id": "www-gov-br-pec-g-processo-seletivo-3675b06f"
+      }
+     ]
+    },
+    {
+     "kind": "label",
+     "state": "stated",
+     "value": "Se você foi selecionado na terceira chamada, contate o posto onde se inscreveu até 30 de novembro de 2026 (closed)",
+     "reason": null,
+     "subject": "round:third-call-decision-2027",
+     "readings": [
+      {
+       "value": "Se você foi selecionado na terceira chamada, contate o posto onde se inscreveu até 30 de novembro de 2026 (closed)",
+       "excerpt": "Se você foi selecionado na terceira chamada, contate o posto onde se inscreveu até 30 de novembro, para informar sua decisão sobre a vaga que recebeu.",
+       "evidence_id": "ev-12",
+       "snapshot_id": "www-gov-br-pec-g-processo-seletivo-3675b06f"
+      }
+     ]
+    },
+    {
+     "kind": "intake",
+     "state": "stated",
+     "value": "ingresso em 2027/1 ou 2027/2",
+     "reason": null,
+     "subject": "round:third-call-decision-2027",
+     "readings": [
+      {
+       "value": "ingresso em 2027/1 ou 2027/2",
+       "excerpt": "ATENÇÃO: Independentemente do número de vagas, o número de pessoas selecionadas será de no máximo 700 para o PEC-G (ingresso em 2027/1 ou 2027/2) e no máximo 700 para o PEC-PLE (ingresso em 2027/1).",
+       "evidence_id": "ev-5",
+       "snapshot_id": "www-gov-br-pec-g-processo-seletivo-3675b06f"
+      }
+     ]
+    },
+    {
+     "kind": "application_route",
+     "state": "stated",
+     "value": "contate o posto onde se inscreveu",
+     "reason": null,
+     "subject": "round:third-call-decision-2027",
+     "readings": [
+      {
+       "value": "contate o posto onde se inscreveu",
+       "excerpt": "Se você foi selecionado na terceira chamada, contate o posto onde se inscreveu até 30 de novembro, para informar sua decisão sobre a vaga que recebeu.",
+       "evidence_id": "ev-12",
+       "snapshot_id": "www-gov-br-pec-g-processo-seletivo-3675b06f"
+      }
+     ]
+    },
+    {
+     "kind": "deadline",
+     "state": "stated",
+     "value": "30 de novembro",
+     "reason": null,
+     "subject": "round:third-call-decision-2027",
+     "readings": [
+      {
+       "value": "30 de novembro",
+       "excerpt": "Se você foi selecionado na terceira chamada, contate o posto onde se inscreveu até 30 de novembro, para informar sua decisão sobre a vaga que recebeu.",
+       "evidence_id": "ev-12",
+       "snapshot_id": "www-gov-br-pec-g-processo-seletivo-3675b06f"
+      }
+     ]
+    },
+    {
+     "kind": "stage",
+     "state": "stated",
+     "value": "scholarship",
+     "reason": null,
+     "subject": "round:third-call-decision-2027",
+     "readings": [
+      {
+       "value": "scholarship",
+       "excerpt": "Se você foi selecionado na terceira chamada, contate o posto onde se inscreveu até 30 de novembro, para informar sua decisão sobre a vaga que recebeu.",
+       "evidence_id": "ev-12",
+       "snapshot_id": "www-gov-br-pec-g-processo-seletivo-3675b06f"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Must be a national of a country participating in PEC-G.",
+     "reason": null,
+     "subject": "rule:participating-country-national",
+     "readings": [
+      {
+       "value": "Must be a national of a country participating in PEC-G.",
+       "excerpt": "Ser nacional de país participante do PEC-G.",
+       "evidence_id": "ev-13",
+       "snapshot_id": "www-gov-br-pec-g-processo-seletivo-3675b06f"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Must live outside Brazil.",
+     "reason": null,
+     "subject": "rule:reside-outside-brazil",
+     "readings": [
+      {
+       "value": "Must live outside Brazil.",
+       "excerpt": "Morar fora do Brasil.",
+       "evidence_id": "ev-14",
+       "snapshot_id": "www-gov-br-pec-g-processo-seletivo-3675b06f"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Must not be a Brazilian citizen, even if holding dual nationality.",
+     "reason": null,
+     "subject": "rule:no-brazilian-citizenship",
+     "readings": [
+      {
+       "value": "Must not be a Brazilian citizen, even if holding dual nationality.",
+       "excerpt": "Você NÃO pode participar se:\nfor cidadão brasileiro, mesmo que tenha dupla nacionalidade.",
+       "evidence_id": "ev-15",
+       "snapshot_id": "www-gov-br-pec-g-processo-seletivo-3675b06f"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Must not have a Brazilian father or mother.",
+     "reason": null,
+     "subject": "rule:no-brazilian-parents",
+     "readings": [
+      {
+       "value": "Must not have a Brazilian father or mother.",
+       "excerpt": "Não ser brasileiro nem ter pai ou mãe brasileiros.",
+       "evidence_id": "ev-16",
+       "snapshot_id": "www-gov-br-pec-g-processo-seletivo-3675b06f"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Must not have a visa or residence authorization for Brazil, except a tourist visa.",
+     "reason": null,
+     "subject": "rule:no-brazilian-visa-or-residence",
+     "readings": [
+      {
+       "value": "Must not have a visa or residence authorization for Brazil, except a tourist visa.",
+       "excerpt": "Não ter visto ou Autorização de Residência para o Brasil, exceto visto de turista.",
+       "evidence_id": "ev-17",
+       "snapshot_id": "www-gov-br-pec-g-processo-seletivo-3675b06f"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Must be at least 18 years old by the date set in the Edital.",
+     "reason": null,
+     "subject": "rule:minimum-age-18",
+     "readings": [
+      {
+       "value": "Must be at least 18 years old by the date set in the Edital.",
+       "excerpt": "Ter no mínimo 18 anos completos até a data definida no Edital.",
+       "evidence_id": "ev-18",
+       "snapshot_id": "www-gov-br-pec-g-processo-seletivo-3675b06f"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Must have completed or be completing secondary school outside Brazil.",
+     "reason": null,
+     "subject": "rule:secondary-school-outside-brazil",
+     "readings": [
+      {
+       "value": "Must have completed or be completing secondary school outside Brazil.",
+       "excerpt": "Ter concluído ou estar concluindo o ensino médio (secundário) fora do Brasil.",
+       "evidence_id": "ev-19",
+       "snapshot_id": "www-gov-br-pec-g-processo-seletivo-3675b06f"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "If still completing secondary school, must present the completion certificate when enrolling at the Brazilian higher education institution if selected.",
+     "reason": null,
+     "subject": "rule:completion-certificate-if-completing",
+     "readings": [
+      {
+       "value": "If still completing secondary school, must present the completion certificate when enrolling at the Brazilian higher education institution if selected.",
+       "excerpt": "Obs.: Se você estiver concluindo o ensino médio, deverá apresentar o Certificado de Conclusão no momento da matrícula na IES brasileira, caso selecionado.",
+       "evidence_id": "ev-20",
+       "snapshot_id": "www-gov-br-pec-g-processo-seletivo-3675b06f"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Must have an overall secondary-school average equal to or greater than 60%.",
+     "reason": null,
+     "subject": "rule:secondary-average-60",
+     "readings": [
+      {
+       "value": "Must have an overall secondary-school average equal to or greater than 60%.",
+       "excerpt": "Ter média geral do ensino médio (secundário) igual ou maior que 60%.",
+       "evidence_id": "ev-21",
+       "snapshot_id": "www-gov-br-pec-g-processo-seletivo-3675b06f"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Must have one or more financial sponsors who can prove they are able to send funds for the applicant's maintenance in Brazil; programme places are free, but every candidate must prove means to support themselves in Brazil.",
+     "reason": null,
+     "subject": "rule:financial-sponsor",
+     "readings": [
+      {
+       "value": "Must have one or more financial sponsors who can prove they are able to send funds for the applicant's maintenance in Brazil; programme places are free, but every candidate must prove means to support themselves in Brazil.",
+       "excerpt": "Contar com um ou mais responsáveis financeiros que comprovem condições de enviar recursos para sua manutenção no Brasil. As vagas no Programa são gratuitas, mas todo candidato deve comprovar meios para se manter no Brasil.",
+       "evidence_id": "ev-3",
+       "snapshot_id": "www-gov-br-pec-g-processo-seletivo-3675b06f"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Must commit to returning to their home country after graduation.",
+     "reason": null,
+     "subject": "rule:return-commitment",
+     "readings": [
+      {
+       "value": "Must commit to returning to their home country after graduation.",
+       "excerpt": "Comprometer-se a retornar ao seu país após a graduação.",
+       "evidence_id": "ev-22",
+       "snapshot_id": "www-gov-br-pec-g-processo-seletivo-3675b06f"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "If Portuguese was studied as an official-language subject throughout secondary school, must have a Celpe-Bras certificate, OR an Instituto Guimarães Rosa intermediate Portuguese certificate, OR a secondary-school Portuguese average of at least 65% (13 values).",
+     "reason": null,
+     "subject": "rule:portuguese-case-1",
+     "readings": [
+      {
+       "value": "If Portuguese was studied as an official-language subject throughout secondary school, must have a Celpe-Bras certificate, OR an Instituto Guimarães Rosa intermediate Portuguese certificate, OR a secondary-school Portuguese average of at least 65% (13 values).",
+       "excerpt": "CASO 1: Se você cursou disciplina de língua portuguesa como idioma oficial durante todo o ensino médio (secundário), você deve:\nter o certiﬁcado do Celpe-Bras, OU\nter o certificado de curso de língua portuguesa de nível intermediário do Instituto Guimarães Rosa (IGR), OU\nter média global da disciplina de língua portuguesa do ensino médio/secundário de no mínimo 65% (13 valores).",
+       "evidence_id": "ev-23",
+       "snapshot_id": "www-gov-br-pec-g-processo-seletivo-3675b06f"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "If Portuguese was not studied as an official-language subject in secondary school, must have a Celpe-Bras certificate OR an Instituto Guimarães Rosa intermediate Portuguese certificate.",
+     "reason": null,
+     "subject": "rule:portuguese-case-2",
+     "readings": [
+      {
+       "value": "If Portuguese was not studied as an official-language subject in secondary school, must have a Celpe-Bras certificate OR an Instituto Guimarães Rosa intermediate Portuguese certificate.",
+       "excerpt": "CASO 2: Se você NÃO cursou disciplina de língua portuguesa como idioma oficial no ensino médio (secundário), você deve:\nter o certiﬁcado do Celpe-Bras, OU\nter o certificado de curso de língua portuguesa de nível intermediário do Instituto Guimarães Rosa (IGR).",
+       "evidence_id": "ev-24",
+       "snapshot_id": "www-gov-br-pec-g-processo-seletivo-3675b06f"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "If Portuguese was not studied and neither certificate is held, must have a secondary-school average of at least 60% in the official language of the applicant's country AND also apply to PEC-PLE.",
+     "reason": null,
+     "subject": "rule:portuguese-case-3",
+     "readings": [
+      {
+       "value": "If Portuguese was not studied and neither certificate is held, must have a secondary-school average of at least 60% in the official language of the applicant's country AND also apply to PEC-PLE.",
+       "excerpt": "CASO 3: Se você NÃO cursou disciplina de língua portuguesa como idioma oficial no ensino médio (secundário) e NÃO TEM os documentos acima, você deve:\nter média global da disciplina do idioma oficial do seu país no ensino médio/secundário de no mínimo 60%, E\nse inscrever para o PEC-PLE, além do PEC-G.",
+       "evidence_id": "ev-25",
+       "snapshot_id": "www-gov-br-pec-g-processo-seletivo-3675b06f"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "If applying with proof of registration for Celpe-Bras 2026/1, must be approved in the exam to enter the programme.",
+     "reason": null,
+     "subject": "rule:celpe-registration-provisional",
+     "readings": [
+      {
+       "value": "If applying with proof of registration for Celpe-Bras 2026/1, must be approved in the exam to enter the programme.",
+       "excerpt": "Obs.: Você também pode se inscrever para o PEC-G 2027 com o comprovante de inscrição no Celpe-Bras 2026/1. Você deverá ser aprovado no exame para poder ingressar no Programa.",
+       "evidence_id": "ev-26",
+       "snapshot_id": "www-gov-br-pec-g-processo-seletivo-3675b06f"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Applicants who studied secondary school in Brazil, in whole or in part, cannot participate.",
+     "reason": null,
+     "subject": "rule:no-secondary-in-brazil",
+     "readings": [
+      {
+       "value": "Applicants who studied secondary school in Brazil, in whole or in part, cannot participate.",
+       "excerpt": "Você NÃO pode participar se:\nfor cidadão brasileiro, mesmo que tenha dupla nacionalidade.\ntiver visto ou Autorização de Residência de classificação temporária ou permanente para o Brasil.\ncursou o ensino médio no Brasil, no todo ou em parte.",
+       "evidence_id": "ev-27",
+       "snapshot_id": "www-gov-br-pec-g-processo-seletivo-3675b06f"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Applicants selected in previous PEC-G selection processes who were terminated from the programme cannot participate.",
+     "reason": null,
+     "subject": "rule:no-prior-pec-g-termination",
+     "readings": [
+      {
+       "value": "Applicants selected in previous PEC-G selection processes who were terminated from the programme cannot participate.",
+       "excerpt": "Você NÃO pode participar se:\nfor cidadão brasileiro, mesmo que tenha dupla nacionalidade.\ntiver visto ou Autorização de Residência de classificação temporária ou permanente para o Brasil.\ncursou o ensino médio no Brasil, no todo ou em parte.\nfoi selecionado em outros processos seletivos do PEC-G e foi desligado do Programa.",
+       "evidence_id": "ev-28",
+       "snapshot_id": "www-gov-br-pec-g-processo-seletivo-3675b06f"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Applicants selected in previous PEC-G selection processes who did not make initial enrollment at the higher education institution and did not present justification cannot participate.",
+     "reason": null,
+     "subject": "rule:no-prior-pec-g-no-enrolment",
+     "readings": [
+      {
+       "value": "Applicants selected in previous PEC-G selection processes who did not make initial enrollment at the higher education institution and did not present justification cannot participate.",
+       "excerpt": "Você NÃO pode participar se:\nfor cidadão brasileiro, mesmo que tenha dupla nacionalidade.\ntiver visto ou Autorização de Residência de classificação temporária ou permanente para o Brasil.\ncursou o ensino médio no Brasil, no todo ou em parte.\nfoi selecionado em outros processos seletivos do PEC-G e foi desligado do Programa.\nfoi selecionado em outros processos seletivos do PEC-G, não fez matrícula inicial na IES e não apresentou justificativa.",
+       "evidence_id": "ev-29",
+       "snapshot_id": "www-gov-br-pec-g-processo-seletivo-3675b06f"
+      }
+     ]
+    }
+   ]
+  },
+  "checks": [
+   {
+    "fact": "record.summary",
+    "claim": "summary for record",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "ATENÇÃO: Independentemente do número de vagas, o número de pessoas selecionadas será de no máximo 700 para o PEC-G (ingresso em 2027/1 ou 2027/2) e no máximo 700 para o PEC-PLE (ingresso em 2027/1).\nPlanilha de vagas de graduação do PEC-G 2027 (atualizada em 20/05/2026): clique aqui.\nPlanilha de vagas de curso de português do PEC-PLE 2027 (atualizada em 15/06/2026): clique aqui.\nInformações sobre os cursos de graduação (em português, espanhol, francês e inglês): clique aqui.\nTopo da página\nQuem pode participar\nVocê precisa:\nSer nacional de país participante do PEC-G.\nMorar fora do Brasil.\nNão ser brasileiro nem ter pai ou mãe brasileiros.\nNão ter visto ou Autorização de Residência para o Brasil, exceto visto de turista.\nTer no mínimo 18 anos completos até a data definida no Edital.\nTer concluído ou estar concluindo o ensino médio (secundário) fora do Brasil.\nObs.: Se você estiver concluindo o ensino médio, deverá apresentar o Certificado de Conclusão no momento da matrícula na IES brasileira, caso selecionado.\nTer média geral do ensino médio (secundário) igual ou maior que 60%.\nContar com um ou mais responsáveis financeiros que comprovem condições de enviar recursos para sua manutenção no Brasil. As vagas no Programa são gratuitas, mas todo candidato deve comprovar meios para se manter no Brasil.\nComprometer-se a retornar ao seu país após a graduação.",
+    "applies_to": {
+     "note": "The source caps PEC-G selections at 700, with entry in 2027/1 or 2027/2. It lists requirements including nationality of a participating country, residence outside Brazil, completion or ongoing completion of secondary school outside Brazil, minimum age 18 by the Edital date, secondary average of at least 60%, one or more financial sponsors able to send funds for maintenance in Brazil, proof of mean",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "PEC-G (Brazil undergraduate agreement programme)",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-1",
+    "snapshot_id": "www-gov-br-pec-g-processo-seletivo-3675b06f"
+   },
+   {
+    "fact": "component:free-programme-place.coverage",
+    "claim": "coverage for component:free-programme-place",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Contar com um ou mais responsáveis financeiros que comprovem condições de enviar recursos para sua manutenção no Brasil. As vagas no Programa são gratuitas, mas todo candidato deve comprovar meios para se manter no Brasil.",
+    "applies_to": {
+     "note": "Programme places are free, although every candidate must prove they have means to maintain themselves in Brazil.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "PEC-G (Brazil undergraduate agreement programme)",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-3",
+    "snapshot_id": "www-gov-br-pec-g-processo-seletivo-3675b06f"
+   },
+   {
+    "fact": "round:pre-registration-2027.label",
+    "claim": "label for round:pre-registration-2027",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Prazo para que o candidato preencha o formulário de pré-inscrição online | 31 de março a 9 de maio de 2026",
+    "applies_to": {
+     "note": "The calendar gives 31 March to 9 May 2026 for the candidate to complete the online pre-registration form; that period has passed.",
+     "rounds": [
+      "pre-registration-2027"
+     ],
+     "rate_year": null,
+     "scholarship": "PEC-G (Brazil undergraduate agreement programme)",
+     "degree_level": null,
+     "application_route": "Preencha o formulário de pré-inscrição online",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-4",
+    "snapshot_id": "www-gov-br-pec-g-processo-seletivo-3675b06f"
+   },
+   {
+    "fact": "round:pre-registration-2027.intake",
+    "claim": "intake for round:pre-registration-2027",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "ATENÇÃO: Independentemente do número de vagas, o número de pessoas selecionadas será de no máximo 700 para o PEC-G (ingresso em 2027/1 ou 2027/2) e no máximo 700 para o PEC-PLE (ingresso em 2027/1).",
+    "applies_to": {
+     "note": "PEC-G selections cover entry in 2027/1 or 2027/2.",
+     "rounds": [
+      "pre-registration-2027"
+     ],
+     "rate_year": null,
+     "scholarship": "PEC-G (Brazil undergraduate agreement programme)",
+     "degree_level": null,
+     "application_route": "Preencha o formulário de pré-inscrição online",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-5",
+    "snapshot_id": "www-gov-br-pec-g-processo-seletivo-3675b06f"
+   },
+   {
+    "fact": "round:pre-registration-2027.application_route",
+    "claim": "application route for round:pre-registration-2027",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Passo 1: Preencha o formulário de pré-inscrição online (veja aqui como preencher).",
+    "applies_to": {
+     "note": "Step 1 of the application instructions is to complete the online pre-registration form.",
+     "rounds": [
+      "pre-registration-2027"
+     ],
+     "rate_year": null,
+     "scholarship": "PEC-G (Brazil undergraduate agreement programme)",
+     "degree_level": null,
+     "application_route": "Preencha o formulário de pré-inscrição online",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-6",
+    "snapshot_id": "www-gov-br-pec-g-processo-seletivo-3675b06f"
+   },
+   {
+    "fact": "round:pre-registration-2027.deadline",
+    "claim": "deadline for round:pre-registration-2027",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Prazo para que o candidato preencha o formulário de pré-inscrição online | 31 de março a 9 de maio de 2026",
+    "applies_to": {
+     "note": "The online pre-registration period runs from 31 March to 9 May 2026.",
+     "rounds": [
+      "pre-registration-2027"
+     ],
+     "rate_year": null,
+     "scholarship": "PEC-G (Brazil undergraduate agreement programme)",
+     "degree_level": null,
+     "application_route": "Preencha o formulário de pré-inscrição online",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-4",
+    "snapshot_id": "www-gov-br-pec-g-processo-seletivo-3675b06f"
+   },
+   {
+    "fact": "round:pre-registration-2027.stage",
+    "claim": "stage for round:pre-registration-2027",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Prazo para que o candidato preencha o formulário de pré-inscrição online | 31 de março a 9 de maio de 2026",
+    "applies_to": {
+     "note": "This is the deadline for pre-registration in the PEC-G/PEC-PLE scholarship selection process.",
+     "rounds": [
+      "pre-registration-2027"
+     ],
+     "rate_year": null,
+     "scholarship": "PEC-G (Brazil undergraduate agreement programme)",
+     "degree_level": null,
+     "application_route": "Preencha o formulário de pré-inscrição online",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-4",
+    "snapshot_id": "www-gov-br-pec-g-processo-seletivo-3675b06f"
+   },
+   {
+    "fact": "round:documents-pre-classified-2027.label",
+    "claim": "label for round:documents-pre-classified-2027",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Prazo para que os pré-classificados entreguem os documentos de inscrição | 2 de junho a 17 de julho de 2026",
+    "applies_to": {
+     "note": "The calendar gives 2 June to 17 July 2026 for pre-classified candidates to deliver their registration documents; that period has passed.",
+     "rounds": [
+      "documents-pre-classified-2027"
+     ],
+     "rate_year": null,
+     "scholarship": "PEC-G (Brazil undergraduate agreement programme)",
+     "degree_level": null,
+     "application_route": "entregue os documentos necessários na embaixada ou consulado do Brasil",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-7",
+    "snapshot_id": "www-gov-br-pec-g-processo-seletivo-3675b06f"
+   },
+   {
+    "fact": "round:documents-pre-classified-2027.intake",
+    "claim": "intake for round:documents-pre-classified-2027",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "ATENÇÃO: Independentemente do número de vagas, o número de pessoas selecionadas será de no máximo 700 para o PEC-G (ingresso em 2027/1 ou 2027/2) e no máximo 700 para o PEC-PLE (ingresso em 2027/1).",
+    "applies_to": {
+     "note": "PEC-G selections cover entry in 2027/1 or 2027/2.",
+     "rounds": [
+      "documents-pre-classified-2027"
+     ],
+     "rate_year": null,
+     "scholarship": "PEC-G (Brazil undergraduate agreement programme)",
+     "degree_level": null,
+     "application_route": "entregue os documentos necessários na embaixada ou consulado do Brasil",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-5",
+    "snapshot_id": "www-gov-br-pec-g-processo-seletivo-3675b06f"
+   },
+   {
+    "fact": "round:documents-pre-classified-2027.application_route",
+    "claim": "application route for round:documents-pre-classified-2027",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Passo 4: Caso você tenha sido pré-classificado, entregue os documentos necessários na embaixada ou consulado do Brasil.",
+    "applies_to": {
+     "note": "A candidate who has been pre-classified must deliver the required documents at the Brazilian embassy or consulate.",
+     "rounds": [
+      "documents-pre-classified-2027"
+     ],
+     "rate_year": null,
+     "scholarship": "PEC-G (Brazil undergraduate agreement programme)",
+     "degree_level": null,
+     "application_route": "entregue os documentos necessários na embaixada ou consulado do Brasil",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-8",
+    "snapshot_id": "www-gov-br-pec-g-processo-seletivo-3675b06f"
+   },
+   {
+    "fact": "round:documents-pre-classified-2027.deadline",
+    "claim": "deadline for round:documents-pre-classified-2027",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Prazo para que os pré-classificados entreguem os documentos de inscrição | 2 de junho a 17 de julho de 2026",
+    "applies_to": {
+     "note": "Pre-classified candidates must deliver their registration documents between 2 June and 17 July 2026.",
+     "rounds": [
+      "documents-pre-classified-2027"
+     ],
+     "rate_year": null,
+     "scholarship": "PEC-G (Brazil undergraduate agreement programme)",
+     "degree_level": null,
+     "application_route": "entregue os documentos necessários na embaixada ou consulado do Brasil",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-7",
+    "snapshot_id": "www-gov-br-pec-g-processo-seletivo-3675b06f"
+   },
+   {
+    "fact": "round:documents-pre-classified-2027.stage",
+    "claim": "stage for round:documents-pre-classified-2027",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Prazo para que os pré-classificados entreguem os documentos de inscrição | 2 de junho a 17 de julho de 2026",
+    "applies_to": {
+     "note": "This documents deadline is part of the PEC-G/PEC-PLE scholarship selection process.",
+     "rounds": [
+      "documents-pre-classified-2027"
+     ],
+     "rate_year": null,
+     "scholarship": "PEC-G (Brazil undergraduate agreement programme)",
+     "degree_level": null,
+     "application_route": "entregue os documentos necessários na embaixada ou consulado do Brasil",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-7",
+    "snapshot_id": "www-gov-br-pec-g-processo-seletivo-3675b06f"
+   },
+   {
+    "fact": "round:first-call-interest-confirmation-2027.label",
+    "claim": "label for round:first-call-interest-confirmation-2027",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Prazo para que os selecionados na primeira chamada confirmem interesse nas vagas; preenchimento de vagas abertas por desistências | A partir da divulgação da primeira chamada até 13 de outubro de 2026",
+    "applies_to": {
+     "note": "The calendar sets a period from publication of the first call until 13 October 2026 for first-call selectees to confirm interest and for vacancies opened by withdrawals to be filled; that date has passed.",
+     "rounds": [
+      "first-call-interest-confirmation-2027"
+     ],
+     "rate_year": null,
+     "scholarship": "PEC-G (Brazil undergraduate agreement programme)",
+     "degree_level": null,
+     "application_route": "confirmem interesse nas vagas",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-9",
+    "snapshot_id": "www-gov-br-pec-g-processo-seletivo-3675b06f"
+   },
+   {
+    "fact": "round:first-call-interest-confirmation-2027.intake",
+    "claim": "intake for round:first-call-interest-confirmation-2027",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "ATENÇÃO: Independentemente do número de vagas, o número de pessoas selecionadas será de no máximo 700 para o PEC-G (ingresso em 2027/1 ou 2027/2) e no máximo 700 para o PEC-PLE (ingresso em 2027/1).",
+    "applies_to": {
+     "note": "PEC-G selections cover entry in 2027/1 or 2027/2.",
+     "rounds": [
+      "first-call-interest-confirmation-2027"
+     ],
+     "rate_year": null,
+     "scholarship": "PEC-G (Brazil undergraduate agreement programme)",
+     "degree_level": null,
+     "application_route": "confirmem interesse nas vagas",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-5",
+    "snapshot_id": "www-gov-br-pec-g-processo-seletivo-3675b06f"
+   },
+   {
+    "fact": "round:first-call-interest-confirmation-2027.application_route",
+    "claim": "application route for round:first-call-interest-confirmation-2027",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Prazo para que os selecionados na primeira chamada confirmem interesse nas vagas; preenchimento de vagas abertas por desistências | A partir da divulgação da primeira chamada até 13 de outubro de 2026",
+    "applies_to": {
+     "note": "The round requires selected candidates to confirm interest in the places.",
+     "rounds": [
+      "first-call-interest-confirmation-2027"
+     ],
+     "rate_year": null,
+     "scholarship": "PEC-G (Brazil undergraduate agreement programme)",
+     "degree_level": null,
+     "application_route": "confirmem interesse nas vagas",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-9",
+    "snapshot_id": "www-gov-br-pec-g-processo-seletivo-3675b06f"
+   },
+   {
+    "fact": "round:first-call-interest-confirmation-2027.deadline",
+    "claim": "deadline for round:first-call-interest-confirmation-2027",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Prazo para que os selecionados na primeira chamada confirmem interesse nas vagas; preenchimento de vagas abertas por desistências | A partir da divulgação da primeira chamada até 13 de outubro de 2026",
+    "applies_to": {
+     "note": "First-call selectees may confirm interest from publication of the first call until 13 October 2026.",
+     "rounds": [
+      "first-call-interest-confirmation-2027"
+     ],
+     "rate_year": null,
+     "scholarship": "PEC-G (Brazil undergraduate agreement programme)",
+     "degree_level": null,
+     "application_route": "confirmem interesse nas vagas",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-9",
+    "snapshot_id": "www-gov-br-pec-g-processo-seletivo-3675b06f"
+   },
+   {
+    "fact": "round:first-call-interest-confirmation-2027.stage",
+    "claim": "stage for round:first-call-interest-confirmation-2027",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Prazo para que os selecionados na primeira chamada confirmem interesse nas vagas; preenchimento de vagas abertas por desistências | A partir da divulgação da primeira chamada até 13 de outubro de 2026",
+    "applies_to": {
+     "note": "This is a stage in the PEC-G/PEC-PLE scholarship selection process.",
+     "rounds": [
+      "first-call-interest-confirmation-2027"
+     ],
+     "rate_year": null,
+     "scholarship": "PEC-G (Brazil undergraduate agreement programme)",
+     "degree_level": null,
+     "application_route": "confirmem interesse nas vagas",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-9",
+    "snapshot_id": "www-gov-br-pec-g-processo-seletivo-3675b06f"
+   },
+   {
+    "fact": "round:first-call-waitlist-decision-2027.label",
+    "claim": "label for round:first-call-waitlist-decision-2027",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Se você estava na lista de espera e foi selecionado, contate o posto onde se inscreveu até 6 de novembro, para informar sua decisão sobre a vaga que recebeu.",
+    "applies_to": {
+     "note": "A person on the waiting list who was selected must contact the post where they registered by 6 November; in the 2027 selection context this is 6 November 2026 and has passed.",
+     "rounds": [
+      "first-call-waitlist-decision-2027"
+     ],
+     "rate_year": null,
+     "scholarship": "PEC-G (Brazil undergraduate agreement programme)",
+     "degree_level": null,
+     "application_route": "contate o posto onde se inscreveu",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-10",
+    "snapshot_id": "www-gov-br-pec-g-processo-seletivo-3675b06f"
+   },
+   {
+    "fact": "round:first-call-waitlist-decision-2027.intake",
+    "claim": "intake for round:first-call-waitlist-decision-2027",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "ATENÇÃO: Independentemente do número de vagas, o número de pessoas selecionadas será de no máximo 700 para o PEC-G (ingresso em 2027/1 ou 2027/2) e no máximo 700 para o PEC-PLE (ingresso em 2027/1).",
+    "applies_to": {
+     "note": "PEC-G selections cover entry in 2027/1 or 2027/2.",
+     "rounds": [
+      "first-call-waitlist-decision-2027"
+     ],
+     "rate_year": null,
+     "scholarship": "PEC-G (Brazil undergraduate agreement programme)",
+     "degree_level": null,
+     "application_route": "contate o posto onde se inscreveu",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-5",
+    "snapshot_id": "www-gov-br-pec-g-processo-seletivo-3675b06f"
+   },
+   {
+    "fact": "round:first-call-waitlist-decision-2027.application_route",
+    "claim": "application route for round:first-call-waitlist-decision-2027",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Se você estava na lista de espera e foi selecionado, contate o posto onde se inscreveu até 6 de novembro, para informar sua decisão sobre a vaga que recebeu.",
+    "applies_to": {
+     "note": "The selected waiting-list candidate is told to contact the post where they registered.",
+     "rounds": [
+      "first-call-waitlist-decision-2027"
+     ],
+     "rate_year": null,
+     "scholarship": "PEC-G (Brazil undergraduate agreement programme)",
+     "degree_level": null,
+     "application_route": "contate o posto onde se inscreveu",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-10",
+    "snapshot_id": "www-gov-br-pec-g-processo-seletivo-3675b06f"
+   },
+   {
+    "fact": "round:first-call-waitlist-decision-2027.deadline",
+    "claim": "deadline for round:first-call-waitlist-decision-2027",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Se você estava na lista de espera e foi selecionado, contate o posto onde se inscreveu até 6 de novembro, para informar sua decisão sobre a vaga que recebeu.",
+    "applies_to": {
+     "note": "The waiting-list candidate must contact the post by 6 November to report their decision.",
+     "rounds": [
+      "first-call-waitlist-decision-2027"
+     ],
+     "rate_year": null,
+     "scholarship": "PEC-G (Brazil undergraduate agreement programme)",
+     "degree_level": null,
+     "application_route": "contate o posto onde se inscreveu",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-10",
+    "snapshot_id": "www-gov-br-pec-g-processo-seletivo-3675b06f"
+   },
+   {
+    "fact": "round:first-call-waitlist-decision-2027.stage",
+    "claim": "stage for round:first-call-waitlist-decision-2027",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Se você estava na lista de espera e foi selecionado, contate o posto onde se inscreveu até 6 de novembro, para informar sua decisão sobre a vaga que recebeu.",
+    "applies_to": {
+     "note": "This confirmation step belongs to the PEC-G/PEC-PLE scholarship selection process.",
+     "rounds": [
+      "first-call-waitlist-decision-2027"
+     ],
+     "rate_year": null,
+     "scholarship": "PEC-G (Brazil undergraduate agreement programme)",
+     "degree_level": null,
+     "application_route": "contate o posto onde se inscreveu",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-10",
+    "snapshot_id": "www-gov-br-pec-g-processo-seletivo-3675b06f"
+   },
+   {
+    "fact": "round:second-call-decision-2027.label",
+    "claim": "label for round:second-call-decision-2027",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Se você foi selecionado na segunda chamada, contate o posto onde se inscreveu até 16 de novembro, para informar sua decisão sobre a vaga que recebeu.",
+    "applies_to": {
+     "note": "A person selected in the second call must contact the post where they registered by 16 November; in the 2027 selection context this is 16 November 2026 and has passed.",
+     "rounds": [
+      "second-call-decision-2027"
+     ],
+     "rate_year": null,
+     "scholarship": "PEC-G (Brazil undergraduate agreement programme)",
+     "degree_level": null,
+     "application_route": "contate o posto onde se inscreveu",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-11",
+    "snapshot_id": "www-gov-br-pec-g-processo-seletivo-3675b06f"
+   },
+   {
+    "fact": "round:second-call-decision-2027.intake",
+    "claim": "intake for round:second-call-decision-2027",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "ATENÇÃO: Independentemente do número de vagas, o número de pessoas selecionadas será de no máximo 700 para o PEC-G (ingresso em 2027/1 ou 2027/2) e no máximo 700 para o PEC-PLE (ingresso em 2027/1).",
+    "applies_to": {
+     "note": "PEC-G selections cover entry in 2027/1 or 2027/2.",
+     "rounds": [
+      "second-call-decision-2027"
+     ],
+     "rate_year": null,
+     "scholarship": "PEC-G (Brazil undergraduate agreement programme)",
+     "degree_level": null,
+     "application_route": "contate o posto onde se inscreveu",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-5",
+    "snapshot_id": "www-gov-br-pec-g-processo-seletivo-3675b06f"
+   },
+   {
+    "fact": "round:second-call-decision-2027.application_route",
+    "claim": "application route for round:second-call-decision-2027",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Se você foi selecionado na segunda chamada, contate o posto onde se inscreveu até 16 de novembro, para informar sua decisão sobre a vaga que recebeu.",
+    "applies_to": {
+     "note": "The second-call selectee is told to contact the post where they registered.",
+     "rounds": [
+      "second-call-decision-2027"
+     ],
+     "rate_year": null,
+     "scholarship": "PEC-G (Brazil undergraduate agreement programme)",
+     "degree_level": null,
+     "application_route": "contate o posto onde se inscreveu",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-11",
+    "snapshot_id": "www-gov-br-pec-g-processo-seletivo-3675b06f"
+   },
+   {
+    "fact": "round:second-call-decision-2027.deadline",
+    "claim": "deadline for round:second-call-decision-2027",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Se você foi selecionado na segunda chamada, contate o posto onde se inscreveu até 16 de novembro, para informar sua decisão sobre a vaga que recebeu.",
+    "applies_to": {
+     "note": "The second-call selectee must contact the post by 16 November to report their decision.",
+     "rounds": [
+      "second-call-decision-2027"
+     ],
+     "rate_year": null,
+     "scholarship": "PEC-G (Brazil undergraduate agreement programme)",
+     "degree_level": null,
+     "application_route": "contate o posto onde se inscreveu",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-11",
+    "snapshot_id": "www-gov-br-pec-g-processo-seletivo-3675b06f"
+   },
+   {
+    "fact": "round:second-call-decision-2027.stage",
+    "claim": "stage for round:second-call-decision-2027",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Se você foi selecionado na segunda chamada, contate o posto onde se inscreveu até 16 de novembro, para informar sua decisão sobre a vaga que recebeu.",
+    "applies_to": {
+     "note": "This second-call confirmation step belongs to the PEC-G/PEC-PLE scholarship selection process.",
+     "rounds": [
+      "second-call-decision-2027"
+     ],
+     "rate_year": null,
+     "scholarship": "PEC-G (Brazil undergraduate agreement programme)",
+     "degree_level": null,
+     "application_route": "contate o posto onde se inscreveu",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-11",
+    "snapshot_id": "www-gov-br-pec-g-processo-seletivo-3675b06f"
+   },
+   {
+    "fact": "round:third-call-decision-2027.label",
+    "claim": "label for round:third-call-decision-2027",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Se você foi selecionado na terceira chamada, contate o posto onde se inscreveu até 30 de novembro, para informar sua decisão sobre a vaga que recebeu.",
+    "applies_to": {
+     "note": "A person selected in the third call must contact the post where they registered by 30 November; in the 2027 selection context this is 30 November 2026 and has passed.",
+     "rounds": [
+      "third-call-decision-2027"
+     ],
+     "rate_year": null,
+     "scholarship": "PEC-G (Brazil undergraduate agreement programme)",
+     "degree_level": null,
+     "application_route": "contate o posto onde se inscreveu",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-12",
+    "snapshot_id": "www-gov-br-pec-g-processo-seletivo-3675b06f"
+   },
+   {
+    "fact": "round:third-call-decision-2027.intake",
+    "claim": "intake for round:third-call-decision-2027",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "ATENÇÃO: Independentemente do número de vagas, o número de pessoas selecionadas será de no máximo 700 para o PEC-G (ingresso em 2027/1 ou 2027/2) e no máximo 700 para o PEC-PLE (ingresso em 2027/1).",
+    "applies_to": {
+     "note": "PEC-G selections cover entry in 2027/1 or 2027/2.",
+     "rounds": [
+      "third-call-decision-2027"
+     ],
+     "rate_year": null,
+     "scholarship": "PEC-G (Brazil undergraduate agreement programme)",
+     "degree_level": null,
+     "application_route": "contate o posto onde se inscreveu",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-5",
+    "snapshot_id": "www-gov-br-pec-g-processo-seletivo-3675b06f"
+   },
+   {
+    "fact": "round:third-call-decision-2027.application_route",
+    "claim": "application route for round:third-call-decision-2027",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Se você foi selecionado na terceira chamada, contate o posto onde se inscreveu até 30 de novembro, para informar sua decisão sobre a vaga que recebeu.",
+    "applies_to": {
+     "note": "The third-call selectee is told to contact the post where they registered.",
+     "rounds": [
+      "third-call-decision-2027"
+     ],
+     "rate_year": null,
+     "scholarship": "PEC-G (Brazil undergraduate agreement programme)",
+     "degree_level": null,
+     "application_route": "contate o posto onde se inscreveu",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-12",
+    "snapshot_id": "www-gov-br-pec-g-processo-seletivo-3675b06f"
+   },
+   {
+    "fact": "round:third-call-decision-2027.deadline",
+    "claim": "deadline for round:third-call-decision-2027",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Se você foi selecionado na terceira chamada, contate o posto onde se inscreveu até 30 de novembro, para informar sua decisão sobre a vaga que recebeu.",
+    "applies_to": {
+     "note": "The third-call selectee must contact the post by 30 November to report their decision.",
+     "rounds": [
+      "third-call-decision-2027"
+     ],
+     "rate_year": null,
+     "scholarship": "PEC-G (Brazil undergraduate agreement programme)",
+     "degree_level": null,
+     "application_route": "contate o posto onde se inscreveu",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-12",
+    "snapshot_id": "www-gov-br-pec-g-processo-seletivo-3675b06f"
+   },
+   {
+    "fact": "round:third-call-decision-2027.stage",
+    "claim": "stage for round:third-call-decision-2027",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Se você foi selecionado na terceira chamada, contate o posto onde se inscreveu até 30 de novembro, para informar sua decisão sobre a vaga que recebeu.",
+    "applies_to": {
+     "note": "This third-call confirmation step belongs to the PEC-G/PEC-PLE scholarship selection process.",
+     "rounds": [
+      "third-call-decision-2027"
+     ],
+     "rate_year": null,
+     "scholarship": "PEC-G (Brazil undergraduate agreement programme)",
+     "degree_level": null,
+     "application_route": "contate o posto onde se inscreveu",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-12",
+    "snapshot_id": "www-gov-br-pec-g-processo-seletivo-3675b06f"
+   },
+   {
+    "fact": "rule:no-brazilian-citizenship.eligibility_restriction",
+    "claim": "eligibility restriction for rule:no-brazilian-citizenship",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Você NÃO pode participar se:\nfor cidadão brasileiro, mesmo que tenha dupla nacionalidade.",
+    "applies_to": {
+     "note": "A Brazilian citizen cannot participate, even if they hold dual nationality.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "PEC-G (Brazil undergraduate agreement programme)",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-15",
+    "snapshot_id": "www-gov-br-pec-g-processo-seletivo-3675b06f"
+   },
+   {
+    "fact": "rule:no-secondary-in-brazil.eligibility_restriction",
+    "claim": "eligibility restriction for rule:no-secondary-in-brazil",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Você NÃO pode participar se:\nfor cidadão brasileiro, mesmo que tenha dupla nacionalidade.\ntiver visto ou Autorização de Residência de classificação temporária ou permanente para o Brasil.\ncursou o ensino médio no Brasil, no todo ou em parte.",
+    "applies_to": {
+     "note": "A person who attended secondary school in Brazil, in whole or in part, cannot participate.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "PEC-G (Brazil undergraduate agreement programme)",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-27",
+    "snapshot_id": "www-gov-br-pec-g-processo-seletivo-3675b06f"
+   },
+   {
+    "fact": "rule:no-prior-pec-g-termination.eligibility_restriction",
+    "claim": "eligibility restriction for rule:no-prior-pec-g-termination",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Você NÃO pode participar se:\nfor cidadão brasileiro, mesmo que tenha dupla nacionalidade.\ntiver visto ou Autorização de Residência de classificação temporária ou permanente para o Brasil.\ncursou o ensino médio no Brasil, no todo ou em parte.\nfoi selecionado em outros processos seletivos do PEC-G e foi desligado do Programa.",
+    "applies_to": {
+     "note": "A person selected in earlier PEC-G selection processes who was terminated from the programme cannot participate.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "PEC-G (Brazil undergraduate agreement programme)",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-28",
+    "snapshot_id": "www-gov-br-pec-g-processo-seletivo-3675b06f"
+   },
+   {
+    "fact": "rule:no-prior-pec-g-no-enrolment.eligibility_restriction",
+    "claim": "eligibility restriction for rule:no-prior-pec-g-no-enrolment",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Você NÃO pode participar se:\nfor cidadão brasileiro, mesmo que tenha dupla nacionalidade.\ntiver visto ou Autorização de Residência de classificação temporária ou permanente para o Brasil.\ncursou o ensino médio no Brasil, no todo ou em parte.\nfoi selecionado em outros processos seletivos do PEC-G e foi desligado do Programa.\nfoi selecionado em outros processos seletivos do PEC-G, não fez matrícula inicial na IES e não apresentou justificativa.",
+    "applies_to": {
+     "note": "A person selected in earlier PEC-G selection processes who did not make initial enrolment at the higher education institution and did not provide a justification cannot participate.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "PEC-G (Brazil undergraduate agreement programme)",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-29",
+    "snapshot_id": "www-gov-br-pec-g-processo-seletivo-3675b06f"
+   },
+   {
+    "fact": "programme:pec-g-undergraduate.programme",
+    "claim": "programme for programme:pec-g-undergraduate",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Planilha de vagas de graduação do PEC-G 2027 (atualizada em 20/05/2026): clique aqui.",
+    "applies_to": {
+     "note": "The source refers to the PEC-G 2027 spreadsheet of undergraduate (graduação) vacancies, in the context of PEC-G in Brazil; undergraduate study corresponds to bachelor level.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "PEC-G (Brazil undergraduate agreement programme)",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-2",
+    "snapshot_id": "www-gov-br-pec-g-processo-seletivo-3675b06f"
+   },
+   {
+    "fact": "component:free-programme-place.description",
+    "claim": "description for component:free-programme-place",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Contar com um ou mais responsáveis financeiros que comprovem condições de enviar recursos para sua manutenção no Brasil. As vagas no Programa são gratuitas, mas todo candidato deve comprovar meios para se manter no Brasil.",
+    "applies_to": {
+     "note": "The source says candidates need one or more financial sponsors able to send resources for their maintenance in Brazil; the programme places are free, but every candidate must prove means to keep themselves in Brazil.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "PEC-G (Brazil undergraduate agreement programme)",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-3",
+    "snapshot_id": "www-gov-br-pec-g-processo-seletivo-3675b06f"
+   },
+   {
+    "fact": "component:free-programme-place.conditions",
+    "claim": "conditions for component:free-programme-place",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Contar com um ou mais responsáveis financeiros que comprovem condições de enviar recursos para sua manutenção no Brasil. As vagas no Programa são gratuitas, mas todo candidato deve comprovar meios para se manter no Brasil.",
+    "applies_to": {
+     "note": "The source says every candidate must prove means to maintain themselves in Brazil, alongside the statement that programme places are free.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "PEC-G (Brazil undergraduate agreement programme)",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-3",
+    "snapshot_id": "www-gov-br-pec-g-processo-seletivo-3675b06f"
+   },
+   {
+    "fact": "component:free-programme-place.funding_relationship",
+    "claim": "funding relationship for component:free-programme-place",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Contar com um ou mais responsáveis financeiros que comprovem condições de enviar recursos para sua manutenção no Brasil. As vagas no Programa são gratuitas, mas todo candidato deve comprovar meios para se manter no Brasil.",
+    "applies_to": {
+     "note": "The source says programme places are free, meaning no fee is charged for the place.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "PEC-G (Brazil undergraduate agreement programme)",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-3",
+    "snapshot_id": "www-gov-br-pec-g-processo-seletivo-3675b06f"
+   },
+   {
+    "fact": "rule:participating-country-national.eligibility_restriction",
+    "claim": "eligibility restriction for rule:participating-country-national",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Ser nacional de país participante do PEC-G.",
+    "applies_to": {
+     "note": "The candidate must be a national of a country participating in PEC-G.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "PEC-G (Brazil undergraduate agreement programme)",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-13",
+    "snapshot_id": "www-gov-br-pec-g-processo-seletivo-3675b06f"
+   },
+   {
+    "fact": "rule:reside-outside-brazil.eligibility_restriction",
+    "claim": "eligibility restriction for rule:reside-outside-brazil",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Morar fora do Brasil.",
+    "applies_to": {
+     "note": "The candidate must live outside Brazil.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "PEC-G (Brazil undergraduate agreement programme)",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-14",
+    "snapshot_id": "www-gov-br-pec-g-processo-seletivo-3675b06f"
+   },
+   {
+    "fact": "rule:no-brazilian-parents.eligibility_restriction",
+    "claim": "eligibility restriction for rule:no-brazilian-parents",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Não ser brasileiro nem ter pai ou mãe brasileiros.",
+    "applies_to": {
+     "note": "The candidate must not be Brazilian or have a Brazilian father or mother.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "PEC-G (Brazil undergraduate agreement programme)",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-16",
+    "snapshot_id": "www-gov-br-pec-g-processo-seletivo-3675b06f"
+   },
+   {
+    "fact": "rule:no-brazilian-visa-or-residence.eligibility_restriction",
+    "claim": "eligibility restriction for rule:no-brazilian-visa-or-residence",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Não ter visto ou Autorização de Residência para o Brasil, exceto visto de turista.",
+    "applies_to": {
+     "note": "The candidate must not have a visa or residence authorization for Brazil, except a tourist visa.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "PEC-G (Brazil undergraduate agreement programme)",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-17",
+    "snapshot_id": "www-gov-br-pec-g-processo-seletivo-3675b06f"
+   },
+   {
+    "fact": "rule:minimum-age-18.eligibility_restriction",
+    "claim": "eligibility restriction for rule:minimum-age-18",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Ter no mínimo 18 anos completos até a data definida no Edital.",
+    "applies_to": {
+     "note": "The candidate must be at least 18 years old by the date set in the Edital.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "PEC-G (Brazil undergraduate agreement programme)",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-18",
+    "snapshot_id": "www-gov-br-pec-g-processo-seletivo-3675b06f"
+   },
+   {
+    "fact": "rule:secondary-school-outside-brazil.eligibility_restriction",
+    "claim": "eligibility restriction for rule:secondary-school-outside-brazil",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Ter concluído ou estar concluindo o ensino médio (secundário) fora do Brasil.",
+    "applies_to": {
+     "note": "The candidate must have completed or be completing secondary school outside Brazil.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "PEC-G (Brazil undergraduate agreement programme)",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-19",
+    "snapshot_id": "www-gov-br-pec-g-processo-seletivo-3675b06f"
+   },
+   {
+    "fact": "rule:completion-certificate-if-completing.eligibility_restriction",
+    "claim": "eligibility restriction for rule:completion-certificate-if-completing",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Obs.: Se você estiver concluindo o ensino médio, deverá apresentar o Certificado de Conclusão no momento da matrícula na IES brasileira, caso selecionado.",
+    "applies_to": {
+     "note": "If still completing secondary school, the candidate must present the completion certificate when enrolling at the Brazilian higher education institution if selected.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "PEC-G (Brazil undergraduate agreement programme)",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-20",
+    "snapshot_id": "www-gov-br-pec-g-processo-seletivo-3675b06f"
+   },
+   {
+    "fact": "rule:secondary-average-60.eligibility_restriction",
+    "claim": "eligibility restriction for rule:secondary-average-60",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Ter média geral do ensino médio (secundário) igual ou maior que 60%.",
+    "applies_to": {
+     "note": "The candidate must have an overall secondary-school average equal to or greater than 60%.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "PEC-G (Brazil undergraduate agreement programme)",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-21",
+    "snapshot_id": "www-gov-br-pec-g-processo-seletivo-3675b06f"
+   },
+   {
+    "fact": "rule:financial-sponsor.eligibility_restriction",
+    "claim": "eligibility restriction for rule:financial-sponsor",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Contar com um ou mais responsáveis financeiros que comprovem condições de enviar recursos para sua manutenção no Brasil. As vagas no Programa são gratuitas, mas todo candidato deve comprovar meios para se manter no Brasil.",
+    "applies_to": {
+     "note": "The candidate must have one or more financial sponsors who can prove they are able to send resources for maintenance in Brazil; places are free, but every candidate must prove means to maintain themselves in Brazil.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "PEC-G (Brazil undergraduate agreement programme)",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-3",
+    "snapshot_id": "www-gov-br-pec-g-processo-seletivo-3675b06f"
+   },
+   {
+    "fact": "rule:return-commitment.eligibility_restriction",
+    "claim": "eligibility restriction for rule:return-commitment",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Comprometer-se a retornar ao seu país após a graduação.",
+    "applies_to": {
+     "note": "The candidate must commit to returning to their country after graduation.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "PEC-G (Brazil undergraduate agreement programme)",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-22",
+    "snapshot_id": "www-gov-br-pec-g-processo-seletivo-3675b06f"
+   },
+   {
+    "fact": "rule:portuguese-case-1.eligibility_restriction",
+    "claim": "eligibility restriction for rule:portuguese-case-1",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "CASO 1: Se você cursou disciplina de língua portuguesa como idioma oficial durante todo o ensino médio (secundário), você deve:\nter o certiﬁcado do Celpe-Bras, OU\nter o certificado de curso de língua portuguesa de nível intermediário do Instituto Guimarães Rosa (IGR), OU\nter média global da disciplina de língua portuguesa do ensino médio/secundário de no mínimo 65% (13 valores).",
+    "applies_to": {
+     "note": "If the candidate studied Portuguese as an official-language subject throughout secondary school, they must have a Celpe-Bras certificate, OR an intermediate Portuguese certificate from Instituto Guimarães Rosa, OR a secondary Portuguese-subject global average of at least 65% (13 values).",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "PEC-G (Brazil undergraduate agreement programme)",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-23",
+    "snapshot_id": "www-gov-br-pec-g-processo-seletivo-3675b06f"
+   },
+   {
+    "fact": "rule:portuguese-case-2.eligibility_restriction",
+    "claim": "eligibility restriction for rule:portuguese-case-2",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "CASO 2: Se você NÃO cursou disciplina de língua portuguesa como idioma oficial no ensino médio (secundário), você deve:\nter o certiﬁcado do Celpe-Bras, OU\nter o certificado de curso de língua portuguesa de nível intermediário do Instituto Guimarães Rosa (IGR).",
+    "applies_to": {
+     "note": "If the candidate did not study Portuguese as an official-language subject in secondary school, they must have a Celpe-Bras certificate OR an intermediate Portuguese certificate from Instituto Guimarães Rosa.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "PEC-G (Brazil undergraduate agreement programme)",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-24",
+    "snapshot_id": "www-gov-br-pec-g-processo-seletivo-3675b06f"
+   },
+   {
+    "fact": "rule:portuguese-case-3.eligibility_restriction",
+    "claim": "eligibility restriction for rule:portuguese-case-3",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "CASO 3: Se você NÃO cursou disciplina de língua portuguesa como idioma oficial no ensino médio (secundário) e NÃO TEM os documentos acima, você deve:\nter média global da disciplina do idioma oficial do seu país no ensino médio/secundário de no mínimo 60%, E\nse inscrever para o PEC-PLE, além do PEC-G.",
+    "applies_to": {
+     "note": "If the candidate did not study Portuguese as an official-language subject and does not have the above documents, they must have a secondary-school global average of at least 60% in their country's official language and must also apply to PEC-PLE in addition to PEC-G.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "PEC-G (Brazil undergraduate agreement programme)",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-25",
+    "snapshot_id": "www-gov-br-pec-g-processo-seletivo-3675b06f"
+   },
+   {
+    "fact": "rule:celpe-registration-provisional.eligibility_restriction",
+    "claim": "eligibility restriction for rule:celpe-registration-provisional",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Obs.: Você também pode se inscrever para o PEC-G 2027 com o comprovante de inscrição no Celpe-Bras 2026/1. Você deverá ser aprovado no exame para poder ingressar no Programa.",
+    "applies_to": {
+     "note": "The candidate may also apply to PEC-G 2027 with proof of registration for Celpe-Bras 2026/1, but must be approved in the exam to enter the programme.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "PEC-G (Brazil undergraduate agreement programme)",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-26",
+    "snapshot_id": "www-gov-br-pec-g-processo-seletivo-3675b06f"
+   }
+  ],
+  "omissions": [
+   {
+    "fact": "component:free-programme-place.amount",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   }
+  ],
+  "checked_at": "2026-12-23T15:35:32.343958Z",
+  "facts_hash": "b6806240dc82ef7984f4e3adea5580353dd0f26fcf94daa6ba47d180e83ada01",
+  "content_hash": "5ea39d4bd07d8ca136612ac01dcf644dbc73b13e2481f6c16b3483fe045b93d7",
+  "opportunity_id": "pec-g-brazil-undergraduate-agreement-programme",
+  "policy_version": "s01.publication.12",
+  "snapshot_hashes": {
+   "www-gov-br-pec-g-processo-seletivo-3675b06f": "157b96670825ff7c812ecf719049e24b842eb9ff2d9e6ee33c2356586fbf9dab"
+  }
+ },
+ "sources": [
+  {
+   "id": "www-gov-br-pec-g-processo-seletivo-3675b06f",
+   "url": "https://www.gov.br/mre/pt-br/assuntos/cultura-e-educacao/temas-educacionais/programas-de-estudo-para-estrangeiros/pec-g/processo-seletivo",
+   "response_status": 200,
+   "retrieved_at": "2026-12-23T11:49:12Z",
+   "parser_version": "html-text/3",
+   "text_sha256": "3675b06f516b6d1d043b773d3c33be631b5f7abb1747665e6b7fde189be5196f",
+   "fingerprint": "157b96670825ff7c812ecf719049e24b842eb9ff2d9e6ee33c2356586fbf9dab"
+  }
+ ]
+}

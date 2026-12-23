@@ -1,0 +1,2203 @@
+{
+ "record": {
+  "id": "open-doors-russian-scholarship-project",
+  "links": {
+   "portal_url": "https://od.globaluni.ru/",
+   "summary_url": "https://od.globaluni.ru/",
+   "requirements_url": "https://od.globaluni.ru/"
+  },
+  "funder": "Government of the Russian Federation (education quota)",
+  "rounds": [
+   {
+    "id": "first-stage-registration",
+    "label": "Open Doors registration deadline",
+    "route": "register on the Open Doors website; select a track and Subject area",
+    "intake": null
+   },
+   {
+    "id": "second-stage-registration",
+    "label": "Second Stage registration deadline for the Bachelor’s, Master’s, and Doctoral (PhD) tracks",
+    "route": "register for the Second Stage through their Open Doors account; select an available time slot in accordance with the schedule",
+    "intake": null
+   },
+   {
+    "id": "third-stage-registration",
+    "label": "Third Stage registration deadline",
+    "route": "register for the Third Stage through their personal account; select an available interview time slot in accordance with the schedule",
+    "intake": null
+   },
+   {
+    "id": "second-stage-appeal",
+    "label": "appeal the results of the Second Stage",
+    "route": "Appeals are submitted through your personal account",
+    "intake": null
+   }
+  ],
+  "summary": "Open Doors has Bachelor’s, Master’s and Doctoral tracks, and the page also describes a Postdoctoral track outside the study levels covered here. The right to study in the Russian Federation under the Government Quota for foreign citizens and stateless persons may be exercised through only one competition. The scholarship covers tuition fees and provides a monthly stipend, while transportation, food, accommodation, communication services, medical insurance and personal costs must be covered by the student.",
+  "evidence": [
+   {
+    "id": "ev-1",
+    "url": "https://od.globaluni.ru/",
+    "passage": "Bachelor’s, Master’s and Doctoral tracks\nPostdoctoral track\nOpen Doors: most important info\ndownload PDF\nIf you cannot find the answer on this page, please contact us through the feedback form on the website. Where possible, attach a screenshot or a screen recording clearly showing the issue. Please note that the average response time is 24 hours. Please do not submit the same message through multiple channels, as this may cause delays in processing your request as well as those of other participants.\nThe number of subject areas for participation is not limited. For each subject area, you must submit a motivation letter. Please take into account the schedule of the Second Stage task sessions, as they may be scheduled on the same day. In the Open Doors Final, if you become a winner or runner-up in more than one subject area, you will be required to choose only one subject area and one degree program at the university of your choice.\nYou should create a new account and submit your personal information and portfolio again.\nAfter completing registration, you will not be able to change your personal information on your own. If you need any edits, please contact us through the feedback form on the website. We will review your request and make the necessary corrections if it is permitted by the Open Doors rules.\nThis issue most often occurs if one or more required fields have not been completed (motivation letter, educational documents or have not attached your passport) or if the entrance test was not taken or passed. If you have fulfilled all requirements but the problem persists, please contact us through the feedback form on the website. Please attach a screenshot or screen recording clearly showing the issue so that we can assist you.\nYou can make changes only during the First Stage of the Open Doors, and only if you have not yet submitted your portfolio. A motivation letter must be prepared for each subject area in which you participate. If you need to change or upload additional documents to your portfolio, you must withdraw it.\nYour tuition fees will be covered by the Government of the Russian Federation. You will be responsible for covering travel and accommodation expenses, insurance, and personal costs.\nThe right to study in the Russian Federation under the Government Quota for foreign citizens and stateless persons may be exercised through only one competition. If you are selected as a winner in more than one scholarship competition, you must review the terms of each and select the one under which you will enroll.\nUnfortunately, once the deadline for uploading documents to the participant account has passed, changes are no longer permitted. Participants are therefore advised to make their selections carefully at the time of application.\nOnce the documents of the winners and runners-up have been forwarded to their chosen university for enrollment, all further communication and support until admission will be provided by that university. To obtain your registration number, contact the university representative directly at the email address provided by the Project Office in the mailing sent to all winners and runners-up.\nThe amount varies depending on the university. For more detailed information, please contact the university of your choice.\nThe scholarship covers tuition fees and provides a monthly stipend. All other expenses — including transportation, food, accommodation, communication services, and medical insurance — must be covered by the student. University accommodation is generally inexpensive, and information on available campus housing is provided on university websites. For more detailed information, please contact the university directly.",
+    "retrieved_at": "2026-12-23T12:16:08Z"
+   },
+   {
+    "id": "ev-2",
+    "url": "https://od.globaluni.ru/",
+    "passage": "Bachelor’s, Master’s, and Doctoral (PhD) tracks",
+    "retrieved_at": "2026-12-23T12:16:08Z"
+   },
+   {
+    "id": "ev-3",
+    "url": "https://od.globaluni.ru/",
+    "passage": "Doctoral (PhD) track participants have interviews with prospective research supervisors. Postdoctoral track participants are interviewed by research project leaders.",
+    "retrieved_at": "2026-12-23T12:16:08Z"
+   },
+   {
+    "id": "ev-4",
+    "url": "https://od.globaluni.ru/",
+    "passage": "The scholarship covers tuition fees and provides a monthly stipend. All other expenses — including transportation, food, accommodation, communication services, and medical insurance — must be covered by the student. University accommodation is generally inexpensive, and information on available campus housing is provided on university websites. For more detailed information, please contact the university directly.",
+    "retrieved_at": "2026-12-23T12:16:08Z"
+   },
+   {
+    "id": "ev-5",
+    "url": "https://od.globaluni.ru/",
+    "passage": "Admission to a tuition-free program in your subject area at one of 24 Russian universities",
+    "retrieved_at": "2026-12-23T12:16:08Z"
+   },
+   {
+    "id": "ev-6",
+    "url": "https://od.globaluni.ru/",
+    "passage": "Open Doors registration deadline",
+    "retrieved_at": "2026-12-23T12:16:08Z"
+   },
+   {
+    "id": "ev-7",
+    "url": "https://od.globaluni.ru/",
+    "passage": "register on the Open Doors website;\nselect a track and Subject area;",
+    "retrieved_at": "2026-12-23T12:16:08Z"
+   },
+   {
+    "id": "ev-8",
+    "url": "https://od.globaluni.ru/",
+    "passage": "1 November 2026",
+    "retrieved_at": "2026-12-23T12:16:08Z"
+   },
+   {
+    "id": "ev-9",
+    "url": "https://od.globaluni.ru/",
+    "passage": "1 November 2026\nOpen Doors registration deadline",
+    "retrieved_at": "2026-12-23T12:16:08Z"
+   },
+   {
+    "id": "ev-10",
+    "url": "https://od.globaluni.ru/",
+    "passage": "Second Stage registration deadline for the Bachelor’s, Master’s, and Doctoral (PhD) tracks",
+    "retrieved_at": "2026-12-23T12:16:08Z"
+   },
+   {
+    "id": "ev-11",
+    "url": "https://od.globaluni.ru/",
+    "passage": "register for the Second Stage through their Open Doors account;\nselect an available time slot in accordance with the schedule;",
+    "retrieved_at": "2026-12-23T12:16:08Z"
+   },
+   {
+    "id": "ev-12",
+    "url": "https://od.globaluni.ru/",
+    "passage": "16 November 2026",
+    "retrieved_at": "2026-12-23T12:16:08Z"
+   },
+   {
+    "id": "ev-13",
+    "url": "https://od.globaluni.ru/",
+    "passage": "16 November 2026\nSecond Stage registration deadline for the Bachelor’s, Master’s, and Doctoral (PhD) tracks\nAfter this deadline, participants can no longer register or select a time slot for completing the Second Stage tasks.",
+    "retrieved_at": "2026-12-23T12:16:08Z"
+   },
+   {
+    "id": "ev-14",
+    "url": "https://od.globaluni.ru/",
+    "passage": "Third Stage registration deadline",
+    "retrieved_at": "2026-12-23T12:16:08Z"
+   },
+   {
+    "id": "ev-15",
+    "url": "https://od.globaluni.ru/",
+    "passage": "register for the Third Stage through their personal account;\nselect an available interview time slot in accordance with the schedule.",
+    "retrieved_at": "2026-12-23T12:16:08Z"
+   },
+   {
+    "id": "ev-16",
+    "url": "https://od.globaluni.ru/",
+    "passage": "10 January 2027",
+    "retrieved_at": "2026-12-23T12:16:08Z"
+   },
+   {
+    "id": "ev-17",
+    "url": "https://od.globaluni.ru/",
+    "passage": "10 January 2027\nThird Stage registration deadline\nAfter this deadline, participants can no longer register for interviews.",
+    "retrieved_at": "2026-12-23T12:16:08Z"
+   },
+   {
+    "id": "ev-18",
+    "url": "https://od.globaluni.ru/",
+    "passage": "Yes. You can appeal the results of the Second Stage if you disagree with the score awarded. The appeal procedure is described in the Rules of Participation published on the Open Doors website. Appeals are submitted through your personal account, where you will also see the updated results once the appeal is processed. Please note that you have only two days after the publication of the Second Stage results to submit an appeal. There are no appeals for the First Stage (portfolio evaluation) or the Third Stage (Doctoral track interviews).",
+    "retrieved_at": "2026-12-23T12:16:08Z"
+   },
+   {
+    "id": "ev-19",
+    "url": "https://od.globaluni.ru/",
+    "passage": "The right to study in the Russian Federation under the Government Quota for foreign citizens and stateless persons may be exercised through only one competition. If you are selected as a winner in more than one scholarship competition, you must review the terms of each and select the one under which you will enroll.",
+    "retrieved_at": "2026-12-23T12:16:08Z"
+   },
+   {
+    "id": "ev-20",
+    "url": "https://od.globaluni.ru/",
+    "passage": "To take part in the competition, participants are required to:\nregister on the Open Doors website;",
+    "retrieved_at": "2026-12-23T12:16:08Z"
+   },
+   {
+    "id": "ev-21",
+    "url": "https://od.globaluni.ru/",
+    "passage": "To take part in the competition, participants are required to:\nregister on the Open Doors website;\nselect a track and Subject area;",
+    "retrieved_at": "2026-12-23T12:16:08Z"
+   },
+   {
+    "id": "ev-22",
+    "url": "https://od.globaluni.ru/",
+    "passage": "To take part in the competition, participants are required to:\nregister on the Open Doors website;\nselect a track and Subject area;\ncompile a portfolio that includes individual achievements relevant to the selected track and Subject area, an entry test, and a motivation letter.",
+    "retrieved_at": "2026-12-23T12:16:08Z"
+   },
+   {
+    "id": "ev-23",
+    "url": "https://od.globaluni.ru/",
+    "passage": "The number of subject areas for participation is not limited. For each subject area, you must submit a motivation letter. Please take into account the schedule of the Second Stage task sessions, as they may be scheduled on the same day. In the Open Doors Final, if you become a winner or runner-up in more than one subject area, you will be required to choose only one subject area and one degree program at the university of your choice.",
+    "retrieved_at": "2026-12-23T12:16:08Z"
+   },
+   {
+    "id": "ev-24",
+    "url": "https://od.globaluni.ru/",
+    "passage": "Only the motivation letter, proof of your education level and passport are mandatory. The motivation letter must be typed or copy-pasted into the corresponding form, and educational documents should be uploaded to the designated fields. Without these documents, you will not be able to submit your portfolio, take part in the Second Stage, or qualify as a winner or runner-up to receive a scholarship through the Open Doors. If you have not yet received your degree or do not have the degree certificate available, you may upload an official academic transcript, a current or last year’s transcript, a scan of your grade sheet, or another document confirming your education level. In this case, you will need to provide degree confirmation later, at the Stage of university admission. All other documents in the portfolio are optional, but including them may increase the maximum score you can achieve at the First Stage.",
+    "retrieved_at": "2026-12-23T12:16:08Z"
+   },
+   {
+    "id": "ev-25",
+    "url": "https://od.globaluni.ru/",
+    "passage": "No, certified translations are not required at the First Stage (portfolio submission), although you may upload them if available. A certified translation is one prepared by a professionally qualified translator or by an organization legally authorized to provide translation services. However, if you become a winner or runner-up, you will be required to have your translations notarized either at a Russian Embassy or Consulate or at a public notary’s office.",
+    "retrieved_at": "2026-12-23T12:16:08Z"
+   },
+   {
+    "id": "ev-26",
+    "url": "https://od.globaluni.ru/",
+    "passage": "The recommended structure of the motivation letter is provided in your personal account. The letter should include information about your scientific and career goals, professional achievements, reasons for choosing a subject area within the Russian Scholarship Project, and your motivation to study in Russia. Participants of the Doctoral track are strongly encouraged to include a summary of their thesis and a plan of prospective scientific research.",
+    "retrieved_at": "2026-12-23T12:16:08Z"
+   },
+   {
+    "id": "ev-27",
+    "url": "https://od.globaluni.ru/",
+    "passage": "No, you do not need to confirm your language skills with certificates or in any other way to participate in the Russian Scholarship Project. However, uploading documents that confirm your level of Russian or English may increase your portfolio score.",
+    "retrieved_at": "2026-12-23T12:16:08Z"
+   },
+   {
+    "id": "ev-28",
+    "url": "https://od.globaluni.ru/",
+    "passage": "No. Participation in the Second Stage tasks session is mandatory to win an Open Doors scholarship. Regardless of how many points you received for the First Stage, you cannot be awarded a scholarship without completing the Second Stage.",
+    "retrieved_at": "2026-12-23T12:16:08Z"
+   },
+   {
+    "id": "ev-29",
+    "url": "https://od.globaluni.ru/",
+    "passage": "To take part in the Second Stage of the competition, participants are required to:\nregister for the Second Stage through their Open Doors account;\nselect an available time slot in accordance with the schedule;\nreview the rules and procedures of the Second Stage in their account;\nensure that their computer equipment meets the Open Doors technical requirements;\ncomplete tasks of varying levels of difficulty within 180 minutes, in accordance with the schedule, using online proctoring software.",
+    "retrieved_at": "2026-12-23T12:16:08Z"
+   },
+   {
+    "id": "ev-30",
+    "url": "https://od.globaluni.ru/",
+    "passage": "When registering for participation, you may select from one to six universities. If your top-priority university does not offer the degree program of your choice, your application will be transferred to the next university on your priority list. The final choice of university is made only if you win the Russian Scholarship Project, at the Stage of uploading your documents for scholarship submission.",
+    "retrieved_at": "2026-12-23T12:16:08Z"
+   },
+   {
+    "id": "ev-31",
+    "url": "https://od.globaluni.ru/",
+    "passage": "You will be enrolled in the field of study indicated in your registration form when applying for a scholarship. Within this field of study, you may choose any degree program available to international students and offered by your selected university. Winners of the Doctoral (PhD) track will be enrolled at one of the universities organizing the Russian Scholarship Project, provided that a representative of the university has confirmed research supervision.",
+    "retrieved_at": "2026-12-23T12:16:08Z"
+   }
+  ],
+  "programmes": [
+   {
+    "id": "bachelor",
+    "name": "Bachelor's study",
+    "country": "RU",
+    "institution": null,
+    "degree_level": "bachelor",
+    "duration_years": null,
+    "research_component": null
+   },
+   {
+    "id": "master",
+    "name": "Master's study",
+    "country": "RU",
+    "institution": null,
+    "degree_level": "taught_master",
+    "duration_years": null,
+    "research_component": null
+   },
+   {
+    "id": "doctoral",
+    "name": "Doctoral (PhD) study",
+    "country": "RU",
+    "institution": null,
+    "degree_level": "doctoral",
+    "duration_years": null,
+    "research_component": true
+   }
+  ],
+  "scheme_name": "Open Doors: Russian Scholarship Project",
+  "destinations": [
+   "RU"
+  ],
+  "eligibility_rules": [
+   {
+    "id": "foreign-citizen-or-stateless",
+    "kind": "nationality",
+    "blocking": true,
+    "requirement": "The Government Quota for study in the Russian Federation is for foreign citizens and stateless persons.",
+    "evidence_refs": [
+     "ev-19"
+    ]
+   },
+   {
+    "id": "register-on-opendoors-website",
+    "kind": "other",
+    "blocking": true,
+    "requirement": "To take part, participants must register on the Open Doors website.",
+    "evidence_refs": [
+     "ev-20"
+    ]
+   },
+   {
+    "id": "select-track-and-subject",
+    "kind": "other",
+    "blocking": true,
+    "requirement": "To take part, participants must select a track and Subject area.",
+    "evidence_refs": [
+     "ev-21"
+    ]
+   },
+   {
+    "id": "first-stage-portfolio",
+    "kind": "other",
+    "blocking": true,
+    "requirement": "Participants must compile a portfolio for the selected track and Subject area that includes an entry test and a motivation letter.",
+    "evidence_refs": [
+     "ev-22"
+    ]
+   },
+   {
+    "id": "motivation-letter-per-subject-area",
+    "kind": "other",
+    "blocking": true,
+    "requirement": "A motivation letter must be submitted for each Subject area in which the applicant participates.",
+    "evidence_refs": [
+     "ev-23"
+    ]
+   },
+   {
+    "id": "mandatory-documents",
+    "kind": "other",
+    "blocking": true,
+    "requirement": "The motivation letter, proof of education level and passport are mandatory; without these documents, a participant cannot submit their portfolio, take part in the Second Stage, or qualify as a winner or runner-up.",
+    "evidence_refs": [
+     "ev-24"
+    ]
+   },
+   {
+    "id": "education-proof-alternative",
+    "kind": "degree_status",
+    "blocking": false,
+    "requirement": "If an applicant has not yet received their degree or does not have the degree certificate, they may upload an official academic transcript, a current or last year's transcript, a grade sheet, or another document confirming their education level, and must provide degree confirmation later at the Stage of university admission.",
+    "evidence_refs": [
+     "ev-24"
+    ]
+   },
+   {
+    "id": "optional-portfolio-documents",
+    "kind": "other",
+    "blocking": false,
+    "requirement": "All other portfolio documents are optional, but including them may increase the maximum First Stage score.",
+    "evidence_refs": [
+     "ev-24"
+    ]
+   },
+   {
+    "id": "certified-translations-first-stage",
+    "kind": "other",
+    "blocking": false,
+    "requirement": "Certified translations are not required at the First Stage (portfolio submission), although they may be uploaded if available.",
+    "evidence_refs": [
+     "ev-25"
+    ]
+   },
+   {
+    "id": "winners-translations-notarized",
+    "kind": "other",
+    "blocking": true,
+    "requirement": "Winners and runners-up must have their translations notarized either at a Russian Embassy or Consulate or at a public notary's office.",
+    "evidence_refs": [
+     "ev-25"
+    ]
+   },
+   {
+    "id": "motivation-letter-recommendations",
+    "kind": "other",
+    "blocking": false,
+    "requirement": "The recommended motivation letter structure covers scientific and career goals, professional achievements, reasons for choosing the Subject area, and motivation to study in Russia; Doctoral track participants are strongly encouraged to include a thesis summary and a plan of prospective scientific research.",
+    "evidence_refs": [
+     "ev-26"
+    ]
+   },
+   {
+    "id": "no-language-certificate-requirement",
+    "kind": "other",
+    "blocking": false,
+    "requirement": "Language skills need not be confirmed by certificates or otherwise to participate, but uploading documents confirming Russian or English may increase the portfolio score.",
+    "evidence_refs": [
+     "ev-27"
+    ]
+   },
+   {
+    "id": "one-quota-competition",
+    "kind": "other",
+    "blocking": true,
+    "requirement": "The right to study in the Russian Federation under the Government Quota for foreign citizens and stateless persons may be exercised through only one competition; a person selected as a winner in more than one scholarship competition must select the one under which they will enrol.",
+    "evidence_refs": [
+     "ev-19"
+    ]
+   },
+   {
+    "id": "one-subject-area-and-programme",
+    "kind": "other",
+    "blocking": true,
+    "requirement": "A winner or runner-up in more than one Subject area must choose only one Subject area and one degree programme at the university of their choice.",
+    "evidence_refs": [
+     "ev-23"
+    ]
+   },
+   {
+    "id": "second-stage-mandatory",
+    "kind": "other",
+    "blocking": true,
+    "requirement": "Participation in the Second Stage tasks session is mandatory to win an Open Doors scholarship; a scholarship cannot be awarded without completing the Second Stage.",
+    "evidence_refs": [
+     "ev-28"
+    ]
+   },
+   {
+    "id": "second-stage-participation-conditions",
+    "kind": "other",
+    "blocking": true,
+    "requirement": "To take part in the Second Stage, participants must register through their Open Doors account, select an available time slot, review the rules and procedures, ensure their computer equipment meets the technical requirements, and complete tasks of varying difficulty within 180 minutes using online proctoring software.",
+    "evidence_refs": [
+     "ev-29"
+    ]
+   },
+   {
+    "id": "university-priorities-range",
+    "kind": "other",
+    "blocking": false,
+    "requirement": "When registering, a participant may select from one to six universities.",
+    "evidence_refs": [
+     "ev-30"
+    ]
+   },
+   {
+    "id": "enrolment-field-of-study",
+    "kind": "other",
+    "blocking": false,
+    "requirement": "Winners are enrolled in the field of study indicated in their registration form; within that field they may choose any degree programme available to international students and offered by their selected university.",
+    "evidence_refs": [
+     "ev-31"
+    ]
+   },
+   {
+    "id": "doctoral-confirmed-supervision",
+    "kind": "other",
+    "blocking": true,
+    "requirement": "Doctoral (PhD) track winners will be enrolled at one of the universities organizing the Russian Scholarship Project provided that a representative of the university has confirmed research supervision.",
+    "evidence_refs": [
+     "ev-31"
+    ]
+   }
+  ],
+  "last_retrieved_at": "2026-12-23T12:16:08Z",
+  "funding_components": [
+   {
+    "id": "tuition",
+    "kind": "tuition",
+    "amount": null,
+    "period": null,
+    "status": "specified",
+    "currency": null,
+    "conditions": [],
+    "description": "The scholarship covers tuition fees.",
+    "relationship": "tuition_reduction",
+    "evidence_refs": [
+     "ev-4",
+     "ev-5"
+    ]
+   },
+   {
+    "id": "stipend",
+    "kind": "living_support",
+    "amount": null,
+    "period": "monthly",
+    "status": "specified",
+    "currency": null,
+    "conditions": [],
+    "description": "The scholarship provides a monthly stipend.",
+    "relationship": "grant",
+    "evidence_refs": [
+     "ev-4"
+    ]
+   }
+  ]
+ },
+ "report": {
+  "facts": {
+   "facts": [
+    {
+     "kind": "summary",
+     "state": "stated",
+     "value": "Open Doors has Bachelor’s, Master’s and Doctoral tracks, and the page also describes a Postdoctoral track outside the study levels covered here. The right to study in the Russian Federation under the Government Quota for foreign citizens and stateless persons may be exercised through only one competition. The scholarship covers tuition fees and provides a monthly stipend, while transportation, food, accommodation, communication services, medical insurance and personal costs must be covered by the student.",
+     "reason": null,
+     "subject": "record",
+     "readings": [
+      {
+       "value": "Open Doors has Bachelor’s, Master’s and Doctoral tracks, and the page also describes a Postdoctoral track outside the study levels covered here. The right to study in the Russian Federation under the Government Quota for foreign citizens and stateless persons may be exercised through only one competition. The scholarship covers tuition fees and provides a monthly stipend, while transportation, food, accommodation, communication services, medical insurance and personal costs must be covered by the student.",
+       "excerpt": "Bachelor’s, Master’s and Doctoral tracks\nPostdoctoral track\nOpen Doors: most important info\ndownload PDF\nIf you cannot find the answer on this page, please contact us through the feedback form on the website. Where possible, attach a screenshot or a screen recording clearly showing the issue. Please note that the average response time is 24 hours. Please do not submit the same message through multiple channels, as this may cause delays in processing your request as well as those of other participants.\nThe number of subject areas for participation is not limited. For each subject area, you must submit a motivation letter. Please take into account the schedule of the Second Stage task sessions, as they may be scheduled on the same day. In the Open Doors Final, if you become a winner or runner-up in more than one subject area, you will be required to choose only one subject area and one degree program at the university of your choice.\nYou should create a new account and submit your personal information and portfolio again.\nAfter completing registration, you will not be able to change your personal information on your own. If you need any edits, please contact us through the feedback form on the website. We will review your request and make the necessary corrections if it is permitted by the Open Doors rules.\nThis issue most often occurs if one or more required fields have not been completed (motivation letter, educational documents or have not attached your passport) or if the entrance test was not taken or passed. If you have fulfilled all requirements but the problem persists, please contact us through the feedback form on the website. Please attach a screenshot or screen recording clearly showing the issue so that we can assist you.\nYou can make changes only during the First Stage of the Open Doors, and only if you have not yet submitted your portfolio. A motivation letter must be prepared for each subject area in which you participate. If you need to change or upload additional documents to your portfolio, you must withdraw it.\nYour tuition fees will be covered by the Government of the Russian Federation. You will be responsible for covering travel and accommodation expenses, insurance, and personal costs.\nThe right to study in the Russian Federation under the Government Quota for foreign citizens and stateless persons may be exercised through only one competition. If you are selected as a winner in more than one scholarship competition, you must review the terms of each and select the one under which you will enroll.\nUnfortunately, once the deadline for uploading documents to the participant account has passed, changes are no longer permitted. Participants are therefore advised to make their selections carefully at the time of application.\nOnce the documents of the winners and runners-up have been forwarded to their chosen university for enrollment, all further communication and support until admission will be provided by that university. To obtain your registration number, contact the university representative directly at the email address provided by the Project Office in the mailing sent to all winners and runners-up.\nThe amount varies depending on the university. For more detailed information, please contact the university of your choice.\nThe scholarship covers tuition fees and provides a monthly stipend. All other expenses — including transportation, food, accommodation, communication services, and medical insurance — must be covered by the student. University accommodation is generally inexpensive, and information on available campus housing is provided on university websites. For more detailed information, please contact the university directly.",
+       "evidence_id": "ev-1",
+       "snapshot_id": "od-globaluni-ru-c2bbe308"
+      }
+     ]
+    },
+    {
+     "kind": "programme",
+     "state": "stated",
+     "value": "{\"name\":\"Bachelor's study\",\"degree_level\":\"bachelor\",\"institution\":null,\"country\":\"RU\",\"duration_years\":null,\"research_component\":null}",
+     "reason": null,
+     "subject": "programme:bachelor",
+     "readings": [
+      {
+       "value": "{\"name\":\"Bachelor's study\",\"degree_level\":\"bachelor\",\"institution\":null,\"country\":\"RU\",\"duration_years\":null,\"research_component\":null}",
+       "excerpt": "Bachelor’s, Master’s, and Doctoral (PhD) tracks",
+       "evidence_id": "ev-2",
+       "snapshot_id": "od-globaluni-ru-c2bbe308"
+      }
+     ]
+    },
+    {
+     "kind": "programme",
+     "state": "stated",
+     "value": "{\"name\":\"Master's study\",\"degree_level\":\"taught_master\",\"institution\":null,\"country\":\"RU\",\"duration_years\":null,\"research_component\":null}",
+     "reason": null,
+     "subject": "programme:master",
+     "readings": [
+      {
+       "value": "{\"name\":\"Master's study\",\"degree_level\":\"taught_master\",\"institution\":null,\"country\":\"RU\",\"duration_years\":null,\"research_component\":null}",
+       "excerpt": "Bachelor’s, Master’s, and Doctoral (PhD) tracks",
+       "evidence_id": "ev-2",
+       "snapshot_id": "od-globaluni-ru-c2bbe308"
+      }
+     ]
+    },
+    {
+     "kind": "programme",
+     "state": "stated",
+     "value": "{\"name\":\"Doctoral (PhD) study\",\"degree_level\":\"doctoral\",\"institution\":null,\"country\":\"RU\",\"duration_years\":null,\"research_component\":true}",
+     "reason": null,
+     "subject": "programme:doctoral",
+     "readings": [
+      {
+       "value": "{\"name\":\"Doctoral (PhD) study\",\"degree_level\":\"doctoral\",\"institution\":null,\"country\":\"RU\",\"duration_years\":null,\"research_component\":true}",
+       "excerpt": "Doctoral (PhD) track participants have interviews with prospective research supervisors. Postdoctoral track participants are interviewed by research project leaders.",
+       "evidence_id": "ev-3",
+       "snapshot_id": "od-globaluni-ru-c2bbe308"
+      }
+     ]
+    },
+    {
+     "kind": "description",
+     "state": "stated",
+     "value": "The scholarship covers tuition fees.",
+     "reason": null,
+     "subject": "component:tuition",
+     "readings": [
+      {
+       "value": "The scholarship covers tuition fees.",
+       "excerpt": "The scholarship covers tuition fees and provides a monthly stipend. All other expenses — including transportation, food, accommodation, communication services, and medical insurance — must be covered by the student. University accommodation is generally inexpensive, and information on available campus housing is provided on university websites. For more detailed information, please contact the university directly.",
+       "evidence_id": "ev-4",
+       "snapshot_id": "od-globaluni-ru-c2bbe308"
+      }
+     ]
+    },
+    {
+     "kind": "conditions",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No duration, renewal, payment or loss conditions are stated for tuition coverage.",
+     "subject": "component:tuition",
+     "readings": []
+    },
+    {
+     "kind": "period",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No tuition period is stated.",
+     "subject": "component:tuition",
+     "readings": []
+    },
+    {
+     "kind": "coverage",
+     "state": "stated",
+     "value": "full tuition",
+     "reason": null,
+     "subject": "component:tuition",
+     "readings": [
+      {
+       "value": "full tuition",
+       "excerpt": "Admission to a tuition-free program in your subject area at one of 24 Russian universities",
+       "evidence_id": "ev-5",
+       "snapshot_id": "od-globaluni-ru-c2bbe308"
+      }
+     ]
+    },
+    {
+     "kind": "amount",
+     "state": "unspecified",
+     "value": null,
+     "reason": "The source does not state a tuition amount.",
+     "subject": "component:tuition",
+     "readings": []
+    },
+    {
+     "kind": "currency",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No tuition amount or currency is stated.",
+     "subject": "component:tuition",
+     "readings": []
+    },
+    {
+     "kind": "funding_relationship",
+     "state": "stated",
+     "value": "tuition_reduction",
+     "reason": null,
+     "subject": "component:tuition",
+     "readings": [
+      {
+       "value": "tuition_reduction",
+       "excerpt": "The scholarship covers tuition fees and provides a monthly stipend. All other expenses — including transportation, food, accommodation, communication services, and medical insurance — must be covered by the student. University accommodation is generally inexpensive, and information on available campus housing is provided on university websites. For more detailed information, please contact the university directly.",
+       "evidence_id": "ev-4",
+       "snapshot_id": "od-globaluni-ru-c2bbe308"
+      }
+     ]
+    },
+    {
+     "kind": "rate_year",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No tuition amount is stated.",
+     "subject": "component:tuition",
+     "readings": []
+    },
+    {
+     "kind": "description",
+     "state": "stated",
+     "value": "The scholarship provides a monthly stipend.",
+     "reason": null,
+     "subject": "component:stipend",
+     "readings": [
+      {
+       "value": "The scholarship provides a monthly stipend.",
+       "excerpt": "The scholarship covers tuition fees and provides a monthly stipend. All other expenses — including transportation, food, accommodation, communication services, and medical insurance — must be covered by the student. University accommodation is generally inexpensive, and information on available campus housing is provided on university websites. For more detailed information, please contact the university directly.",
+       "evidence_id": "ev-4",
+       "snapshot_id": "od-globaluni-ru-c2bbe308"
+      }
+     ]
+    },
+    {
+     "kind": "conditions",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No duration, renewal, payment or loss conditions are stated for the stipend.",
+     "subject": "component:stipend",
+     "readings": []
+    },
+    {
+     "kind": "period",
+     "state": "stated",
+     "value": "monthly",
+     "reason": null,
+     "subject": "component:stipend",
+     "readings": [
+      {
+       "value": "monthly",
+       "excerpt": "The scholarship covers tuition fees and provides a monthly stipend. All other expenses — including transportation, food, accommodation, communication services, and medical insurance — must be covered by the student. University accommodation is generally inexpensive, and information on available campus housing is provided on university websites. For more detailed information, please contact the university directly.",
+       "evidence_id": "ev-4",
+       "snapshot_id": "od-globaluni-ru-c2bbe308"
+      }
+     ]
+    },
+    {
+     "kind": "coverage",
+     "state": "stated",
+     "value": "living costs",
+     "reason": null,
+     "subject": "component:stipend",
+     "readings": [
+      {
+       "value": "living costs",
+       "excerpt": "The scholarship covers tuition fees and provides a monthly stipend. All other expenses — including transportation, food, accommodation, communication services, and medical insurance — must be covered by the student. University accommodation is generally inexpensive, and information on available campus housing is provided on university websites. For more detailed information, please contact the university directly.",
+       "evidence_id": "ev-4",
+       "snapshot_id": "od-globaluni-ru-c2bbe308"
+      }
+     ]
+    },
+    {
+     "kind": "amount",
+     "state": "unspecified",
+     "value": null,
+     "reason": "The source states that a monthly stipend is provided but gives no amount.",
+     "subject": "component:stipend",
+     "readings": []
+    },
+    {
+     "kind": "currency",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No stipend amount or currency is stated.",
+     "subject": "component:stipend",
+     "readings": []
+    },
+    {
+     "kind": "funding_relationship",
+     "state": "stated",
+     "value": "grant",
+     "reason": null,
+     "subject": "component:stipend",
+     "readings": [
+      {
+       "value": "grant",
+       "excerpt": "The scholarship covers tuition fees and provides a monthly stipend. All other expenses — including transportation, food, accommodation, communication services, and medical insurance — must be covered by the student. University accommodation is generally inexpensive, and information on available campus housing is provided on university websites. For more detailed information, please contact the university directly.",
+       "evidence_id": "ev-4",
+       "snapshot_id": "od-globaluni-ru-c2bbe308"
+      }
+     ]
+    },
+    {
+     "kind": "rate_year",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No stipend amount is stated.",
+     "subject": "component:stipend",
+     "readings": []
+    },
+    {
+     "kind": "label",
+     "state": "stated",
+     "value": "Open Doors registration deadline",
+     "reason": null,
+     "subject": "round:first-stage-registration",
+     "readings": [
+      {
+       "value": "Open Doors registration deadline",
+       "excerpt": "Open Doors registration deadline",
+       "evidence_id": "ev-6",
+       "snapshot_id": "od-globaluni-ru-c2bbe308"
+      }
+     ]
+    },
+    {
+     "kind": "intake",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No intake year or term is named for this round.",
+     "subject": "round:first-stage-registration",
+     "readings": []
+    },
+    {
+     "kind": "application_route",
+     "state": "stated",
+     "value": "register on the Open Doors website; select a track and Subject area",
+     "reason": null,
+     "subject": "round:first-stage-registration",
+     "readings": [
+      {
+       "value": "register on the Open Doors website; select a track and Subject area",
+       "excerpt": "register on the Open Doors website;\nselect a track and Subject area;",
+       "evidence_id": "ev-7",
+       "snapshot_id": "od-globaluni-ru-c2bbe308"
+      }
+     ]
+    },
+    {
+     "kind": "deadline",
+     "state": "stated",
+     "value": "1 November 2026",
+     "reason": null,
+     "subject": "round:first-stage-registration",
+     "readings": [
+      {
+       "value": "1 November 2026",
+       "excerpt": "1 November 2026",
+       "evidence_id": "ev-8",
+       "snapshot_id": "od-globaluni-ru-c2bbe308"
+      }
+     ]
+    },
+    {
+     "kind": "stage",
+     "state": "stated",
+     "value": "scholarship",
+     "reason": null,
+     "subject": "round:first-stage-registration",
+     "readings": [
+      {
+       "value": "scholarship",
+       "excerpt": "1 November 2026\nOpen Doors registration deadline",
+       "evidence_id": "ev-9",
+       "snapshot_id": "od-globaluni-ru-c2bbe308"
+      }
+     ]
+    },
+    {
+     "kind": "label",
+     "state": "stated",
+     "value": "Second Stage registration deadline for the Bachelor’s, Master’s, and Doctoral (PhD) tracks",
+     "reason": null,
+     "subject": "round:second-stage-registration",
+     "readings": [
+      {
+       "value": "Second Stage registration deadline for the Bachelor’s, Master’s, and Doctoral (PhD) tracks",
+       "excerpt": "Second Stage registration deadline for the Bachelor’s, Master’s, and Doctoral (PhD) tracks",
+       "evidence_id": "ev-10",
+       "snapshot_id": "od-globaluni-ru-c2bbe308"
+      }
+     ]
+    },
+    {
+     "kind": "intake",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No intake year or term is named for this round.",
+     "subject": "round:second-stage-registration",
+     "readings": []
+    },
+    {
+     "kind": "application_route",
+     "state": "stated",
+     "value": "register for the Second Stage through their Open Doors account; select an available time slot in accordance with the schedule",
+     "reason": null,
+     "subject": "round:second-stage-registration",
+     "readings": [
+      {
+       "value": "register for the Second Stage through their Open Doors account; select an available time slot in accordance with the schedule",
+       "excerpt": "register for the Second Stage through their Open Doors account;\nselect an available time slot in accordance with the schedule;",
+       "evidence_id": "ev-11",
+       "snapshot_id": "od-globaluni-ru-c2bbe308"
+      }
+     ]
+    },
+    {
+     "kind": "deadline",
+     "state": "stated",
+     "value": "16 November 2026",
+     "reason": null,
+     "subject": "round:second-stage-registration",
+     "readings": [
+      {
+       "value": "16 November 2026",
+       "excerpt": "16 November 2026",
+       "evidence_id": "ev-12",
+       "snapshot_id": "od-globaluni-ru-c2bbe308"
+      }
+     ]
+    },
+    {
+     "kind": "stage",
+     "state": "stated",
+     "value": "scholarship",
+     "reason": null,
+     "subject": "round:second-stage-registration",
+     "readings": [
+      {
+       "value": "scholarship",
+       "excerpt": "16 November 2026\nSecond Stage registration deadline for the Bachelor’s, Master’s, and Doctoral (PhD) tracks\nAfter this deadline, participants can no longer register or select a time slot for completing the Second Stage tasks.",
+       "evidence_id": "ev-13",
+       "snapshot_id": "od-globaluni-ru-c2bbe308"
+      }
+     ]
+    },
+    {
+     "kind": "label",
+     "state": "stated",
+     "value": "Third Stage registration deadline",
+     "reason": null,
+     "subject": "round:third-stage-registration",
+     "readings": [
+      {
+       "value": "Third Stage registration deadline",
+       "excerpt": "Third Stage registration deadline",
+       "evidence_id": "ev-14",
+       "snapshot_id": "od-globaluni-ru-c2bbe308"
+      }
+     ]
+    },
+    {
+     "kind": "intake",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No intake year or term is named for this round.",
+     "subject": "round:third-stage-registration",
+     "readings": []
+    },
+    {
+     "kind": "application_route",
+     "state": "stated",
+     "value": "register for the Third Stage through their personal account; select an available interview time slot in accordance with the schedule",
+     "reason": null,
+     "subject": "round:third-stage-registration",
+     "readings": [
+      {
+       "value": "register for the Third Stage through their personal account; select an available interview time slot in accordance with the schedule",
+       "excerpt": "register for the Third Stage through their personal account;\nselect an available interview time slot in accordance with the schedule.",
+       "evidence_id": "ev-15",
+       "snapshot_id": "od-globaluni-ru-c2bbe308"
+      }
+     ]
+    },
+    {
+     "kind": "deadline",
+     "state": "stated",
+     "value": "10 January 2027",
+     "reason": null,
+     "subject": "round:third-stage-registration",
+     "readings": [
+      {
+       "value": "10 January 2027",
+       "excerpt": "10 January 2027",
+       "evidence_id": "ev-16",
+       "snapshot_id": "od-globaluni-ru-c2bbe308"
+      }
+     ]
+    },
+    {
+     "kind": "stage",
+     "state": "stated",
+     "value": "scholarship",
+     "reason": null,
+     "subject": "round:third-stage-registration",
+     "readings": [
+      {
+       "value": "scholarship",
+       "excerpt": "10 January 2027\nThird Stage registration deadline\nAfter this deadline, participants can no longer register for interviews.",
+       "evidence_id": "ev-17",
+       "snapshot_id": "od-globaluni-ru-c2bbe308"
+      }
+     ]
+    },
+    {
+     "kind": "label",
+     "state": "stated",
+     "value": "appeal the results of the Second Stage",
+     "reason": null,
+     "subject": "round:second-stage-appeal",
+     "readings": [
+      {
+       "value": "appeal the results of the Second Stage",
+       "excerpt": "Yes. You can appeal the results of the Second Stage if you disagree with the score awarded. The appeal procedure is described in the Rules of Participation published on the Open Doors website. Appeals are submitted through your personal account, where you will also see the updated results once the appeal is processed. Please note that you have only two days after the publication of the Second Stage results to submit an appeal. There are no appeals for the First Stage (portfolio evaluation) or the Third Stage (Doctoral track interviews).",
+       "evidence_id": "ev-18",
+       "snapshot_id": "od-globaluni-ru-c2bbe308"
+      }
+     ]
+    },
+    {
+     "kind": "intake",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No intake year or term is named for this appeal deadline.",
+     "subject": "round:second-stage-appeal",
+     "readings": []
+    },
+    {
+     "kind": "application_route",
+     "state": "stated",
+     "value": "Appeals are submitted through your personal account",
+     "reason": null,
+     "subject": "round:second-stage-appeal",
+     "readings": [
+      {
+       "value": "Appeals are submitted through your personal account",
+       "excerpt": "Yes. You can appeal the results of the Second Stage if you disagree with the score awarded. The appeal procedure is described in the Rules of Participation published on the Open Doors website. Appeals are submitted through your personal account, where you will also see the updated results once the appeal is processed. Please note that you have only two days after the publication of the Second Stage results to submit an appeal. There are no appeals for the First Stage (portfolio evaluation) or the Third Stage (Doctoral track interviews).",
+       "evidence_id": "ev-18",
+       "snapshot_id": "od-globaluni-ru-c2bbe308"
+      }
+     ]
+    },
+    {
+     "kind": "deadline",
+     "state": "stated",
+     "value": "two days after the publication of the Second Stage results",
+     "reason": null,
+     "subject": "round:second-stage-appeal",
+     "readings": [
+      {
+       "value": "two days after the publication of the Second Stage results",
+       "excerpt": "Yes. You can appeal the results of the Second Stage if you disagree with the score awarded. The appeal procedure is described in the Rules of Participation published on the Open Doors website. Appeals are submitted through your personal account, where you will also see the updated results once the appeal is processed. Please note that you have only two days after the publication of the Second Stage results to submit an appeal. There are no appeals for the First Stage (portfolio evaluation) or the Third Stage (Doctoral track interviews).",
+       "evidence_id": "ev-18",
+       "snapshot_id": "od-globaluni-ru-c2bbe308"
+      }
+     ]
+    },
+    {
+     "kind": "stage",
+     "state": "stated",
+     "value": "scholarship",
+     "reason": null,
+     "subject": "round:second-stage-appeal",
+     "readings": [
+      {
+       "value": "scholarship",
+       "excerpt": "Yes. You can appeal the results of the Second Stage if you disagree with the score awarded. The appeal procedure is described in the Rules of Participation published on the Open Doors website. Appeals are submitted through your personal account, where you will also see the updated results once the appeal is processed. Please note that you have only two days after the publication of the Second Stage results to submit an appeal. There are no appeals for the First Stage (portfolio evaluation) or the Third Stage (Doctoral track interviews).",
+       "evidence_id": "ev-18",
+       "snapshot_id": "od-globaluni-ru-c2bbe308"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "The Government Quota for study in the Russian Federation is for foreign citizens and stateless persons.",
+     "reason": null,
+     "subject": "rule:foreign-citizen-or-stateless",
+     "readings": [
+      {
+       "value": "The Government Quota for study in the Russian Federation is for foreign citizens and stateless persons.",
+       "excerpt": "The right to study in the Russian Federation under the Government Quota for foreign citizens and stateless persons may be exercised through only one competition. If you are selected as a winner in more than one scholarship competition, you must review the terms of each and select the one under which you will enroll.",
+       "evidence_id": "ev-19",
+       "snapshot_id": "od-globaluni-ru-c2bbe308"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "To take part, participants must register on the Open Doors website.",
+     "reason": null,
+     "subject": "rule:register-on-opendoors-website",
+     "readings": [
+      {
+       "value": "To take part, participants must register on the Open Doors website.",
+       "excerpt": "To take part in the competition, participants are required to:\nregister on the Open Doors website;",
+       "evidence_id": "ev-20",
+       "snapshot_id": "od-globaluni-ru-c2bbe308"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "To take part, participants must select a track and Subject area.",
+     "reason": null,
+     "subject": "rule:select-track-and-subject",
+     "readings": [
+      {
+       "value": "To take part, participants must select a track and Subject area.",
+       "excerpt": "To take part in the competition, participants are required to:\nregister on the Open Doors website;\nselect a track and Subject area;",
+       "evidence_id": "ev-21",
+       "snapshot_id": "od-globaluni-ru-c2bbe308"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Participants must compile a portfolio for the selected track and Subject area that includes an entry test and a motivation letter.",
+     "reason": null,
+     "subject": "rule:first-stage-portfolio",
+     "readings": [
+      {
+       "value": "Participants must compile a portfolio for the selected track and Subject area that includes an entry test and a motivation letter.",
+       "excerpt": "To take part in the competition, participants are required to:\nregister on the Open Doors website;\nselect a track and Subject area;\ncompile a portfolio that includes individual achievements relevant to the selected track and Subject area, an entry test, and a motivation letter.",
+       "evidence_id": "ev-22",
+       "snapshot_id": "od-globaluni-ru-c2bbe308"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "A motivation letter must be submitted for each Subject area in which the applicant participates.",
+     "reason": null,
+     "subject": "rule:motivation-letter-per-subject-area",
+     "readings": [
+      {
+       "value": "A motivation letter must be submitted for each Subject area in which the applicant participates.",
+       "excerpt": "The number of subject areas for participation is not limited. For each subject area, you must submit a motivation letter. Please take into account the schedule of the Second Stage task sessions, as they may be scheduled on the same day. In the Open Doors Final, if you become a winner or runner-up in more than one subject area, you will be required to choose only one subject area and one degree program at the university of your choice.",
+       "evidence_id": "ev-23",
+       "snapshot_id": "od-globaluni-ru-c2bbe308"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "The motivation letter, proof of education level and passport are mandatory; without these documents, a participant cannot submit their portfolio, take part in the Second Stage, or qualify as a winner or runner-up.",
+     "reason": null,
+     "subject": "rule:mandatory-documents",
+     "readings": [
+      {
+       "value": "The motivation letter, proof of education level and passport are mandatory; without these documents, a participant cannot submit their portfolio, take part in the Second Stage, or qualify as a winner or runner-up.",
+       "excerpt": "Only the motivation letter, proof of your education level and passport are mandatory. The motivation letter must be typed or copy-pasted into the corresponding form, and educational documents should be uploaded to the designated fields. Without these documents, you will not be able to submit your portfolio, take part in the Second Stage, or qualify as a winner or runner-up to receive a scholarship through the Open Doors. If you have not yet received your degree or do not have the degree certificate available, you may upload an official academic transcript, a current or last year’s transcript, a scan of your grade sheet, or another document confirming your education level. In this case, you will need to provide degree confirmation later, at the Stage of university admission. All other documents in the portfolio are optional, but including them may increase the maximum score you can achieve at the First Stage.",
+       "evidence_id": "ev-24",
+       "snapshot_id": "od-globaluni-ru-c2bbe308"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "If an applicant has not yet received their degree or does not have the degree certificate, they may upload an official academic transcript, a current or last year's transcript, a grade sheet, or another document confirming their education level, and must provide degree confirmation later at the Stage of university admission.",
+     "reason": null,
+     "subject": "rule:education-proof-alternative",
+     "readings": [
+      {
+       "value": "If an applicant has not yet received their degree or does not have the degree certificate, they may upload an official academic transcript, a current or last year's transcript, a grade sheet, or another document confirming their education level, and must provide degree confirmation later at the Stage of university admission.",
+       "excerpt": "Only the motivation letter, proof of your education level and passport are mandatory. The motivation letter must be typed or copy-pasted into the corresponding form, and educational documents should be uploaded to the designated fields. Without these documents, you will not be able to submit your portfolio, take part in the Second Stage, or qualify as a winner or runner-up to receive a scholarship through the Open Doors. If you have not yet received your degree or do not have the degree certificate available, you may upload an official academic transcript, a current or last year’s transcript, a scan of your grade sheet, or another document confirming your education level. In this case, you will need to provide degree confirmation later, at the Stage of university admission. All other documents in the portfolio are optional, but including them may increase the maximum score you can achieve at the First Stage.",
+       "evidence_id": "ev-24",
+       "snapshot_id": "od-globaluni-ru-c2bbe308"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "All other portfolio documents are optional, but including them may increase the maximum First Stage score.",
+     "reason": null,
+     "subject": "rule:optional-portfolio-documents",
+     "readings": [
+      {
+       "value": "All other portfolio documents are optional, but including them may increase the maximum First Stage score.",
+       "excerpt": "Only the motivation letter, proof of your education level and passport are mandatory. The motivation letter must be typed or copy-pasted into the corresponding form, and educational documents should be uploaded to the designated fields. Without these documents, you will not be able to submit your portfolio, take part in the Second Stage, or qualify as a winner or runner-up to receive a scholarship through the Open Doors. If you have not yet received your degree or do not have the degree certificate available, you may upload an official academic transcript, a current or last year’s transcript, a scan of your grade sheet, or another document confirming your education level. In this case, you will need to provide degree confirmation later, at the Stage of university admission. All other documents in the portfolio are optional, but including them may increase the maximum score you can achieve at the First Stage.",
+       "evidence_id": "ev-24",
+       "snapshot_id": "od-globaluni-ru-c2bbe308"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Certified translations are not required at the First Stage (portfolio submission), although they may be uploaded if available.",
+     "reason": null,
+     "subject": "rule:certified-translations-first-stage",
+     "readings": [
+      {
+       "value": "Certified translations are not required at the First Stage (portfolio submission), although they may be uploaded if available.",
+       "excerpt": "No, certified translations are not required at the First Stage (portfolio submission), although you may upload them if available. A certified translation is one prepared by a professionally qualified translator or by an organization legally authorized to provide translation services. However, if you become a winner or runner-up, you will be required to have your translations notarized either at a Russian Embassy or Consulate or at a public notary’s office.",
+       "evidence_id": "ev-25",
+       "snapshot_id": "od-globaluni-ru-c2bbe308"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Winners and runners-up must have their translations notarized either at a Russian Embassy or Consulate or at a public notary's office.",
+     "reason": null,
+     "subject": "rule:winners-translations-notarized",
+     "readings": [
+      {
+       "value": "Winners and runners-up must have their translations notarized either at a Russian Embassy or Consulate or at a public notary's office.",
+       "excerpt": "No, certified translations are not required at the First Stage (portfolio submission), although you may upload them if available. A certified translation is one prepared by a professionally qualified translator or by an organization legally authorized to provide translation services. However, if you become a winner or runner-up, you will be required to have your translations notarized either at a Russian Embassy or Consulate or at a public notary’s office.",
+       "evidence_id": "ev-25",
+       "snapshot_id": "od-globaluni-ru-c2bbe308"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "The recommended motivation letter structure covers scientific and career goals, professional achievements, reasons for choosing the Subject area, and motivation to study in Russia; Doctoral track participants are strongly encouraged to include a thesis summary and a plan of prospective scientific research.",
+     "reason": null,
+     "subject": "rule:motivation-letter-recommendations",
+     "readings": [
+      {
+       "value": "The recommended motivation letter structure covers scientific and career goals, professional achievements, reasons for choosing the Subject area, and motivation to study in Russia; Doctoral track participants are strongly encouraged to include a thesis summary and a plan of prospective scientific research.",
+       "excerpt": "The recommended structure of the motivation letter is provided in your personal account. The letter should include information about your scientific and career goals, professional achievements, reasons for choosing a subject area within the Russian Scholarship Project, and your motivation to study in Russia. Participants of the Doctoral track are strongly encouraged to include a summary of their thesis and a plan of prospective scientific research.",
+       "evidence_id": "ev-26",
+       "snapshot_id": "od-globaluni-ru-c2bbe308"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Language skills need not be confirmed by certificates or otherwise to participate, but uploading documents confirming Russian or English may increase the portfolio score.",
+     "reason": null,
+     "subject": "rule:no-language-certificate-requirement",
+     "readings": [
+      {
+       "value": "Language skills need not be confirmed by certificates or otherwise to participate, but uploading documents confirming Russian or English may increase the portfolio score.",
+       "excerpt": "No, you do not need to confirm your language skills with certificates or in any other way to participate in the Russian Scholarship Project. However, uploading documents that confirm your level of Russian or English may increase your portfolio score.",
+       "evidence_id": "ev-27",
+       "snapshot_id": "od-globaluni-ru-c2bbe308"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "The right to study in the Russian Federation under the Government Quota for foreign citizens and stateless persons may be exercised through only one competition; a person selected as a winner in more than one scholarship competition must select the one under which they will enrol.",
+     "reason": null,
+     "subject": "rule:one-quota-competition",
+     "readings": [
+      {
+       "value": "The right to study in the Russian Federation under the Government Quota for foreign citizens and stateless persons may be exercised through only one competition; a person selected as a winner in more than one scholarship competition must select the one under which they will enrol.",
+       "excerpt": "The right to study in the Russian Federation under the Government Quota for foreign citizens and stateless persons may be exercised through only one competition. If you are selected as a winner in more than one scholarship competition, you must review the terms of each and select the one under which you will enroll.",
+       "evidence_id": "ev-19",
+       "snapshot_id": "od-globaluni-ru-c2bbe308"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "A winner or runner-up in more than one Subject area must choose only one Subject area and one degree programme at the university of their choice.",
+     "reason": null,
+     "subject": "rule:one-subject-area-and-programme",
+     "readings": [
+      {
+       "value": "A winner or runner-up in more than one Subject area must choose only one Subject area and one degree programme at the university of their choice.",
+       "excerpt": "The number of subject areas for participation is not limited. For each subject area, you must submit a motivation letter. Please take into account the schedule of the Second Stage task sessions, as they may be scheduled on the same day. In the Open Doors Final, if you become a winner or runner-up in more than one subject area, you will be required to choose only one subject area and one degree program at the university of your choice.",
+       "evidence_id": "ev-23",
+       "snapshot_id": "od-globaluni-ru-c2bbe308"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Participation in the Second Stage tasks session is mandatory to win an Open Doors scholarship; a scholarship cannot be awarded without completing the Second Stage.",
+     "reason": null,
+     "subject": "rule:second-stage-mandatory",
+     "readings": [
+      {
+       "value": "Participation in the Second Stage tasks session is mandatory to win an Open Doors scholarship; a scholarship cannot be awarded without completing the Second Stage.",
+       "excerpt": "No. Participation in the Second Stage tasks session is mandatory to win an Open Doors scholarship. Regardless of how many points you received for the First Stage, you cannot be awarded a scholarship without completing the Second Stage.",
+       "evidence_id": "ev-28",
+       "snapshot_id": "od-globaluni-ru-c2bbe308"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "To take part in the Second Stage, participants must register through their Open Doors account, select an available time slot, review the rules and procedures, ensure their computer equipment meets the technical requirements, and complete tasks of varying difficulty within 180 minutes using online proctoring software.",
+     "reason": null,
+     "subject": "rule:second-stage-participation-conditions",
+     "readings": [
+      {
+       "value": "To take part in the Second Stage, participants must register through their Open Doors account, select an available time slot, review the rules and procedures, ensure their computer equipment meets the technical requirements, and complete tasks of varying difficulty within 180 minutes using online proctoring software.",
+       "excerpt": "To take part in the Second Stage of the competition, participants are required to:\nregister for the Second Stage through their Open Doors account;\nselect an available time slot in accordance with the schedule;\nreview the rules and procedures of the Second Stage in their account;\nensure that their computer equipment meets the Open Doors technical requirements;\ncomplete tasks of varying levels of difficulty within 180 minutes, in accordance with the schedule, using online proctoring software.",
+       "evidence_id": "ev-29",
+       "snapshot_id": "od-globaluni-ru-c2bbe308"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "When registering, a participant may select from one to six universities.",
+     "reason": null,
+     "subject": "rule:university-priorities-range",
+     "readings": [
+      {
+       "value": "When registering, a participant may select from one to six universities.",
+       "excerpt": "When registering for participation, you may select from one to six universities. If your top-priority university does not offer the degree program of your choice, your application will be transferred to the next university on your priority list. The final choice of university is made only if you win the Russian Scholarship Project, at the Stage of uploading your documents for scholarship submission.",
+       "evidence_id": "ev-30",
+       "snapshot_id": "od-globaluni-ru-c2bbe308"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Winners are enrolled in the field of study indicated in their registration form; within that field they may choose any degree programme available to international students and offered by their selected university.",
+     "reason": null,
+     "subject": "rule:enrolment-field-of-study",
+     "readings": [
+      {
+       "value": "Winners are enrolled in the field of study indicated in their registration form; within that field they may choose any degree programme available to international students and offered by their selected university.",
+       "excerpt": "You will be enrolled in the field of study indicated in your registration form when applying for a scholarship. Within this field of study, you may choose any degree program available to international students and offered by your selected university. Winners of the Doctoral (PhD) track will be enrolled at one of the universities organizing the Russian Scholarship Project, provided that a representative of the university has confirmed research supervision.",
+       "evidence_id": "ev-31",
+       "snapshot_id": "od-globaluni-ru-c2bbe308"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Doctoral (PhD) track winners will be enrolled at one of the universities organizing the Russian Scholarship Project provided that a representative of the university has confirmed research supervision.",
+     "reason": null,
+     "subject": "rule:doctoral-confirmed-supervision",
+     "readings": [
+      {
+       "value": "Doctoral (PhD) track winners will be enrolled at one of the universities organizing the Russian Scholarship Project provided that a representative of the university has confirmed research supervision.",
+       "excerpt": "You will be enrolled in the field of study indicated in your registration form when applying for a scholarship. Within this field of study, you may choose any degree program available to international students and offered by your selected university. Winners of the Doctoral (PhD) track will be enrolled at one of the universities organizing the Russian Scholarship Project, provided that a representative of the university has confirmed research supervision.",
+       "evidence_id": "ev-31",
+       "snapshot_id": "od-globaluni-ru-c2bbe308"
+      }
+     ]
+    }
+   ]
+  },
+  "checks": [
+   {
+    "fact": "record.summary",
+    "claim": "summary for record",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Bachelor’s, Master’s and Doctoral tracks\nPostdoctoral track\nOpen Doors: most important info\ndownload PDF\nIf you cannot find the answer on this page, please contact us through the feedback form on the website. Where possible, attach a screenshot or a screen recording clearly showing the issue. Please note that the average response time is 24 hours. Please do not submit the same message through multiple channels, as this may cause delays in processing your request as well as those of other participants.\nThe number of subject areas for participation is not limited. For each subject area, you must submit a motivation letter. Please take into account the schedule of the Second Stage task sessions, as they may be scheduled on the same day. In the Open Doors Final, if you become a winner or runner-up in more than one subject area, you will be required to choose only one subject area and one degree program at the university of your choice.\nYou should create a new account and submit your personal information and portfolio again.\nAfter completing registration, you will not be able to change your personal information on your own. If you need any edits, please contact us through the feedback form on the website. We will review your request and make the necessary corrections if it is permitted by the Open Doors rules.\nThis issue most often occurs if one or more required fields have not been completed (motivation letter, educational documents or have not attached your passport) or if the entrance test was not taken or passed. If you have fulfilled all requirements but the problem persists, please contact us through the feedback form on the website. Please attach a screenshot or screen recording clearly showing the issue so that we can assist you.\nYou can make changes only during the First Stage of the Open Doors, and only if you have not yet submitted your portfolio. A motivation letter must be prepared for each subject area in which you participate. If you need to change or upload additional documents to your portfolio, you must withdraw it.\nYour tuition fees will be covered by the Government of the Russian Federation. You will be responsible for covering travel and accommodation expenses, insurance, and personal costs.\nThe right to study in the Russian Federation under the Government Quota for foreign citizens and stateless persons may be exercised through only one competition. If you are selected as a winner in more than one scholarship competition, you must review the terms of each and select the one under which you will enroll.\nUnfortunately, once the deadline for uploading documents to the participant account has passed, changes are no longer permitted. Participants are therefore advised to make their selections carefully at the time of application.\nOnce the documents of the winners and runners-up have been forwarded to their chosen university for enrollment, all further communication and support until admission will be provided by that university. To obtain your registration number, contact the university representative directly at the email address provided by the Project Office in the mailing sent to all winners and runners-up.\nThe amount varies depending on the university. For more detailed information, please contact the university of your choice.\nThe scholarship covers tuition fees and provides a monthly stipend. All other expenses — including transportation, food, accommodation, communication services, and medical insurance — must be covered by the student. University accommodation is generally inexpensive, and information on available campus housing is provided on university websites. For more detailed information, please contact the university directly.",
+    "applies_to": {
+     "note": "The source describes Bachelor’s, Master’s and Doctoral tracks and separately a Postdoctoral track. It says the Government Quota right to study in Russia may be exercised through only one competition, that the scholarship covers tuition fees and provides a monthly stipend, and that transportation, food, accommodation, communication services, medical insurance and personal costs must be paid by the",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Open Doors: Russian Scholarship Project",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-1",
+    "snapshot_id": "od-globaluni-ru-c2bbe308"
+   },
+   {
+    "fact": "component:tuition.description",
+    "claim": "description for component:tuition",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "The scholarship covers tuition fees and provides a monthly stipend. All other expenses — including transportation, food, accommodation, communication services, and medical insurance — must be covered by the student. University accommodation is generally inexpensive, and information on available campus housing is provided on university websites. For more detailed information, please contact the university directly.",
+    "applies_to": {
+     "note": "The scholarship covers tuition fees and provides a monthly stipend; the student must cover all other expenses, including transportation, food, accommodation, communication services and medical insurance.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Open Doors: Russian Scholarship Project",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-4",
+    "snapshot_id": "od-globaluni-ru-c2bbe308"
+   },
+   {
+    "fact": "component:tuition.coverage",
+    "claim": "coverage for component:tuition",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Admission to a tuition-free program in your subject area at one of 24 Russian universities",
+    "applies_to": {
+     "note": "The page describes admission to a tuition-free programme in the participant’s subject area at one of 24 Russian universities, and elsewhere says the scholarship covers tuition fees. The question can therefore be answered yes: the source uses ‘tuition-free’, which indicates the whole tuition fee is covered.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Open Doors: Russian Scholarship Project",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-5",
+    "snapshot_id": "od-globaluni-ru-c2bbe308"
+   },
+   {
+    "fact": "component:tuition.funding_relationship",
+    "claim": "funding relationship for component:tuition",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "The scholarship covers tuition fees and provides a monthly stipend. All other expenses — including transportation, food, accommodation, communication services, and medical insurance — must be covered by the student. University accommodation is generally inexpensive, and information on available campus housing is provided on university websites. For more detailed information, please contact the university directly.",
+    "applies_to": {
+     "note": "The source says the scholarship covers tuition fees and describes a tuition-free programme, so tuition is waived or paid rather than charged to the student.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Open Doors: Russian Scholarship Project",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-4",
+    "snapshot_id": "od-globaluni-ru-c2bbe308"
+   },
+   {
+    "fact": "component:stipend.description",
+    "claim": "description for component:stipend",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "The scholarship covers tuition fees and provides a monthly stipend. All other expenses — including transportation, food, accommodation, communication services, and medical insurance — must be covered by the student. University accommodation is generally inexpensive, and information on available campus housing is provided on university websites. For more detailed information, please contact the university directly.",
+    "applies_to": {
+     "note": "The scholarship provides a monthly stipend, in addition to covering tuition fees.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Open Doors: Russian Scholarship Project",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-4",
+    "snapshot_id": "od-globaluni-ru-c2bbe308"
+   },
+   {
+    "fact": "round:first-stage-registration.stage",
+    "claim": "stage for round:first-stage-registration",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "1 November 2026\nOpen Doors registration deadline",
+    "applies_to": {
+     "note": "1 November 2026 is the Open Doors registration deadline; after it, participants can no longer add to or edit their account information or portfolios. This is part of applying for the scholarship.",
+     "rounds": [
+      "first-stage-registration"
+     ],
+     "rate_year": null,
+     "scholarship": "Open Doors: Russian Scholarship Project",
+     "degree_level": null,
+     "application_route": "register on the Open Doors website; select a track and Subject area",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-9",
+    "snapshot_id": "od-globaluni-ru-c2bbe308"
+   },
+   {
+    "fact": "round:second-stage-registration.stage",
+    "claim": "stage for round:second-stage-registration",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "16 November 2026\nSecond Stage registration deadline for the Bachelor’s, Master’s, and Doctoral (PhD) tracks\nAfter this deadline, participants can no longer register or select a time slot for completing the Second Stage tasks.",
+    "applies_to": {
+     "note": "16 November 2026 is the Second Stage registration deadline for the Bachelor’s, Master’s and Doctoral (PhD) tracks; after it, participants can no longer register or select a time slot for the Second Stage tasks. This is part of the scholarship competition.",
+     "rounds": [
+      "second-stage-registration"
+     ],
+     "rate_year": null,
+     "scholarship": "Open Doors: Russian Scholarship Project",
+     "degree_level": null,
+     "application_route": "register for the Second Stage through their Open Doors account; select an available time slot in accordance with the schedule",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-13",
+    "snapshot_id": "od-globaluni-ru-c2bbe308"
+   },
+   {
+    "fact": "round:third-stage-registration.stage",
+    "claim": "stage for round:third-stage-registration",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "10 January 2027\nThird Stage registration deadline\nAfter this deadline, participants can no longer register for interviews.",
+    "applies_to": {
+     "note": "10 January 2027 is the Third Stage registration deadline; after it, participants can no longer register for interviews. This is part of the scholarship competition for the Doctoral track covered by this award.",
+     "rounds": [
+      "third-stage-registration"
+     ],
+     "rate_year": null,
+     "scholarship": "Open Doors: Russian Scholarship Project",
+     "degree_level": null,
+     "application_route": "register for the Third Stage through their personal account; select an available interview time slot in accordance with the schedule",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-17",
+    "snapshot_id": "od-globaluni-ru-c2bbe308"
+   },
+   {
+    "fact": "rule:select-track-and-subject.eligibility_restriction",
+    "claim": "eligibility restriction for rule:select-track-and-subject",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "To take part in the competition, participants are required to:\nregister on the Open Doors website;\nselect a track and Subject area;",
+    "applies_to": {
+     "note": "To take part in the competition, participants are required to register on the Open Doors website and select a track and Subject area.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Open Doors: Russian Scholarship Project",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-21",
+    "snapshot_id": "od-globaluni-ru-c2bbe308"
+   },
+   {
+    "fact": "rule:first-stage-portfolio.eligibility_restriction",
+    "claim": "eligibility restriction for rule:first-stage-portfolio",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "To take part in the competition, participants are required to:\nregister on the Open Doors website;\nselect a track and Subject area;\ncompile a portfolio that includes individual achievements relevant to the selected track and Subject area, an entry test, and a motivation letter.",
+    "applies_to": {
+     "note": "Participants must compile a portfolio relevant to the selected track and Subject area; it includes individual achievements, an entry test and a motivation letter. The claim correctly states that the portfolio includes an entry test and motivation letter and does not say those are its only contents.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Open Doors: Russian Scholarship Project",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-22",
+    "snapshot_id": "od-globaluni-ru-c2bbe308"
+   },
+   {
+    "fact": "programme:bachelor.programme",
+    "claim": "programme for programme:bachelor",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Bachelor’s, Master’s, and Doctoral (PhD) tracks",
+    "applies_to": {
+     "note": "The page lists Bachelor's, Master's and Doctoral (PhD) tracks.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Open Doors: Russian Scholarship Project",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-2",
+    "snapshot_id": "od-globaluni-ru-c2bbe308"
+   },
+   {
+    "fact": "programme:master.programme",
+    "claim": "programme for programme:master",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Bachelor’s, Master’s, and Doctoral (PhD) tracks",
+    "applies_to": {
+     "note": "The page lists Bachelor's, Master's and Doctoral (PhD) tracks.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Open Doors: Russian Scholarship Project",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-2",
+    "snapshot_id": "od-globaluni-ru-c2bbe308"
+   },
+   {
+    "fact": "programme:doctoral.programme",
+    "claim": "programme for programme:doctoral",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Doctoral (PhD) track participants have interviews with prospective research supervisors. Postdoctoral track participants are interviewed by research project leaders.",
+    "applies_to": {
+     "note": "Doctoral (PhD) track participants are interviewed by prospective research supervisors (and doctoral winners conduct research at the supervisor's university), showing a research component.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Open Doors: Russian Scholarship Project",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-3",
+    "snapshot_id": "od-globaluni-ru-c2bbe308"
+   },
+   {
+    "fact": "component:stipend.period",
+    "claim": "period for component:stipend",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "The scholarship covers tuition fees and provides a monthly stipend. All other expenses — including transportation, food, accommodation, communication services, and medical insurance — must be covered by the student. University accommodation is generally inexpensive, and information on available campus housing is provided on university websites. For more detailed information, please contact the university directly.",
+    "applies_to": {
+     "note": "The scholarship provides a monthly stipend.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Open Doors: Russian Scholarship Project",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-4",
+    "snapshot_id": "od-globaluni-ru-c2bbe308"
+   },
+   {
+    "fact": "component:stipend.coverage",
+    "claim": "coverage for component:stipend",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "The scholarship covers tuition fees and provides a monthly stipend. All other expenses — including transportation, food, accommodation, communication services, and medical insurance — must be covered by the student. University accommodation is generally inexpensive, and information on available campus housing is provided on university websites. For more detailed information, please contact the university directly.",
+    "applies_to": {
+     "note": "The scholarship provides a monthly stipend, which is a living-support payment in its own right, not a top-up.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Open Doors: Russian Scholarship Project",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-4",
+    "snapshot_id": "od-globaluni-ru-c2bbe308"
+   },
+   {
+    "fact": "component:stipend.funding_relationship",
+    "claim": "funding relationship for component:stipend",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "The scholarship covers tuition fees and provides a monthly stipend. All other expenses — including transportation, food, accommodation, communication services, and medical insurance — must be covered by the student. University accommodation is generally inexpensive, and information on available campus housing is provided on university websites. For more detailed information, please contact the university directly.",
+    "applies_to": {
+     "note": "The scholarship provides a monthly stipend; nothing says it must be repaid.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Open Doors: Russian Scholarship Project",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-4",
+    "snapshot_id": "od-globaluni-ru-c2bbe308"
+   },
+   {
+    "fact": "round:first-stage-registration.label",
+    "claim": "label for round:first-stage-registration",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Open Doors registration deadline",
+    "applies_to": {
+     "note": "The schedule labels 1 November 2026 as the Open Doors registration deadline.",
+     "rounds": [
+      "first-stage-registration"
+     ],
+     "rate_year": null,
+     "scholarship": "Open Doors: Russian Scholarship Project",
+     "degree_level": null,
+     "application_route": "register on the Open Doors website; select a track and Subject area",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-6",
+    "snapshot_id": "od-globaluni-ru-c2bbe308"
+   },
+   {
+    "fact": "round:first-stage-registration.application_route",
+    "claim": "application route for round:first-stage-registration",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "register on the Open Doors website;\nselect a track and Subject area;",
+    "applies_to": {
+     "note": "To take part in the competition, participants register on the Open Doors website and select a track and Subject area.",
+     "rounds": [
+      "first-stage-registration"
+     ],
+     "rate_year": null,
+     "scholarship": "Open Doors: Russian Scholarship Project",
+     "degree_level": null,
+     "application_route": "register on the Open Doors website; select a track and Subject area",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-7",
+    "snapshot_id": "od-globaluni-ru-c2bbe308"
+   },
+   {
+    "fact": "round:first-stage-registration.deadline",
+    "claim": "deadline for round:first-stage-registration",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "1 November 2026",
+    "applies_to": {
+     "note": "The Open Doors registration deadline is 1 November 2026.",
+     "rounds": [
+      "first-stage-registration"
+     ],
+     "rate_year": null,
+     "scholarship": "Open Doors: Russian Scholarship Project",
+     "degree_level": null,
+     "application_route": "register on the Open Doors website; select a track and Subject area",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-8",
+    "snapshot_id": "od-globaluni-ru-c2bbe308"
+   },
+   {
+    "fact": "round:second-stage-registration.label",
+    "claim": "label for round:second-stage-registration",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Second Stage registration deadline for the Bachelor’s, Master’s, and Doctoral (PhD) tracks",
+    "applies_to": {
+     "note": "16 November 2026 is labelled the Second Stage registration deadline for the Bachelor's, Master's, and Doctoral (PhD) tracks.",
+     "rounds": [
+      "second-stage-registration"
+     ],
+     "rate_year": null,
+     "scholarship": "Open Doors: Russian Scholarship Project",
+     "degree_level": null,
+     "application_route": "register for the Second Stage through their Open Doors account; select an available time slot in accordance with the schedule",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-10",
+    "snapshot_id": "od-globaluni-ru-c2bbe308"
+   },
+   {
+    "fact": "round:second-stage-registration.application_route",
+    "claim": "application route for round:second-stage-registration",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "register for the Second Stage through their Open Doors account;\nselect an available time slot in accordance with the schedule;",
+    "applies_to": {
+     "note": "To take part in the Second Stage, participants register for the Second Stage through their Open Doors account and select an available time slot in accordance with the schedule.",
+     "rounds": [
+      "second-stage-registration"
+     ],
+     "rate_year": null,
+     "scholarship": "Open Doors: Russian Scholarship Project",
+     "degree_level": null,
+     "application_route": "register for the Second Stage through their Open Doors account; select an available time slot in accordance with the schedule",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-11",
+    "snapshot_id": "od-globaluni-ru-c2bbe308"
+   },
+   {
+    "fact": "round:second-stage-registration.deadline",
+    "claim": "deadline for round:second-stage-registration",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "16 November 2026",
+    "applies_to": {
+     "note": "The Second Stage registration deadline for the Bachelor's, Master's, and Doctoral (PhD) tracks is 16 November 2026.",
+     "rounds": [
+      "second-stage-registration"
+     ],
+     "rate_year": null,
+     "scholarship": "Open Doors: Russian Scholarship Project",
+     "degree_level": null,
+     "application_route": "register for the Second Stage through their Open Doors account; select an available time slot in accordance with the schedule",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-12",
+    "snapshot_id": "od-globaluni-ru-c2bbe308"
+   },
+   {
+    "fact": "round:third-stage-registration.label",
+    "claim": "label for round:third-stage-registration",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Third Stage registration deadline",
+    "applies_to": {
+     "note": "10 January 2027 is labelled the Third Stage registration deadline.",
+     "rounds": [
+      "third-stage-registration"
+     ],
+     "rate_year": null,
+     "scholarship": "Open Doors: Russian Scholarship Project",
+     "degree_level": null,
+     "application_route": "register for the Third Stage through their personal account; select an available interview time slot in accordance with the schedule",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-14",
+    "snapshot_id": "od-globaluni-ru-c2bbe308"
+   },
+   {
+    "fact": "round:third-stage-registration.application_route",
+    "claim": "application route for round:third-stage-registration",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "register for the Third Stage through their personal account;\nselect an available interview time slot in accordance with the schedule.",
+    "applies_to": {
+     "note": "Participants register for the Third Stage through their personal account and select an available interview time slot in accordance with the schedule.",
+     "rounds": [
+      "third-stage-registration"
+     ],
+     "rate_year": null,
+     "scholarship": "Open Doors: Russian Scholarship Project",
+     "degree_level": null,
+     "application_route": "register for the Third Stage through their personal account; select an available interview time slot in accordance with the schedule",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-15",
+    "snapshot_id": "od-globaluni-ru-c2bbe308"
+   },
+   {
+    "fact": "round:third-stage-registration.deadline",
+    "claim": "deadline for round:third-stage-registration",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "10 January 2027",
+    "applies_to": {
+     "note": "10 January 2027 is the Third Stage registration deadline; after it participants can no longer register for interviews.",
+     "rounds": [
+      "third-stage-registration"
+     ],
+     "rate_year": null,
+     "scholarship": "Open Doors: Russian Scholarship Project",
+     "degree_level": null,
+     "application_route": "register for the Third Stage through their personal account; select an available interview time slot in accordance with the schedule",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-16",
+    "snapshot_id": "od-globaluni-ru-c2bbe308"
+   },
+   {
+    "fact": "round:second-stage-appeal.label",
+    "claim": "label for round:second-stage-appeal",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Yes. You can appeal the results of the Second Stage if you disagree with the score awarded. The appeal procedure is described in the Rules of Participation published on the Open Doors website. Appeals are submitted through your personal account, where you will also see the updated results once the appeal is processed. Please note that you have only two days after the publication of the Second Stage results to submit an appeal. There are no appeals for the First Stage (portfolio evaluation) or the Third Stage (Doctoral track interviews).",
+    "applies_to": {
+     "note": "Participants can appeal the results of the Second Stage if they disagree with the score awarded.",
+     "rounds": [
+      "second-stage-appeal"
+     ],
+     "rate_year": null,
+     "scholarship": "Open Doors: Russian Scholarship Project",
+     "degree_level": null,
+     "application_route": "Appeals are submitted through your personal account",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-18",
+    "snapshot_id": "od-globaluni-ru-c2bbe308"
+   },
+   {
+    "fact": "round:second-stage-appeal.application_route",
+    "claim": "application route for round:second-stage-appeal",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Yes. You can appeal the results of the Second Stage if you disagree with the score awarded. The appeal procedure is described in the Rules of Participation published on the Open Doors website. Appeals are submitted through your personal account, where you will also see the updated results once the appeal is processed. Please note that you have only two days after the publication of the Second Stage results to submit an appeal. There are no appeals for the First Stage (portfolio evaluation) or the Third Stage (Doctoral track interviews).",
+    "applies_to": {
+     "note": "Appeals are submitted through the participant's personal account.",
+     "rounds": [
+      "second-stage-appeal"
+     ],
+     "rate_year": null,
+     "scholarship": "Open Doors: Russian Scholarship Project",
+     "degree_level": null,
+     "application_route": "Appeals are submitted through your personal account",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-18",
+    "snapshot_id": "od-globaluni-ru-c2bbe308"
+   },
+   {
+    "fact": "round:second-stage-appeal.deadline",
+    "claim": "deadline for round:second-stage-appeal",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Yes. You can appeal the results of the Second Stage if you disagree with the score awarded. The appeal procedure is described in the Rules of Participation published on the Open Doors website. Appeals are submitted through your personal account, where you will also see the updated results once the appeal is processed. Please note that you have only two days after the publication of the Second Stage results to submit an appeal. There are no appeals for the First Stage (portfolio evaluation) or the Third Stage (Doctoral track interviews).",
+    "applies_to": {
+     "note": "Participants have only two days after the publication of the Second Stage results to submit an appeal.",
+     "rounds": [
+      "second-stage-appeal"
+     ],
+     "rate_year": null,
+     "scholarship": "Open Doors: Russian Scholarship Project",
+     "degree_level": null,
+     "application_route": "Appeals are submitted through your personal account",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-18",
+    "snapshot_id": "od-globaluni-ru-c2bbe308"
+   },
+   {
+    "fact": "round:second-stage-appeal.stage",
+    "claim": "stage for round:second-stage-appeal",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Yes. You can appeal the results of the Second Stage if you disagree with the score awarded. The appeal procedure is described in the Rules of Participation published on the Open Doors website. Appeals are submitted through your personal account, where you will also see the updated results once the appeal is processed. Please note that you have only two days after the publication of the Second Stage results to submit an appeal. There are no appeals for the First Stage (portfolio evaluation) or the Third Stage (Doctoral track interviews).",
+    "applies_to": {
+     "note": "Appeals concern the results of the Second Stage of the scholarship competition (no appeals for the First Stage or Third Stage).",
+     "rounds": [
+      "second-stage-appeal"
+     ],
+     "rate_year": null,
+     "scholarship": "Open Doors: Russian Scholarship Project",
+     "degree_level": null,
+     "application_route": "Appeals are submitted through your personal account",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-18",
+    "snapshot_id": "od-globaluni-ru-c2bbe308"
+   },
+   {
+    "fact": "rule:foreign-citizen-or-stateless.eligibility_restriction",
+    "claim": "eligibility restriction for rule:foreign-citizen-or-stateless",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "The right to study in the Russian Federation under the Government Quota for foreign citizens and stateless persons may be exercised through only one competition. If you are selected as a winner in more than one scholarship competition, you must review the terms of each and select the one under which you will enroll.",
+    "applies_to": {
+     "note": "The right to study in the Russian Federation under the Government Quota for foreign citizens and stateless persons may be exercised through only one competition.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Open Doors: Russian Scholarship Project",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-19",
+    "snapshot_id": "od-globaluni-ru-c2bbe308"
+   },
+   {
+    "fact": "rule:register-on-opendoors-website.eligibility_restriction",
+    "claim": "eligibility restriction for rule:register-on-opendoors-website",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "To take part in the competition, participants are required to:\nregister on the Open Doors website;",
+    "applies_to": {
+     "note": "To take part in the competition, participants are required to register on the Open Doors website.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Open Doors: Russian Scholarship Project",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-20",
+    "snapshot_id": "od-globaluni-ru-c2bbe308"
+   },
+   {
+    "fact": "rule:motivation-letter-per-subject-area.eligibility_restriction",
+    "claim": "eligibility restriction for rule:motivation-letter-per-subject-area",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "The number of subject areas for participation is not limited. For each subject area, you must submit a motivation letter. Please take into account the schedule of the Second Stage task sessions, as they may be scheduled on the same day. In the Open Doors Final, if you become a winner or runner-up in more than one subject area, you will be required to choose only one subject area and one degree program at the university of your choice.",
+    "applies_to": {
+     "note": "The number of subject areas is not limited; for each subject area a motivation letter must be submitted.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Open Doors: Russian Scholarship Project",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-23",
+    "snapshot_id": "od-globaluni-ru-c2bbe308"
+   },
+   {
+    "fact": "rule:mandatory-documents.eligibility_restriction",
+    "claim": "eligibility restriction for rule:mandatory-documents",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Only the motivation letter, proof of your education level and passport are mandatory. The motivation letter must be typed or copy-pasted into the corresponding form, and educational documents should be uploaded to the designated fields. Without these documents, you will not be able to submit your portfolio, take part in the Second Stage, or qualify as a winner or runner-up to receive a scholarship through the Open Doors. If you have not yet received your degree or do not have the degree certificate available, you may upload an official academic transcript, a current or last year’s transcript, a scan of your grade sheet, or another document confirming your education level. In this case, you will need to provide degree confirmation later, at the Stage of university admission. All other documents in the portfolio are optional, but including them may increase the maximum score you can achieve at the First Stage.",
+    "applies_to": {
+     "note": "Only the motivation letter, proof of education level and passport are mandatory; without them a participant cannot submit the portfolio, take part in the Second Stage, or qualify as a winner or runner-up.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Open Doors: Russian Scholarship Project",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-24",
+    "snapshot_id": "od-globaluni-ru-c2bbe308"
+   },
+   {
+    "fact": "rule:education-proof-alternative.eligibility_restriction",
+    "claim": "eligibility restriction for rule:education-proof-alternative",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Only the motivation letter, proof of your education level and passport are mandatory. The motivation letter must be typed or copy-pasted into the corresponding form, and educational documents should be uploaded to the designated fields. Without these documents, you will not be able to submit your portfolio, take part in the Second Stage, or qualify as a winner or runner-up to receive a scholarship through the Open Doors. If you have not yet received your degree or do not have the degree certificate available, you may upload an official academic transcript, a current or last year’s transcript, a scan of your grade sheet, or another document confirming your education level. In this case, you will need to provide degree confirmation later, at the Stage of university admission. All other documents in the portfolio are optional, but including them may increase the maximum score you can achieve at the First Stage.",
+    "applies_to": {
+     "note": "If an applicant has not yet received their degree or lacks the certificate, they may upload an official academic transcript, a current or last year's transcript, a grade sheet, or another document confirming education level, and must provide degree confirmation later at the Stage of university admission.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Open Doors: Russian Scholarship Project",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-24",
+    "snapshot_id": "od-globaluni-ru-c2bbe308"
+   },
+   {
+    "fact": "rule:optional-portfolio-documents.eligibility_restriction",
+    "claim": "eligibility restriction for rule:optional-portfolio-documents",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Only the motivation letter, proof of your education level and passport are mandatory. The motivation letter must be typed or copy-pasted into the corresponding form, and educational documents should be uploaded to the designated fields. Without these documents, you will not be able to submit your portfolio, take part in the Second Stage, or qualify as a winner or runner-up to receive a scholarship through the Open Doors. If you have not yet received your degree or do not have the degree certificate available, you may upload an official academic transcript, a current or last year’s transcript, a scan of your grade sheet, or another document confirming your education level. In this case, you will need to provide degree confirmation later, at the Stage of university admission. All other documents in the portfolio are optional, but including them may increase the maximum score you can achieve at the First Stage.",
+    "applies_to": {
+     "note": "All other portfolio documents are optional, but including them may increase the maximum First Stage score.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Open Doors: Russian Scholarship Project",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-24",
+    "snapshot_id": "od-globaluni-ru-c2bbe308"
+   },
+   {
+    "fact": "rule:certified-translations-first-stage.eligibility_restriction",
+    "claim": "eligibility restriction for rule:certified-translations-first-stage",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "No, certified translations are not required at the First Stage (portfolio submission), although you may upload them if available. A certified translation is one prepared by a professionally qualified translator or by an organization legally authorized to provide translation services. However, if you become a winner or runner-up, you will be required to have your translations notarized either at a Russian Embassy or Consulate or at a public notary’s office.",
+    "applies_to": {
+     "note": "Certified translations are not required at the First Stage (portfolio submission), although they may be uploaded if available.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Open Doors: Russian Scholarship Project",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-25",
+    "snapshot_id": "od-globaluni-ru-c2bbe308"
+   },
+   {
+    "fact": "rule:winners-translations-notarized.eligibility_restriction",
+    "claim": "eligibility restriction for rule:winners-translations-notarized",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "No, certified translations are not required at the First Stage (portfolio submission), although you may upload them if available. A certified translation is one prepared by a professionally qualified translator or by an organization legally authorized to provide translation services. However, if you become a winner or runner-up, you will be required to have your translations notarized either at a Russian Embassy or Consulate or at a public notary’s office.",
+    "applies_to": {
+     "note": "If you become a winner or runner-up, you will be required to have your translations notarized at a Russian Embassy or Consulate or at a public notary's office.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Open Doors: Russian Scholarship Project",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-25",
+    "snapshot_id": "od-globaluni-ru-c2bbe308"
+   },
+   {
+    "fact": "rule:motivation-letter-recommendations.eligibility_restriction",
+    "claim": "eligibility restriction for rule:motivation-letter-recommendations",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "The recommended structure of the motivation letter is provided in your personal account. The letter should include information about your scientific and career goals, professional achievements, reasons for choosing a subject area within the Russian Scholarship Project, and your motivation to study in Russia. Participants of the Doctoral track are strongly encouraged to include a summary of their thesis and a plan of prospective scientific research.",
+    "applies_to": {
+     "note": "The recommended motivation letter should cover scientific and career goals, professional achievements, reasons for choosing a subject area, and motivation to study in Russia; Doctoral track participants are strongly encouraged to include a thesis summary and a plan of prospective scientific research.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Open Doors: Russian Scholarship Project",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-26",
+    "snapshot_id": "od-globaluni-ru-c2bbe308"
+   },
+   {
+    "fact": "rule:no-language-certificate-requirement.eligibility_restriction",
+    "claim": "eligibility restriction for rule:no-language-certificate-requirement",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "No, you do not need to confirm your language skills with certificates or in any other way to participate in the Russian Scholarship Project. However, uploading documents that confirm your level of Russian or English may increase your portfolio score.",
+    "applies_to": {
+     "note": "Language skills need not be confirmed by certificates or otherwise to participate, but uploading documents confirming Russian or English may increase the portfolio score.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Open Doors: Russian Scholarship Project",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-27",
+    "snapshot_id": "od-globaluni-ru-c2bbe308"
+   },
+   {
+    "fact": "rule:one-quota-competition.eligibility_restriction",
+    "claim": "eligibility restriction for rule:one-quota-competition",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "The right to study in the Russian Federation under the Government Quota for foreign citizens and stateless persons may be exercised through only one competition. If you are selected as a winner in more than one scholarship competition, you must review the terms of each and select the one under which you will enroll.",
+    "applies_to": {
+     "note": "The Government Quota right may be exercised through only one competition; if selected as a winner in more than one scholarship competition, a person must review the terms and select the one under which they will enroll.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Open Doors: Russian Scholarship Project",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-19",
+    "snapshot_id": "od-globaluni-ru-c2bbe308"
+   },
+   {
+    "fact": "rule:one-subject-area-and-programme.eligibility_restriction",
+    "claim": "eligibility restriction for rule:one-subject-area-and-programme",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "The number of subject areas for participation is not limited. For each subject area, you must submit a motivation letter. Please take into account the schedule of the Second Stage task sessions, as they may be scheduled on the same day. In the Open Doors Final, if you become a winner or runner-up in more than one subject area, you will be required to choose only one subject area and one degree program at the university of your choice.",
+    "applies_to": {
+     "note": "In the Open Doors Final, a winner or runner-up in more than one subject area will be required to choose only one subject area and one degree program at the university of their choice.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Open Doors: Russian Scholarship Project",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-23",
+    "snapshot_id": "od-globaluni-ru-c2bbe308"
+   },
+   {
+    "fact": "rule:second-stage-mandatory.eligibility_restriction",
+    "claim": "eligibility restriction for rule:second-stage-mandatory",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "No. Participation in the Second Stage tasks session is mandatory to win an Open Doors scholarship. Regardless of how many points you received for the First Stage, you cannot be awarded a scholarship without completing the Second Stage.",
+    "applies_to": {
+     "note": "Participation in the Second Stage tasks session is mandatory to win an Open Doors scholarship; a scholarship cannot be awarded without completing the Second Stage.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Open Doors: Russian Scholarship Project",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-28",
+    "snapshot_id": "od-globaluni-ru-c2bbe308"
+   },
+   {
+    "fact": "rule:second-stage-participation-conditions.eligibility_restriction",
+    "claim": "eligibility restriction for rule:second-stage-participation-conditions",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "To take part in the Second Stage of the competition, participants are required to:\nregister for the Second Stage through their Open Doors account;\nselect an available time slot in accordance with the schedule;\nreview the rules and procedures of the Second Stage in their account;\nensure that their computer equipment meets the Open Doors technical requirements;\ncomplete tasks of varying levels of difficulty within 180 minutes, in accordance with the schedule, using online proctoring software.",
+    "applies_to": {
+     "note": "To take part in the Second Stage, participants must register through their Open Doors account, select a time slot, review the rules and procedures, ensure their computer meets technical requirements, and complete tasks of varying difficulty within 180 minutes using online proctoring software.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Open Doors: Russian Scholarship Project",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-29",
+    "snapshot_id": "od-globaluni-ru-c2bbe308"
+   },
+   {
+    "fact": "rule:university-priorities-range.eligibility_restriction",
+    "claim": "eligibility restriction for rule:university-priorities-range",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "When registering for participation, you may select from one to six universities. If your top-priority university does not offer the degree program of your choice, your application will be transferred to the next university on your priority list. The final choice of university is made only if you win the Russian Scholarship Project, at the Stage of uploading your documents for scholarship submission.",
+    "applies_to": {
+     "note": "When registering, participants may select from one to six universities; the final choice is made only if they win.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Open Doors: Russian Scholarship Project",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-30",
+    "snapshot_id": "od-globaluni-ru-c2bbe308"
+   },
+   {
+    "fact": "rule:enrolment-field-of-study.eligibility_restriction",
+    "claim": "eligibility restriction for rule:enrolment-field-of-study",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "You will be enrolled in the field of study indicated in your registration form when applying for a scholarship. Within this field of study, you may choose any degree program available to international students and offered by your selected university. Winners of the Doctoral (PhD) track will be enrolled at one of the universities organizing the Russian Scholarship Project, provided that a representative of the university has confirmed research supervision.",
+    "applies_to": {
+     "note": "Winners are enrolled in the field of study indicated in their registration form; within that field they may choose any degree program available to international students at their selected university.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Open Doors: Russian Scholarship Project",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-31",
+    "snapshot_id": "od-globaluni-ru-c2bbe308"
+   },
+   {
+    "fact": "rule:doctoral-confirmed-supervision.eligibility_restriction",
+    "claim": "eligibility restriction for rule:doctoral-confirmed-supervision",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "You will be enrolled in the field of study indicated in your registration form when applying for a scholarship. Within this field of study, you may choose any degree program available to international students and offered by your selected university. Winners of the Doctoral (PhD) track will be enrolled at one of the universities organizing the Russian Scholarship Project, provided that a representative of the university has confirmed research supervision.",
+    "applies_to": {
+     "note": "Winners of the Doctoral (PhD) track will be enrolled at one of the universities organizing the Russian Scholarship Project, provided that a representative of the university has confirmed research supervision.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Open Doors: Russian Scholarship Project",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-31",
+    "snapshot_id": "od-globaluni-ru-c2bbe308"
+   }
+  ],
+  "omissions": [
+   {
+    "fact": "component:tuition.conditions",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:tuition.amount",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:stipend.conditions",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:stipend.amount",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "round:first-stage-registration.intake",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "round:second-stage-registration.intake",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "round:third-stage-registration.intake",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "round:second-stage-appeal.intake",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   }
+  ],
+  "checked_at": "2026-12-23T15:32:28.514141Z",
+  "facts_hash": "0397c2daa2129840585821691eb2b0a5a99e4e891e85cfc5148a0a56a424ddee",
+  "content_hash": "d2603d6ec7f89ec80aebfd01d0365a0e0a5c2b3addc687d6ffd09ceeb1bafa27",
+  "opportunity_id": "open-doors-russian-scholarship-project",
+  "policy_version": "s01.publication.12",
+  "snapshot_hashes": {
+   "od-globaluni-ru-c2bbe308": "dd6f1ac71b91d41f00e7ae5b95c4952f61a35866629ba3583600445a337a83b1"
+  }
+ },
+ "sources": [
+  {
+   "id": "od-globaluni-ru-c2bbe308",
+   "url": "https://od.globaluni.ru/",
+   "response_status": 200,
+   "retrieved_at": "2026-12-23T12:16:08Z",
+   "parser_version": "html-text/3",
+   "text_sha256": "c2bbe30835153163b1de41109186fc7de4949a550e2f8ebd577f877b996a4c73",
+   "fingerprint": "dd6f1ac71b91d41f00e7ae5b95c4952f61a35866629ba3583600445a337a83b1"
+  }
+ ]
+}

@@ -53,7 +53,7 @@ records, it was checked that the record says who may apply. No model was used.
 local database `integration` (35 `operator_approved`, 26 `imported`), each with a date for its next check. The API returns
 exactly these 61. The automatic release stays closed. Nothing was deployed.
 
-The five records to fix are in `content/catalogue-held`, which `publish-catalogue` does not read.
+The 61 are saved in `content/catalogue` and load into an empty database. The five records to fix are in `content/catalogue-held`, which `publish-catalogue` does not read.
 
 **Gap in the checks:** two of the three passed every rule because the page that was read leaves out who may apply, and
 nothing asks whether that is missing. A rule for it is still to be written.

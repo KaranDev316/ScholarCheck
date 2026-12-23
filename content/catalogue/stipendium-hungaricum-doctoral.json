@@ -1,0 +1,1458 @@
+{
+ "record": {
+  "id": "stipendium-hungaricum-doctoral",
+  "links": {
+   "portal_url": "https://stipendiumhungaricum.hu/about/",
+   "summary_url": "https://stipendiumhungaricum.hu/about/",
+   "requirements_url": "https://stipendiumhungaricum.hu/about/"
+  },
+  "funder": "Government of Hungary",
+  "rounds": [],
+  "summary": "The Stipendium Hungaricum doctoral scholarship supports international students in doctoral programmes. It provides tuition-free education, a monthly stipend, an accommodation contribution and medical insurance. The monthly stipend is HUF 140,000 in the first phase and HUF 180,000 in the second phase, paid for 12 months a year until completion of studies. The source notes that these provisions are only a contribution to living expenses and do not fully cover all living costs.",
+  "evidence": [
+   {
+    "id": "ev-1",
+    "url": "https://stipendiumhungaricum.hu/about/",
+    "passage": "Stipendium Hungaricum, the Hungarian Government’s most prestigious higher education scholarship programme, offers a wide range of courses for high-achieving international students with an excellent academic track record. The scholarship aims to support the internationalisation of Hungarian higher education and its constant development, strengthen the international relations of the academic and research community, and promote the good reputation and competitiveness of Hungarian higher education worldwide.\nThe programme, founded by the Hungarian Government in 2013, is supervised by the Ministry of Foreign Affairs, and managed by the Tempus Public Foundation.\nIt is based on bilateral education agreements between Hungary and the governments of the sending countries. It is available on five continents in about 100 countries, attracting tens of thousands of international students each year. Applicants are offered around 900 full degree programmes, covering all higher education fields at all degree levels, including part-time and doctoral programmes.\nThe fact that over 93% of our scholarship holders would choose Hungary again is a testament to the programme’s quality and motivates us to further expand the scope of the scholarship in the future\nMission of the Stipendium Hungaricum scholarship programme\nThe Hungarian Government established the Stipendium Hungaricum scholarship programme to promote the internationalisation of Hungarian higher education and to attract top international students from all around the world who can establish personal and professional links to Hungary while enjoying high-quality education in the heart of Europe.\nWhen our graduates return to their home countries with marketable skills and knowledge, they can build social, political and economic relationships, thus contributing to extending and deepening cooperation between Hungary and their home countries.\nProvisions Covered by the Scholarship\nBachelor’s, master’s, one-tier master’s and non-degree programmes\nTuition-free education – exemption from the payment of tuition fee\nMonthly stipend – non-degree, bachelor’s, master’s and one-tier master’s level: monthly amount of HUF 43,700 (cca EUR 120) contribution to the living expenses in Hungary, for 12 months a year, until the completion of studies\nAccommodation contribution – free dormitory place or a contribution of HUF 40,000/month (cca EUR 110) to accommodation costs for the whole duration of the scholarship period (Please note that if the student does not live in the dormitory, the HUF 40,000/month is a contribution to that rental costs, and in bigger cities – especially in the capital city – this contribution would not cover the full amount of rental costs.)\nMedical insurance – health care services according to the relevant Hungarian legislation (Act CXXII of 2019 on Entitlements to Social Security Benefits and Funding These Services) and supplementary medical insurance for up to HUF 65,000 (cca EUR 178) a year/person\nDoctoral programmes\nTuition-free education – exemption from the payment of tuition fee\nMonthly stipend – doctoral level: according to the current Hungarian legislation, the monthly amount of scholarship is HUF 140,000 (cca EUR 385 for the first phase of education (4 semesters) and HUF 180,000 (cca EUR 495) for the second phase (4 semesters) – for 12 months a year, until completion of studies.\nAccommodation contribution – free dormitory place or a contribution of HUF 40,000/month (cca EUR 110) to accommodation costs for the whole duration of the scholarship period (Please note that if the student does not live in the dormitory, then the HUF 40,000/month is a contribution to that rental costs, and in bigger cities – especially in the capital city – this contribution would not cover the full amount of rental costs.)\nMedical insurance – health care services according to the relevant Hungarian legislation (Act CXXII of 2019 on Entitlements to Social Security Benefits and Funding These Services) and supplementary medical insurance for up to HUF 65,000 (cca EUR 178) a year/person\nPlease bear in mind that these provisions are only a contribution to the living expenses of the Scholarship Holders.\nIt means that it does not fully cover all the costs of living and the students need to add their own financial resources in order to cover all living expenses in Hungary. All applicants are highly advised to check the expected living expenses both in Hungary and in the city that they wish to live in before applying.",
+    "retrieved_at": "2026-12-23T12:10:16Z"
+   },
+   {
+    "id": "ev-2",
+    "url": "https://stipendiumhungaricum.hu/about/",
+    "passage": "Doctoral programmes",
+    "retrieved_at": "2026-12-23T12:10:16Z"
+   },
+   {
+    "id": "ev-3",
+    "url": "https://stipendiumhungaricum.hu/about/",
+    "passage": "Tuition-free education – exemption from the payment of tuition fee",
+    "retrieved_at": "2026-12-23T12:10:16Z"
+   },
+   {
+    "id": "ev-4",
+    "url": "https://stipendiumhungaricum.hu/about/",
+    "passage": "Monthly stipend – doctoral level: according to the current Hungarian legislation, the monthly amount of scholarship is HUF 140,000 (cca EUR 385 for the first phase of education (4 semesters) and HUF 180,000 (cca EUR 495) for the second phase (4 semesters) – for 12 months a year, until completion of studies.",
+    "retrieved_at": "2026-12-23T12:10:16Z"
+   },
+   {
+    "id": "ev-5",
+    "url": "https://stipendiumhungaricum.hu/about/",
+    "passage": "Accommodation contribution – free dormitory place or a contribution of HUF 40,000/month (cca EUR 110) to accommodation costs for the whole duration of the scholarship period (Please note that if the student does not live in the dormitory, then the HUF 40,000/month is a contribution to that rental costs, and in bigger cities – especially in the capital city – this contribution would not cover the full amount of rental costs.)",
+    "retrieved_at": "2026-12-23T12:10:16Z"
+   },
+   {
+    "id": "ev-6",
+    "url": "https://stipendiumhungaricum.hu/about/",
+    "passage": "Medical insurance – health care services according to the relevant Hungarian legislation (Act CXXII of 2019 on Entitlements to Social Security Benefits and Funding These Services) and supplementary medical insurance for up to HUF 65,000 (cca EUR 178) a year/person",
+    "retrieved_at": "2026-12-23T12:10:16Z"
+   },
+   {
+    "id": "ev-7",
+    "url": "https://stipendiumhungaricum.hu/about/",
+    "passage": "Stipendium Hungaricum, the Hungarian Government’s most prestigious higher education scholarship programme, offers a wide range of courses for high-achieving international students with an excellent academic track record. The scholarship aims to support the internationalisation of Hungarian higher education and its constant development, strengthen the international relations of the academic and research community, and promote the good reputation and competitiveness of Hungarian higher education worldwide.",
+    "retrieved_at": "2026-12-23T12:10:16Z"
+   },
+   {
+    "id": "ev-8",
+    "url": "https://stipendiumhungaricum.hu/about/",
+    "passage": "It is based on bilateral education agreements between Hungary and the governments of the sending countries. It is available on five continents in about 100 countries, attracting tens of thousands of international students each year. Applicants are offered around 900 full degree programmes, covering all higher education fields at all degree levels, including part-time and doctoral programmes.",
+    "retrieved_at": "2026-12-23T12:10:16Z"
+   }
+  ],
+  "programmes": [
+   {
+    "id": "doctoral-study",
+    "name": "Doctoral study",
+    "country": "HU",
+    "institution": null,
+    "degree_level": "doctoral",
+    "duration_years": null,
+    "research_component": null
+   }
+  ],
+  "scheme_name": "Stipendium Hungaricum - Doctoral",
+  "destinations": [
+   "HU"
+  ],
+  "eligibility_rules": [
+   {
+    "id": "international-students",
+    "kind": "nationality",
+    "blocking": true,
+    "requirement": "Applicants must be international students.",
+    "evidence_refs": [
+     "ev-7"
+    ]
+   },
+   {
+    "id": "academic-record",
+    "kind": "grade",
+    "blocking": true,
+    "requirement": "Applicants must be high-achieving and have an excellent academic track record.",
+    "evidence_refs": [
+     "ev-7"
+    ]
+   },
+   {
+    "id": "sending-country-agreements",
+    "kind": "nationality",
+    "blocking": true,
+    "requirement": "The scholarship is based on bilateral education agreements between Hungary and the governments of sending countries and is available on five continents in about 100 countries.",
+    "evidence_refs": [
+     "ev-8"
+    ]
+   },
+   {
+    "id": "doctoral-programme",
+    "kind": "degree_level",
+    "blocking": true,
+    "requirement": "Applicants must be applying for a doctoral programme.",
+    "evidence_refs": [
+     "ev-2"
+    ]
+   }
+  ],
+  "last_retrieved_at": "2026-12-23T12:10:16Z",
+  "funding_components": [
+   {
+    "id": "tuition-exemption",
+    "kind": "tuition",
+    "amount": null,
+    "period": null,
+    "status": "specified",
+    "currency": null,
+    "conditions": [],
+    "description": "Tuition-free education, consisting of exemption from payment of the tuition fee.",
+    "relationship": "tuition_reduction",
+    "evidence_refs": [
+     "ev-3"
+    ]
+   },
+   {
+    "id": "stipend-first-phase",
+    "kind": "living_support",
+    "amount": "140000",
+    "period": "per month",
+    "status": "specified",
+    "currency": "HUF",
+    "conditions": [
+     "Paid for 12 months a year, until completion of studies.",
+     "Applies to the first phase of education (4 semesters)."
+    ],
+    "description": "Monthly doctoral scholarship stipend for the first phase of education (4 semesters).",
+    "relationship": "grant",
+    "evidence_refs": [
+     "ev-4"
+    ]
+   },
+   {
+    "id": "stipend-second-phase",
+    "kind": "living_support",
+    "amount": "180000",
+    "period": "per month",
+    "status": "specified",
+    "currency": "HUF",
+    "conditions": [
+     "Paid for 12 months a year, until completion of studies.",
+     "Applies to the second phase of education (4 semesters)."
+    ],
+    "description": "Monthly doctoral scholarship stipend for the second phase of education (4 semesters).",
+    "relationship": "grant",
+    "evidence_refs": [
+     "ev-4"
+    ]
+   },
+   {
+    "id": "accommodation-contribution",
+    "kind": "accommodation",
+    "amount": "40000",
+    "period": "per month",
+    "status": "specified",
+    "currency": "HUF",
+    "conditions": [
+     "Provided for the whole duration of the scholarship period.",
+     "If the student does not live in the dormitory, the HUF 40,000/month is a contribution to rental costs."
+    ],
+    "description": "Free dormitory place or a contribution of HUF 40,000/month (cca EUR 110) to accommodation costs; in bigger cities, especially the capital, this contribution would not cover the full rental costs.",
+    "relationship": "grant",
+    "evidence_refs": [
+     "ev-5"
+    ]
+   },
+   {
+    "id": "medical-insurance",
+    "kind": "insurance",
+    "amount": null,
+    "period": "per year",
+    "status": "specified",
+    "currency": null,
+    "conditions": [],
+    "description": "Health care services according to the relevant Hungarian legislation and supplementary medical insurance for up to HUF 65,000 (cca EUR 178) a year/person.",
+    "relationship": "grant",
+    "evidence_refs": [
+     "ev-6"
+    ]
+   }
+  ]
+ },
+ "report": {
+  "facts": {
+   "facts": [
+    {
+     "kind": "summary",
+     "state": "stated",
+     "value": "The Stipendium Hungaricum doctoral scholarship supports international students in doctoral programmes. It provides tuition-free education, a monthly stipend, an accommodation contribution and medical insurance. The monthly stipend is HUF 140,000 in the first phase and HUF 180,000 in the second phase, paid for 12 months a year until completion of studies. The source notes that these provisions are only a contribution to living expenses and do not fully cover all living costs.",
+     "reason": null,
+     "subject": "record",
+     "readings": [
+      {
+       "value": "The Stipendium Hungaricum doctoral scholarship supports international students in doctoral programmes. It provides tuition-free education, a monthly stipend, an accommodation contribution and medical insurance. The monthly stipend is HUF 140,000 in the first phase and HUF 180,000 in the second phase, paid for 12 months a year until completion of studies. The source notes that these provisions are only a contribution to living expenses and do not fully cover all living costs.",
+       "excerpt": "Stipendium Hungaricum, the Hungarian Government’s most prestigious higher education scholarship programme, offers a wide range of courses for high-achieving international students with an excellent academic track record. The scholarship aims to support the internationalisation of Hungarian higher education and its constant development, strengthen the international relations of the academic and research community, and promote the good reputation and competitiveness of Hungarian higher education worldwide.\nThe programme, founded by the Hungarian Government in 2013, is supervised by the Ministry of Foreign Affairs, and managed by the Tempus Public Foundation.\nIt is based on bilateral education agreements between Hungary and the governments of the sending countries. It is available on five continents in about 100 countries, attracting tens of thousands of international students each year. Applicants are offered around 900 full degree programmes, covering all higher education fields at all degree levels, including part-time and doctoral programmes.\nThe fact that over 93% of our scholarship holders would choose Hungary again is a testament to the programme’s quality and motivates us to further expand the scope of the scholarship in the future\nMission of the Stipendium Hungaricum scholarship programme\nThe Hungarian Government established the Stipendium Hungaricum scholarship programme to promote the internationalisation of Hungarian higher education and to attract top international students from all around the world who can establish personal and professional links to Hungary while enjoying high-quality education in the heart of Europe.\nWhen our graduates return to their home countries with marketable skills and knowledge, they can build social, political and economic relationships, thus contributing to extending and deepening cooperation between Hungary and their home countries.\nProvisions Covered by the Scholarship\nBachelor’s, master’s, one-tier master’s and non-degree programmes\nTuition-free education – exemption from the payment of tuition fee\nMonthly stipend – non-degree, bachelor’s, master’s and one-tier master’s level: monthly amount of HUF 43,700 (cca EUR 120) contribution to the living expenses in Hungary, for 12 months a year, until the completion of studies\nAccommodation contribution – free dormitory place or a contribution of HUF 40,000/month (cca EUR 110) to accommodation costs for the whole duration of the scholarship period (Please note that if the student does not live in the dormitory, the HUF 40,000/month is a contribution to that rental costs, and in bigger cities – especially in the capital city – this contribution would not cover the full amount of rental costs.)\nMedical insurance – health care services according to the relevant Hungarian legislation (Act CXXII of 2019 on Entitlements to Social Security Benefits and Funding These Services) and supplementary medical insurance for up to HUF 65,000 (cca EUR 178) a year/person\nDoctoral programmes\nTuition-free education – exemption from the payment of tuition fee\nMonthly stipend – doctoral level: according to the current Hungarian legislation, the monthly amount of scholarship is HUF 140,000 (cca EUR 385 for the first phase of education (4 semesters) and HUF 180,000 (cca EUR 495) for the second phase (4 semesters) – for 12 months a year, until completion of studies.\nAccommodation contribution – free dormitory place or a contribution of HUF 40,000/month (cca EUR 110) to accommodation costs for the whole duration of the scholarship period (Please note that if the student does not live in the dormitory, then the HUF 40,000/month is a contribution to that rental costs, and in bigger cities – especially in the capital city – this contribution would not cover the full amount of rental costs.)\nMedical insurance – health care services according to the relevant Hungarian legislation (Act CXXII of 2019 on Entitlements to Social Security Benefits and Funding These Services) and supplementary medical insurance for up to HUF 65,000 (cca EUR 178) a year/person\nPlease bear in mind that these provisions are only a contribution to the living expenses of the Scholarship Holders.\nIt means that it does not fully cover all the costs of living and the students need to add their own financial resources in order to cover all living expenses in Hungary. All applicants are highly advised to check the expected living expenses both in Hungary and in the city that they wish to live in before applying.",
+       "evidence_id": "ev-1",
+       "snapshot_id": "stipendiumhungaricum-hu-about-fd26978a"
+      }
+     ]
+    },
+    {
+     "kind": "programme",
+     "state": "stated",
+     "value": "{\"name\":\"Doctoral study\",\"degree_level\":\"doctoral\",\"institution\":null,\"country\":\"HU\",\"duration_years\":null,\"research_component\":null}",
+     "reason": null,
+     "subject": "programme:doctoral-study",
+     "readings": [
+      {
+       "value": "{\"name\":\"Doctoral study\",\"degree_level\":\"doctoral\",\"institution\":null,\"country\":\"HU\",\"duration_years\":null,\"research_component\":null}",
+       "excerpt": "Doctoral programmes",
+       "evidence_id": "ev-2",
+       "snapshot_id": "stipendiumhungaricum-hu-about-fd26978a"
+      }
+     ]
+    },
+    {
+     "kind": "description",
+     "state": "stated",
+     "value": "Tuition-free education, consisting of exemption from payment of the tuition fee.",
+     "reason": null,
+     "subject": "component:tuition-exemption",
+     "readings": [
+      {
+       "value": "Tuition-free education, consisting of exemption from payment of the tuition fee.",
+       "excerpt": "Tuition-free education – exemption from the payment of tuition fee",
+       "evidence_id": "ev-3",
+       "snapshot_id": "stipendiumhungaricum-hu-about-fd26978a"
+      }
+     ]
+    },
+    {
+     "kind": "conditions",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No separate conditions are stated for the tuition exemption.",
+     "subject": "component:tuition-exemption",
+     "readings": []
+    },
+    {
+     "kind": "period",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No payment period is stated for the tuition exemption.",
+     "subject": "component:tuition-exemption",
+     "readings": []
+    },
+    {
+     "kind": "coverage",
+     "state": "stated",
+     "value": "full tuition",
+     "reason": null,
+     "subject": "component:tuition-exemption",
+     "readings": [
+      {
+       "value": "full tuition",
+       "excerpt": "Tuition-free education – exemption from the payment of tuition fee",
+       "evidence_id": "ev-3",
+       "snapshot_id": "stipendiumhungaricum-hu-about-fd26978a"
+      }
+     ]
+    },
+    {
+     "kind": "amount",
+     "state": "unspecified",
+     "value": null,
+     "reason": "The tuition exemption is not given a monetary amount.",
+     "subject": "component:tuition-exemption",
+     "readings": []
+    },
+    {
+     "kind": "currency",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No currency is stated for the tuition exemption.",
+     "subject": "component:tuition-exemption",
+     "readings": []
+    },
+    {
+     "kind": "funding_relationship",
+     "state": "stated",
+     "value": "tuition_reduction",
+     "reason": null,
+     "subject": "component:tuition-exemption",
+     "readings": [
+      {
+       "value": "tuition_reduction",
+       "excerpt": "Tuition-free education – exemption from the payment of tuition fee",
+       "evidence_id": "ev-3",
+       "snapshot_id": "stipendiumhungaricum-hu-about-fd26978a"
+      }
+     ]
+    },
+    {
+     "kind": "rate_year",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No year is stated for the tuition exemption.",
+     "subject": "component:tuition-exemption",
+     "readings": []
+    },
+    {
+     "kind": "description",
+     "state": "stated",
+     "value": "Monthly doctoral scholarship stipend for the first phase of education (4 semesters).",
+     "reason": null,
+     "subject": "component:stipend-first-phase",
+     "readings": [
+      {
+       "value": "Monthly doctoral scholarship stipend for the first phase of education (4 semesters).",
+       "excerpt": "Monthly stipend – doctoral level: according to the current Hungarian legislation, the monthly amount of scholarship is HUF 140,000 (cca EUR 385 for the first phase of education (4 semesters) and HUF 180,000 (cca EUR 495) for the second phase (4 semesters) – for 12 months a year, until completion of studies.",
+       "evidence_id": "ev-4",
+       "snapshot_id": "stipendiumhungaricum-hu-about-fd26978a"
+      }
+     ]
+    },
+    {
+     "kind": "conditions",
+     "state": "stated",
+     "value": "Paid for 12 months a year, until completion of studies.\nApplies to the first phase of education (4 semesters).",
+     "reason": null,
+     "subject": "component:stipend-first-phase",
+     "readings": [
+      {
+       "value": "Paid for 12 months a year, until completion of studies.\nApplies to the first phase of education (4 semesters).",
+       "excerpt": "Monthly stipend – doctoral level: according to the current Hungarian legislation, the monthly amount of scholarship is HUF 140,000 (cca EUR 385 for the first phase of education (4 semesters) and HUF 180,000 (cca EUR 495) for the second phase (4 semesters) – for 12 months a year, until completion of studies.",
+       "evidence_id": "ev-4",
+       "snapshot_id": "stipendiumhungaricum-hu-about-fd26978a"
+      }
+     ]
+    },
+    {
+     "kind": "period",
+     "state": "stated",
+     "value": "per month",
+     "reason": null,
+     "subject": "component:stipend-first-phase",
+     "readings": [
+      {
+       "value": "per month",
+       "excerpt": "Monthly stipend – doctoral level: according to the current Hungarian legislation, the monthly amount of scholarship is HUF 140,000 (cca EUR 385 for the first phase of education (4 semesters) and HUF 180,000 (cca EUR 495) for the second phase (4 semesters) – for 12 months a year, until completion of studies.",
+       "evidence_id": "ev-4",
+       "snapshot_id": "stipendiumhungaricum-hu-about-fd26978a"
+      }
+     ]
+    },
+    {
+     "kind": "coverage",
+     "state": "stated",
+     "value": "living costs",
+     "reason": null,
+     "subject": "component:stipend-first-phase",
+     "readings": [
+      {
+       "value": "living costs",
+       "excerpt": "Monthly stipend – doctoral level: according to the current Hungarian legislation, the monthly amount of scholarship is HUF 140,000 (cca EUR 385 for the first phase of education (4 semesters) and HUF 180,000 (cca EUR 495) for the second phase (4 semesters) – for 12 months a year, until completion of studies.",
+       "evidence_id": "ev-4",
+       "snapshot_id": "stipendiumhungaricum-hu-about-fd26978a"
+      }
+     ]
+    },
+    {
+     "kind": "amount",
+     "state": "stated",
+     "value": "140000",
+     "reason": null,
+     "subject": "component:stipend-first-phase",
+     "readings": [
+      {
+       "value": "140000",
+       "excerpt": "Monthly stipend – doctoral level: according to the current Hungarian legislation, the monthly amount of scholarship is HUF 140,000 (cca EUR 385 for the first phase of education (4 semesters) and HUF 180,000 (cca EUR 495) for the second phase (4 semesters) – for 12 months a year, until completion of studies.",
+       "evidence_id": "ev-4",
+       "snapshot_id": "stipendiumhungaricum-hu-about-fd26978a"
+      }
+     ]
+    },
+    {
+     "kind": "currency",
+     "state": "stated",
+     "value": "HUF",
+     "reason": null,
+     "subject": "component:stipend-first-phase",
+     "readings": [
+      {
+       "value": "HUF",
+       "excerpt": "Monthly stipend – doctoral level: according to the current Hungarian legislation, the monthly amount of scholarship is HUF 140,000 (cca EUR 385 for the first phase of education (4 semesters) and HUF 180,000 (cca EUR 495) for the second phase (4 semesters) – for 12 months a year, until completion of studies.",
+       "evidence_id": "ev-4",
+       "snapshot_id": "stipendiumhungaricum-hu-about-fd26978a"
+      }
+     ]
+    },
+    {
+     "kind": "funding_relationship",
+     "state": "stated",
+     "value": "grant",
+     "reason": null,
+     "subject": "component:stipend-first-phase",
+     "readings": [
+      {
+       "value": "grant",
+       "excerpt": "Monthly stipend – doctoral level: according to the current Hungarian legislation, the monthly amount of scholarship is HUF 140,000 (cca EUR 385 for the first phase of education (4 semesters) and HUF 180,000 (cca EUR 495) for the second phase (4 semesters) – for 12 months a year, until completion of studies.",
+       "evidence_id": "ev-4",
+       "snapshot_id": "stipendiumhungaricum-hu-about-fd26978a"
+      }
+     ]
+    },
+    {
+     "kind": "rate_year",
+     "state": "unspecified",
+     "value": null,
+     "reason": "The cited line does not state a year for this amount.",
+     "subject": "component:stipend-first-phase",
+     "readings": []
+    },
+    {
+     "kind": "description",
+     "state": "stated",
+     "value": "Monthly doctoral scholarship stipend for the second phase of education (4 semesters).",
+     "reason": null,
+     "subject": "component:stipend-second-phase",
+     "readings": [
+      {
+       "value": "Monthly doctoral scholarship stipend for the second phase of education (4 semesters).",
+       "excerpt": "Monthly stipend – doctoral level: according to the current Hungarian legislation, the monthly amount of scholarship is HUF 140,000 (cca EUR 385 for the first phase of education (4 semesters) and HUF 180,000 (cca EUR 495) for the second phase (4 semesters) – for 12 months a year, until completion of studies.",
+       "evidence_id": "ev-4",
+       "snapshot_id": "stipendiumhungaricum-hu-about-fd26978a"
+      }
+     ]
+    },
+    {
+     "kind": "conditions",
+     "state": "stated",
+     "value": "Paid for 12 months a year, until completion of studies.\nApplies to the second phase of education (4 semesters).",
+     "reason": null,
+     "subject": "component:stipend-second-phase",
+     "readings": [
+      {
+       "value": "Paid for 12 months a year, until completion of studies.\nApplies to the second phase of education (4 semesters).",
+       "excerpt": "Monthly stipend – doctoral level: according to the current Hungarian legislation, the monthly amount of scholarship is HUF 140,000 (cca EUR 385 for the first phase of education (4 semesters) and HUF 180,000 (cca EUR 495) for the second phase (4 semesters) – for 12 months a year, until completion of studies.",
+       "evidence_id": "ev-4",
+       "snapshot_id": "stipendiumhungaricum-hu-about-fd26978a"
+      }
+     ]
+    },
+    {
+     "kind": "period",
+     "state": "stated",
+     "value": "per month",
+     "reason": null,
+     "subject": "component:stipend-second-phase",
+     "readings": [
+      {
+       "value": "per month",
+       "excerpt": "Monthly stipend – doctoral level: according to the current Hungarian legislation, the monthly amount of scholarship is HUF 140,000 (cca EUR 385 for the first phase of education (4 semesters) and HUF 180,000 (cca EUR 495) for the second phase (4 semesters) – for 12 months a year, until completion of studies.",
+       "evidence_id": "ev-4",
+       "snapshot_id": "stipendiumhungaricum-hu-about-fd26978a"
+      }
+     ]
+    },
+    {
+     "kind": "coverage",
+     "state": "stated",
+     "value": "living costs",
+     "reason": null,
+     "subject": "component:stipend-second-phase",
+     "readings": [
+      {
+       "value": "living costs",
+       "excerpt": "Monthly stipend – doctoral level: according to the current Hungarian legislation, the monthly amount of scholarship is HUF 140,000 (cca EUR 385 for the first phase of education (4 semesters) and HUF 180,000 (cca EUR 495) for the second phase (4 semesters) – for 12 months a year, until completion of studies.",
+       "evidence_id": "ev-4",
+       "snapshot_id": "stipendiumhungaricum-hu-about-fd26978a"
+      }
+     ]
+    },
+    {
+     "kind": "amount",
+     "state": "stated",
+     "value": "180000",
+     "reason": null,
+     "subject": "component:stipend-second-phase",
+     "readings": [
+      {
+       "value": "180000",
+       "excerpt": "Monthly stipend – doctoral level: according to the current Hungarian legislation, the monthly amount of scholarship is HUF 140,000 (cca EUR 385 for the first phase of education (4 semesters) and HUF 180,000 (cca EUR 495) for the second phase (4 semesters) – for 12 months a year, until completion of studies.",
+       "evidence_id": "ev-4",
+       "snapshot_id": "stipendiumhungaricum-hu-about-fd26978a"
+      }
+     ]
+    },
+    {
+     "kind": "currency",
+     "state": "stated",
+     "value": "HUF",
+     "reason": null,
+     "subject": "component:stipend-second-phase",
+     "readings": [
+      {
+       "value": "HUF",
+       "excerpt": "Monthly stipend – doctoral level: according to the current Hungarian legislation, the monthly amount of scholarship is HUF 140,000 (cca EUR 385 for the first phase of education (4 semesters) and HUF 180,000 (cca EUR 495) for the second phase (4 semesters) – for 12 months a year, until completion of studies.",
+       "evidence_id": "ev-4",
+       "snapshot_id": "stipendiumhungaricum-hu-about-fd26978a"
+      }
+     ]
+    },
+    {
+     "kind": "funding_relationship",
+     "state": "stated",
+     "value": "grant",
+     "reason": null,
+     "subject": "component:stipend-second-phase",
+     "readings": [
+      {
+       "value": "grant",
+       "excerpt": "Monthly stipend – doctoral level: according to the current Hungarian legislation, the monthly amount of scholarship is HUF 140,000 (cca EUR 385 for the first phase of education (4 semesters) and HUF 180,000 (cca EUR 495) for the second phase (4 semesters) – for 12 months a year, until completion of studies.",
+       "evidence_id": "ev-4",
+       "snapshot_id": "stipendiumhungaricum-hu-about-fd26978a"
+      }
+     ]
+    },
+    {
+     "kind": "rate_year",
+     "state": "unspecified",
+     "value": null,
+     "reason": "The cited line does not state a year for this amount.",
+     "subject": "component:stipend-second-phase",
+     "readings": []
+    },
+    {
+     "kind": "description",
+     "state": "stated",
+     "value": "Free dormitory place or a contribution of HUF 40,000/month (cca EUR 110) to accommodation costs; in bigger cities, especially the capital, this contribution would not cover the full rental costs.",
+     "reason": null,
+     "subject": "component:accommodation-contribution",
+     "readings": [
+      {
+       "value": "Free dormitory place or a contribution of HUF 40,000/month (cca EUR 110) to accommodation costs; in bigger cities, especially the capital, this contribution would not cover the full rental costs.",
+       "excerpt": "Accommodation contribution – free dormitory place or a contribution of HUF 40,000/month (cca EUR 110) to accommodation costs for the whole duration of the scholarship period (Please note that if the student does not live in the dormitory, then the HUF 40,000/month is a contribution to that rental costs, and in bigger cities – especially in the capital city – this contribution would not cover the full amount of rental costs.)",
+       "evidence_id": "ev-5",
+       "snapshot_id": "stipendiumhungaricum-hu-about-fd26978a"
+      }
+     ]
+    },
+    {
+     "kind": "conditions",
+     "state": "stated",
+     "value": "Provided for the whole duration of the scholarship period.\nIf the student does not live in the dormitory, the HUF 40,000/month is a contribution to rental costs.",
+     "reason": null,
+     "subject": "component:accommodation-contribution",
+     "readings": [
+      {
+       "value": "Provided for the whole duration of the scholarship period.\nIf the student does not live in the dormitory, the HUF 40,000/month is a contribution to rental costs.",
+       "excerpt": "Accommodation contribution – free dormitory place or a contribution of HUF 40,000/month (cca EUR 110) to accommodation costs for the whole duration of the scholarship period (Please note that if the student does not live in the dormitory, then the HUF 40,000/month is a contribution to that rental costs, and in bigger cities – especially in the capital city – this contribution would not cover the full amount of rental costs.)",
+       "evidence_id": "ev-5",
+       "snapshot_id": "stipendiumhungaricum-hu-about-fd26978a"
+      }
+     ]
+    },
+    {
+     "kind": "period",
+     "state": "stated",
+     "value": "per month",
+     "reason": null,
+     "subject": "component:accommodation-contribution",
+     "readings": [
+      {
+       "value": "per month",
+       "excerpt": "Accommodation contribution – free dormitory place or a contribution of HUF 40,000/month (cca EUR 110) to accommodation costs for the whole duration of the scholarship period (Please note that if the student does not live in the dormitory, then the HUF 40,000/month is a contribution to that rental costs, and in bigger cities – especially in the capital city – this contribution would not cover the full amount of rental costs.)",
+       "evidence_id": "ev-5",
+       "snapshot_id": "stipendiumhungaricum-hu-about-fd26978a"
+      }
+     ]
+    },
+    {
+     "kind": "coverage",
+     "state": "unspecified",
+     "value": null,
+     "reason": "The source does not describe this as full tuition, living costs or flights.",
+     "subject": "component:accommodation-contribution",
+     "readings": []
+    },
+    {
+     "kind": "amount",
+     "state": "stated",
+     "value": "40000",
+     "reason": null,
+     "subject": "component:accommodation-contribution",
+     "readings": [
+      {
+       "value": "40000",
+       "excerpt": "Accommodation contribution – free dormitory place or a contribution of HUF 40,000/month (cca EUR 110) to accommodation costs for the whole duration of the scholarship period (Please note that if the student does not live in the dormitory, then the HUF 40,000/month is a contribution to that rental costs, and in bigger cities – especially in the capital city – this contribution would not cover the full amount of rental costs.)",
+       "evidence_id": "ev-5",
+       "snapshot_id": "stipendiumhungaricum-hu-about-fd26978a"
+      }
+     ]
+    },
+    {
+     "kind": "currency",
+     "state": "stated",
+     "value": "HUF",
+     "reason": null,
+     "subject": "component:accommodation-contribution",
+     "readings": [
+      {
+       "value": "HUF",
+       "excerpt": "Accommodation contribution – free dormitory place or a contribution of HUF 40,000/month (cca EUR 110) to accommodation costs for the whole duration of the scholarship period (Please note that if the student does not live in the dormitory, then the HUF 40,000/month is a contribution to that rental costs, and in bigger cities – especially in the capital city – this contribution would not cover the full amount of rental costs.)",
+       "evidence_id": "ev-5",
+       "snapshot_id": "stipendiumhungaricum-hu-about-fd26978a"
+      }
+     ]
+    },
+    {
+     "kind": "funding_relationship",
+     "state": "stated",
+     "value": "grant",
+     "reason": null,
+     "subject": "component:accommodation-contribution",
+     "readings": [
+      {
+       "value": "grant",
+       "excerpt": "Accommodation contribution – free dormitory place or a contribution of HUF 40,000/month (cca EUR 110) to accommodation costs for the whole duration of the scholarship period (Please note that if the student does not live in the dormitory, then the HUF 40,000/month is a contribution to that rental costs, and in bigger cities – especially in the capital city – this contribution would not cover the full amount of rental costs.)",
+       "evidence_id": "ev-5",
+       "snapshot_id": "stipendiumhungaricum-hu-about-fd26978a"
+      }
+     ]
+    },
+    {
+     "kind": "rate_year",
+     "state": "unspecified",
+     "value": null,
+     "reason": "The cited line does not state a year for this amount.",
+     "subject": "component:accommodation-contribution",
+     "readings": []
+    },
+    {
+     "kind": "description",
+     "state": "stated",
+     "value": "Health care services according to the relevant Hungarian legislation and supplementary medical insurance for up to HUF 65,000 (cca EUR 178) a year/person.",
+     "reason": null,
+     "subject": "component:medical-insurance",
+     "readings": [
+      {
+       "value": "Health care services according to the relevant Hungarian legislation and supplementary medical insurance for up to HUF 65,000 (cca EUR 178) a year/person.",
+       "excerpt": "Medical insurance – health care services according to the relevant Hungarian legislation (Act CXXII of 2019 on Entitlements to Social Security Benefits and Funding These Services) and supplementary medical insurance for up to HUF 65,000 (cca EUR 178) a year/person",
+       "evidence_id": "ev-6",
+       "snapshot_id": "stipendiumhungaricum-hu-about-fd26978a"
+      }
+     ]
+    },
+    {
+     "kind": "conditions",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No separate conditions are stated for the medical insurance.",
+     "subject": "component:medical-insurance",
+     "readings": []
+    },
+    {
+     "kind": "period",
+     "state": "stated",
+     "value": "per year",
+     "reason": null,
+     "subject": "component:medical-insurance",
+     "readings": [
+      {
+       "value": "per year",
+       "excerpt": "Medical insurance – health care services according to the relevant Hungarian legislation (Act CXXII of 2019 on Entitlements to Social Security Benefits and Funding These Services) and supplementary medical insurance for up to HUF 65,000 (cca EUR 178) a year/person",
+       "evidence_id": "ev-6",
+       "snapshot_id": "stipendiumhungaricum-hu-about-fd26978a"
+      }
+     ]
+    },
+    {
+     "kind": "coverage",
+     "state": "unspecified",
+     "value": null,
+     "reason": "The source does not describe this as full tuition, living costs or flights.",
+     "subject": "component:medical-insurance",
+     "readings": []
+    },
+    {
+     "kind": "amount",
+     "state": "unspecified",
+     "value": null,
+     "reason": "The supplementary insurance figure is qualified as 'up to' HUF 65,000, so it is not an exact amount.",
+     "subject": "component:medical-insurance",
+     "readings": []
+    },
+    {
+     "kind": "currency",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No single amount is stated.",
+     "subject": "component:medical-insurance",
+     "readings": []
+    },
+    {
+     "kind": "funding_relationship",
+     "state": "stated",
+     "value": "grant",
+     "reason": null,
+     "subject": "component:medical-insurance",
+     "readings": [
+      {
+       "value": "grant",
+       "excerpt": "Medical insurance – health care services according to the relevant Hungarian legislation (Act CXXII of 2019 on Entitlements to Social Security Benefits and Funding These Services) and supplementary medical insurance for up to HUF 65,000 (cca EUR 178) a year/person",
+       "evidence_id": "ev-6",
+       "snapshot_id": "stipendiumhungaricum-hu-about-fd26978a"
+      }
+     ]
+    },
+    {
+     "kind": "rate_year",
+     "state": "unspecified",
+     "value": null,
+     "reason": "The cited line does not state a year for this amount.",
+     "subject": "component:medical-insurance",
+     "readings": []
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Applicants must be international students.",
+     "reason": null,
+     "subject": "rule:international-students",
+     "readings": [
+      {
+       "value": "Applicants must be international students.",
+       "excerpt": "Stipendium Hungaricum, the Hungarian Government’s most prestigious higher education scholarship programme, offers a wide range of courses for high-achieving international students with an excellent academic track record. The scholarship aims to support the internationalisation of Hungarian higher education and its constant development, strengthen the international relations of the academic and research community, and promote the good reputation and competitiveness of Hungarian higher education worldwide.",
+       "evidence_id": "ev-7",
+       "snapshot_id": "stipendiumhungaricum-hu-about-fd26978a"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Applicants must be high-achieving and have an excellent academic track record.",
+     "reason": null,
+     "subject": "rule:academic-record",
+     "readings": [
+      {
+       "value": "Applicants must be high-achieving and have an excellent academic track record.",
+       "excerpt": "Stipendium Hungaricum, the Hungarian Government’s most prestigious higher education scholarship programme, offers a wide range of courses for high-achieving international students with an excellent academic track record. The scholarship aims to support the internationalisation of Hungarian higher education and its constant development, strengthen the international relations of the academic and research community, and promote the good reputation and competitiveness of Hungarian higher education worldwide.",
+       "evidence_id": "ev-7",
+       "snapshot_id": "stipendiumhungaricum-hu-about-fd26978a"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "The scholarship is based on bilateral education agreements between Hungary and the governments of sending countries and is available on five continents in about 100 countries.",
+     "reason": null,
+     "subject": "rule:sending-country-agreements",
+     "readings": [
+      {
+       "value": "The scholarship is based on bilateral education agreements between Hungary and the governments of sending countries and is available on five continents in about 100 countries.",
+       "excerpt": "It is based on bilateral education agreements between Hungary and the governments of the sending countries. It is available on five continents in about 100 countries, attracting tens of thousands of international students each year. Applicants are offered around 900 full degree programmes, covering all higher education fields at all degree levels, including part-time and doctoral programmes.",
+       "evidence_id": "ev-8",
+       "snapshot_id": "stipendiumhungaricum-hu-about-fd26978a"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Applicants must be applying for a doctoral programme.",
+     "reason": null,
+     "subject": "rule:doctoral-programme",
+     "readings": [
+      {
+       "value": "Applicants must be applying for a doctoral programme.",
+       "excerpt": "Doctoral programmes",
+       "evidence_id": "ev-2",
+       "snapshot_id": "stipendiumhungaricum-hu-about-fd26978a"
+      }
+     ]
+    }
+   ]
+  },
+  "checks": [
+   {
+    "fact": "record.summary",
+    "claim": "summary for record",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Stipendium Hungaricum, the Hungarian Government’s most prestigious higher education scholarship programme, offers a wide range of courses for high-achieving international students with an excellent academic track record. The scholarship aims to support the internationalisation of Hungarian higher education and its constant development, strengthen the international relations of the academic and research community, and promote the good reputation and competitiveness of Hungarian higher education worldwide.\nThe programme, founded by the Hungarian Government in 2013, is supervised by the Ministry of Foreign Affairs, and managed by the Tempus Public Foundation.\nIt is based on bilateral education agreements between Hungary and the governments of the sending countries. It is available on five continents in about 100 countries, attracting tens of thousands of international students each year. Applicants are offered around 900 full degree programmes, covering all higher education fields at all degree levels, including part-time and doctoral programmes.\nThe fact that over 93% of our scholarship holders would choose Hungary again is a testament to the programme’s quality and motivates us to further expand the scope of the scholarship in the future\nMission of the Stipendium Hungaricum scholarship programme\nThe Hungarian Government established the Stipendium Hungaricum scholarship programme to promote the internationalisation of Hungarian higher education and to attract top international students from all around the world who can establish personal and professional links to Hungary while enjoying high-quality education in the heart of Europe.\nWhen our graduates return to their home countries with marketable skills and knowledge, they can build social, political and economic relationships, thus contributing to extending and deepening cooperation between Hungary and their home countries.\nProvisions Covered by the Scholarship\nBachelor’s, master’s, one-tier master’s and non-degree programmes\nTuition-free education – exemption from the payment of tuition fee\nMonthly stipend – non-degree, bachelor’s, master’s and one-tier master’s level: monthly amount of HUF 43,700 (cca EUR 120) contribution to the living expenses in Hungary, for 12 months a year, until the completion of studies\nAccommodation contribution – free dormitory place or a contribution of HUF 40,000/month (cca EUR 110) to accommodation costs for the whole duration of the scholarship period (Please note that if the student does not live in the dormitory, the HUF 40,000/month is a contribution to that rental costs, and in bigger cities – especially in the capital city – this contribution would not cover the full amount of rental costs.)\nMedical insurance – health care services according to the relevant Hungarian legislation (Act CXXII of 2019 on Entitlements to Social Security Benefits and Funding These Services) and supplementary medical insurance for up to HUF 65,000 (cca EUR 178) a year/person\nDoctoral programmes\nTuition-free education – exemption from the payment of tuition fee\nMonthly stipend – doctoral level: according to the current Hungarian legislation, the monthly amount of scholarship is HUF 140,000 (cca EUR 385 for the first phase of education (4 semesters) and HUF 180,000 (cca EUR 495) for the second phase (4 semesters) – for 12 months a year, until completion of studies.\nAccommodation contribution – free dormitory place or a contribution of HUF 40,000/month (cca EUR 110) to accommodation costs for the whole duration of the scholarship period (Please note that if the student does not live in the dormitory, then the HUF 40,000/month is a contribution to that rental costs, and in bigger cities – especially in the capital city – this contribution would not cover the full amount of rental costs.)\nMedical insurance – health care services according to the relevant Hungarian legislation (Act CXXII of 2019 on Entitlements to Social Security Benefits and Funding These Services) and supplementary medical insurance for up to HUF 65,000 (cca EUR 178) a year/person\nPlease bear in mind that these provisions are only a contribution to the living expenses of the Scholarship Holders.\nIt means that it does not fully cover all the costs of living and the students need to add their own financial resources in order to cover all living expenses in Hungary. All applicants are highly advised to check the expected living expenses both in Hungary and in the city that they wish to live in before applying.",
+    "applies_to": {
+     "note": "Stipendium Hungaricum offers doctoral programmes with tuition-free education, a monthly stipend, an accommodation contribution or free dormitory place, and medical insurance. The doctoral stipend is HUF 140,000 in the first phase and HUF 180,000 in the second phase, for 12 months a year until completion. The provisions are only a contribution to living expenses and do not fully cover all living co",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Stipendium Hungaricum - Doctoral",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-1",
+    "snapshot_id": "stipendiumhungaricum-hu-about-fd26978a"
+   },
+   {
+    "fact": "programme:doctoral-study.programme",
+    "claim": "programme for programme:doctoral-study",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Doctoral programmes",
+    "applies_to": {
+     "note": "The source has a section for doctoral programmes, with the context identifying Hungary.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Stipendium Hungaricum - Doctoral",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-2",
+    "snapshot_id": "stipendiumhungaricum-hu-about-fd26978a"
+   },
+   {
+    "fact": "component:tuition-exemption.description",
+    "claim": "description for component:tuition-exemption",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Tuition-free education – exemption from the payment of tuition fee",
+    "applies_to": {
+     "note": "Doctoral students receive tuition-free education, meaning an exemption from paying the tuition fee.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Stipendium Hungaricum - Doctoral",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-3",
+    "snapshot_id": "stipendiumhungaricum-hu-about-fd26978a"
+   },
+   {
+    "fact": "component:tuition-exemption.coverage",
+    "claim": "coverage for component:tuition-exemption",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Tuition-free education – exemption from the payment of tuition fee",
+    "applies_to": {
+     "note": "Tuition-free education is an exemption from payment of the tuition fee, without any stated partial limitation.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Stipendium Hungaricum - Doctoral",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-3",
+    "snapshot_id": "stipendiumhungaricum-hu-about-fd26978a"
+   },
+   {
+    "fact": "component:tuition-exemption.funding_relationship",
+    "claim": "funding relationship for component:tuition-exemption",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Tuition-free education – exemption from the payment of tuition fee",
+    "applies_to": {
+     "note": "The tuition fee is exempted or waived.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Stipendium Hungaricum - Doctoral",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-3",
+    "snapshot_id": "stipendiumhungaricum-hu-about-fd26978a"
+   },
+   {
+    "fact": "component:stipend-first-phase.description",
+    "claim": "description for component:stipend-first-phase",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Monthly stipend – doctoral level: according to the current Hungarian legislation, the monthly amount of scholarship is HUF 140,000 (cca EUR 385 for the first phase of education (4 semesters) and HUF 180,000 (cca EUR 495) for the second phase (4 semesters) – for 12 months a year, until completion of studies.",
+    "applies_to": {
+     "note": "The doctoral monthly stipend is HUF 140,000 for the first phase of education, which lasts four semesters.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Stipendium Hungaricum - Doctoral",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-4",
+    "snapshot_id": "stipendiumhungaricum-hu-about-fd26978a"
+   },
+   {
+    "fact": "component:stipend-first-phase.conditions",
+    "claim": "conditions for component:stipend-first-phase",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Monthly stipend – doctoral level: according to the current Hungarian legislation, the monthly amount of scholarship is HUF 140,000 (cca EUR 385 for the first phase of education (4 semesters) and HUF 180,000 (cca EUR 495) for the second phase (4 semesters) – for 12 months a year, until completion of studies.",
+    "applies_to": {
+     "note": "The doctoral stipend is paid for 12 months a year until completion of studies; the HUF 140,000 amount applies to the first phase of four semesters.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Stipendium Hungaricum - Doctoral",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-4",
+    "snapshot_id": "stipendiumhungaricum-hu-about-fd26978a"
+   },
+   {
+    "fact": "component:stipend-first-phase.period",
+    "claim": "period for component:stipend-first-phase",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Monthly stipend – doctoral level: according to the current Hungarian legislation, the monthly amount of scholarship is HUF 140,000 (cca EUR 385 for the first phase of education (4 semesters) and HUF 180,000 (cca EUR 495) for the second phase (4 semesters) – for 12 months a year, until completion of studies.",
+    "applies_to": {
+     "note": "The stipend amount is monthly.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Stipendium Hungaricum - Doctoral",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-4",
+    "snapshot_id": "stipendiumhungaricum-hu-about-fd26978a"
+   },
+   {
+    "fact": "component:stipend-first-phase.coverage",
+    "claim": "coverage for component:stipend-first-phase",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Monthly stipend – doctoral level: according to the current Hungarian legislation, the monthly amount of scholarship is HUF 140,000 (cca EUR 385 for the first phase of education (4 semesters) and HUF 180,000 (cca EUR 495) for the second phase (4 semesters) – for 12 months a year, until completion of studies.",
+    "applies_to": {
+     "note": "The source calls this a monthly stipend, a contribution to living expenses.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Stipendium Hungaricum - Doctoral",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-4",
+    "snapshot_id": "stipendiumhungaricum-hu-about-fd26978a"
+   },
+   {
+    "fact": "component:stipend-first-phase.amount",
+    "claim": "amount for component:stipend-first-phase",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Monthly stipend – doctoral level: according to the current Hungarian legislation, the monthly amount of scholarship is HUF 140,000 (cca EUR 385 for the first phase of education (4 semesters) and HUF 180,000 (cca EUR 495) for the second phase (4 semesters) – for 12 months a year, until completion of studies.",
+    "applies_to": {
+     "note": "The first-phase doctoral monthly stipend is HUF 140,000.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Stipendium Hungaricum - Doctoral",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-4",
+    "snapshot_id": "stipendiumhungaricum-hu-about-fd26978a"
+   },
+   {
+    "fact": "component:stipend-first-phase.currency",
+    "claim": "currency for component:stipend-first-phase",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Monthly stipend – doctoral level: according to the current Hungarian legislation, the monthly amount of scholarship is HUF 140,000 (cca EUR 385 for the first phase of education (4 semesters) and HUF 180,000 (cca EUR 495) for the second phase (4 semesters) – for 12 months a year, until completion of studies.",
+    "applies_to": {
+     "note": "The first-phase stipend figure is stated in Hungarian forints (HUF).",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Stipendium Hungaricum - Doctoral",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-4",
+    "snapshot_id": "stipendiumhungaricum-hu-about-fd26978a"
+   },
+   {
+    "fact": "component:stipend-first-phase.funding_relationship",
+    "claim": "funding relationship for component:stipend-first-phase",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Monthly stipend – doctoral level: according to the current Hungarian legislation, the monthly amount of scholarship is HUF 140,000 (cca EUR 385 for the first phase of education (4 semesters) and HUF 180,000 (cca EUR 495) for the second phase (4 semesters) – for 12 months a year, until completion of studies.",
+    "applies_to": {
+     "note": "The monthly stipend is a scholarship amount, not described as repayable.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Stipendium Hungaricum - Doctoral",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-4",
+    "snapshot_id": "stipendiumhungaricum-hu-about-fd26978a"
+   },
+   {
+    "fact": "component:stipend-second-phase.description",
+    "claim": "description for component:stipend-second-phase",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Monthly stipend – doctoral level: according to the current Hungarian legislation, the monthly amount of scholarship is HUF 140,000 (cca EUR 385 for the first phase of education (4 semesters) and HUF 180,000 (cca EUR 495) for the second phase (4 semesters) – for 12 months a year, until completion of studies.",
+    "applies_to": {
+     "note": "The doctoral monthly stipend is HUF 180,000 for the second phase of education, which lasts four semesters.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Stipendium Hungaricum - Doctoral",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-4",
+    "snapshot_id": "stipendiumhungaricum-hu-about-fd26978a"
+   },
+   {
+    "fact": "component:stipend-second-phase.conditions",
+    "claim": "conditions for component:stipend-second-phase",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Monthly stipend – doctoral level: according to the current Hungarian legislation, the monthly amount of scholarship is HUF 140,000 (cca EUR 385 for the first phase of education (4 semesters) and HUF 180,000 (cca EUR 495) for the second phase (4 semesters) – for 12 months a year, until completion of studies.",
+    "applies_to": {
+     "note": "The doctoral stipend is paid for 12 months a year until completion of studies; the HUF 180,000 amount applies to the second phase of four semesters.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Stipendium Hungaricum - Doctoral",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-4",
+    "snapshot_id": "stipendiumhungaricum-hu-about-fd26978a"
+   },
+   {
+    "fact": "component:stipend-second-phase.period",
+    "claim": "period for component:stipend-second-phase",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Monthly stipend – doctoral level: according to the current Hungarian legislation, the monthly amount of scholarship is HUF 140,000 (cca EUR 385 for the first phase of education (4 semesters) and HUF 180,000 (cca EUR 495) for the second phase (4 semesters) – for 12 months a year, until completion of studies.",
+    "applies_to": {
+     "note": "The second-phase stipend amount is monthly.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Stipendium Hungaricum - Doctoral",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-4",
+    "snapshot_id": "stipendiumhungaricum-hu-about-fd26978a"
+   },
+   {
+    "fact": "component:stipend-second-phase.coverage",
+    "claim": "coverage for component:stipend-second-phase",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Monthly stipend – doctoral level: according to the current Hungarian legislation, the monthly amount of scholarship is HUF 140,000 (cca EUR 385 for the first phase of education (4 semesters) and HUF 180,000 (cca EUR 495) for the second phase (4 semesters) – for 12 months a year, until completion of studies.",
+    "applies_to": {
+     "note": "The source calls this a monthly stipend, a contribution to living expenses.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Stipendium Hungaricum - Doctoral",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-4",
+    "snapshot_id": "stipendiumhungaricum-hu-about-fd26978a"
+   },
+   {
+    "fact": "component:stipend-second-phase.amount",
+    "claim": "amount for component:stipend-second-phase",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Monthly stipend – doctoral level: according to the current Hungarian legislation, the monthly amount of scholarship is HUF 140,000 (cca EUR 385 for the first phase of education (4 semesters) and HUF 180,000 (cca EUR 495) for the second phase (4 semesters) – for 12 months a year, until completion of studies.",
+    "applies_to": {
+     "note": "The second-phase doctoral monthly stipend is HUF 180,000.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Stipendium Hungaricum - Doctoral",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-4",
+    "snapshot_id": "stipendiumhungaricum-hu-about-fd26978a"
+   },
+   {
+    "fact": "component:stipend-second-phase.currency",
+    "claim": "currency for component:stipend-second-phase",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Monthly stipend – doctoral level: according to the current Hungarian legislation, the monthly amount of scholarship is HUF 140,000 (cca EUR 385 for the first phase of education (4 semesters) and HUF 180,000 (cca EUR 495) for the second phase (4 semesters) – for 12 months a year, until completion of studies.",
+    "applies_to": {
+     "note": "The second-phase stipend figure is stated in Hungarian forints (HUF).",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Stipendium Hungaricum - Doctoral",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-4",
+    "snapshot_id": "stipendiumhungaricum-hu-about-fd26978a"
+   },
+   {
+    "fact": "component:stipend-second-phase.funding_relationship",
+    "claim": "funding relationship for component:stipend-second-phase",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Monthly stipend – doctoral level: according to the current Hungarian legislation, the monthly amount of scholarship is HUF 140,000 (cca EUR 385 for the first phase of education (4 semesters) and HUF 180,000 (cca EUR 495) for the second phase (4 semesters) – for 12 months a year, until completion of studies.",
+    "applies_to": {
+     "note": "The monthly stipend is a scholarship amount, not described as repayable.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Stipendium Hungaricum - Doctoral",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-4",
+    "snapshot_id": "stipendiumhungaricum-hu-about-fd26978a"
+   },
+   {
+    "fact": "component:accommodation-contribution.description",
+    "claim": "description for component:accommodation-contribution",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Accommodation contribution – free dormitory place or a contribution of HUF 40,000/month (cca EUR 110) to accommodation costs for the whole duration of the scholarship period (Please note that if the student does not live in the dormitory, then the HUF 40,000/month is a contribution to that rental costs, and in bigger cities – especially in the capital city – this contribution would not cover the full amount of rental costs.)",
+    "applies_to": {
+     "note": "The accommodation benefit is a free dormitory place or HUF 40,000 per month toward accommodation costs; in larger cities, especially the capital, it would not cover the full rental cost.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Stipendium Hungaricum - Doctoral",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-5",
+    "snapshot_id": "stipendiumhungaricum-hu-about-fd26978a"
+   },
+   {
+    "fact": "component:accommodation-contribution.conditions",
+    "claim": "conditions for component:accommodation-contribution",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Accommodation contribution – free dormitory place or a contribution of HUF 40,000/month (cca EUR 110) to accommodation costs for the whole duration of the scholarship period (Please note that if the student does not live in the dormitory, then the HUF 40,000/month is a contribution to that rental costs, and in bigger cities – especially in the capital city – this contribution would not cover the full amount of rental costs.)",
+    "applies_to": {
+     "note": "The accommodation benefit is provided for the whole scholarship duration; if the student does not live in the dormitory, the HUF 40,000 per month is a contribution to rental costs.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Stipendium Hungaricum - Doctoral",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-5",
+    "snapshot_id": "stipendiumhungaricum-hu-about-fd26978a"
+   },
+   {
+    "fact": "component:accommodation-contribution.period",
+    "claim": "period for component:accommodation-contribution",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Accommodation contribution – free dormitory place or a contribution of HUF 40,000/month (cca EUR 110) to accommodation costs for the whole duration of the scholarship period (Please note that if the student does not live in the dormitory, then the HUF 40,000/month is a contribution to that rental costs, and in bigger cities – especially in the capital city – this contribution would not cover the full amount of rental costs.)",
+    "applies_to": {
+     "note": "The cash accommodation contribution is HUF 40,000 per month.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Stipendium Hungaricum - Doctoral",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-5",
+    "snapshot_id": "stipendiumhungaricum-hu-about-fd26978a"
+   },
+   {
+    "fact": "component:accommodation-contribution.amount",
+    "claim": "amount for component:accommodation-contribution",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Accommodation contribution – free dormitory place or a contribution of HUF 40,000/month (cca EUR 110) to accommodation costs for the whole duration of the scholarship period (Please note that if the student does not live in the dormitory, then the HUF 40,000/month is a contribution to that rental costs, and in bigger cities – especially in the capital city – this contribution would not cover the full amount of rental costs.)",
+    "applies_to": {
+     "note": "The cash accommodation contribution is HUF 40,000 per month.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Stipendium Hungaricum - Doctoral",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-5",
+    "snapshot_id": "stipendiumhungaricum-hu-about-fd26978a"
+   },
+   {
+    "fact": "component:accommodation-contribution.currency",
+    "claim": "currency for component:accommodation-contribution",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Accommodation contribution – free dormitory place or a contribution of HUF 40,000/month (cca EUR 110) to accommodation costs for the whole duration of the scholarship period (Please note that if the student does not live in the dormitory, then the HUF 40,000/month is a contribution to that rental costs, and in bigger cities – especially in the capital city – this contribution would not cover the full amount of rental costs.)",
+    "applies_to": {
+     "note": "The accommodation contribution figure is stated in Hungarian forints (HUF).",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Stipendium Hungaricum - Doctoral",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-5",
+    "snapshot_id": "stipendiumhungaricum-hu-about-fd26978a"
+   },
+   {
+    "fact": "component:accommodation-contribution.funding_relationship",
+    "claim": "funding relationship for component:accommodation-contribution",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Accommodation contribution – free dormitory place or a contribution of HUF 40,000/month (cca EUR 110) to accommodation costs for the whole duration of the scholarship period (Please note that if the student does not live in the dormitory, then the HUF 40,000/month is a contribution to that rental costs, and in bigger cities – especially in the capital city – this contribution would not cover the full amount of rental costs.)",
+    "applies_to": {
+     "note": "The accommodation benefit is a free dormitory place or a non-repayable contribution toward accommodation costs.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Stipendium Hungaricum - Doctoral",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-5",
+    "snapshot_id": "stipendiumhungaricum-hu-about-fd26978a"
+   },
+   {
+    "fact": "component:medical-insurance.description",
+    "claim": "description for component:medical-insurance",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Medical insurance – health care services according to the relevant Hungarian legislation (Act CXXII of 2019 on Entitlements to Social Security Benefits and Funding These Services) and supplementary medical insurance for up to HUF 65,000 (cca EUR 178) a year/person",
+    "applies_to": {
+     "note": "Medical insurance includes health care services under Hungarian legislation and supplementary medical insurance for up to HUF 65,000 per person per year.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Stipendium Hungaricum - Doctoral",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-6",
+    "snapshot_id": "stipendiumhungaricum-hu-about-fd26978a"
+   },
+   {
+    "fact": "component:medical-insurance.period",
+    "claim": "period for component:medical-insurance",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Medical insurance – health care services according to the relevant Hungarian legislation (Act CXXII of 2019 on Entitlements to Social Security Benefits and Funding These Services) and supplementary medical insurance for up to HUF 65,000 (cca EUR 178) a year/person",
+    "applies_to": {
+     "note": "The supplementary medical insurance limit is expressed per year and per person.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Stipendium Hungaricum - Doctoral",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-6",
+    "snapshot_id": "stipendiumhungaricum-hu-about-fd26978a"
+   },
+   {
+    "fact": "component:medical-insurance.funding_relationship",
+    "claim": "funding relationship for component:medical-insurance",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Medical insurance – health care services according to the relevant Hungarian legislation (Act CXXII of 2019 on Entitlements to Social Security Benefits and Funding These Services) and supplementary medical insurance for up to HUF 65,000 (cca EUR 178) a year/person",
+    "applies_to": {
+     "note": "Medical insurance and supplementary medical insurance are provided as part of the scholarship, with no repayment stated.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Stipendium Hungaricum - Doctoral",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-6",
+    "snapshot_id": "stipendiumhungaricum-hu-about-fd26978a"
+   },
+   {
+    "fact": "rule:international-students.eligibility_restriction",
+    "claim": "eligibility restriction for rule:international-students",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Stipendium Hungaricum, the Hungarian Government’s most prestigious higher education scholarship programme, offers a wide range of courses for high-achieving international students with an excellent academic track record. The scholarship aims to support the internationalisation of Hungarian higher education and its constant development, strengthen the international relations of the academic and research community, and promote the good reputation and competitiveness of Hungarian higher education worldwide.",
+    "applies_to": {
+     "note": "The programme is offered for high-achieving international students.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Stipendium Hungaricum - Doctoral",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-7",
+    "snapshot_id": "stipendiumhungaricum-hu-about-fd26978a"
+   },
+   {
+    "fact": "rule:academic-record.eligibility_restriction",
+    "claim": "eligibility restriction for rule:academic-record",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Stipendium Hungaricum, the Hungarian Government’s most prestigious higher education scholarship programme, offers a wide range of courses for high-achieving international students with an excellent academic track record. The scholarship aims to support the internationalisation of Hungarian higher education and its constant development, strengthen the international relations of the academic and research community, and promote the good reputation and competitiveness of Hungarian higher education worldwide.",
+    "applies_to": {
+     "note": "The programme is offered for high-achieving international students with an excellent academic track record.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Stipendium Hungaricum - Doctoral",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-7",
+    "snapshot_id": "stipendiumhungaricum-hu-about-fd26978a"
+   },
+   {
+    "fact": "rule:sending-country-agreements.eligibility_restriction",
+    "claim": "eligibility restriction for rule:sending-country-agreements",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "It is based on bilateral education agreements between Hungary and the governments of the sending countries. It is available on five continents in about 100 countries, attracting tens of thousands of international students each year. Applicants are offered around 900 full degree programmes, covering all higher education fields at all degree levels, including part-time and doctoral programmes.",
+    "applies_to": {
+     "note": "The programme is based on bilateral education agreements between Hungary and sending-country governments and is available in about 100 countries on five continents.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Stipendium Hungaricum - Doctoral",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-8",
+    "snapshot_id": "stipendiumhungaricum-hu-about-fd26978a"
+   },
+   {
+    "fact": "rule:doctoral-programme.eligibility_restriction",
+    "claim": "eligibility restriction for rule:doctoral-programme",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Doctoral programmes",
+    "applies_to": {
+     "note": "The cited section addresses doctoral programmes, the level funded by this award.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Stipendium Hungaricum - Doctoral",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-2",
+    "snapshot_id": "stipendiumhungaricum-hu-about-fd26978a"
+   }
+  ],
+  "omissions": [
+   {
+    "fact": "component:tuition-exemption.conditions",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:tuition-exemption.amount",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:stipend-first-phase.rate_year",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:stipend-second-phase.rate_year",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:accommodation-contribution.coverage",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:accommodation-contribution.rate_year",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:medical-insurance.conditions",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:medical-insurance.coverage",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:medical-insurance.amount",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   }
+  ],
+  "checked_at": "2026-12-23T16:21:30.114740Z",
+  "facts_hash": "968044f4a190c5f28f15e284f44803644d19c1ad96dc6043c5b2485797e08a63",
+  "content_hash": "15fbaa986a5fa7170ff6ecdd4c105a4b6726b434e1cc6a186cd137e59a379d16",
+  "opportunity_id": "stipendium-hungaricum-doctoral",
+  "policy_version": "s01.publication.12",
+  "snapshot_hashes": {
+   "stipendiumhungaricum-hu-about-fd26978a": "b811362b8b1e9c59c030791b61107f7c427baa903899b56b68c3632922f95e1e"
+  }
+ },
+ "sources": [
+  {
+   "id": "stipendiumhungaricum-hu-about-fd26978a",
+   "url": "https://stipendiumhungaricum.hu/about/",
+   "response_status": 200,
+   "retrieved_at": "2026-12-23T12:10:16Z",
+   "parser_version": "html-text/3",
+   "text_sha256": "fd26978a077a090ac23052cf93b376132950a1b1d1fcb162a7d9a79f01185c99",
+   "fingerprint": "b811362b8b1e9c59c030791b61107f7c427baa903899b56b68c3632922f95e1e"
+  }
+ ]
+}

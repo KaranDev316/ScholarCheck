@@ -1,0 +1,816 @@
+{
+ "record": {
+  "id": "nl-scholarship",
+  "links": {
+   "portal_url": "https://www.studyinnl.org/finances/nl-scholarship",
+   "summary_url": "https://www.studyinnl.org/finances/nl-scholarship",
+   "requirements_url": "https://www.studyinnl.org/finances/nl-scholarship"
+  },
+  "funder": "Dutch Ministry of Education and universities",
+  "rounds": [
+   {
+    "id": "2027-2028-application",
+    "label": "application period for the 2027-2028 academic year",
+    "route": null,
+    "intake": "2027-2028 academic year"
+   }
+  ],
+  "summary": "The NL Scholarship is for international students from outside the European Economic Area who are applying for a full-time bachelor's or master's programme at a participating Dutch higher education institution. It amounts to €5,000, received in the first year of studies, and is not a full-tuition scholarship. Applicants must also meet the chosen institution's specific requirements and must not already have a degree from an education institution in the Netherlands.",
+  "evidence": [
+   {
+    "id": "ev-1",
+    "url": "https://www.studyinnl.org/finances/nl-scholarship",
+    "passage": "The NL Scholarship is meant for international students from outside the European Economic Area (EEA) who want to do their bachelor’s or master’s in the Netherlands. Are you ready for the chance of a lifetime? Apply for the NL Scholarship!\nWhat's on this page?\nAbout this scholarship\nHow to apply\nDeadlines\nVideo\nThe application period for the 2027-2028 academic year is currently open.\nAbout this scholarship\nThis scholarship is financed by the Dutch Ministry of Education, Culture and Science as well as several Dutch research universities and universities of applied sciences.\nThe scholarship amounts to € 5,000. You will receive this in the first year of your studies. Please note that this is not a full-tuition scholarship.\nHow to apply\nApplication criteria\nYour nationality is non-EEA.\nYou are applying for a full-time bachelor’s or master’s programme at one of the participating Dutch higher education institutions.\nYou meet the specific requirements of the institution of your choice. You can find these on the website of the institution.\nYou do not have a degree from an education institution in the Netherlands.",
+    "retrieved_at": "2026-12-23T11:46:03Z"
+   },
+   {
+    "id": "ev-2",
+    "url": "https://www.studyinnl.org/finances/nl-scholarship",
+    "passage": "You are applying for a full-time bachelor’s or master’s programme at one of the participating Dutch higher education institutions.",
+    "retrieved_at": "2026-12-23T11:46:03Z"
+   },
+   {
+    "id": "ev-3",
+    "url": "https://www.studyinnl.org/finances/nl-scholarship",
+    "passage": "The scholarship amounts to € 5,000. You will receive this in the first year of your studies. Please note that this is not a full-tuition scholarship.",
+    "retrieved_at": "2026-12-23T11:46:03Z"
+   },
+   {
+    "id": "ev-4",
+    "url": "https://www.studyinnl.org/finances/nl-scholarship",
+    "passage": "The application period for the 2027-2028 academic year is currently open.",
+    "retrieved_at": "2026-12-23T11:46:03Z"
+   },
+   {
+    "id": "ev-5",
+    "url": "https://www.studyinnl.org/finances/nl-scholarship",
+    "passage": "Check the institution's website for the specific deadlines for the 2027-2028 application rounds.",
+    "retrieved_at": "2026-12-23T11:46:03Z"
+   },
+   {
+    "id": "ev-6",
+    "url": "https://www.studyinnl.org/finances/nl-scholarship",
+    "passage": "Your nationality is non-EEA.",
+    "retrieved_at": "2026-12-23T11:46:03Z"
+   },
+   {
+    "id": "ev-7",
+    "url": "https://www.studyinnl.org/finances/nl-scholarship",
+    "passage": "You meet the specific requirements of the institution of your choice. You can find these on the website of the institution.",
+    "retrieved_at": "2026-12-23T11:46:03Z"
+   },
+   {
+    "id": "ev-8",
+    "url": "https://www.studyinnl.org/finances/nl-scholarship",
+    "passage": "You do not have a degree from an education institution in the Netherlands.",
+    "retrieved_at": "2026-12-23T11:46:03Z"
+   }
+  ],
+  "programmes": [
+   {
+    "id": "bachelor-study",
+    "name": "Bachelor's study",
+    "country": "NL",
+    "institution": null,
+    "degree_level": "bachelor",
+    "duration_years": null,
+    "research_component": null
+   },
+   {
+    "id": "taught-master-study",
+    "name": "Taught master's study",
+    "country": "NL",
+    "institution": null,
+    "degree_level": "taught_master",
+    "duration_years": null,
+    "research_component": null
+   },
+   {
+    "id": "research-master-study",
+    "name": "Research master's study",
+    "country": "NL",
+    "institution": null,
+    "degree_level": "research_master",
+    "duration_years": null,
+    "research_component": null
+   }
+  ],
+  "scheme_name": "NL Scholarship",
+  "destinations": [
+   "NL"
+  ],
+  "eligibility_rules": [
+   {
+    "id": "non-eea-nationality",
+    "kind": "nationality",
+    "blocking": true,
+    "requirement": "Applicant's nationality must be non-EEA.",
+    "evidence_refs": [
+     "ev-6"
+    ]
+   },
+   {
+    "id": "full-time-bachelor-or-master",
+    "kind": "degree_level",
+    "blocking": true,
+    "requirement": "Applicant must be applying for a full-time bachelor's or master's programme at one of the participating Dutch higher education institutions.",
+    "evidence_refs": [
+     "ev-2"
+    ]
+   },
+   {
+    "id": "institution-specific-requirements",
+    "kind": "other",
+    "blocking": true,
+    "requirement": "Applicant must meet the specific requirements of the chosen institution.",
+    "evidence_refs": [
+     "ev-7"
+    ]
+   },
+   {
+    "id": "no-dutch-degree",
+    "kind": "degree_status",
+    "blocking": true,
+    "requirement": "Applicant must not already have a degree from an education institution in the Netherlands.",
+    "evidence_refs": [
+     "ev-8"
+    ]
+   }
+  ],
+  "last_retrieved_at": "2026-12-23T11:46:03Z",
+  "funding_components": [
+   {
+    "id": "nl-scholarship-amount",
+    "kind": "other",
+    "amount": "5000",
+    "period": "in the first year of your studies",
+    "status": "specified",
+    "currency": "EUR",
+    "conditions": [
+     "Received in the first year of your studies."
+    ],
+    "description": "Scholarship payment of €5,000, received in the first year of studies; it is not a full-tuition scholarship.",
+    "relationship": "grant",
+    "evidence_refs": [
+     "ev-3"
+    ]
+   }
+  ]
+ },
+ "report": {
+  "facts": {
+   "facts": [
+    {
+     "kind": "summary",
+     "state": "stated",
+     "value": "The NL Scholarship is for international students from outside the European Economic Area who are applying for a full-time bachelor's or master's programme at a participating Dutch higher education institution. It amounts to €5,000, received in the first year of studies, and is not a full-tuition scholarship. Applicants must also meet the chosen institution's specific requirements and must not already have a degree from an education institution in the Netherlands.",
+     "reason": null,
+     "subject": "record",
+     "readings": [
+      {
+       "value": "The NL Scholarship is for international students from outside the European Economic Area who are applying for a full-time bachelor's or master's programme at a participating Dutch higher education institution. It amounts to €5,000, received in the first year of studies, and is not a full-tuition scholarship. Applicants must also meet the chosen institution's specific requirements and must not already have a degree from an education institution in the Netherlands.",
+       "excerpt": "The NL Scholarship is meant for international students from outside the European Economic Area (EEA) who want to do their bachelor’s or master’s in the Netherlands. Are you ready for the chance of a lifetime? Apply for the NL Scholarship!\nWhat's on this page?\nAbout this scholarship\nHow to apply\nDeadlines\nVideo\nThe application period for the 2027-2028 academic year is currently open.\nAbout this scholarship\nThis scholarship is financed by the Dutch Ministry of Education, Culture and Science as well as several Dutch research universities and universities of applied sciences.\nThe scholarship amounts to € 5,000. You will receive this in the first year of your studies. Please note that this is not a full-tuition scholarship.\nHow to apply\nApplication criteria\nYour nationality is non-EEA.\nYou are applying for a full-time bachelor’s or master’s programme at one of the participating Dutch higher education institutions.\nYou meet the specific requirements of the institution of your choice. You can find these on the website of the institution.\nYou do not have a degree from an education institution in the Netherlands.",
+       "evidence_id": "ev-1",
+       "snapshot_id": "www-studyinnl-org-finances-nl-scholarship-0ac47a2b"
+      }
+     ]
+    },
+    {
+     "kind": "programme",
+     "state": "stated",
+     "value": "{\"name\":\"Bachelor's study\",\"degree_level\":\"bachelor\",\"institution\":null,\"country\":\"NL\",\"duration_years\":null,\"research_component\":null}",
+     "reason": null,
+     "subject": "programme:bachelor-study",
+     "readings": [
+      {
+       "value": "{\"name\":\"Bachelor's study\",\"degree_level\":\"bachelor\",\"institution\":null,\"country\":\"NL\",\"duration_years\":null,\"research_component\":null}",
+       "excerpt": "You are applying for a full-time bachelor’s or master’s programme at one of the participating Dutch higher education institutions.",
+       "evidence_id": "ev-2",
+       "snapshot_id": "www-studyinnl-org-finances-nl-scholarship-0ac47a2b"
+      }
+     ]
+    },
+    {
+     "kind": "programme",
+     "state": "stated",
+     "value": "{\"name\":\"Taught master's study\",\"degree_level\":\"taught_master\",\"institution\":null,\"country\":\"NL\",\"duration_years\":null,\"research_component\":null}",
+     "reason": null,
+     "subject": "programme:taught-master-study",
+     "readings": [
+      {
+       "value": "{\"name\":\"Taught master's study\",\"degree_level\":\"taught_master\",\"institution\":null,\"country\":\"NL\",\"duration_years\":null,\"research_component\":null}",
+       "excerpt": "You are applying for a full-time bachelor’s or master’s programme at one of the participating Dutch higher education institutions.",
+       "evidence_id": "ev-2",
+       "snapshot_id": "www-studyinnl-org-finances-nl-scholarship-0ac47a2b"
+      }
+     ]
+    },
+    {
+     "kind": "programme",
+     "state": "stated",
+     "value": "{\"name\":\"Research master's study\",\"degree_level\":\"research_master\",\"institution\":null,\"country\":\"NL\",\"duration_years\":null,\"research_component\":null}",
+     "reason": null,
+     "subject": "programme:research-master-study",
+     "readings": [
+      {
+       "value": "{\"name\":\"Research master's study\",\"degree_level\":\"research_master\",\"institution\":null,\"country\":\"NL\",\"duration_years\":null,\"research_component\":null}",
+       "excerpt": "You are applying for a full-time bachelor’s or master’s programme at one of the participating Dutch higher education institutions.",
+       "evidence_id": "ev-2",
+       "snapshot_id": "www-studyinnl-org-finances-nl-scholarship-0ac47a2b"
+      }
+     ]
+    },
+    {
+     "kind": "description",
+     "state": "stated",
+     "value": "Scholarship payment of €5,000, received in the first year of studies; it is not a full-tuition scholarship.",
+     "reason": null,
+     "subject": "component:nl-scholarship-amount",
+     "readings": [
+      {
+       "value": "Scholarship payment of €5,000, received in the first year of studies; it is not a full-tuition scholarship.",
+       "excerpt": "The scholarship amounts to € 5,000. You will receive this in the first year of your studies. Please note that this is not a full-tuition scholarship.",
+       "evidence_id": "ev-3",
+       "snapshot_id": "www-studyinnl-org-finances-nl-scholarship-0ac47a2b"
+      }
+     ]
+    },
+    {
+     "kind": "conditions",
+     "state": "stated",
+     "value": "Received in the first year of your studies.",
+     "reason": null,
+     "subject": "component:nl-scholarship-amount",
+     "readings": [
+      {
+       "value": "Received in the first year of your studies.",
+       "excerpt": "The scholarship amounts to € 5,000. You will receive this in the first year of your studies. Please note that this is not a full-tuition scholarship.",
+       "evidence_id": "ev-3",
+       "snapshot_id": "www-studyinnl-org-finances-nl-scholarship-0ac47a2b"
+      }
+     ]
+    },
+    {
+     "kind": "period",
+     "state": "stated",
+     "value": "in the first year of your studies",
+     "reason": null,
+     "subject": "component:nl-scholarship-amount",
+     "readings": [
+      {
+       "value": "in the first year of your studies",
+       "excerpt": "The scholarship amounts to € 5,000. You will receive this in the first year of your studies. Please note that this is not a full-tuition scholarship.",
+       "evidence_id": "ev-3",
+       "snapshot_id": "www-studyinnl-org-finances-nl-scholarship-0ac47a2b"
+      }
+     ]
+    },
+    {
+     "kind": "coverage",
+     "state": "unspecified",
+     "value": null,
+     "reason": "The source does not describe the payment as covering full tuition, living costs or flights.",
+     "subject": "component:nl-scholarship-amount",
+     "readings": []
+    },
+    {
+     "kind": "amount",
+     "state": "stated",
+     "value": "5000",
+     "reason": null,
+     "subject": "component:nl-scholarship-amount",
+     "readings": [
+      {
+       "value": "5000",
+       "excerpt": "The scholarship amounts to € 5,000. You will receive this in the first year of your studies. Please note that this is not a full-tuition scholarship.",
+       "evidence_id": "ev-3",
+       "snapshot_id": "www-studyinnl-org-finances-nl-scholarship-0ac47a2b"
+      }
+     ]
+    },
+    {
+     "kind": "currency",
+     "state": "stated",
+     "value": "EUR",
+     "reason": null,
+     "subject": "component:nl-scholarship-amount",
+     "readings": [
+      {
+       "value": "EUR",
+       "excerpt": "The scholarship amounts to € 5,000. You will receive this in the first year of your studies. Please note that this is not a full-tuition scholarship.",
+       "evidence_id": "ev-3",
+       "snapshot_id": "www-studyinnl-org-finances-nl-scholarship-0ac47a2b"
+      }
+     ]
+    },
+    {
+     "kind": "funding_relationship",
+     "state": "stated",
+     "value": "grant",
+     "reason": null,
+     "subject": "component:nl-scholarship-amount",
+     "readings": [
+      {
+       "value": "grant",
+       "excerpt": "The scholarship amounts to € 5,000. You will receive this in the first year of your studies. Please note that this is not a full-tuition scholarship.",
+       "evidence_id": "ev-3",
+       "snapshot_id": "www-studyinnl-org-finances-nl-scholarship-0ac47a2b"
+      }
+     ]
+    },
+    {
+     "kind": "rate_year",
+     "state": "unspecified",
+     "value": null,
+     "reason": "The amount's line does not state a year.",
+     "subject": "component:nl-scholarship-amount",
+     "readings": []
+    },
+    {
+     "kind": "label",
+     "state": "stated",
+     "value": "application period for the 2027-2028 academic year",
+     "reason": null,
+     "subject": "round:2027-2028-application",
+     "readings": [
+      {
+       "value": "application period for the 2027-2028 academic year",
+       "excerpt": "The application period for the 2027-2028 academic year is currently open.",
+       "evidence_id": "ev-4",
+       "snapshot_id": "www-studyinnl-org-finances-nl-scholarship-0ac47a2b"
+      }
+     ]
+    },
+    {
+     "kind": "intake",
+     "state": "stated",
+     "value": "2027-2028 academic year",
+     "reason": null,
+     "subject": "round:2027-2028-application",
+     "readings": [
+      {
+       "value": "2027-2028 academic year",
+       "excerpt": "The application period for the 2027-2028 academic year is currently open.",
+       "evidence_id": "ev-4",
+       "snapshot_id": "www-studyinnl-org-finances-nl-scholarship-0ac47a2b"
+      }
+     ]
+    },
+    {
+     "kind": "application_route",
+     "state": "unspecified",
+     "value": null,
+     "reason": "The source does not state how or where to submit the application; it only points to the institution's website for closing dates and fields of study.",
+     "subject": "round:2027-2028-application",
+     "readings": []
+    },
+    {
+     "kind": "deadline",
+     "state": "unspecified",
+     "value": null,
+     "reason": "The source gives no specific date and directs applicants to the institution's website for the specific deadlines.",
+     "subject": "round:2027-2028-application",
+     "readings": []
+    },
+    {
+     "kind": "stage",
+     "state": "stated",
+     "value": "university",
+     "reason": null,
+     "subject": "round:2027-2028-application",
+     "readings": [
+      {
+       "value": "university",
+       "excerpt": "Check the institution's website for the specific deadlines for the 2027-2028 application rounds.",
+       "evidence_id": "ev-5",
+       "snapshot_id": "www-studyinnl-org-finances-nl-scholarship-0ac47a2b"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Applicant's nationality must be non-EEA.",
+     "reason": null,
+     "subject": "rule:non-eea-nationality",
+     "readings": [
+      {
+       "value": "Applicant's nationality must be non-EEA.",
+       "excerpt": "Your nationality is non-EEA.",
+       "evidence_id": "ev-6",
+       "snapshot_id": "www-studyinnl-org-finances-nl-scholarship-0ac47a2b"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Applicant must be applying for a full-time bachelor's or master's programme at one of the participating Dutch higher education institutions.",
+     "reason": null,
+     "subject": "rule:full-time-bachelor-or-master",
+     "readings": [
+      {
+       "value": "Applicant must be applying for a full-time bachelor's or master's programme at one of the participating Dutch higher education institutions.",
+       "excerpt": "You are applying for a full-time bachelor’s or master’s programme at one of the participating Dutch higher education institutions.",
+       "evidence_id": "ev-2",
+       "snapshot_id": "www-studyinnl-org-finances-nl-scholarship-0ac47a2b"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Applicant must meet the specific requirements of the chosen institution.",
+     "reason": null,
+     "subject": "rule:institution-specific-requirements",
+     "readings": [
+      {
+       "value": "Applicant must meet the specific requirements of the chosen institution.",
+       "excerpt": "You meet the specific requirements of the institution of your choice. You can find these on the website of the institution.",
+       "evidence_id": "ev-7",
+       "snapshot_id": "www-studyinnl-org-finances-nl-scholarship-0ac47a2b"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Applicant must not already have a degree from an education institution in the Netherlands.",
+     "reason": null,
+     "subject": "rule:no-dutch-degree",
+     "readings": [
+      {
+       "value": "Applicant must not already have a degree from an education institution in the Netherlands.",
+       "excerpt": "You do not have a degree from an education institution in the Netherlands.",
+       "evidence_id": "ev-8",
+       "snapshot_id": "www-studyinnl-org-finances-nl-scholarship-0ac47a2b"
+      }
+     ]
+    }
+   ]
+  },
+  "checks": [
+   {
+    "fact": "record.summary",
+    "claim": "summary for record",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "The NL Scholarship is meant for international students from outside the European Economic Area (EEA) who want to do their bachelor’s or master’s in the Netherlands. Are you ready for the chance of a lifetime? Apply for the NL Scholarship!\nWhat's on this page?\nAbout this scholarship\nHow to apply\nDeadlines\nVideo\nThe application period for the 2027-2028 academic year is currently open.\nAbout this scholarship\nThis scholarship is financed by the Dutch Ministry of Education, Culture and Science as well as several Dutch research universities and universities of applied sciences.\nThe scholarship amounts to € 5,000. You will receive this in the first year of your studies. Please note that this is not a full-tuition scholarship.\nHow to apply\nApplication criteria\nYour nationality is non-EEA.\nYou are applying for a full-time bachelor’s or master’s programme at one of the participating Dutch higher education institutions.\nYou meet the specific requirements of the institution of your choice. You can find these on the website of the institution.\nYou do not have a degree from an education institution in the Netherlands.",
+    "applies_to": {
+     "note": "The NL Scholarship is intended for international students from outside the EEA who want to study for a bachelor's or master's in the Netherlands. The application criteria are non-EEA nationality, applying for a full-time bachelor's or master's programme at a participating Dutch higher education institution, meeting that institution's specific requirements, and not already having a degree from an e",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "NL Scholarship",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-1",
+    "snapshot_id": "www-studyinnl-org-finances-nl-scholarship-0ac47a2b"
+   },
+   {
+    "fact": "programme:bachelor-study.programme",
+    "claim": "programme for programme:bachelor-study",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "You are applying for a full-time bachelor’s or master’s programme at one of the participating Dutch higher education institutions.",
+    "applies_to": {
+     "note": "One application criterion is applying for a full-time bachelor's or master's programme at one of the participating Dutch higher education institutions.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "NL Scholarship",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-2",
+    "snapshot_id": "www-studyinnl-org-finances-nl-scholarship-0ac47a2b"
+   },
+   {
+    "fact": "programme:taught-master-study.programme",
+    "claim": "programme for programme:taught-master-study",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "You are applying for a full-time bachelor’s or master’s programme at one of the participating Dutch higher education institutions.",
+    "applies_to": {
+     "note": "One application criterion is applying for a full-time bachelor's or master's programme at one of the participating Dutch higher education institutions.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "NL Scholarship",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-2",
+    "snapshot_id": "www-studyinnl-org-finances-nl-scholarship-0ac47a2b"
+   },
+   {
+    "fact": "programme:research-master-study.programme",
+    "claim": "programme for programme:research-master-study",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "You are applying for a full-time bachelor’s or master’s programme at one of the participating Dutch higher education institutions.",
+    "applies_to": {
+     "note": "One application criterion is applying for a full-time bachelor's or master's programme at one of the participating Dutch higher education institutions.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "NL Scholarship",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-2",
+    "snapshot_id": "www-studyinnl-org-finances-nl-scholarship-0ac47a2b"
+   },
+   {
+    "fact": "component:nl-scholarship-amount.description",
+    "claim": "description for component:nl-scholarship-amount",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "The scholarship amounts to € 5,000. You will receive this in the first year of your studies. Please note that this is not a full-tuition scholarship.",
+    "applies_to": {
+     "note": "The scholarship amounts to €5,000 and is received in the first year of studies; the source says it is not a full-tuition scholarship.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "NL Scholarship",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-3",
+    "snapshot_id": "www-studyinnl-org-finances-nl-scholarship-0ac47a2b"
+   },
+   {
+    "fact": "component:nl-scholarship-amount.conditions",
+    "claim": "conditions for component:nl-scholarship-amount",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "The scholarship amounts to € 5,000. You will receive this in the first year of your studies. Please note that this is not a full-tuition scholarship.",
+    "applies_to": {
+     "note": "The €5,000 scholarship is received in the first year of studies.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "NL Scholarship",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-3",
+    "snapshot_id": "www-studyinnl-org-finances-nl-scholarship-0ac47a2b"
+   },
+   {
+    "fact": "component:nl-scholarship-amount.period",
+    "claim": "period for component:nl-scholarship-amount",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "The scholarship amounts to € 5,000. You will receive this in the first year of your studies. Please note that this is not a full-tuition scholarship.",
+    "applies_to": {
+     "note": "The €5,000 scholarship is received in the first year of studies.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "NL Scholarship",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-3",
+    "snapshot_id": "www-studyinnl-org-finances-nl-scholarship-0ac47a2b"
+   },
+   {
+    "fact": "component:nl-scholarship-amount.amount",
+    "claim": "amount for component:nl-scholarship-amount",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "The scholarship amounts to € 5,000. You will receive this in the first year of your studies. Please note that this is not a full-tuition scholarship.",
+    "applies_to": {
+     "note": "The scholarship amounts to €5,000.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "NL Scholarship",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-3",
+    "snapshot_id": "www-studyinnl-org-finances-nl-scholarship-0ac47a2b"
+   },
+   {
+    "fact": "component:nl-scholarship-amount.currency",
+    "claim": "currency for component:nl-scholarship-amount",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "The scholarship amounts to € 5,000. You will receive this in the first year of your studies. Please note that this is not a full-tuition scholarship.",
+    "applies_to": {
+     "note": "The amount is written as €5,000, using the euro symbol.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "NL Scholarship",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-3",
+    "snapshot_id": "www-studyinnl-org-finances-nl-scholarship-0ac47a2b"
+   },
+   {
+    "fact": "component:nl-scholarship-amount.funding_relationship",
+    "claim": "funding relationship for component:nl-scholarship-amount",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "The scholarship amounts to € 5,000. You will receive this in the first year of your studies. Please note that this is not a full-tuition scholarship.",
+    "applies_to": {
+     "note": "The payment is called a scholarship and amounts to €5,000, received in the first year; it is not a full-tuition scholarship.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "NL Scholarship",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-3",
+    "snapshot_id": "www-studyinnl-org-finances-nl-scholarship-0ac47a2b"
+   },
+   {
+    "fact": "round:2027-2028-application.label",
+    "claim": "label for round:2027-2028-application",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "The application period for the 2027-2028 academic year is currently open.",
+    "applies_to": {
+     "note": "The application period for the 2027-2028 academic year is currently open.",
+     "rounds": [
+      "2027-2028-application"
+     ],
+     "rate_year": null,
+     "scholarship": "NL Scholarship",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-4",
+    "snapshot_id": "www-studyinnl-org-finances-nl-scholarship-0ac47a2b"
+   },
+   {
+    "fact": "round:2027-2028-application.intake",
+    "claim": "intake for round:2027-2028-application",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "The application period for the 2027-2028 academic year is currently open.",
+    "applies_to": {
+     "note": "The application period is for the 2027-2028 academic year.",
+     "rounds": [
+      "2027-2028-application"
+     ],
+     "rate_year": null,
+     "scholarship": "NL Scholarship",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-4",
+    "snapshot_id": "www-studyinnl-org-finances-nl-scholarship-0ac47a2b"
+   },
+   {
+    "fact": "round:2027-2028-application.stage",
+    "claim": "stage for round:2027-2028-application",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Check the institution's website for the specific deadlines for the 2027-2028 application rounds.",
+    "applies_to": {
+     "note": "Applicants should check the institution's website for the specific deadlines for the 2027-2028 application rounds.",
+     "rounds": [
+      "2027-2028-application"
+     ],
+     "rate_year": null,
+     "scholarship": "NL Scholarship",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-5",
+    "snapshot_id": "www-studyinnl-org-finances-nl-scholarship-0ac47a2b"
+   },
+   {
+    "fact": "rule:non-eea-nationality.eligibility_restriction",
+    "claim": "eligibility restriction for rule:non-eea-nationality",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Your nationality is non-EEA.",
+    "applies_to": {
+     "note": "The applicant's nationality must be non-EEA.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "NL Scholarship",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-6",
+    "snapshot_id": "www-studyinnl-org-finances-nl-scholarship-0ac47a2b"
+   },
+   {
+    "fact": "rule:full-time-bachelor-or-master.eligibility_restriction",
+    "claim": "eligibility restriction for rule:full-time-bachelor-or-master",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "You are applying for a full-time bachelor’s or master’s programme at one of the participating Dutch higher education institutions.",
+    "applies_to": {
+     "note": "The applicant must be applying for a full-time bachelor's or master's programme at one of the participating Dutch higher education institutions.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "NL Scholarship",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-2",
+    "snapshot_id": "www-studyinnl-org-finances-nl-scholarship-0ac47a2b"
+   },
+   {
+    "fact": "rule:institution-specific-requirements.eligibility_restriction",
+    "claim": "eligibility restriction for rule:institution-specific-requirements",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "You meet the specific requirements of the institution of your choice. You can find these on the website of the institution.",
+    "applies_to": {
+     "note": "The applicant must meet the specific requirements of the chosen institution.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "NL Scholarship",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-7",
+    "snapshot_id": "www-studyinnl-org-finances-nl-scholarship-0ac47a2b"
+   },
+   {
+    "fact": "rule:no-dutch-degree.eligibility_restriction",
+    "claim": "eligibility restriction for rule:no-dutch-degree",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "You do not have a degree from an education institution in the Netherlands.",
+    "applies_to": {
+     "note": "The applicant must not already have a degree from an education institution in the Netherlands.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "NL Scholarship",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-8",
+    "snapshot_id": "www-studyinnl-org-finances-nl-scholarship-0ac47a2b"
+   }
+  ],
+  "omissions": [
+   {
+    "fact": "component:nl-scholarship-amount.coverage",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:nl-scholarship-amount.rate_year",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "round:2027-2028-application.application_route",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "round:2027-2028-application.deadline",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   }
+  ],
+  "checked_at": "2026-12-23T11:48:57.530901Z",
+  "facts_hash": "d5b0d5e20f0abc1482981501913d805e769cfeb965a3b6e9e180778c169a0cc3",
+  "content_hash": "9717ac8416cf9749d4e6790cb3d360eb3e29c94c9840f5c492817d9ac531e62f",
+  "opportunity_id": "nl-scholarship",
+  "policy_version": "s01.publication.12",
+  "snapshot_hashes": {
+   "www-studyinnl-org-finances-nl-scholarship-0ac47a2b": "9ea9426bde57bb5654a2e0a7d3f3e38af6395d6bb2f3fefcb7f4005871fac452"
+  }
+ },
+ "sources": [
+  {
+   "id": "www-studyinnl-org-finances-nl-scholarship-0ac47a2b",
+   "url": "https://www.studyinnl.org/finances/nl-scholarship",
+   "response_status": 200,
+   "retrieved_at": "2026-12-23T11:46:03Z",
+   "parser_version": "html-text/3",
+   "text_sha256": "0ac47a2b1eb6970723b7df69b2cf6e6469ab58463caee31c90f5fb3b6536f4ef",
+   "fingerprint": "9ea9426bde57bb5654a2e0a7d3f3e38af6395d6bb2f3fefcb7f4005871fac452"
+  }
+ ]
+}

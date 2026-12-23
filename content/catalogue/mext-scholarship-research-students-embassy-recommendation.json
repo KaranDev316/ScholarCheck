@@ -1,0 +1,978 @@
+{
+ "record": {
+  "id": "mext-scholarship-research-students-embassy-recommendation",
+  "links": {
+   "portal_url": "https://www.studyinjapan.go.jp/en/planning/scholarships/mext-scholarships/",
+   "summary_url": "https://www.studyinjapan.go.jp/en/planning/scholarships/mext-scholarships/",
+   "requirements_url": "https://www.studyinjapan.go.jp/en/planning/scholarships/mext-scholarships/"
+  },
+  "funder": "Government of Japan (MEXT)",
+  "rounds": [
+   {
+    "id": "embassy-recommendation",
+    "label": "Embassy recommendation",
+    "route": "with a recommendation from a Japanese embassy or other Japanese diplomatic mission in your country",
+    "intake": null
+   }
+  ],
+  "summary": "The MEXT Research Students scholarship under embassy recommendation supports graduate study at a Japanese graduate school for applicants under 35 who are eligible for admission to a master's or doctoral programme. For the embassy route it lasts within 2 years for an irregular course or the standard school year for a regular course, with 6 months of preliminary education added when necessary. It provides ¥143,000–145,000 per month, exempts tuition, and provides round-trip airfare.",
+  "evidence": [
+   {
+    "id": "ev-1",
+    "url": "https://www.studyinjapan.go.jp/en/planning/scholarships/mext-scholarships/",
+    "passage": "Duration | [Embassy Recommendation] Irregular course: within 2 years Regular course: standard school year (when necessary, 6 months preliminary education will be added) [University Recommendation] Duration depends on each school's quota (Up to a standard school year) | Within 1 year and 6 months including Japanese language education | [Embassy Recommendation] 5 years including Japanese language training (7 years for medicine, dentistry, pharmacy and veterinary science) [University Recommendation] Up to a standard school year (Normally, there is no preliminary education) | One academic year | 4 years including Japanese language training (4 years and 6 months for merchant marine studies) | 3 years including Japanese language training | 1 year\nPreliminary training of Japanese etc.(*3) | 6 months (Only those who need this training) | 1 year(ABK College, Osaka University) | None | 1 year (JASSO Tokyo Japanese Language Education Center) | 1 year (Bunka Institute of Language, JASSO Osaka Japanese Language Education Center) | None\nField of study | Major in field of specialty at a graduate school etc. | Teacher training at a University | Undergraduate education | Special training in Japanese language or Japanese culture | Transfer to the third year of College of technology | Specialized courses | Master course at a graduate school\nScholarship | ¥143,000～145,000 per month | ¥117,000 per month | ￥242,000 per month\nTuition | Exempted\nTravel allowance | Round-trip travel expenses (airfare) provided\n∗1 Not all universities maintain their own recommendation quotas.\n∗2 Recommendations from official overseas recommending organizations\n∗3 The institutions offering \"Preliminary training of Japanese etc.\" may change.\nEligibility\nResearch students | You must be under 35 years of age and be eligible for admission to a master's program or a doctoral program (first or second stage) at a Japanese graduate school.",
+    "retrieved_at": "2026-12-23T12:12:10Z"
+   },
+   {
+    "id": "ev-2",
+    "url": "https://www.studyinjapan.go.jp/en/planning/scholarships/mext-scholarships/",
+    "passage": "Research students | You must be under 35 years of age and be eligible for admission to a master's program or a doctoral program (first or second stage) at a Japanese graduate school.",
+    "retrieved_at": "2026-12-23T12:12:10Z"
+   },
+   {
+    "id": "ev-3",
+    "url": "https://www.studyinjapan.go.jp/en/planning/scholarships/mext-scholarships/",
+    "passage": "Scholarship | ¥143,000～145,000 per month | ¥117,000 per month | ￥242,000 per month",
+    "retrieved_at": "2026-12-23T12:12:10Z"
+   },
+   {
+    "id": "ev-4",
+    "url": "https://www.studyinjapan.go.jp/en/planning/scholarships/mext-scholarships/",
+    "passage": "Duration | [Embassy Recommendation] Irregular course: within 2 years Regular course: standard school year (when necessary, 6 months preliminary education will be added) [University Recommendation] Duration depends on each school's quota (Up to a standard school year) | Within 1 year and 6 months including Japanese language education | [Embassy Recommendation] 5 years including Japanese language training (7 years for medicine, dentistry, pharmacy and veterinary science) [University Recommendation] Up to a standard school year (Normally, there is no preliminary education) | One academic year | 4 years including Japanese language training (4 years and 6 months for merchant marine studies) | 3 years including Japanese language training | 1 year",
+    "retrieved_at": "2026-12-23T12:12:10Z"
+   },
+   {
+    "id": "ev-5",
+    "url": "https://www.studyinjapan.go.jp/en/planning/scholarships/mext-scholarships/",
+    "passage": "Tuition | Exempted",
+    "retrieved_at": "2026-12-23T12:12:10Z"
+   },
+   {
+    "id": "ev-6",
+    "url": "https://www.studyinjapan.go.jp/en/planning/scholarships/mext-scholarships/",
+    "passage": "Travel allowance | Round-trip travel expenses (airfare) provided",
+    "retrieved_at": "2026-12-23T12:12:10Z"
+   },
+   {
+    "id": "ev-7",
+    "url": "https://www.studyinjapan.go.jp/en/planning/scholarships/mext-scholarships/",
+    "passage": "1. Embassy recommendation",
+    "retrieved_at": "2026-12-23T12:12:10Z"
+   },
+   {
+    "id": "ev-8",
+    "url": "https://www.studyinjapan.go.jp/en/planning/scholarships/mext-scholarships/",
+    "passage": "There are two ways to apply for a Japanese Government Scholarship: by applying to the Ministry of Education, Culture, Sports, Science and Technology (MEXT) with a recommendation from a Japanese embassy or other Japanese diplomatic mission in your country, or by applying to the MEXT with a recommendation from a Japanese university.",
+    "retrieved_at": "2026-12-23T12:12:10Z"
+   },
+   {
+    "id": "ev-9",
+    "url": "https://www.studyinjapan.go.jp/en/planning/scholarships/mext-scholarships/",
+    "passage": "Examinations Required for Embassy Recommendation\nResearch students | Japanese and English",
+    "retrieved_at": "2026-12-23T12:12:10Z"
+   }
+  ],
+  "programmes": [
+   {
+    "id": "research-master",
+    "name": "Master's study as a research student",
+    "country": "JP",
+    "institution": null,
+    "degree_level": "research_master",
+    "duration_years": null,
+    "research_component": null
+   },
+   {
+    "id": "doctoral-research",
+    "name": "Doctoral study as a research student",
+    "country": "JP",
+    "institution": null,
+    "degree_level": "doctoral",
+    "duration_years": null,
+    "research_component": null
+   }
+  ],
+  "scheme_name": "MEXT Scholarship - Research Students (Embassy Recommendation)",
+  "destinations": [
+   "JP"
+  ],
+  "eligibility_rules": [
+   {
+    "id": "under-35",
+    "kind": "other",
+    "blocking": true,
+    "requirement": "You must be under 35 years of age.",
+    "evidence_refs": [
+     "ev-2"
+    ]
+   },
+   {
+    "id": "graduate-admission-eligibility",
+    "kind": "degree_level",
+    "blocking": true,
+    "requirement": "You must be eligible for admission to a master's program or a doctoral program (first or second stage) at a Japanese graduate school.",
+    "evidence_refs": [
+     "ev-2"
+    ]
+   },
+   {
+    "id": "embassy-recommendation-examinations",
+    "kind": "other",
+    "blocking": true,
+    "requirement": "For Embassy Recommendation, Research students must take examinations in Japanese and English.",
+    "evidence_refs": [
+     "ev-9"
+    ]
+   }
+  ],
+  "last_retrieved_at": "2026-12-23T12:12:10Z",
+  "funding_components": [
+   {
+    "id": "monthly-scholarship",
+    "kind": "living_support",
+    "amount": null,
+    "period": "per month",
+    "status": "specified",
+    "currency": null,
+    "conditions": [
+     "Under Embassy Recommendation, an irregular course lasts within 2 years and a regular course lasts the standard school year, with 6 months of preliminary education added when necessary."
+    ],
+    "description": "Monthly scholarship of ¥143,000–145,000 for research students.",
+    "relationship": "grant",
+    "evidence_refs": [
+     "ev-3",
+     "ev-4"
+    ]
+   },
+   {
+    "id": "tuition-exemption",
+    "kind": "tuition",
+    "amount": null,
+    "period": null,
+    "status": "specified",
+    "currency": null,
+    "conditions": [],
+    "description": "Tuition is exempted.",
+    "relationship": "tuition_reduction",
+    "evidence_refs": [
+     "ev-5"
+    ]
+   },
+   {
+    "id": "round-trip-airfare",
+    "kind": "travel",
+    "amount": null,
+    "period": null,
+    "status": "specified",
+    "currency": null,
+    "conditions": [],
+    "description": "Round-trip travel expenses (airfare) provided.",
+    "relationship": "grant",
+    "evidence_refs": [
+     "ev-6"
+    ]
+   }
+  ]
+ },
+ "report": {
+  "facts": {
+   "facts": [
+    {
+     "kind": "summary",
+     "state": "stated",
+     "value": "The MEXT Research Students scholarship under embassy recommendation supports graduate study at a Japanese graduate school for applicants under 35 who are eligible for admission to a master's or doctoral programme. For the embassy route it lasts within 2 years for an irregular course or the standard school year for a regular course, with 6 months of preliminary education added when necessary. It provides ¥143,000–145,000 per month, exempts tuition, and provides round-trip airfare.",
+     "reason": null,
+     "subject": "record",
+     "readings": [
+      {
+       "value": "The MEXT Research Students scholarship under embassy recommendation supports graduate study at a Japanese graduate school for applicants under 35 who are eligible for admission to a master's or doctoral programme. For the embassy route it lasts within 2 years for an irregular course or the standard school year for a regular course, with 6 months of preliminary education added when necessary. It provides ¥143,000–145,000 per month, exempts tuition, and provides round-trip airfare.",
+       "excerpt": "Duration | [Embassy Recommendation] Irregular course: within 2 years Regular course: standard school year (when necessary, 6 months preliminary education will be added) [University Recommendation] Duration depends on each school's quota (Up to a standard school year) | Within 1 year and 6 months including Japanese language education | [Embassy Recommendation] 5 years including Japanese language training (7 years for medicine, dentistry, pharmacy and veterinary science) [University Recommendation] Up to a standard school year (Normally, there is no preliminary education) | One academic year | 4 years including Japanese language training (4 years and 6 months for merchant marine studies) | 3 years including Japanese language training | 1 year\nPreliminary training of Japanese etc.(*3) | 6 months (Only those who need this training) | 1 year(ABK College, Osaka University) | None | 1 year (JASSO Tokyo Japanese Language Education Center) | 1 year (Bunka Institute of Language, JASSO Osaka Japanese Language Education Center) | None\nField of study | Major in field of specialty at a graduate school etc. | Teacher training at a University | Undergraduate education | Special training in Japanese language or Japanese culture | Transfer to the third year of College of technology | Specialized courses | Master course at a graduate school\nScholarship | ¥143,000～145,000 per month | ¥117,000 per month | ￥242,000 per month\nTuition | Exempted\nTravel allowance | Round-trip travel expenses (airfare) provided\n∗1 Not all universities maintain their own recommendation quotas.\n∗2 Recommendations from official overseas recommending organizations\n∗3 The institutions offering \"Preliminary training of Japanese etc.\" may change.\nEligibility\nResearch students | You must be under 35 years of age and be eligible for admission to a master's program or a doctoral program (first or second stage) at a Japanese graduate school.",
+       "evidence_id": "ev-1",
+       "snapshot_id": "www-studyinjapan-go-jp-en-planning-scholarships-mext-scholarships-f3b5958b"
+      }
+     ]
+    },
+    {
+     "kind": "programme",
+     "state": "stated",
+     "value": "{\"name\":\"Master's study as a research student\",\"degree_level\":\"research_master\",\"institution\":null,\"country\":\"JP\",\"duration_years\":null,\"research_component\":null}",
+     "reason": null,
+     "subject": "programme:research-master",
+     "readings": [
+      {
+       "value": "{\"name\":\"Master's study as a research student\",\"degree_level\":\"research_master\",\"institution\":null,\"country\":\"JP\",\"duration_years\":null,\"research_component\":null}",
+       "excerpt": "Research students | You must be under 35 years of age and be eligible for admission to a master's program or a doctoral program (first or second stage) at a Japanese graduate school.",
+       "evidence_id": "ev-2",
+       "snapshot_id": "www-studyinjapan-go-jp-en-planning-scholarships-mext-scholarships-f3b5958b"
+      }
+     ]
+    },
+    {
+     "kind": "programme",
+     "state": "stated",
+     "value": "{\"name\":\"Doctoral study as a research student\",\"degree_level\":\"doctoral\",\"institution\":null,\"country\":\"JP\",\"duration_years\":null,\"research_component\":null}",
+     "reason": null,
+     "subject": "programme:doctoral-research",
+     "readings": [
+      {
+       "value": "{\"name\":\"Doctoral study as a research student\",\"degree_level\":\"doctoral\",\"institution\":null,\"country\":\"JP\",\"duration_years\":null,\"research_component\":null}",
+       "excerpt": "Research students | You must be under 35 years of age and be eligible for admission to a master's program or a doctoral program (first or second stage) at a Japanese graduate school.",
+       "evidence_id": "ev-2",
+       "snapshot_id": "www-studyinjapan-go-jp-en-planning-scholarships-mext-scholarships-f3b5958b"
+      }
+     ]
+    },
+    {
+     "kind": "description",
+     "state": "stated",
+     "value": "Monthly scholarship of ¥143,000–145,000 for research students.",
+     "reason": null,
+     "subject": "component:monthly-scholarship",
+     "readings": [
+      {
+       "value": "Monthly scholarship of ¥143,000–145,000 for research students.",
+       "excerpt": "Scholarship | ¥143,000～145,000 per month | ¥117,000 per month | ￥242,000 per month",
+       "evidence_id": "ev-3",
+       "snapshot_id": "www-studyinjapan-go-jp-en-planning-scholarships-mext-scholarships-f3b5958b"
+      }
+     ]
+    },
+    {
+     "kind": "conditions",
+     "state": "stated",
+     "value": "Under Embassy Recommendation, an irregular course lasts within 2 years and a regular course lasts the standard school year, with 6 months of preliminary education added when necessary.",
+     "reason": null,
+     "subject": "component:monthly-scholarship",
+     "readings": [
+      {
+       "value": "Under Embassy Recommendation, an irregular course lasts within 2 years and a regular course lasts the standard school year, with 6 months of preliminary education added when necessary.",
+       "excerpt": "Duration | [Embassy Recommendation] Irregular course: within 2 years Regular course: standard school year (when necessary, 6 months preliminary education will be added) [University Recommendation] Duration depends on each school's quota (Up to a standard school year) | Within 1 year and 6 months including Japanese language education | [Embassy Recommendation] 5 years including Japanese language training (7 years for medicine, dentistry, pharmacy and veterinary science) [University Recommendation] Up to a standard school year (Normally, there is no preliminary education) | One academic year | 4 years including Japanese language training (4 years and 6 months for merchant marine studies) | 3 years including Japanese language training | 1 year",
+       "evidence_id": "ev-4",
+       "snapshot_id": "www-studyinjapan-go-jp-en-planning-scholarships-mext-scholarships-f3b5958b"
+      }
+     ]
+    },
+    {
+     "kind": "period",
+     "state": "stated",
+     "value": "per month",
+     "reason": null,
+     "subject": "component:monthly-scholarship",
+     "readings": [
+      {
+       "value": "per month",
+       "excerpt": "Scholarship | ¥143,000～145,000 per month | ¥117,000 per month | ￥242,000 per month",
+       "evidence_id": "ev-3",
+       "snapshot_id": "www-studyinjapan-go-jp-en-planning-scholarships-mext-scholarships-f3b5958b"
+      }
+     ]
+    },
+    {
+     "kind": "coverage",
+     "state": "unspecified",
+     "value": null,
+     "reason": "The source calls it a monthly scholarship but does not use the terms stipend, living allowance or living costs.",
+     "subject": "component:monthly-scholarship",
+     "readings": []
+    },
+    {
+     "kind": "amount",
+     "state": "unspecified",
+     "value": null,
+     "reason": "The source gives a range of ¥143,000–145,000, not a single exact sum.",
+     "subject": "component:monthly-scholarship",
+     "readings": []
+    },
+    {
+     "kind": "currency",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No single amount is stated.",
+     "subject": "component:monthly-scholarship",
+     "readings": []
+    },
+    {
+     "kind": "funding_relationship",
+     "state": "stated",
+     "value": "grant",
+     "reason": null,
+     "subject": "component:monthly-scholarship",
+     "readings": [
+      {
+       "value": "grant",
+       "excerpt": "Scholarship | ¥143,000～145,000 per month | ¥117,000 per month | ￥242,000 per month",
+       "evidence_id": "ev-3",
+       "snapshot_id": "www-studyinjapan-go-jp-en-planning-scholarships-mext-scholarships-f3b5958b"
+      }
+     ]
+    },
+    {
+     "kind": "rate_year",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No year is stated for the monthly amount.",
+     "subject": "component:monthly-scholarship",
+     "readings": []
+    },
+    {
+     "kind": "description",
+     "state": "stated",
+     "value": "Tuition is exempted.",
+     "reason": null,
+     "subject": "component:tuition-exemption",
+     "readings": [
+      {
+       "value": "Tuition is exempted.",
+       "excerpt": "Tuition | Exempted",
+       "evidence_id": "ev-5",
+       "snapshot_id": "www-studyinjapan-go-jp-en-planning-scholarships-mext-scholarships-f3b5958b"
+      }
+     ]
+    },
+    {
+     "kind": "conditions",
+     "state": "unspecified",
+     "value": null,
+     "reason": "The source does not state it.",
+     "subject": "component:tuition-exemption",
+     "readings": []
+    },
+    {
+     "kind": "period",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No payment period is stated for the tuition exemption.",
+     "subject": "component:tuition-exemption",
+     "readings": []
+    },
+    {
+     "kind": "coverage",
+     "state": "unspecified",
+     "value": null,
+     "reason": "The source says tuition is exempted but does not say full, whole or 100% tuition is covered.",
+     "subject": "component:tuition-exemption",
+     "readings": []
+    },
+    {
+     "kind": "amount",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No monetary amount is given; tuition is exempted.",
+     "subject": "component:tuition-exemption",
+     "readings": []
+    },
+    {
+     "kind": "currency",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No monetary amount or currency is stated.",
+     "subject": "component:tuition-exemption",
+     "readings": []
+    },
+    {
+     "kind": "funding_relationship",
+     "state": "stated",
+     "value": "tuition_reduction",
+     "reason": null,
+     "subject": "component:tuition-exemption",
+     "readings": [
+      {
+       "value": "tuition_reduction",
+       "excerpt": "Tuition | Exempted",
+       "evidence_id": "ev-5",
+       "snapshot_id": "www-studyinjapan-go-jp-en-planning-scholarships-mext-scholarships-f3b5958b"
+      }
+     ]
+    },
+    {
+     "kind": "rate_year",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No year is stated.",
+     "subject": "component:tuition-exemption",
+     "readings": []
+    },
+    {
+     "kind": "description",
+     "state": "stated",
+     "value": "Round-trip travel expenses (airfare) provided.",
+     "reason": null,
+     "subject": "component:round-trip-airfare",
+     "readings": [
+      {
+       "value": "Round-trip travel expenses (airfare) provided.",
+       "excerpt": "Travel allowance | Round-trip travel expenses (airfare) provided",
+       "evidence_id": "ev-6",
+       "snapshot_id": "www-studyinjapan-go-jp-en-planning-scholarships-mext-scholarships-f3b5958b"
+      }
+     ]
+    },
+    {
+     "kind": "conditions",
+     "state": "unspecified",
+     "value": null,
+     "reason": "The source does not state it.",
+     "subject": "component:round-trip-airfare",
+     "readings": []
+    },
+    {
+     "kind": "period",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No period is stated for the travel allowance.",
+     "subject": "component:round-trip-airfare",
+     "readings": []
+    },
+    {
+     "kind": "coverage",
+     "state": "stated",
+     "value": "flights",
+     "reason": null,
+     "subject": "component:round-trip-airfare",
+     "readings": [
+      {
+       "value": "flights",
+       "excerpt": "Travel allowance | Round-trip travel expenses (airfare) provided",
+       "evidence_id": "ev-6",
+       "snapshot_id": "www-studyinjapan-go-jp-en-planning-scholarships-mext-scholarships-f3b5958b"
+      }
+     ]
+    },
+    {
+     "kind": "amount",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No monetary amount is stated for the airfare.",
+     "subject": "component:round-trip-airfare",
+     "readings": []
+    },
+    {
+     "kind": "currency",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No monetary amount or currency is stated.",
+     "subject": "component:round-trip-airfare",
+     "readings": []
+    },
+    {
+     "kind": "funding_relationship",
+     "state": "stated",
+     "value": "grant",
+     "reason": null,
+     "subject": "component:round-trip-airfare",
+     "readings": [
+      {
+       "value": "grant",
+       "excerpt": "Travel allowance | Round-trip travel expenses (airfare) provided",
+       "evidence_id": "ev-6",
+       "snapshot_id": "www-studyinjapan-go-jp-en-planning-scholarships-mext-scholarships-f3b5958b"
+      }
+     ]
+    },
+    {
+     "kind": "rate_year",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No year is stated.",
+     "subject": "component:round-trip-airfare",
+     "readings": []
+    },
+    {
+     "kind": "label",
+     "state": "stated",
+     "value": "Embassy recommendation",
+     "reason": null,
+     "subject": "round:embassy-recommendation",
+     "readings": [
+      {
+       "value": "Embassy recommendation",
+       "excerpt": "1. Embassy recommendation",
+       "evidence_id": "ev-7",
+       "snapshot_id": "www-studyinjapan-go-jp-en-planning-scholarships-mext-scholarships-f3b5958b"
+      }
+     ]
+    },
+    {
+     "kind": "intake",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No intake is stated for this route.",
+     "subject": "round:embassy-recommendation",
+     "readings": []
+    },
+    {
+     "kind": "application_route",
+     "state": "stated",
+     "value": "with a recommendation from a Japanese embassy or other Japanese diplomatic mission in your country",
+     "reason": null,
+     "subject": "round:embassy-recommendation",
+     "readings": [
+      {
+       "value": "with a recommendation from a Japanese embassy or other Japanese diplomatic mission in your country",
+       "excerpt": "There are two ways to apply for a Japanese Government Scholarship: by applying to the Ministry of Education, Culture, Sports, Science and Technology (MEXT) with a recommendation from a Japanese embassy or other Japanese diplomatic mission in your country, or by applying to the MEXT with a recommendation from a Japanese university.",
+       "evidence_id": "ev-8",
+       "snapshot_id": "www-studyinjapan-go-jp-en-planning-scholarships-mext-scholarships-f3b5958b"
+      }
+     ]
+    },
+    {
+     "kind": "deadline",
+     "state": "unspecified",
+     "value": null,
+     "reason": "The page gives no deadline and directs applicants to check with the Japanese embassy or other diplomatic mission in their country.",
+     "subject": "round:embassy-recommendation",
+     "readings": []
+    },
+    {
+     "kind": "stage",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No dated deadline is stated.",
+     "subject": "round:embassy-recommendation",
+     "readings": []
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "You must be under 35 years of age.",
+     "reason": null,
+     "subject": "rule:under-35",
+     "readings": [
+      {
+       "value": "You must be under 35 years of age.",
+       "excerpt": "Research students | You must be under 35 years of age and be eligible for admission to a master's program or a doctoral program (first or second stage) at a Japanese graduate school.",
+       "evidence_id": "ev-2",
+       "snapshot_id": "www-studyinjapan-go-jp-en-planning-scholarships-mext-scholarships-f3b5958b"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "You must be eligible for admission to a master's program or a doctoral program (first or second stage) at a Japanese graduate school.",
+     "reason": null,
+     "subject": "rule:graduate-admission-eligibility",
+     "readings": [
+      {
+       "value": "You must be eligible for admission to a master's program or a doctoral program (first or second stage) at a Japanese graduate school.",
+       "excerpt": "Research students | You must be under 35 years of age and be eligible for admission to a master's program or a doctoral program (first or second stage) at a Japanese graduate school.",
+       "evidence_id": "ev-2",
+       "snapshot_id": "www-studyinjapan-go-jp-en-planning-scholarships-mext-scholarships-f3b5958b"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "For Embassy Recommendation, Research students must take examinations in Japanese and English.",
+     "reason": null,
+     "subject": "rule:embassy-recommendation-examinations",
+     "readings": [
+      {
+       "value": "For Embassy Recommendation, Research students must take examinations in Japanese and English.",
+       "excerpt": "Examinations Required for Embassy Recommendation\nResearch students | Japanese and English",
+       "evidence_id": "ev-9",
+       "snapshot_id": "www-studyinjapan-go-jp-en-planning-scholarships-mext-scholarships-f3b5958b"
+      }
+     ]
+    }
+   ]
+  },
+  "checks": [
+   {
+    "fact": "record.summary",
+    "claim": "summary for record",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Duration | [Embassy Recommendation] Irregular course: within 2 years Regular course: standard school year (when necessary, 6 months preliminary education will be added) [University Recommendation] Duration depends on each school's quota (Up to a standard school year) | Within 1 year and 6 months including Japanese language education | [Embassy Recommendation] 5 years including Japanese language training (7 years for medicine, dentistry, pharmacy and veterinary science) [University Recommendation] Up to a standard school year (Normally, there is no preliminary education) | One academic year | 4 years including Japanese language training (4 years and 6 months for merchant marine studies) | 3 years including Japanese language training | 1 year\nPreliminary training of Japanese etc.(*3) | 6 months (Only those who need this training) | 1 year(ABK College, Osaka University) | None | 1 year (JASSO Tokyo Japanese Language Education Center) | 1 year (Bunka Institute of Language, JASSO Osaka Japanese Language Education Center) | None\nField of study | Major in field of specialty at a graduate school etc. | Teacher training at a University | Undergraduate education | Special training in Japanese language or Japanese culture | Transfer to the third year of College of technology | Specialized courses | Master course at a graduate school\nScholarship | ¥143,000～145,000 per month | ¥117,000 per month | ￥242,000 per month\nTuition | Exempted\nTravel allowance | Round-trip travel expenses (airfare) provided\n∗1 Not all universities maintain their own recommendation quotas.\n∗2 Recommendations from official overseas recommending organizations\n∗3 The institutions offering \"Preliminary training of Japanese etc.\" may change.\nEligibility\nResearch students | You must be under 35 years of age and be eligible for admission to a master's program or a doctoral program (first or second stage) at a Japanese graduate school.",
+    "applies_to": {
+     "note": "Research students at Japanese graduate schools must be under 35 and eligible for admission to a master's or doctoral programme. Under embassy recommendation, an irregular course lasts within 2 years and a regular course the standard school year, with 6 months of preliminary education when necessary. The monthly scholarship is ¥143,000–145,000, tuition is exempted, and round-trip airfare is provide",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "MEXT Scholarship - Research Students (Embassy Recommendation)",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-1",
+    "snapshot_id": "www-studyinjapan-go-jp-en-planning-scholarships-mext-scholarships-f3b5958b"
+   },
+   {
+    "fact": "programme:research-master.programme",
+    "claim": "programme for programme:research-master",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Research students | You must be under 35 years of age and be eligible for admission to a master's program or a doctoral program (first or second stage) at a Japanese graduate school.",
+    "applies_to": {
+     "note": "Research students must be under 35 and eligible for admission to a master's programme or a doctoral programme at a Japanese graduate school.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "MEXT Scholarship - Research Students (Embassy Recommendation)",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-2",
+    "snapshot_id": "www-studyinjapan-go-jp-en-planning-scholarships-mext-scholarships-f3b5958b"
+   },
+   {
+    "fact": "programme:doctoral-research.programme",
+    "claim": "programme for programme:doctoral-research",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Research students | You must be under 35 years of age and be eligible for admission to a master's program or a doctoral program (first or second stage) at a Japanese graduate school.",
+    "applies_to": {
+     "note": "Research students must be under 35 and eligible for admission to a master's programme or a doctoral programme at a Japanese graduate school.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "MEXT Scholarship - Research Students (Embassy Recommendation)",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-2",
+    "snapshot_id": "www-studyinjapan-go-jp-en-planning-scholarships-mext-scholarships-f3b5958b"
+   },
+   {
+    "fact": "component:monthly-scholarship.description",
+    "claim": "description for component:monthly-scholarship",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Scholarship | ¥143,000～145,000 per month | ¥117,000 per month | ￥242,000 per month",
+    "applies_to": {
+     "note": "The scholarship for research students is ¥143,000–145,000 per month.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "MEXT Scholarship - Research Students (Embassy Recommendation)",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-3",
+    "snapshot_id": "www-studyinjapan-go-jp-en-planning-scholarships-mext-scholarships-f3b5958b"
+   },
+   {
+    "fact": "component:monthly-scholarship.conditions",
+    "claim": "conditions for component:monthly-scholarship",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Duration | [Embassy Recommendation] Irregular course: within 2 years Regular course: standard school year (when necessary, 6 months preliminary education will be added) [University Recommendation] Duration depends on each school's quota (Up to a standard school year) | Within 1 year and 6 months including Japanese language education | [Embassy Recommendation] 5 years including Japanese language training (7 years for medicine, dentistry, pharmacy and veterinary science) [University Recommendation] Up to a standard school year (Normally, there is no preliminary education) | One academic year | 4 years including Japanese language training (4 years and 6 months for merchant marine studies) | 3 years including Japanese language training | 1 year",
+    "applies_to": {
+     "note": "For embassy recommendation, an irregular course lasts within 2 years and a regular course lasts the standard school year, with 6 months of preliminary education added when necessary.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "MEXT Scholarship - Research Students (Embassy Recommendation)",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-4",
+    "snapshot_id": "www-studyinjapan-go-jp-en-planning-scholarships-mext-scholarships-f3b5958b"
+   },
+   {
+    "fact": "component:monthly-scholarship.period",
+    "claim": "period for component:monthly-scholarship",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Scholarship | ¥143,000～145,000 per month | ¥117,000 per month | ￥242,000 per month",
+    "applies_to": {
+     "note": "The scholarship amount is stated per month.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "MEXT Scholarship - Research Students (Embassy Recommendation)",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-3",
+    "snapshot_id": "www-studyinjapan-go-jp-en-planning-scholarships-mext-scholarships-f3b5958b"
+   },
+   {
+    "fact": "component:monthly-scholarship.funding_relationship",
+    "claim": "funding relationship for component:monthly-scholarship",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Scholarship | ¥143,000～145,000 per month | ¥117,000 per month | ￥242,000 per month",
+    "applies_to": {
+     "note": "The monthly payment is described as a scholarship.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "MEXT Scholarship - Research Students (Embassy Recommendation)",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-3",
+    "snapshot_id": "www-studyinjapan-go-jp-en-planning-scholarships-mext-scholarships-f3b5958b"
+   },
+   {
+    "fact": "component:tuition-exemption.description",
+    "claim": "description for component:tuition-exemption",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Tuition | Exempted",
+    "applies_to": {
+     "note": "Tuition is exempted.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "MEXT Scholarship - Research Students (Embassy Recommendation)",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-5",
+    "snapshot_id": "www-studyinjapan-go-jp-en-planning-scholarships-mext-scholarships-f3b5958b"
+   },
+   {
+    "fact": "component:tuition-exemption.funding_relationship",
+    "claim": "funding relationship for component:tuition-exemption",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Tuition | Exempted",
+    "applies_to": {
+     "note": "Tuition is exempted.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "MEXT Scholarship - Research Students (Embassy Recommendation)",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-5",
+    "snapshot_id": "www-studyinjapan-go-jp-en-planning-scholarships-mext-scholarships-f3b5958b"
+   },
+   {
+    "fact": "component:round-trip-airfare.description",
+    "claim": "description for component:round-trip-airfare",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Travel allowance | Round-trip travel expenses (airfare) provided",
+    "applies_to": {
+     "note": "Round-trip travel expenses, specifically airfare, are provided.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "MEXT Scholarship - Research Students (Embassy Recommendation)",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-6",
+    "snapshot_id": "www-studyinjapan-go-jp-en-planning-scholarships-mext-scholarships-f3b5958b"
+   },
+   {
+    "fact": "component:round-trip-airfare.coverage",
+    "claim": "coverage for component:round-trip-airfare",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Travel allowance | Round-trip travel expenses (airfare) provided",
+    "applies_to": {
+     "note": "Round-trip travel expenses, specifically airfare, are provided.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "MEXT Scholarship - Research Students (Embassy Recommendation)",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-6",
+    "snapshot_id": "www-studyinjapan-go-jp-en-planning-scholarships-mext-scholarships-f3b5958b"
+   },
+   {
+    "fact": "component:round-trip-airfare.funding_relationship",
+    "claim": "funding relationship for component:round-trip-airfare",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Travel allowance | Round-trip travel expenses (airfare) provided",
+    "applies_to": {
+     "note": "Round-trip travel expenses, specifically airfare, are provided.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "MEXT Scholarship - Research Students (Embassy Recommendation)",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-6",
+    "snapshot_id": "www-studyinjapan-go-jp-en-planning-scholarships-mext-scholarships-f3b5958b"
+   },
+   {
+    "fact": "round:embassy-recommendation.label",
+    "claim": "label for round:embassy-recommendation",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "1. Embassy recommendation",
+    "applies_to": {
+     "note": "The first application route listed is called 'Embassy recommendation'.",
+     "rounds": [
+      "embassy-recommendation"
+     ],
+     "rate_year": null,
+     "scholarship": "MEXT Scholarship - Research Students (Embassy Recommendation)",
+     "degree_level": null,
+     "application_route": "with a recommendation from a Japanese embassy or other Japanese diplomatic mission in your country",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-7",
+    "snapshot_id": "www-studyinjapan-go-jp-en-planning-scholarships-mext-scholarships-f3b5958b"
+   },
+   {
+    "fact": "round:embassy-recommendation.application_route",
+    "claim": "application route for round:embassy-recommendation",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "There are two ways to apply for a Japanese Government Scholarship: by applying to the Ministry of Education, Culture, Sports, Science and Technology (MEXT) with a recommendation from a Japanese embassy or other Japanese diplomatic mission in your country, or by applying to the MEXT with a recommendation from a Japanese university.",
+    "applies_to": {
+     "note": "One way to apply is to apply to MEXT with a recommendation from a Japanese embassy or other Japanese diplomatic mission in the applicant's country.",
+     "rounds": [
+      "embassy-recommendation"
+     ],
+     "rate_year": null,
+     "scholarship": "MEXT Scholarship - Research Students (Embassy Recommendation)",
+     "degree_level": null,
+     "application_route": "with a recommendation from a Japanese embassy or other Japanese diplomatic mission in your country",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-8",
+    "snapshot_id": "www-studyinjapan-go-jp-en-planning-scholarships-mext-scholarships-f3b5958b"
+   },
+   {
+    "fact": "rule:under-35.eligibility_restriction",
+    "claim": "eligibility restriction for rule:under-35",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Research students | You must be under 35 years of age and be eligible for admission to a master's program or a doctoral program (first or second stage) at a Japanese graduate school.",
+    "applies_to": {
+     "note": "Research students must be under 35 years of age.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "MEXT Scholarship - Research Students (Embassy Recommendation)",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-2",
+    "snapshot_id": "www-studyinjapan-go-jp-en-planning-scholarships-mext-scholarships-f3b5958b"
+   },
+   {
+    "fact": "rule:graduate-admission-eligibility.eligibility_restriction",
+    "claim": "eligibility restriction for rule:graduate-admission-eligibility",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Research students | You must be under 35 years of age and be eligible for admission to a master's program or a doctoral program (first or second stage) at a Japanese graduate school.",
+    "applies_to": {
+     "note": "Research students must be eligible for admission to a master's programme or a doctoral programme at a Japanese graduate school.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "MEXT Scholarship - Research Students (Embassy Recommendation)",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-2",
+    "snapshot_id": "www-studyinjapan-go-jp-en-planning-scholarships-mext-scholarships-f3b5958b"
+   },
+   {
+    "fact": "rule:embassy-recommendation-examinations.eligibility_restriction",
+    "claim": "eligibility restriction for rule:embassy-recommendation-examinations",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Examinations Required for Embassy Recommendation\nResearch students | Japanese and English",
+    "applies_to": {
+     "note": "For embassy recommendation, research students are required to take examinations in Japanese and English.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "MEXT Scholarship - Research Students (Embassy Recommendation)",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-9",
+    "snapshot_id": "www-studyinjapan-go-jp-en-planning-scholarships-mext-scholarships-f3b5958b"
+   }
+  ],
+  "omissions": [
+   {
+    "fact": "component:monthly-scholarship.coverage",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:monthly-scholarship.amount",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:tuition-exemption.conditions",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:tuition-exemption.coverage",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:tuition-exemption.amount",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:round-trip-airfare.conditions",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:round-trip-airfare.amount",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "round:embassy-recommendation.intake",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "round:embassy-recommendation.deadline",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   }
+  ],
+  "checked_at": "2026-12-23T12:14:11.958495Z",
+  "facts_hash": "605a6289dbf5edcdd35eeea1073120168586e624521a6846c203ab45b9539fad",
+  "content_hash": "5b1e7b30db0a45bb7db04d341651db3f61702ccd945f6a91665ec7de27926b9d",
+  "opportunity_id": "mext-scholarship-research-students-embassy-recommendation",
+  "policy_version": "s01.publication.12",
+  "snapshot_hashes": {
+   "www-studyinjapan-go-jp-en-planning-scholarships-mext-scholarships-f3b5958b": "3abacee42741d4360a6f7c47d1d2c167ffe42ac02c2b4f4bfeecd1a6b7e72003"
+  }
+ },
+ "sources": [
+  {
+   "id": "www-studyinjapan-go-jp-en-planning-scholarships-mext-scholarships-f3b5958b",
+   "url": "https://www.studyinjapan.go.jp/en/planning/scholarships/mext-scholarships/",
+   "response_status": 200,
+   "retrieved_at": "2026-12-23T12:12:10Z",
+   "parser_version": "html-text/3",
+   "text_sha256": "f3b5958b084bbf04aa148f33a8b2a614b11ba02266e2b9f90ca5e8dc76da30a8",
+   "fingerprint": "3abacee42741d4360a6f7c47d1d2c167ffe42ac02c2b4f4bfeecd1a6b7e72003"
+  }
+ ]
+}

@@ -1,0 +1,1388 @@
+{
+ "record": {
+  "id": "global-korea-scholarship-graduate-gks-g",
+  "links": {
+   "portal_url": "https://www.niied.go.kr/web/niied/contents/niiedEng/eng_gksDegree",
+   "summary_url": "https://www.niied.go.kr/web/niied/contents/niiedEng/eng_gksDegree",
+   "requirements_url": "https://www.niied.go.kr/web/niied/contents/niiedEng/eng_gksDegree"
+  },
+  "funder": "Government of Korea (NIIED)",
+  "rounds": [
+   {
+    "id": "first-round",
+    "label": "1st Round of Selection",
+    "route": "Applicants submit their applications either to Korean Embassies in their home countries or Korean universities designate by NIIED.",
+    "intake": null
+   }
+  ],
+  "summary": "The Global Korea Scholarship (GKS) graduate programme provides international students with opportunities to study at higher education institutions in Korea at master's or doctoral level. It includes one year of Korean language training followed by a two-year master's degree programme or a three-year doctoral degree programme. Applicants must hold citizenship of NIIED-designated invited countries and meet the stated age and degree requirements. Listed scholarship benefits are round-trip airfare, language training fee, tuition and a monthly allowance.",
+  "evidence": [
+   {
+    "id": "ev-1",
+    "url": "https://www.niied.go.kr/web/niied/contents/niiedEng/eng_gksDegree",
+    "passage": "Global Korea Scholarship (GKS) is designed to provide international students with opportunities to study at higher education institutions in Korea, both undergraduate and graduate level. The scholarship aims to enhance international education exchange and strengthen mutual friendship between Korea and participating countries.\nQualifications\nGraduate Program\nGraduate Program\nScholarship Period | Master's Degree | 1 year of Korean language training+2 years degree program\nDoctoral Degree | 1 year of Korean language training+3 years degree program\nQualifications | Applicants must hold citizenship of NIIED designated countries that are invited to take part in the GKS program. * Korean citizens and Koreans holding dual citizenship are not permitted to apply for this program. Applicants must be under the age of 40 as of September 1st of the inviting year. However, an academic professor who are under 45 years of age as of September 1st of the inviting year that also holds a citizenship of one of the Official Development Assistant (ODA) recipients are eligible to apply. Applicants must hold a Bachelor's or Master's degree as of July 31 of the inviting year.* Applicants who have graduated from a high school in Korea or ​have completed an undergraduate program, a master's program, or a doctoral program in Korea are not eligible to apply for the program.\nUndergraduate Program\nUndergraduate Program\nScholarship Period | Bachelor's Degree | 1 year of Korean language training+4~6 years of degree program\nAssociate Degree | 1 year of Korean language training+2~3 years of degree program\nQualifications | Applicants must hold citizenship of NIIED designated countries that are invited to take part in the GKS program. * Korean citizens and Koreans holding dual citizenship are not permitted to apply for this program. Applicants must be under the age of 25 as of March 1st of the inviting year. Applicants who have graduated from high school as of December 31 of the inviting year. (Please refer to the latest application guidelines for detailed information.) * Applicants who have graduated from a Korean high school(including international schools) or from a Korean university are not eligible to apply for the program. Applicants must have maintained the Cumulative Grade Point Average (CGPA) equivalent to or higher than 80% in their previous degree program.\nSelection Procedure\nGraduate and Undergraduate Program\n1st Round of Selection\nApplicants submit their\napplications either to\nKorean Embassies in their home\ncountries or Korean universities\ndesignate by NIIED.\nEach embassy and university\nselects the successful\ncandidates among\nthe applicants based on\nNIIED’s selection criteria.\n2st Round of Selection\nThe NIIED selection committee\nconducts the 2nd round of\nselection among candidates\nthat pass the 1st round\nof selection.\n3st Round of Selection\n(Embassy Track Applicants ONLY)\nThe applications of the 2nd\nround successful candidates\nwill be reviewed by\nthe universities for admission.\nThe candidates must\nreceive admission from\nat least one of the universities\nthey applied in order to be\nselected as GKS scholars.\n4st Round of Selection\nThe announcement of finally\nselected GKS scholars\n(3rd round successful candidates\nof embassy track and\n2nd round successful\ncandidates of university track)\nwill be made.\nScholarship Benefits\nUndergraduate/Graduate Program​\nRound-trip Airfare, Language Training Fee, Tuition, Monthly Allowance",
+    "retrieved_at": "2026-12-23T12:19:09Z"
+   },
+   {
+    "id": "ev-2",
+    "url": "https://www.niied.go.kr/web/niied/contents/niiedEng/eng_gksDegree",
+    "passage": "Scholarship Period | Master's Degree | 1 year of Korean language training+2 years degree program",
+    "retrieved_at": "2026-12-23T12:19:09Z"
+   },
+   {
+    "id": "ev-3",
+    "url": "https://www.niied.go.kr/web/niied/contents/niiedEng/eng_gksDegree",
+    "passage": "Doctoral Degree | 1 year of Korean language training+3 years degree program",
+    "retrieved_at": "2026-12-23T12:19:09Z"
+   },
+   {
+    "id": "ev-4",
+    "url": "https://www.niied.go.kr/web/niied/contents/niiedEng/eng_gksDegree",
+    "passage": "Round-trip Airfare, Language Training Fee, Tuition, Monthly Allowance",
+    "retrieved_at": "2026-12-23T12:19:09Z"
+   },
+   {
+    "id": "ev-5",
+    "url": "https://www.niied.go.kr/web/niied/contents/niiedEng/eng_gksDegree",
+    "passage": "Scholarship Period | Master's Degree | 1 year of Korean language training+2 years degree program\nDoctoral Degree | 1 year of Korean language training+3 years degree program",
+    "retrieved_at": "2026-12-23T12:19:09Z"
+   },
+   {
+    "id": "ev-6",
+    "url": "https://www.niied.go.kr/web/niied/contents/niiedEng/eng_gksDegree",
+    "passage": "1st Round of Selection",
+    "retrieved_at": "2026-12-23T12:19:09Z"
+   },
+   {
+    "id": "ev-7",
+    "url": "https://www.niied.go.kr/web/niied/contents/niiedEng/eng_gksDegree",
+    "passage": "Applicants submit their\napplications either to\nKorean Embassies in their home\ncountries or Korean universities\ndesignate by NIIED.",
+    "retrieved_at": "2026-12-23T12:19:09Z"
+   },
+   {
+    "id": "ev-8",
+    "url": "https://www.niied.go.kr/web/niied/contents/niiedEng/eng_gksDegree",
+    "passage": "Selection Procedure\nGraduate and Undergraduate Program\n1st Round of Selection",
+    "retrieved_at": "2026-12-23T12:19:09Z"
+   },
+   {
+    "id": "ev-9",
+    "url": "https://www.niied.go.kr/web/niied/contents/niiedEng/eng_gksDegree",
+    "passage": "Qualifications | Applicants must hold citizenship of NIIED designated countries that are invited to take part in the GKS program. * Korean citizens and Koreans holding dual citizenship are not permitted to apply for this program. Applicants must be under the age of 40 as of September 1st of the inviting year. However, an academic professor who are under 45 years of age as of September 1st of the inviting year that also holds a citizenship of one of the Official Development Assistant (ODA) recipients are eligible to apply. Applicants must hold a Bachelor's or Master's degree as of July 31 of the inviting year.* Applicants who have graduated from a high school in Korea or ​have completed an undergraduate program, a master's program, or a doctoral program in Korea are not eligible to apply for the program.",
+    "retrieved_at": "2026-12-23T12:19:09Z"
+   }
+  ],
+  "programmes": [
+   {
+    "id": "masters-coursework",
+    "name": "Master's degree programme",
+    "country": "KR",
+    "institution": null,
+    "degree_level": "taught_master",
+    "duration_years": 2.0,
+    "research_component": null
+   },
+   {
+    "id": "masters-research",
+    "name": "Master's degree programme",
+    "country": "KR",
+    "institution": null,
+    "degree_level": "research_master",
+    "duration_years": 2.0,
+    "research_component": null
+   },
+   {
+    "id": "doctoral",
+    "name": "Doctoral degree programme",
+    "country": "KR",
+    "institution": null,
+    "degree_level": "doctoral",
+    "duration_years": 3.0,
+    "research_component": null
+   }
+  ],
+  "scheme_name": "Global Korea Scholarship - Graduate (GKS-G)",
+  "destinations": [
+   "KR"
+  ],
+  "eligibility_rules": [
+   {
+    "id": "citizenship-designated-country",
+    "kind": "nationality",
+    "blocking": true,
+    "requirement": "Applicants must hold citizenship of NIIED designated countries that are invited to take part in the GKS program.",
+    "evidence_refs": [
+     "ev-9"
+    ]
+   },
+   {
+    "id": "korean-citizens-excluded",
+    "kind": "nationality",
+    "blocking": true,
+    "requirement": "Korean citizens and Koreans holding dual citizenship are not permitted to apply.",
+    "evidence_refs": [
+     "ev-9"
+    ]
+   },
+   {
+    "id": "age-under-40",
+    "kind": "other",
+    "blocking": true,
+    "requirement": "Applicants must be under the age of 40 as of September 1st of the inviting year.",
+    "evidence_refs": [
+     "ev-9"
+    ]
+   },
+   {
+    "id": "professor-age-exception",
+    "kind": "other",
+    "blocking": false,
+    "requirement": "Academic professors under age 45 as of September 1st of the inviting year who also hold citizenship of an Official Development Assistance (ODA) recipient country are eligible.",
+    "evidence_refs": [
+     "ev-9"
+    ]
+   },
+   {
+    "id": "degree-by-july-31",
+    "kind": "degree_status",
+    "blocking": true,
+    "requirement": "Applicants must hold a Bachelor's or Master's degree as of July 31 of the inviting year.",
+    "evidence_refs": [
+     "ev-9"
+    ]
+   },
+   {
+    "id": "korean-high-school-excluded",
+    "kind": "other",
+    "blocking": true,
+    "requirement": "Applicants who have graduated from a high school in Korea are not eligible to apply.",
+    "evidence_refs": [
+     "ev-9"
+    ]
+   },
+   {
+    "id": "korean-degree-programmes-excluded",
+    "kind": "other",
+    "blocking": true,
+    "requirement": "Applicants who have completed an undergraduate program, a master's program, or a doctoral program in Korea are not eligible to apply.",
+    "evidence_refs": [
+     "ev-9"
+    ]
+   }
+  ],
+  "last_retrieved_at": "2026-12-23T12:19:09Z",
+  "funding_components": [
+   {
+    "id": "round-trip-airfare",
+    "kind": "travel",
+    "amount": null,
+    "period": null,
+    "status": "unspecified",
+    "currency": null,
+    "conditions": [],
+    "description": "Round-trip airfare.",
+    "relationship": "grant",
+    "evidence_refs": [
+     "ev-4"
+    ]
+   },
+   {
+    "id": "language-training-fee",
+    "kind": "tuition",
+    "amount": null,
+    "period": null,
+    "status": "unspecified",
+    "currency": null,
+    "conditions": [
+     "1 year of Korean language training."
+    ],
+    "description": "Language training fee.",
+    "relationship": "tuition_reduction",
+    "evidence_refs": [
+     "ev-4",
+     "ev-5"
+    ]
+   },
+   {
+    "id": "tuition",
+    "kind": "tuition",
+    "amount": null,
+    "period": null,
+    "status": "unspecified",
+    "currency": null,
+    "conditions": [
+     "Scholarship period: 1 year of Korean language training + 2 years degree program for Master's Degree, or 1 year of Korean language training + 3 years degree program for Doctoral Degree."
+    ],
+    "description": "Tuition.",
+    "relationship": "tuition_reduction",
+    "evidence_refs": [
+     "ev-4",
+     "ev-5"
+    ]
+   },
+   {
+    "id": "monthly-allowance",
+    "kind": "living_support",
+    "amount": null,
+    "period": "Monthly",
+    "status": "unspecified",
+    "currency": null,
+    "conditions": [
+     "Scholarship period: 1 year of Korean language training + 2 years degree program for Master's Degree, or 1 year of Korean language training + 3 years degree program for Doctoral Degree."
+    ],
+    "description": "Monthly allowance.",
+    "relationship": "grant",
+    "evidence_refs": [
+     "ev-4",
+     "ev-5"
+    ]
+   }
+  ]
+ },
+ "report": {
+  "facts": {
+   "facts": [
+    {
+     "kind": "summary",
+     "state": "stated",
+     "value": "The Global Korea Scholarship (GKS) graduate programme provides international students with opportunities to study at higher education institutions in Korea at master's or doctoral level. It includes one year of Korean language training followed by a two-year master's degree programme or a three-year doctoral degree programme. Applicants must hold citizenship of NIIED-designated invited countries and meet the stated age and degree requirements. Listed scholarship benefits are round-trip airfare, language training fee, tuition and a monthly allowance.",
+     "reason": null,
+     "subject": "record",
+     "readings": [
+      {
+       "value": "The Global Korea Scholarship (GKS) graduate programme provides international students with opportunities to study at higher education institutions in Korea at master's or doctoral level. It includes one year of Korean language training followed by a two-year master's degree programme or a three-year doctoral degree programme. Applicants must hold citizenship of NIIED-designated invited countries and meet the stated age and degree requirements. Listed scholarship benefits are round-trip airfare, language training fee, tuition and a monthly allowance.",
+       "excerpt": "Global Korea Scholarship (GKS) is designed to provide international students with opportunities to study at higher education institutions in Korea, both undergraduate and graduate level. The scholarship aims to enhance international education exchange and strengthen mutual friendship between Korea and participating countries.\nQualifications\nGraduate Program\nGraduate Program\nScholarship Period | Master's Degree | 1 year of Korean language training+2 years degree program\nDoctoral Degree | 1 year of Korean language training+3 years degree program\nQualifications | Applicants must hold citizenship of NIIED designated countries that are invited to take part in the GKS program. * Korean citizens and Koreans holding dual citizenship are not permitted to apply for this program. Applicants must be under the age of 40 as of September 1st of the inviting year. However, an academic professor who are under 45 years of age as of September 1st of the inviting year that also holds a citizenship of one of the Official Development Assistant (ODA) recipients are eligible to apply. Applicants must hold a Bachelor's or Master's degree as of July 31 of the inviting year.* Applicants who have graduated from a high school in Korea or ​have completed an undergraduate program, a master's program, or a doctoral program in Korea are not eligible to apply for the program.\nUndergraduate Program\nUndergraduate Program\nScholarship Period | Bachelor's Degree | 1 year of Korean language training+4~6 years of degree program\nAssociate Degree | 1 year of Korean language training+2~3 years of degree program\nQualifications | Applicants must hold citizenship of NIIED designated countries that are invited to take part in the GKS program. * Korean citizens and Koreans holding dual citizenship are not permitted to apply for this program. Applicants must be under the age of 25 as of March 1st of the inviting year. Applicants who have graduated from high school as of December 31 of the inviting year. (Please refer to the latest application guidelines for detailed information.) * Applicants who have graduated from a Korean high school(including international schools) or from a Korean university are not eligible to apply for the program. Applicants must have maintained the Cumulative Grade Point Average (CGPA) equivalent to or higher than 80% in their previous degree program.\nSelection Procedure\nGraduate and Undergraduate Program\n1st Round of Selection\nApplicants submit their\napplications either to\nKorean Embassies in their home\ncountries or Korean universities\ndesignate by NIIED.\nEach embassy and university\nselects the successful\ncandidates among\nthe applicants based on\nNIIED’s selection criteria.\n2st Round of Selection\nThe NIIED selection committee\nconducts the 2nd round of\nselection among candidates\nthat pass the 1st round\nof selection.\n3st Round of Selection\n(Embassy Track Applicants ONLY)\nThe applications of the 2nd\nround successful candidates\nwill be reviewed by\nthe universities for admission.\nThe candidates must\nreceive admission from\nat least one of the universities\nthey applied in order to be\nselected as GKS scholars.\n4st Round of Selection\nThe announcement of finally\nselected GKS scholars\n(3rd round successful candidates\nof embassy track and\n2nd round successful\ncandidates of university track)\nwill be made.\nScholarship Benefits\nUndergraduate/Graduate Program​\nRound-trip Airfare, Language Training Fee, Tuition, Monthly Allowance",
+       "evidence_id": "ev-1",
+       "snapshot_id": "www-niied-go-kr-web-niied-contents-niied-ng-eng-gks-egree-574eecf2"
+      }
+     ]
+    },
+    {
+     "kind": "programme",
+     "state": "stated",
+     "value": "{\"name\":\"Master's degree programme\",\"degree_level\":\"taught_master\",\"institution\":null,\"country\":\"KR\",\"duration_years\":2.0,\"research_component\":null}",
+     "reason": null,
+     "subject": "programme:masters-coursework",
+     "readings": [
+      {
+       "value": "{\"name\":\"Master's degree programme\",\"degree_level\":\"taught_master\",\"institution\":null,\"country\":\"KR\",\"duration_years\":2.0,\"research_component\":null}",
+       "excerpt": "Scholarship Period | Master's Degree | 1 year of Korean language training+2 years degree program",
+       "evidence_id": "ev-2",
+       "snapshot_id": "www-niied-go-kr-web-niied-contents-niied-ng-eng-gks-egree-574eecf2"
+      }
+     ]
+    },
+    {
+     "kind": "programme",
+     "state": "stated",
+     "value": "{\"name\":\"Master's degree programme\",\"degree_level\":\"research_master\",\"institution\":null,\"country\":\"KR\",\"duration_years\":2.0,\"research_component\":null}",
+     "reason": null,
+     "subject": "programme:masters-research",
+     "readings": [
+      {
+       "value": "{\"name\":\"Master's degree programme\",\"degree_level\":\"research_master\",\"institution\":null,\"country\":\"KR\",\"duration_years\":2.0,\"research_component\":null}",
+       "excerpt": "Scholarship Period | Master's Degree | 1 year of Korean language training+2 years degree program",
+       "evidence_id": "ev-2",
+       "snapshot_id": "www-niied-go-kr-web-niied-contents-niied-ng-eng-gks-egree-574eecf2"
+      }
+     ]
+    },
+    {
+     "kind": "programme",
+     "state": "stated",
+     "value": "{\"name\":\"Doctoral degree programme\",\"degree_level\":\"doctoral\",\"institution\":null,\"country\":\"KR\",\"duration_years\":3.0,\"research_component\":null}",
+     "reason": null,
+     "subject": "programme:doctoral",
+     "readings": [
+      {
+       "value": "{\"name\":\"Doctoral degree programme\",\"degree_level\":\"doctoral\",\"institution\":null,\"country\":\"KR\",\"duration_years\":3.0,\"research_component\":null}",
+       "excerpt": "Doctoral Degree | 1 year of Korean language training+3 years degree program",
+       "evidence_id": "ev-3",
+       "snapshot_id": "www-niied-go-kr-web-niied-contents-niied-ng-eng-gks-egree-574eecf2"
+      }
+     ]
+    },
+    {
+     "kind": "description",
+     "state": "stated",
+     "value": "Round-trip airfare.",
+     "reason": null,
+     "subject": "component:round-trip-airfare",
+     "readings": [
+      {
+       "value": "Round-trip airfare.",
+       "excerpt": "Round-trip Airfare, Language Training Fee, Tuition, Monthly Allowance",
+       "evidence_id": "ev-4",
+       "snapshot_id": "www-niied-go-kr-web-niied-contents-niied-ng-eng-gks-egree-574eecf2"
+      }
+     ]
+    },
+    {
+     "kind": "conditions",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No conditions are stated for the airfare.",
+     "subject": "component:round-trip-airfare",
+     "readings": []
+    },
+    {
+     "kind": "period",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No payment period is stated.",
+     "subject": "component:round-trip-airfare",
+     "readings": []
+    },
+    {
+     "kind": "coverage",
+     "state": "unspecified",
+     "value": null,
+     "reason": "The source does not say that this cost is covered in full.",
+     "subject": "component:round-trip-airfare",
+     "readings": []
+    },
+    {
+     "kind": "amount",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No airfare amount is stated.",
+     "subject": "component:round-trip-airfare",
+     "readings": []
+    },
+    {
+     "kind": "currency",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No currency is stated.",
+     "subject": "component:round-trip-airfare",
+     "readings": []
+    },
+    {
+     "kind": "funding_relationship",
+     "state": "stated",
+     "value": "grant",
+     "reason": null,
+     "subject": "component:round-trip-airfare",
+     "readings": [
+      {
+       "value": "grant",
+       "excerpt": "Round-trip Airfare, Language Training Fee, Tuition, Monthly Allowance",
+       "evidence_id": "ev-4",
+       "snapshot_id": "www-niied-go-kr-web-niied-contents-niied-ng-eng-gks-egree-574eecf2"
+      }
+     ]
+    },
+    {
+     "kind": "rate_year",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No amount is stated.",
+     "subject": "component:round-trip-airfare",
+     "readings": []
+    },
+    {
+     "kind": "description",
+     "state": "stated",
+     "value": "Language training fee.",
+     "reason": null,
+     "subject": "component:language-training-fee",
+     "readings": [
+      {
+       "value": "Language training fee.",
+       "excerpt": "Round-trip Airfare, Language Training Fee, Tuition, Monthly Allowance",
+       "evidence_id": "ev-4",
+       "snapshot_id": "www-niied-go-kr-web-niied-contents-niied-ng-eng-gks-egree-574eecf2"
+      }
+     ]
+    },
+    {
+     "kind": "conditions",
+     "state": "stated",
+     "value": "1 year of Korean language training.",
+     "reason": null,
+     "subject": "component:language-training-fee",
+     "readings": [
+      {
+       "value": "1 year of Korean language training.",
+       "excerpt": "Scholarship Period | Master's Degree | 1 year of Korean language training+2 years degree program\nDoctoral Degree | 1 year of Korean language training+3 years degree program",
+       "evidence_id": "ev-5",
+       "snapshot_id": "www-niied-go-kr-web-niied-contents-niied-ng-eng-gks-egree-574eecf2"
+      }
+     ]
+    },
+    {
+     "kind": "period",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No payment period is stated.",
+     "subject": "component:language-training-fee",
+     "readings": []
+    },
+    {
+     "kind": "coverage",
+     "state": "unspecified",
+     "value": null,
+     "reason": "The source does not state that the full language training fee is covered.",
+     "subject": "component:language-training-fee",
+     "readings": []
+    },
+    {
+     "kind": "amount",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No fee amount is stated.",
+     "subject": "component:language-training-fee",
+     "readings": []
+    },
+    {
+     "kind": "currency",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No currency is stated.",
+     "subject": "component:language-training-fee",
+     "readings": []
+    },
+    {
+     "kind": "funding_relationship",
+     "state": "stated",
+     "value": "tuition_reduction",
+     "reason": null,
+     "subject": "component:language-training-fee",
+     "readings": [
+      {
+       "value": "tuition_reduction",
+       "excerpt": "Round-trip Airfare, Language Training Fee, Tuition, Monthly Allowance",
+       "evidence_id": "ev-4",
+       "snapshot_id": "www-niied-go-kr-web-niied-contents-niied-ng-eng-gks-egree-574eecf2"
+      }
+     ]
+    },
+    {
+     "kind": "rate_year",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No amount is stated.",
+     "subject": "component:language-training-fee",
+     "readings": []
+    },
+    {
+     "kind": "description",
+     "state": "stated",
+     "value": "Tuition.",
+     "reason": null,
+     "subject": "component:tuition",
+     "readings": [
+      {
+       "value": "Tuition.",
+       "excerpt": "Round-trip Airfare, Language Training Fee, Tuition, Monthly Allowance",
+       "evidence_id": "ev-4",
+       "snapshot_id": "www-niied-go-kr-web-niied-contents-niied-ng-eng-gks-egree-574eecf2"
+      }
+     ]
+    },
+    {
+     "kind": "conditions",
+     "state": "stated",
+     "value": "Scholarship period: 1 year of Korean language training + 2 years degree program for Master's Degree, or 1 year of Korean language training + 3 years degree program for Doctoral Degree.",
+     "reason": null,
+     "subject": "component:tuition",
+     "readings": [
+      {
+       "value": "Scholarship period: 1 year of Korean language training + 2 years degree program for Master's Degree, or 1 year of Korean language training + 3 years degree program for Doctoral Degree.",
+       "excerpt": "Scholarship Period | Master's Degree | 1 year of Korean language training+2 years degree program\nDoctoral Degree | 1 year of Korean language training+3 years degree program",
+       "evidence_id": "ev-5",
+       "snapshot_id": "www-niied-go-kr-web-niied-contents-niied-ng-eng-gks-egree-574eecf2"
+      }
+     ]
+    },
+    {
+     "kind": "period",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No payment period is stated.",
+     "subject": "component:tuition",
+     "readings": []
+    },
+    {
+     "kind": "coverage",
+     "state": "unspecified",
+     "value": null,
+     "reason": "The source names tuition but does not state that the full tuition fee is covered.",
+     "subject": "component:tuition",
+     "readings": []
+    },
+    {
+     "kind": "amount",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No tuition amount is stated.",
+     "subject": "component:tuition",
+     "readings": []
+    },
+    {
+     "kind": "currency",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No currency is stated.",
+     "subject": "component:tuition",
+     "readings": []
+    },
+    {
+     "kind": "funding_relationship",
+     "state": "stated",
+     "value": "tuition_reduction",
+     "reason": null,
+     "subject": "component:tuition",
+     "readings": [
+      {
+       "value": "tuition_reduction",
+       "excerpt": "Round-trip Airfare, Language Training Fee, Tuition, Monthly Allowance",
+       "evidence_id": "ev-4",
+       "snapshot_id": "www-niied-go-kr-web-niied-contents-niied-ng-eng-gks-egree-574eecf2"
+      }
+     ]
+    },
+    {
+     "kind": "rate_year",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No amount is stated.",
+     "subject": "component:tuition",
+     "readings": []
+    },
+    {
+     "kind": "description",
+     "state": "stated",
+     "value": "Monthly allowance.",
+     "reason": null,
+     "subject": "component:monthly-allowance",
+     "readings": [
+      {
+       "value": "Monthly allowance.",
+       "excerpt": "Round-trip Airfare, Language Training Fee, Tuition, Monthly Allowance",
+       "evidence_id": "ev-4",
+       "snapshot_id": "www-niied-go-kr-web-niied-contents-niied-ng-eng-gks-egree-574eecf2"
+      }
+     ]
+    },
+    {
+     "kind": "conditions",
+     "state": "stated",
+     "value": "Scholarship period: 1 year of Korean language training + 2 years degree program for Master's Degree, or 1 year of Korean language training + 3 years degree program for Doctoral Degree.",
+     "reason": null,
+     "subject": "component:monthly-allowance",
+     "readings": [
+      {
+       "value": "Scholarship period: 1 year of Korean language training + 2 years degree program for Master's Degree, or 1 year of Korean language training + 3 years degree program for Doctoral Degree.",
+       "excerpt": "Scholarship Period | Master's Degree | 1 year of Korean language training+2 years degree program\nDoctoral Degree | 1 year of Korean language training+3 years degree program",
+       "evidence_id": "ev-5",
+       "snapshot_id": "www-niied-go-kr-web-niied-contents-niied-ng-eng-gks-egree-574eecf2"
+      }
+     ]
+    },
+    {
+     "kind": "period",
+     "state": "stated",
+     "value": "Monthly",
+     "reason": null,
+     "subject": "component:monthly-allowance",
+     "readings": [
+      {
+       "value": "Monthly",
+       "excerpt": "Round-trip Airfare, Language Training Fee, Tuition, Monthly Allowance",
+       "evidence_id": "ev-4",
+       "snapshot_id": "www-niied-go-kr-web-niied-contents-niied-ng-eng-gks-egree-574eecf2"
+      }
+     ]
+    },
+    {
+     "kind": "coverage",
+     "state": "unspecified",
+     "value": null,
+     "reason": "The source does not say that this cost is covered in full.",
+     "subject": "component:monthly-allowance",
+     "readings": []
+    },
+    {
+     "kind": "amount",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No allowance amount is stated.",
+     "subject": "component:monthly-allowance",
+     "readings": []
+    },
+    {
+     "kind": "currency",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No currency is stated.",
+     "subject": "component:monthly-allowance",
+     "readings": []
+    },
+    {
+     "kind": "funding_relationship",
+     "state": "stated",
+     "value": "grant",
+     "reason": null,
+     "subject": "component:monthly-allowance",
+     "readings": [
+      {
+       "value": "grant",
+       "excerpt": "Round-trip Airfare, Language Training Fee, Tuition, Monthly Allowance",
+       "evidence_id": "ev-4",
+       "snapshot_id": "www-niied-go-kr-web-niied-contents-niied-ng-eng-gks-egree-574eecf2"
+      }
+     ]
+    },
+    {
+     "kind": "rate_year",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No amount is stated.",
+     "subject": "component:monthly-allowance",
+     "readings": []
+    },
+    {
+     "kind": "label",
+     "state": "stated",
+     "value": "1st Round of Selection",
+     "reason": null,
+     "subject": "round:first-round",
+     "readings": [
+      {
+       "value": "1st Round of Selection",
+       "excerpt": "1st Round of Selection",
+       "evidence_id": "ev-6",
+       "snapshot_id": "www-niied-go-kr-web-niied-contents-niied-ng-eng-gks-egree-574eecf2"
+      }
+     ]
+    },
+    {
+     "kind": "intake",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No intake period is stated.",
+     "subject": "round:first-round",
+     "readings": []
+    },
+    {
+     "kind": "application_route",
+     "state": "stated",
+     "value": "Applicants submit their applications either to Korean Embassies in their home countries or Korean universities designate by NIIED.",
+     "reason": null,
+     "subject": "round:first-round",
+     "readings": [
+      {
+       "value": "Applicants submit their applications either to Korean Embassies in their home countries or Korean universities designate by NIIED.",
+       "excerpt": "Applicants submit their\napplications either to\nKorean Embassies in their home\ncountries or Korean universities\ndesignate by NIIED.",
+       "evidence_id": "ev-7",
+       "snapshot_id": "www-niied-go-kr-web-niied-contents-niied-ng-eng-gks-egree-574eecf2"
+      }
+     ]
+    },
+    {
+     "kind": "deadline",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No deadline is stated.",
+     "subject": "round:first-round",
+     "readings": []
+    },
+    {
+     "kind": "stage",
+     "state": "stated",
+     "value": "scholarship",
+     "reason": null,
+     "subject": "round:first-round",
+     "readings": [
+      {
+       "value": "scholarship",
+       "excerpt": "Selection Procedure\nGraduate and Undergraduate Program\n1st Round of Selection",
+       "evidence_id": "ev-8",
+       "snapshot_id": "www-niied-go-kr-web-niied-contents-niied-ng-eng-gks-egree-574eecf2"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Applicants must hold citizenship of NIIED designated countries that are invited to take part in the GKS program.",
+     "reason": null,
+     "subject": "rule:citizenship-designated-country",
+     "readings": [
+      {
+       "value": "Applicants must hold citizenship of NIIED designated countries that are invited to take part in the GKS program.",
+       "excerpt": "Qualifications | Applicants must hold citizenship of NIIED designated countries that are invited to take part in the GKS program. * Korean citizens and Koreans holding dual citizenship are not permitted to apply for this program. Applicants must be under the age of 40 as of September 1st of the inviting year. However, an academic professor who are under 45 years of age as of September 1st of the inviting year that also holds a citizenship of one of the Official Development Assistant (ODA) recipients are eligible to apply. Applicants must hold a Bachelor's or Master's degree as of July 31 of the inviting year.* Applicants who have graduated from a high school in Korea or ​have completed an undergraduate program, a master's program, or a doctoral program in Korea are not eligible to apply for the program.",
+       "evidence_id": "ev-9",
+       "snapshot_id": "www-niied-go-kr-web-niied-contents-niied-ng-eng-gks-egree-574eecf2"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Korean citizens and Koreans holding dual citizenship are not permitted to apply.",
+     "reason": null,
+     "subject": "rule:korean-citizens-excluded",
+     "readings": [
+      {
+       "value": "Korean citizens and Koreans holding dual citizenship are not permitted to apply.",
+       "excerpt": "Qualifications | Applicants must hold citizenship of NIIED designated countries that are invited to take part in the GKS program. * Korean citizens and Koreans holding dual citizenship are not permitted to apply for this program. Applicants must be under the age of 40 as of September 1st of the inviting year. However, an academic professor who are under 45 years of age as of September 1st of the inviting year that also holds a citizenship of one of the Official Development Assistant (ODA) recipients are eligible to apply. Applicants must hold a Bachelor's or Master's degree as of July 31 of the inviting year.* Applicants who have graduated from a high school in Korea or ​have completed an undergraduate program, a master's program, or a doctoral program in Korea are not eligible to apply for the program.",
+       "evidence_id": "ev-9",
+       "snapshot_id": "www-niied-go-kr-web-niied-contents-niied-ng-eng-gks-egree-574eecf2"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Applicants must be under the age of 40 as of September 1st of the inviting year.",
+     "reason": null,
+     "subject": "rule:age-under-40",
+     "readings": [
+      {
+       "value": "Applicants must be under the age of 40 as of September 1st of the inviting year.",
+       "excerpt": "Qualifications | Applicants must hold citizenship of NIIED designated countries that are invited to take part in the GKS program. * Korean citizens and Koreans holding dual citizenship are not permitted to apply for this program. Applicants must be under the age of 40 as of September 1st of the inviting year. However, an academic professor who are under 45 years of age as of September 1st of the inviting year that also holds a citizenship of one of the Official Development Assistant (ODA) recipients are eligible to apply. Applicants must hold a Bachelor's or Master's degree as of July 31 of the inviting year.* Applicants who have graduated from a high school in Korea or ​have completed an undergraduate program, a master's program, or a doctoral program in Korea are not eligible to apply for the program.",
+       "evidence_id": "ev-9",
+       "snapshot_id": "www-niied-go-kr-web-niied-contents-niied-ng-eng-gks-egree-574eecf2"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Academic professors under age 45 as of September 1st of the inviting year who also hold citizenship of an Official Development Assistance (ODA) recipient country are eligible.",
+     "reason": null,
+     "subject": "rule:professor-age-exception",
+     "readings": [
+      {
+       "value": "Academic professors under age 45 as of September 1st of the inviting year who also hold citizenship of an Official Development Assistance (ODA) recipient country are eligible.",
+       "excerpt": "Qualifications | Applicants must hold citizenship of NIIED designated countries that are invited to take part in the GKS program. * Korean citizens and Koreans holding dual citizenship are not permitted to apply for this program. Applicants must be under the age of 40 as of September 1st of the inviting year. However, an academic professor who are under 45 years of age as of September 1st of the inviting year that also holds a citizenship of one of the Official Development Assistant (ODA) recipients are eligible to apply. Applicants must hold a Bachelor's or Master's degree as of July 31 of the inviting year.* Applicants who have graduated from a high school in Korea or ​have completed an undergraduate program, a master's program, or a doctoral program in Korea are not eligible to apply for the program.",
+       "evidence_id": "ev-9",
+       "snapshot_id": "www-niied-go-kr-web-niied-contents-niied-ng-eng-gks-egree-574eecf2"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Applicants must hold a Bachelor's or Master's degree as of July 31 of the inviting year.",
+     "reason": null,
+     "subject": "rule:degree-by-july-31",
+     "readings": [
+      {
+       "value": "Applicants must hold a Bachelor's or Master's degree as of July 31 of the inviting year.",
+       "excerpt": "Qualifications | Applicants must hold citizenship of NIIED designated countries that are invited to take part in the GKS program. * Korean citizens and Koreans holding dual citizenship are not permitted to apply for this program. Applicants must be under the age of 40 as of September 1st of the inviting year. However, an academic professor who are under 45 years of age as of September 1st of the inviting year that also holds a citizenship of one of the Official Development Assistant (ODA) recipients are eligible to apply. Applicants must hold a Bachelor's or Master's degree as of July 31 of the inviting year.* Applicants who have graduated from a high school in Korea or ​have completed an undergraduate program, a master's program, or a doctoral program in Korea are not eligible to apply for the program.",
+       "evidence_id": "ev-9",
+       "snapshot_id": "www-niied-go-kr-web-niied-contents-niied-ng-eng-gks-egree-574eecf2"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Applicants who have graduated from a high school in Korea are not eligible to apply.",
+     "reason": null,
+     "subject": "rule:korean-high-school-excluded",
+     "readings": [
+      {
+       "value": "Applicants who have graduated from a high school in Korea are not eligible to apply.",
+       "excerpt": "Qualifications | Applicants must hold citizenship of NIIED designated countries that are invited to take part in the GKS program. * Korean citizens and Koreans holding dual citizenship are not permitted to apply for this program. Applicants must be under the age of 40 as of September 1st of the inviting year. However, an academic professor who are under 45 years of age as of September 1st of the inviting year that also holds a citizenship of one of the Official Development Assistant (ODA) recipients are eligible to apply. Applicants must hold a Bachelor's or Master's degree as of July 31 of the inviting year.* Applicants who have graduated from a high school in Korea or ​have completed an undergraduate program, a master's program, or a doctoral program in Korea are not eligible to apply for the program.",
+       "evidence_id": "ev-9",
+       "snapshot_id": "www-niied-go-kr-web-niied-contents-niied-ng-eng-gks-egree-574eecf2"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Applicants who have completed an undergraduate program, a master's program, or a doctoral program in Korea are not eligible to apply.",
+     "reason": null,
+     "subject": "rule:korean-degree-programmes-excluded",
+     "readings": [
+      {
+       "value": "Applicants who have completed an undergraduate program, a master's program, or a doctoral program in Korea are not eligible to apply.",
+       "excerpt": "Qualifications | Applicants must hold citizenship of NIIED designated countries that are invited to take part in the GKS program. * Korean citizens and Koreans holding dual citizenship are not permitted to apply for this program. Applicants must be under the age of 40 as of September 1st of the inviting year. However, an academic professor who are under 45 years of age as of September 1st of the inviting year that also holds a citizenship of one of the Official Development Assistant (ODA) recipients are eligible to apply. Applicants must hold a Bachelor's or Master's degree as of July 31 of the inviting year.* Applicants who have graduated from a high school in Korea or ​have completed an undergraduate program, a master's program, or a doctoral program in Korea are not eligible to apply for the program.",
+       "evidence_id": "ev-9",
+       "snapshot_id": "www-niied-go-kr-web-niied-contents-niied-ng-eng-gks-egree-574eecf2"
+      }
+     ]
+    }
+   ]
+  },
+  "checks": [
+   {
+    "fact": "record.summary",
+    "claim": "summary for record",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Global Korea Scholarship (GKS) is designed to provide international students with opportunities to study at higher education institutions in Korea, both undergraduate and graduate level. The scholarship aims to enhance international education exchange and strengthen mutual friendship between Korea and participating countries.\nQualifications\nGraduate Program\nGraduate Program\nScholarship Period | Master's Degree | 1 year of Korean language training+2 years degree program\nDoctoral Degree | 1 year of Korean language training+3 years degree program\nQualifications | Applicants must hold citizenship of NIIED designated countries that are invited to take part in the GKS program. * Korean citizens and Koreans holding dual citizenship are not permitted to apply for this program. Applicants must be under the age of 40 as of September 1st of the inviting year. However, an academic professor who are under 45 years of age as of September 1st of the inviting year that also holds a citizenship of one of the Official Development Assistant (ODA) recipients are eligible to apply. Applicants must hold a Bachelor's or Master's degree as of July 31 of the inviting year.* Applicants who have graduated from a high school in Korea or ​have completed an undergraduate program, a master's program, or a doctoral program in Korea are not eligible to apply for the program.\nUndergraduate Program\nUndergraduate Program\nScholarship Period | Bachelor's Degree | 1 year of Korean language training+4~6 years of degree program\nAssociate Degree | 1 year of Korean language training+2~3 years of degree program\nQualifications | Applicants must hold citizenship of NIIED designated countries that are invited to take part in the GKS program. * Korean citizens and Koreans holding dual citizenship are not permitted to apply for this program. Applicants must be under the age of 25 as of March 1st of the inviting year. Applicants who have graduated from high school as of December 31 of the inviting year. (Please refer to the latest application guidelines for detailed information.) * Applicants who have graduated from a Korean high school(including international schools) or from a Korean university are not eligible to apply for the program. Applicants must have maintained the Cumulative Grade Point Average (CGPA) equivalent to or higher than 80% in their previous degree program.\nSelection Procedure\nGraduate and Undergraduate Program\n1st Round of Selection\nApplicants submit their\napplications either to\nKorean Embassies in their home\ncountries or Korean universities\ndesignate by NIIED.\nEach embassy and university\nselects the successful\ncandidates among\nthe applicants based on\nNIIED’s selection criteria.\n2st Round of Selection\nThe NIIED selection committee\nconducts the 2nd round of\nselection among candidates\nthat pass the 1st round\nof selection.\n3st Round of Selection\n(Embassy Track Applicants ONLY)\nThe applications of the 2nd\nround successful candidates\nwill be reviewed by\nthe universities for admission.\nThe candidates must\nreceive admission from\nat least one of the universities\nthey applied in order to be\nselected as GKS scholars.\n4st Round of Selection\nThe announcement of finally\nselected GKS scholars\n(3rd round successful candidates\nof embassy track and\n2nd round successful\ncandidates of university track)\nwill be made.\nScholarship Benefits\nUndergraduate/Graduate Program​\nRound-trip Airfare, Language Training Fee, Tuition, Monthly Allowance",
+    "applies_to": {
+     "note": "GKS gives international students the chance to study at Korean higher education institutions at undergraduate and graduate level. For the graduate programme the scholarship period is 1 year of Korean language training plus 2 years for a master's degree or plus 3 years for a doctoral degree. Applicants must hold citizenship of NIIED-designated invited countries, be under 40 as of September 1 of the",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Global Korea Scholarship - Graduate (GKS-G)",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-1",
+    "snapshot_id": "www-niied-go-kr-web-niied-contents-niied-ng-eng-gks-egree-574eecf2"
+   },
+   {
+    "fact": "programme:masters-coursework.programme",
+    "claim": "programme for programme:masters-coursework",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Scholarship Period | Master's Degree | 1 year of Korean language training+2 years degree program",
+    "applies_to": {
+     "note": "The graduate master's degree scholarship period is 1 year of Korean language training plus a 2-year degree programme.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Global Korea Scholarship - Graduate (GKS-G)",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-2",
+    "snapshot_id": "www-niied-go-kr-web-niied-contents-niied-ng-eng-gks-egree-574eecf2"
+   },
+   {
+    "fact": "programme:masters-research.programme",
+    "claim": "programme for programme:masters-research",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Scholarship Period | Master's Degree | 1 year of Korean language training+2 years degree program",
+    "applies_to": {
+     "note": "The graduate master's degree scholarship period is 1 year of Korean language training plus a 2-year degree programme. The source does not distinguish taught from research master's programmes.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Global Korea Scholarship - Graduate (GKS-G)",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-2",
+    "snapshot_id": "www-niied-go-kr-web-niied-contents-niied-ng-eng-gks-egree-574eecf2"
+   },
+   {
+    "fact": "programme:doctoral.programme",
+    "claim": "programme for programme:doctoral",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Doctoral Degree | 1 year of Korean language training+3 years degree program",
+    "applies_to": {
+     "note": "The graduate doctoral degree scholarship period is 1 year of Korean language training plus a 3-year degree programme.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Global Korea Scholarship - Graduate (GKS-G)",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-3",
+    "snapshot_id": "www-niied-go-kr-web-niied-contents-niied-ng-eng-gks-egree-574eecf2"
+   },
+   {
+    "fact": "component:round-trip-airfare.description",
+    "claim": "description for component:round-trip-airfare",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Round-trip Airfare, Language Training Fee, Tuition, Monthly Allowance",
+    "applies_to": {
+     "note": "The scholarship benefits for the undergraduate/graduate programme include round-trip airfare.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Global Korea Scholarship - Graduate (GKS-G)",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-4",
+    "snapshot_id": "www-niied-go-kr-web-niied-contents-niied-ng-eng-gks-egree-574eecf2"
+   },
+   {
+    "fact": "component:round-trip-airfare.funding_relationship",
+    "claim": "funding relationship for component:round-trip-airfare",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Round-trip Airfare, Language Training Fee, Tuition, Monthly Allowance",
+    "applies_to": {
+     "note": "Round-trip airfare is listed among the scholarship benefits, i.e. provided without repayment.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Global Korea Scholarship - Graduate (GKS-G)",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-4",
+    "snapshot_id": "www-niied-go-kr-web-niied-contents-niied-ng-eng-gks-egree-574eecf2"
+   },
+   {
+    "fact": "component:language-training-fee.description",
+    "claim": "description for component:language-training-fee",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Round-trip Airfare, Language Training Fee, Tuition, Monthly Allowance",
+    "applies_to": {
+     "note": "The scholarship benefits include a language training fee.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Global Korea Scholarship - Graduate (GKS-G)",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-4",
+    "snapshot_id": "www-niied-go-kr-web-niied-contents-niied-ng-eng-gks-egree-574eecf2"
+   },
+   {
+    "fact": "component:language-training-fee.conditions",
+    "claim": "conditions for component:language-training-fee",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Scholarship Period | Master's Degree | 1 year of Korean language training+2 years degree program\nDoctoral Degree | 1 year of Korean language training+3 years degree program",
+    "applies_to": {
+     "note": "The scholarship period for the graduate programme includes 1 year of Korean language training.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Global Korea Scholarship - Graduate (GKS-G)",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-5",
+    "snapshot_id": "www-niied-go-kr-web-niied-contents-niied-ng-eng-gks-egree-574eecf2"
+   },
+   {
+    "fact": "component:language-training-fee.funding_relationship",
+    "claim": "funding relationship for component:language-training-fee",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Round-trip Airfare, Language Training Fee, Tuition, Monthly Allowance",
+    "applies_to": {
+     "note": "The language training fee is listed among the scholarship benefits, so this cost is covered by the scholarship.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Global Korea Scholarship - Graduate (GKS-G)",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-4",
+    "snapshot_id": "www-niied-go-kr-web-niied-contents-niied-ng-eng-gks-egree-574eecf2"
+   },
+   {
+    "fact": "component:tuition.description",
+    "claim": "description for component:tuition",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Round-trip Airfare, Language Training Fee, Tuition, Monthly Allowance",
+    "applies_to": {
+     "note": "The scholarship benefits include tuition.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Global Korea Scholarship - Graduate (GKS-G)",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-4",
+    "snapshot_id": "www-niied-go-kr-web-niied-contents-niied-ng-eng-gks-egree-574eecf2"
+   },
+   {
+    "fact": "component:tuition.conditions",
+    "claim": "conditions for component:tuition",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Scholarship Period | Master's Degree | 1 year of Korean language training+2 years degree program\nDoctoral Degree | 1 year of Korean language training+3 years degree program",
+    "applies_to": {
+     "note": "The scholarship period is 1 year of Korean language training plus 2 years of degree programme for a master's degree, or 1 year of Korean language training plus 3 years of degree programme for a doctoral degree.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Global Korea Scholarship - Graduate (GKS-G)",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-5",
+    "snapshot_id": "www-niied-go-kr-web-niied-contents-niied-ng-eng-gks-egree-574eecf2"
+   },
+   {
+    "fact": "component:tuition.funding_relationship",
+    "claim": "funding relationship for component:tuition",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Round-trip Airfare, Language Training Fee, Tuition, Monthly Allowance",
+    "applies_to": {
+     "note": "Tuition is listed among the scholarship benefits, so tuition fees are covered by the scholarship.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Global Korea Scholarship - Graduate (GKS-G)",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-4",
+    "snapshot_id": "www-niied-go-kr-web-niied-contents-niied-ng-eng-gks-egree-574eecf2"
+   },
+   {
+    "fact": "component:monthly-allowance.description",
+    "claim": "description for component:monthly-allowance",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Round-trip Airfare, Language Training Fee, Tuition, Monthly Allowance",
+    "applies_to": {
+     "note": "The scholarship benefits include a monthly allowance.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Global Korea Scholarship - Graduate (GKS-G)",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-4",
+    "snapshot_id": "www-niied-go-kr-web-niied-contents-niied-ng-eng-gks-egree-574eecf2"
+   },
+   {
+    "fact": "component:monthly-allowance.conditions",
+    "claim": "conditions for component:monthly-allowance",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Scholarship Period | Master's Degree | 1 year of Korean language training+2 years degree program\nDoctoral Degree | 1 year of Korean language training+3 years degree program",
+    "applies_to": {
+     "note": "The scholarship period is 1 year of Korean language training plus 2 years of degree programme for a master's degree, or 1 year of Korean language training plus 3 years of degree programme for a doctoral degree.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Global Korea Scholarship - Graduate (GKS-G)",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-5",
+    "snapshot_id": "www-niied-go-kr-web-niied-contents-niied-ng-eng-gks-egree-574eecf2"
+   },
+   {
+    "fact": "component:monthly-allowance.period",
+    "claim": "period for component:monthly-allowance",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Round-trip Airfare, Language Training Fee, Tuition, Monthly Allowance",
+    "applies_to": {
+     "note": "The allowance is described as a monthly allowance.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Global Korea Scholarship - Graduate (GKS-G)",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-4",
+    "snapshot_id": "www-niied-go-kr-web-niied-contents-niied-ng-eng-gks-egree-574eecf2"
+   },
+   {
+    "fact": "component:monthly-allowance.funding_relationship",
+    "claim": "funding relationship for component:monthly-allowance",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Round-trip Airfare, Language Training Fee, Tuition, Monthly Allowance",
+    "applies_to": {
+     "note": "The monthly allowance is listed among the scholarship benefits, i.e. a non-repayable living stipend.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Global Korea Scholarship - Graduate (GKS-G)",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-4",
+    "snapshot_id": "www-niied-go-kr-web-niied-contents-niied-ng-eng-gks-egree-574eecf2"
+   },
+   {
+    "fact": "round:first-round.label",
+    "claim": "label for round:first-round",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "1st Round of Selection",
+    "applies_to": {
+     "note": "The selection procedure calls its first step the '1st Round of Selection'.",
+     "rounds": [
+      "first-round"
+     ],
+     "rate_year": null,
+     "scholarship": "Global Korea Scholarship - Graduate (GKS-G)",
+     "degree_level": null,
+     "application_route": "Applicants submit their applications either to Korean Embassies in their home countries or Korean universities designate by NIIED.",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-6",
+    "snapshot_id": "www-niied-go-kr-web-niied-contents-niied-ng-eng-gks-egree-574eecf2"
+   },
+   {
+    "fact": "round:first-round.application_route",
+    "claim": "application route for round:first-round",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Applicants submit their\napplications either to\nKorean Embassies in their home\ncountries or Korean universities\ndesignate by NIIED.",
+    "applies_to": {
+     "note": "In the 1st Round of Selection, applicants submit their applications either to Korean embassies in their home countries or to Korean universities designated by NIIED.",
+     "rounds": [
+      "first-round"
+     ],
+     "rate_year": null,
+     "scholarship": "Global Korea Scholarship - Graduate (GKS-G)",
+     "degree_level": null,
+     "application_route": "Applicants submit their applications either to Korean Embassies in their home countries or Korean universities designate by NIIED.",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-7",
+    "snapshot_id": "www-niied-go-kr-web-niied-contents-niied-ng-eng-gks-egree-574eecf2"
+   },
+   {
+    "fact": "round:first-round.stage",
+    "claim": "stage for round:first-round",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Selection Procedure\nGraduate and Undergraduate Program\n1st Round of Selection",
+    "applies_to": {
+     "note": "The graduate and undergraduate selection procedure begins with the 1st Round of Selection, in which applicants apply and embassies/universities select successful candidates; it is the scholarship application round.",
+     "rounds": [
+      "first-round"
+     ],
+     "rate_year": null,
+     "scholarship": "Global Korea Scholarship - Graduate (GKS-G)",
+     "degree_level": null,
+     "application_route": "Applicants submit their applications either to Korean Embassies in their home countries or Korean universities designate by NIIED.",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-8",
+    "snapshot_id": "www-niied-go-kr-web-niied-contents-niied-ng-eng-gks-egree-574eecf2"
+   },
+   {
+    "fact": "rule:citizenship-designated-country.eligibility_restriction",
+    "claim": "eligibility restriction for rule:citizenship-designated-country",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Qualifications | Applicants must hold citizenship of NIIED designated countries that are invited to take part in the GKS program. * Korean citizens and Koreans holding dual citizenship are not permitted to apply for this program. Applicants must be under the age of 40 as of September 1st of the inviting year. However, an academic professor who are under 45 years of age as of September 1st of the inviting year that also holds a citizenship of one of the Official Development Assistant (ODA) recipients are eligible to apply. Applicants must hold a Bachelor's or Master's degree as of July 31 of the inviting year.* Applicants who have graduated from a high school in Korea or ​have completed an undergraduate program, a master's program, or a doctoral program in Korea are not eligible to apply for the program.",
+    "applies_to": {
+     "note": "Applicants must hold citizenship of NIIED-designated countries that are invited to take part in the GKS programme.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Global Korea Scholarship - Graduate (GKS-G)",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-9",
+    "snapshot_id": "www-niied-go-kr-web-niied-contents-niied-ng-eng-gks-egree-574eecf2"
+   },
+   {
+    "fact": "rule:korean-citizens-excluded.eligibility_restriction",
+    "claim": "eligibility restriction for rule:korean-citizens-excluded",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Qualifications | Applicants must hold citizenship of NIIED designated countries that are invited to take part in the GKS program. * Korean citizens and Koreans holding dual citizenship are not permitted to apply for this program. Applicants must be under the age of 40 as of September 1st of the inviting year. However, an academic professor who are under 45 years of age as of September 1st of the inviting year that also holds a citizenship of one of the Official Development Assistant (ODA) recipients are eligible to apply. Applicants must hold a Bachelor's or Master's degree as of July 31 of the inviting year.* Applicants who have graduated from a high school in Korea or ​have completed an undergraduate program, a master's program, or a doctoral program in Korea are not eligible to apply for the program.",
+    "applies_to": {
+     "note": "Korean citizens and Koreans holding dual citizenship are not permitted to apply for the programme.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Global Korea Scholarship - Graduate (GKS-G)",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-9",
+    "snapshot_id": "www-niied-go-kr-web-niied-contents-niied-ng-eng-gks-egree-574eecf2"
+   },
+   {
+    "fact": "rule:age-under-40.eligibility_restriction",
+    "claim": "eligibility restriction for rule:age-under-40",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Qualifications | Applicants must hold citizenship of NIIED designated countries that are invited to take part in the GKS program. * Korean citizens and Koreans holding dual citizenship are not permitted to apply for this program. Applicants must be under the age of 40 as of September 1st of the inviting year. However, an academic professor who are under 45 years of age as of September 1st of the inviting year that also holds a citizenship of one of the Official Development Assistant (ODA) recipients are eligible to apply. Applicants must hold a Bachelor's or Master's degree as of July 31 of the inviting year.* Applicants who have graduated from a high school in Korea or ​have completed an undergraduate program, a master's program, or a doctoral program in Korea are not eligible to apply for the program.",
+    "applies_to": {
+     "note": "Applicants must be under the age of 40 as of September 1 of the inviting year.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Global Korea Scholarship - Graduate (GKS-G)",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-9",
+    "snapshot_id": "www-niied-go-kr-web-niied-contents-niied-ng-eng-gks-egree-574eecf2"
+   },
+   {
+    "fact": "rule:professor-age-exception.eligibility_restriction",
+    "claim": "eligibility restriction for rule:professor-age-exception",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Qualifications | Applicants must hold citizenship of NIIED designated countries that are invited to take part in the GKS program. * Korean citizens and Koreans holding dual citizenship are not permitted to apply for this program. Applicants must be under the age of 40 as of September 1st of the inviting year. However, an academic professor who are under 45 years of age as of September 1st of the inviting year that also holds a citizenship of one of the Official Development Assistant (ODA) recipients are eligible to apply. Applicants must hold a Bachelor's or Master's degree as of July 31 of the inviting year.* Applicants who have graduated from a high school in Korea or ​have completed an undergraduate program, a master's program, or a doctoral program in Korea are not eligible to apply for the program.",
+    "applies_to": {
+     "note": "As an exception, an academic professor under 45 years of age as of September 1 of the inviting year who also holds citizenship of an Official Development Assistance (ODA) recipient country is eligible to apply.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Global Korea Scholarship - Graduate (GKS-G)",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-9",
+    "snapshot_id": "www-niied-go-kr-web-niied-contents-niied-ng-eng-gks-egree-574eecf2"
+   },
+   {
+    "fact": "rule:degree-by-july-31.eligibility_restriction",
+    "claim": "eligibility restriction for rule:degree-by-july-31",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Qualifications | Applicants must hold citizenship of NIIED designated countries that are invited to take part in the GKS program. * Korean citizens and Koreans holding dual citizenship are not permitted to apply for this program. Applicants must be under the age of 40 as of September 1st of the inviting year. However, an academic professor who are under 45 years of age as of September 1st of the inviting year that also holds a citizenship of one of the Official Development Assistant (ODA) recipients are eligible to apply. Applicants must hold a Bachelor's or Master's degree as of July 31 of the inviting year.* Applicants who have graduated from a high school in Korea or ​have completed an undergraduate program, a master's program, or a doctoral program in Korea are not eligible to apply for the program.",
+    "applies_to": {
+     "note": "Applicants must hold a bachelor's or master's degree as of July 31 of the inviting year.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Global Korea Scholarship - Graduate (GKS-G)",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-9",
+    "snapshot_id": "www-niied-go-kr-web-niied-contents-niied-ng-eng-gks-egree-574eecf2"
+   },
+   {
+    "fact": "rule:korean-high-school-excluded.eligibility_restriction",
+    "claim": "eligibility restriction for rule:korean-high-school-excluded",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Qualifications | Applicants must hold citizenship of NIIED designated countries that are invited to take part in the GKS program. * Korean citizens and Koreans holding dual citizenship are not permitted to apply for this program. Applicants must be under the age of 40 as of September 1st of the inviting year. However, an academic professor who are under 45 years of age as of September 1st of the inviting year that also holds a citizenship of one of the Official Development Assistant (ODA) recipients are eligible to apply. Applicants must hold a Bachelor's or Master's degree as of July 31 of the inviting year.* Applicants who have graduated from a high school in Korea or ​have completed an undergraduate program, a master's program, or a doctoral program in Korea are not eligible to apply for the program.",
+    "applies_to": {
+     "note": "Applicants who have graduated from a high school in Korea are not eligible to apply.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Global Korea Scholarship - Graduate (GKS-G)",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-9",
+    "snapshot_id": "www-niied-go-kr-web-niied-contents-niied-ng-eng-gks-egree-574eecf2"
+   },
+   {
+    "fact": "rule:korean-degree-programmes-excluded.eligibility_restriction",
+    "claim": "eligibility restriction for rule:korean-degree-programmes-excluded",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Qualifications | Applicants must hold citizenship of NIIED designated countries that are invited to take part in the GKS program. * Korean citizens and Koreans holding dual citizenship are not permitted to apply for this program. Applicants must be under the age of 40 as of September 1st of the inviting year. However, an academic professor who are under 45 years of age as of September 1st of the inviting year that also holds a citizenship of one of the Official Development Assistant (ODA) recipients are eligible to apply. Applicants must hold a Bachelor's or Master's degree as of July 31 of the inviting year.* Applicants who have graduated from a high school in Korea or ​have completed an undergraduate program, a master's program, or a doctoral program in Korea are not eligible to apply for the program.",
+    "applies_to": {
+     "note": "Applicants who have completed an undergraduate programme, a master's programme or a doctoral programme in Korea are not eligible to apply.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Global Korea Scholarship - Graduate (GKS-G)",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-9",
+    "snapshot_id": "www-niied-go-kr-web-niied-contents-niied-ng-eng-gks-egree-574eecf2"
+   }
+  ],
+  "omissions": [
+   {
+    "fact": "component:round-trip-airfare.conditions",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:round-trip-airfare.coverage",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:round-trip-airfare.amount",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:language-training-fee.coverage",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:language-training-fee.amount",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:tuition.coverage",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:tuition.amount",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:monthly-allowance.coverage",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:monthly-allowance.amount",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "round:first-round.intake",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "round:first-round.deadline",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   }
+  ],
+  "checked_at": "2026-12-23T12:21:50.714544Z",
+  "facts_hash": "14df4dbd816438366864cd262a42f5efe1eaf56f7d460f0200d488485c90ae7c",
+  "content_hash": "539c9e94f845a8729af8a1bf90e16f000ad2f93fce62f460a423b982c0866595",
+  "opportunity_id": "global-korea-scholarship-graduate-gks-g",
+  "policy_version": "s01.publication.12",
+  "snapshot_hashes": {
+   "www-niied-go-kr-web-niied-contents-niied-ng-eng-gks-egree-574eecf2": "70aa168f34f14c125840d5e1c3f8f4399f41cb74b24af9deee36bdef272dcbfb"
+  }
+ },
+ "sources": [
+  {
+   "id": "www-niied-go-kr-web-niied-contents-niied-ng-eng-gks-egree-574eecf2",
+   "url": "https://www.niied.go.kr/web/niied/contents/niiedEng/eng_gksDegree",
+   "response_status": 200,
+   "retrieved_at": "2026-12-23T12:19:09Z",
+   "parser_version": "html-text/3",
+   "text_sha256": "574eecf267fd0ea22896751789ee1a2505f0b5f71743fe99d5d2a736c195e0ef",
+   "fingerprint": "70aa168f34f14c125840d5e1c3f8f4399f41cb74b24af9deee36bdef272dcbfb"
+  }
+ ]
+}

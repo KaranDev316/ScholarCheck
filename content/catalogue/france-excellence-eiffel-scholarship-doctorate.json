@@ -1,0 +1,1714 @@
+{
+ "record": {
+  "id": "france-excellence-eiffel-scholarship-doctorate",
+  "links": {
+   "portal_url": "https://www.campusfrance.org/en/the-france-excellence-eiffel-scholarship-program",
+   "summary_url": "https://www.campusfrance.org/en/the-france-excellence-eiffel-scholarship-program",
+   "requirements_url": "https://www.campusfrance.org/en/the-france-excellence-eiffel-scholarship-program"
+  },
+  "funder": "Ministry for Europe and Foreign Affairs",
+  "rounds": [
+   {
+    "id": "institution-submitted-application",
+    "label": "Institution-submitted application for the France Excellence Eiffel scholarship",
+    "route": "The institution submits your application online via the dedicated Campus France website",
+    "intake": "September 1"
+   }
+  ],
+  "summary": "The France Excellence Eiffel Scholarship Program supports foreign students in doctoral degree programs, and the source also describes a separate master's element. For the doctorate, it provides a monthly stipend of €2,000 from January 2026 plus international transportation, national transportation, insurance, housing searches, cultural activities and other services. Tuition fees are not covered.",
+  "evidence": [
+   {
+    "id": "ev-1",
+    "url": "https://www.campusfrance.org/en/the-france-excellence-eiffel-scholarship-program",
+    "passage": "Developed by the Ministry of Foreign Affairs, the France Excellence Eiffel Scholarship Program provides annual training for future foreign decision-makers in the public and private sectors in degree programs at the Master's and Doctoral levels. Applications are submitted exclusively by French higher education institutions.\nPresentation of the France Excellence Eiffel Scholarship\nProgram objectives\nThe France Excellence Eiffel scholarship program is a tool developed by the French Ministry of Foreign Affairs to assist French institutions of higher education in attracting the best foreign students to Master's and Doctoral/Phd degree programs.\nIt trains future foreign decision-makers from the private and public sectors in priority areas of study.\nAreas of Study\nThe two main disciplinary fields for the France Excellence Eiffel scholarships cover the following seven areas of study for the Master's and Doctorate elements:\nFor Science and Technology\nBiology and Health\nEcological Transition\nMathematics and Digital\nEngineering Sciences\nFor Humanities and Social Sciences\nHistory, French language and civilization\nLaw and political science\nEconomics and management\nLevels of Study\nFrench higher education institutions who submit candidates to the France Excellence Eiffel program agree to enroll them:\nin courses leading to a master's degree\nin an engineering program\nin a joint doctoral program (joint supervision of dissertation and/or dual degree), in partnership with a partner institution abroad.\nDuration of the scholarship\nMaster's level\na maximum of 12 months when enrolling in an M2\na maximum of 24 months when enrolling in an M1\na maximum of 36 months for the completion of an engineering degree\nDoctorate level\nThe France Excellence Eiffel scholarship is awarded for a period of maximum 12 to 36 months starting on September 1 of the year the scholarship is awarded.\nBenefits included\nMaster's level\nFrance Excellence Eiffel scholarship holders receive a monthly allowance of €1,200 (from January 2026), to which is added several services: International transportation, national transportation, insurance, housing searches, cultural activities, etc.\nDoctorate level\nFrance Excellence Eiffel scholarship holders receive a monthly stipend of €2,000 (from January 2026) to which is added several services:: international transportation, national transportation, insurance, housing searches, cultural activities, etc.\nFor both elements of the program, tuition fees are not covered by the France Excellence Eiffel program.",
+    "retrieved_at": "2026-12-23T12:07:38Z"
+   },
+   {
+    "id": "ev-2",
+    "url": "https://www.campusfrance.org/en/the-france-excellence-eiffel-scholarship-program",
+    "passage": "in a joint doctoral program (joint supervision of dissertation and/or dual degree), in partnership with a partner institution abroad.",
+    "retrieved_at": "2026-12-23T12:07:38Z"
+   },
+   {
+    "id": "ev-3",
+    "url": "https://www.campusfrance.org/en/the-france-excellence-eiffel-scholarship-program",
+    "passage": "France Excellence Eiffel scholarship holders receive a monthly stipend of €2,000 (from January 2026) to which is added several services:: international transportation, national transportation, insurance, housing searches, cultural activities, etc.",
+    "retrieved_at": "2026-12-23T12:07:38Z"
+   },
+   {
+    "id": "ev-4",
+    "url": "https://www.campusfrance.org/en/the-france-excellence-eiffel-scholarship-program",
+    "passage": "The France Excellence Eiffel scholarship is awarded for a period of maximum 12 to 36 months starting on September 1 of the year the scholarship is awarded.",
+    "retrieved_at": "2026-12-23T12:07:38Z"
+   },
+   {
+    "id": "ev-5",
+    "url": "https://www.campusfrance.org/en/the-france-excellence-eiffel-scholarship-program",
+    "passage": "The institution accepts and supports your application for the France Excellence Eiffel scholarship\nThe institution submits your application online via the dedicated Campus France website",
+    "retrieved_at": "2026-12-23T12:07:38Z"
+   },
+   {
+    "id": "ev-6",
+    "url": "https://www.campusfrance.org/en/the-france-excellence-eiffel-scholarship-program",
+    "passage": "The institution submits your application online via the dedicated Campus France website",
+    "retrieved_at": "2026-12-23T12:07:38Z"
+   },
+   {
+    "id": "ev-7",
+    "url": "https://www.campusfrance.org/en/the-france-excellence-eiffel-scholarship-program",
+    "passage": "Doctorate level\nThe France Excellence Eiffel scholarship is awarded for a period of maximum 12 to 36 months starting on September 1 of the year the scholarship is awarded.",
+    "retrieved_at": "2026-12-23T12:07:38Z"
+   },
+   {
+    "id": "ev-8",
+    "url": "https://www.campusfrance.org/en/the-france-excellence-eiffel-scholarship-program",
+    "passage": "The France Excellence Eiffel scholarship program is a tool developed by the French Ministry of Foreign Affairs to assist French institutions of higher education in attracting the best foreign students to Master's and Doctoral/Phd degree programs.",
+    "retrieved_at": "2026-12-23T12:07:38Z"
+   },
+   {
+    "id": "ev-9",
+    "url": "https://www.campusfrance.org/en/the-france-excellence-eiffel-scholarship-program",
+    "passage": "The two main disciplinary fields for the France Excellence Eiffel scholarships cover the following seven areas of study for the Master's and Doctorate elements:\nFor Science and Technology\nBiology and Health\nEcological Transition\nMathematics and Digital\nEngineering Sciences\nFor Humanities and Social Sciences\nHistory, French language and civilization\nLaw and political science\nEconomics and management",
+    "retrieved_at": "2026-12-23T12:07:38Z"
+   },
+   {
+    "id": "ev-10",
+    "url": "https://www.campusfrance.org/en/the-france-excellence-eiffel-scholarship-program",
+    "passage": "Developed by the Ministry of Foreign Affairs, the France Excellence Eiffel Scholarship Program provides annual training for future foreign decision-makers in the public and private sectors in degree programs at the Master's and Doctoral levels. Applications are submitted exclusively by French higher education institutions.",
+    "retrieved_at": "2026-12-23T12:07:38Z"
+   },
+   {
+    "id": "ev-11",
+    "url": "https://www.campusfrance.org/en/the-france-excellence-eiffel-scholarship-program",
+    "passage": "Applications sent directly by students or by foreign institutions will be declared ineligible.",
+    "retrieved_at": "2026-12-23T12:07:38Z"
+   }
+  ],
+  "programmes": [
+   {
+    "id": "doctoral-joint-programme",
+    "name": "Joint doctoral program (joint supervision and/or dual degree)",
+    "country": "FR",
+    "institution": null,
+    "degree_level": "doctoral",
+    "duration_years": null,
+    "research_component": true
+   }
+  ],
+  "scheme_name": "France Excellence Eiffel Scholarship - Doctorate",
+  "destinations": [
+   "FR"
+  ],
+  "eligibility_rules": [
+   {
+    "id": "doctoral-level",
+    "kind": "degree_level",
+    "blocking": true,
+    "requirement": "The award is for doctoral study.",
+    "evidence_refs": [
+     "ev-7"
+    ]
+   },
+   {
+    "id": "foreign-student",
+    "kind": "nationality",
+    "blocking": true,
+    "requirement": "Applicants must be foreign students.",
+    "evidence_refs": [
+     "ev-8"
+    ]
+   },
+   {
+    "id": "joint-doctoral-programme",
+    "kind": "degree_type",
+    "blocking": true,
+    "requirement": "Doctoral applicants must be in a joint doctoral program (joint supervision of dissertation and/or dual degree) in partnership with a partner institution abroad.",
+    "evidence_refs": [
+     "ev-2"
+    ]
+   },
+   {
+    "id": "listed-study-areas",
+    "kind": "other",
+    "blocking": true,
+    "requirement": "Study must be in one of the areas listed for the doctoral element: Science and Technology—Biology and Health, Ecological Transition, Mathematics and Digital, Engineering Sciences; Humanities and Social Sciences—History, French language and civilization, Law and political science, Economics and management.",
+    "evidence_refs": [
+     "ev-9"
+    ]
+   },
+   {
+    "id": "french-institution-submission",
+    "kind": "other",
+    "blocking": true,
+    "requirement": "Applications are submitted exclusively by French higher education institutions.",
+    "evidence_refs": [
+     "ev-10"
+    ]
+   },
+   {
+    "id": "direct-applications-ineligible",
+    "kind": "other",
+    "blocking": true,
+    "requirement": "Applications sent directly by students or by foreign institutions will be declared ineligible.",
+    "evidence_refs": [
+     "ev-11"
+    ]
+   }
+  ],
+  "last_retrieved_at": "2026-12-23T12:07:38Z",
+  "funding_components": [
+   {
+    "id": "doctoral-stipend",
+    "kind": "living_support",
+    "amount": "2000",
+    "period": "monthly",
+    "status": "specified",
+    "currency": "EUR",
+    "conditions": [
+     "The scholarship is awarded for a maximum of 12 to 36 months, starting on September 1 of the year the scholarship is awarded."
+    ],
+    "description": "Monthly stipend of €2,000 (from January 2026) for doctoral scholarship holders.",
+    "relationship": "grant",
+    "evidence_refs": [
+     "ev-3",
+     "ev-4"
+    ]
+   },
+   {
+    "id": "international-transportation",
+    "kind": "travel",
+    "amount": null,
+    "period": null,
+    "status": "unspecified",
+    "currency": null,
+    "conditions": [
+     "The scholarship is awarded for a maximum of 12 to 36 months, starting on September 1 of the year the scholarship is awarded."
+    ],
+    "description": "International transportation is included among the services added to the doctoral stipend.",
+    "relationship": "grant",
+    "evidence_refs": [
+     "ev-3",
+     "ev-4"
+    ]
+   },
+   {
+    "id": "national-transportation",
+    "kind": "travel",
+    "amount": null,
+    "period": null,
+    "status": "unspecified",
+    "currency": null,
+    "conditions": [
+     "The scholarship is awarded for a maximum of 12 to 36 months, starting on September 1 of the year the scholarship is awarded."
+    ],
+    "description": "National transportation is included among the services added to the doctoral stipend.",
+    "relationship": "grant",
+    "evidence_refs": [
+     "ev-3",
+     "ev-4"
+    ]
+   },
+   {
+    "id": "insurance",
+    "kind": "insurance",
+    "amount": null,
+    "period": null,
+    "status": "unspecified",
+    "currency": null,
+    "conditions": [
+     "The scholarship is awarded for a maximum of 12 to 36 months, starting on September 1 of the year the scholarship is awarded."
+    ],
+    "description": "Insurance is included among the services added to the doctoral stipend.",
+    "relationship": "grant",
+    "evidence_refs": [
+     "ev-3",
+     "ev-4"
+    ]
+   },
+   {
+    "id": "housing-searches",
+    "kind": "other",
+    "amount": null,
+    "period": null,
+    "status": "unspecified",
+    "currency": null,
+    "conditions": [
+     "The scholarship is awarded for a maximum of 12 to 36 months, starting on September 1 of the year the scholarship is awarded."
+    ],
+    "description": "Housing searches are included among the services added to the doctoral stipend.",
+    "relationship": "grant",
+    "evidence_refs": [
+     "ev-3",
+     "ev-4"
+    ]
+   },
+   {
+    "id": "cultural-activities",
+    "kind": "other",
+    "amount": null,
+    "period": null,
+    "status": "unspecified",
+    "currency": null,
+    "conditions": [
+     "The scholarship is awarded for a maximum of 12 to 36 months, starting on September 1 of the year the scholarship is awarded."
+    ],
+    "description": "Cultural activities are included among the services added to the doctoral stipend.",
+    "relationship": "grant",
+    "evidence_refs": [
+     "ev-3",
+     "ev-4"
+    ]
+   }
+  ]
+ },
+ "report": {
+  "facts": {
+   "facts": [
+    {
+     "kind": "summary",
+     "state": "stated",
+     "value": "The France Excellence Eiffel Scholarship Program supports foreign students in doctoral degree programs, and the source also describes a separate master's element. For the doctorate, it provides a monthly stipend of €2,000 from January 2026 plus international transportation, national transportation, insurance, housing searches, cultural activities and other services. Tuition fees are not covered.",
+     "reason": null,
+     "subject": "record",
+     "readings": [
+      {
+       "value": "The France Excellence Eiffel Scholarship Program supports foreign students in doctoral degree programs, and the source also describes a separate master's element. For the doctorate, it provides a monthly stipend of €2,000 from January 2026 plus international transportation, national transportation, insurance, housing searches, cultural activities and other services. Tuition fees are not covered.",
+       "excerpt": "Developed by the Ministry of Foreign Affairs, the France Excellence Eiffel Scholarship Program provides annual training for future foreign decision-makers in the public and private sectors in degree programs at the Master's and Doctoral levels. Applications are submitted exclusively by French higher education institutions.\nPresentation of the France Excellence Eiffel Scholarship\nProgram objectives\nThe France Excellence Eiffel scholarship program is a tool developed by the French Ministry of Foreign Affairs to assist French institutions of higher education in attracting the best foreign students to Master's and Doctoral/Phd degree programs.\nIt trains future foreign decision-makers from the private and public sectors in priority areas of study.\nAreas of Study\nThe two main disciplinary fields for the France Excellence Eiffel scholarships cover the following seven areas of study for the Master's and Doctorate elements:\nFor Science and Technology\nBiology and Health\nEcological Transition\nMathematics and Digital\nEngineering Sciences\nFor Humanities and Social Sciences\nHistory, French language and civilization\nLaw and political science\nEconomics and management\nLevels of Study\nFrench higher education institutions who submit candidates to the France Excellence Eiffel program agree to enroll them:\nin courses leading to a master's degree\nin an engineering program\nin a joint doctoral program (joint supervision of dissertation and/or dual degree), in partnership with a partner institution abroad.\nDuration of the scholarship\nMaster's level\na maximum of 12 months when enrolling in an M2\na maximum of 24 months when enrolling in an M1\na maximum of 36 months for the completion of an engineering degree\nDoctorate level\nThe France Excellence Eiffel scholarship is awarded for a period of maximum 12 to 36 months starting on September 1 of the year the scholarship is awarded.\nBenefits included\nMaster's level\nFrance Excellence Eiffel scholarship holders receive a monthly allowance of €1,200 (from January 2026), to which is added several services: International transportation, national transportation, insurance, housing searches, cultural activities, etc.\nDoctorate level\nFrance Excellence Eiffel scholarship holders receive a monthly stipend of €2,000 (from January 2026) to which is added several services:: international transportation, national transportation, insurance, housing searches, cultural activities, etc.\nFor both elements of the program, tuition fees are not covered by the France Excellence Eiffel program.",
+       "evidence_id": "ev-1",
+       "snapshot_id": "www-campusfrance-org-the-france-excellence-eiffel-scholarship-program-15cf28f7"
+      }
+     ]
+    },
+    {
+     "kind": "programme",
+     "state": "stated",
+     "value": "{\"name\":\"Joint doctoral program (joint supervision and/or dual degree)\",\"degree_level\":\"doctoral\",\"institution\":null,\"country\":\"FR\",\"duration_years\":null,\"research_component\":true}",
+     "reason": null,
+     "subject": "programme:doctoral-joint-programme",
+     "readings": [
+      {
+       "value": "{\"name\":\"Joint doctoral program (joint supervision and/or dual degree)\",\"degree_level\":\"doctoral\",\"institution\":null,\"country\":\"FR\",\"duration_years\":null,\"research_component\":true}",
+       "excerpt": "in a joint doctoral program (joint supervision of dissertation and/or dual degree), in partnership with a partner institution abroad.",
+       "evidence_id": "ev-2",
+       "snapshot_id": "www-campusfrance-org-the-france-excellence-eiffel-scholarship-program-15cf28f7"
+      }
+     ]
+    },
+    {
+     "kind": "description",
+     "state": "stated",
+     "value": "Monthly stipend of €2,000 (from January 2026) for doctoral scholarship holders.",
+     "reason": null,
+     "subject": "component:doctoral-stipend",
+     "readings": [
+      {
+       "value": "Monthly stipend of €2,000 (from January 2026) for doctoral scholarship holders.",
+       "excerpt": "France Excellence Eiffel scholarship holders receive a monthly stipend of €2,000 (from January 2026) to which is added several services:: international transportation, national transportation, insurance, housing searches, cultural activities, etc.",
+       "evidence_id": "ev-3",
+       "snapshot_id": "www-campusfrance-org-the-france-excellence-eiffel-scholarship-program-15cf28f7"
+      }
+     ]
+    },
+    {
+     "kind": "conditions",
+     "state": "stated",
+     "value": "The scholarship is awarded for a maximum of 12 to 36 months, starting on September 1 of the year the scholarship is awarded.",
+     "reason": null,
+     "subject": "component:doctoral-stipend",
+     "readings": [
+      {
+       "value": "The scholarship is awarded for a maximum of 12 to 36 months, starting on September 1 of the year the scholarship is awarded.",
+       "excerpt": "The France Excellence Eiffel scholarship is awarded for a period of maximum 12 to 36 months starting on September 1 of the year the scholarship is awarded.",
+       "evidence_id": "ev-4",
+       "snapshot_id": "www-campusfrance-org-the-france-excellence-eiffel-scholarship-program-15cf28f7"
+      }
+     ]
+    },
+    {
+     "kind": "period",
+     "state": "stated",
+     "value": "monthly",
+     "reason": null,
+     "subject": "component:doctoral-stipend",
+     "readings": [
+      {
+       "value": "monthly",
+       "excerpt": "France Excellence Eiffel scholarship holders receive a monthly stipend of €2,000 (from January 2026) to which is added several services:: international transportation, national transportation, insurance, housing searches, cultural activities, etc.",
+       "evidence_id": "ev-3",
+       "snapshot_id": "www-campusfrance-org-the-france-excellence-eiffel-scholarship-program-15cf28f7"
+      }
+     ]
+    },
+    {
+     "kind": "coverage",
+     "state": "stated",
+     "value": "living costs",
+     "reason": null,
+     "subject": "component:doctoral-stipend",
+     "readings": [
+      {
+       "value": "living costs",
+       "excerpt": "France Excellence Eiffel scholarship holders receive a monthly stipend of €2,000 (from January 2026) to which is added several services:: international transportation, national transportation, insurance, housing searches, cultural activities, etc.",
+       "evidence_id": "ev-3",
+       "snapshot_id": "www-campusfrance-org-the-france-excellence-eiffel-scholarship-program-15cf28f7"
+      }
+     ]
+    },
+    {
+     "kind": "amount",
+     "state": "stated",
+     "value": "2000",
+     "reason": null,
+     "subject": "component:doctoral-stipend",
+     "readings": [
+      {
+       "value": "2000",
+       "excerpt": "France Excellence Eiffel scholarship holders receive a monthly stipend of €2,000 (from January 2026) to which is added several services:: international transportation, national transportation, insurance, housing searches, cultural activities, etc.",
+       "evidence_id": "ev-3",
+       "snapshot_id": "www-campusfrance-org-the-france-excellence-eiffel-scholarship-program-15cf28f7"
+      }
+     ]
+    },
+    {
+     "kind": "currency",
+     "state": "stated",
+     "value": "EUR",
+     "reason": null,
+     "subject": "component:doctoral-stipend",
+     "readings": [
+      {
+       "value": "EUR",
+       "excerpt": "France Excellence Eiffel scholarship holders receive a monthly stipend of €2,000 (from January 2026) to which is added several services:: international transportation, national transportation, insurance, housing searches, cultural activities, etc.",
+       "evidence_id": "ev-3",
+       "snapshot_id": "www-campusfrance-org-the-france-excellence-eiffel-scholarship-program-15cf28f7"
+      }
+     ]
+    },
+    {
+     "kind": "funding_relationship",
+     "state": "stated",
+     "value": "grant",
+     "reason": null,
+     "subject": "component:doctoral-stipend",
+     "readings": [
+      {
+       "value": "grant",
+       "excerpt": "France Excellence Eiffel scholarship holders receive a monthly stipend of €2,000 (from January 2026) to which is added several services:: international transportation, national transportation, insurance, housing searches, cultural activities, etc.",
+       "evidence_id": "ev-3",
+       "snapshot_id": "www-campusfrance-org-the-france-excellence-eiffel-scholarship-program-15cf28f7"
+      }
+     ]
+    },
+    {
+     "kind": "rate_year",
+     "state": "stated",
+     "value": "2026",
+     "reason": null,
+     "subject": "component:doctoral-stipend",
+     "readings": [
+      {
+       "value": "2026",
+       "excerpt": "France Excellence Eiffel scholarship holders receive a monthly stipend of €2,000 (from January 2026) to which is added several services:: international transportation, national transportation, insurance, housing searches, cultural activities, etc.",
+       "evidence_id": "ev-3",
+       "snapshot_id": "www-campusfrance-org-the-france-excellence-eiffel-scholarship-program-15cf28f7"
+      }
+     ]
+    },
+    {
+     "kind": "description",
+     "state": "stated",
+     "value": "International transportation is included among the services added to the doctoral stipend.",
+     "reason": null,
+     "subject": "component:international-transportation",
+     "readings": [
+      {
+       "value": "International transportation is included among the services added to the doctoral stipend.",
+       "excerpt": "France Excellence Eiffel scholarship holders receive a monthly stipend of €2,000 (from January 2026) to which is added several services:: international transportation, national transportation, insurance, housing searches, cultural activities, etc.",
+       "evidence_id": "ev-3",
+       "snapshot_id": "www-campusfrance-org-the-france-excellence-eiffel-scholarship-program-15cf28f7"
+      }
+     ]
+    },
+    {
+     "kind": "conditions",
+     "state": "stated",
+     "value": "The scholarship is awarded for a maximum of 12 to 36 months, starting on September 1 of the year the scholarship is awarded.",
+     "reason": null,
+     "subject": "component:international-transportation",
+     "readings": [
+      {
+       "value": "The scholarship is awarded for a maximum of 12 to 36 months, starting on September 1 of the year the scholarship is awarded.",
+       "excerpt": "The France Excellence Eiffel scholarship is awarded for a period of maximum 12 to 36 months starting on September 1 of the year the scholarship is awarded.",
+       "evidence_id": "ev-4",
+       "snapshot_id": "www-campusfrance-org-the-france-excellence-eiffel-scholarship-program-15cf28f7"
+      }
+     ]
+    },
+    {
+     "kind": "period",
+     "state": "unspecified",
+     "value": null,
+     "reason": "The source does not state a payment period for this service.",
+     "subject": "component:international-transportation",
+     "readings": []
+    },
+    {
+     "kind": "coverage",
+     "state": "unspecified",
+     "value": null,
+     "reason": "The source states international transportation but does not say flights.",
+     "subject": "component:international-transportation",
+     "readings": []
+    },
+    {
+     "kind": "amount",
+     "state": "unspecified",
+     "value": null,
+     "reason": "The source does not state a monetary value or extent for this service.",
+     "subject": "component:international-transportation",
+     "readings": []
+    },
+    {
+     "kind": "currency",
+     "state": "unspecified",
+     "value": null,
+     "reason": "The source does not state a currency for this service.",
+     "subject": "component:international-transportation",
+     "readings": []
+    },
+    {
+     "kind": "funding_relationship",
+     "state": "stated",
+     "value": "grant",
+     "reason": null,
+     "subject": "component:international-transportation",
+     "readings": [
+      {
+       "value": "grant",
+       "excerpt": "France Excellence Eiffel scholarship holders receive a monthly stipend of €2,000 (from January 2026) to which is added several services:: international transportation, national transportation, insurance, housing searches, cultural activities, etc.",
+       "evidence_id": "ev-3",
+       "snapshot_id": "www-campusfrance-org-the-france-excellence-eiffel-scholarship-program-15cf28f7"
+      }
+     ]
+    },
+    {
+     "kind": "rate_year",
+     "state": "unspecified",
+     "value": null,
+     "reason": "The source does not assign a year to this service.",
+     "subject": "component:international-transportation",
+     "readings": []
+    },
+    {
+     "kind": "description",
+     "state": "stated",
+     "value": "National transportation is included among the services added to the doctoral stipend.",
+     "reason": null,
+     "subject": "component:national-transportation",
+     "readings": [
+      {
+       "value": "National transportation is included among the services added to the doctoral stipend.",
+       "excerpt": "France Excellence Eiffel scholarship holders receive a monthly stipend of €2,000 (from January 2026) to which is added several services:: international transportation, national transportation, insurance, housing searches, cultural activities, etc.",
+       "evidence_id": "ev-3",
+       "snapshot_id": "www-campusfrance-org-the-france-excellence-eiffel-scholarship-program-15cf28f7"
+      }
+     ]
+    },
+    {
+     "kind": "conditions",
+     "state": "stated",
+     "value": "The scholarship is awarded for a maximum of 12 to 36 months, starting on September 1 of the year the scholarship is awarded.",
+     "reason": null,
+     "subject": "component:national-transportation",
+     "readings": [
+      {
+       "value": "The scholarship is awarded for a maximum of 12 to 36 months, starting on September 1 of the year the scholarship is awarded.",
+       "excerpt": "The France Excellence Eiffel scholarship is awarded for a period of maximum 12 to 36 months starting on September 1 of the year the scholarship is awarded.",
+       "evidence_id": "ev-4",
+       "snapshot_id": "www-campusfrance-org-the-france-excellence-eiffel-scholarship-program-15cf28f7"
+      }
+     ]
+    },
+    {
+     "kind": "period",
+     "state": "unspecified",
+     "value": null,
+     "reason": "The source does not state a payment period for this service.",
+     "subject": "component:national-transportation",
+     "readings": []
+    },
+    {
+     "kind": "coverage",
+     "state": "unspecified",
+     "value": null,
+     "reason": "The source states national transportation but does not say flights.",
+     "subject": "component:national-transportation",
+     "readings": []
+    },
+    {
+     "kind": "amount",
+     "state": "unspecified",
+     "value": null,
+     "reason": "The source does not state a monetary value or extent for this service.",
+     "subject": "component:national-transportation",
+     "readings": []
+    },
+    {
+     "kind": "currency",
+     "state": "unspecified",
+     "value": null,
+     "reason": "The source does not state a currency for this service.",
+     "subject": "component:national-transportation",
+     "readings": []
+    },
+    {
+     "kind": "funding_relationship",
+     "state": "stated",
+     "value": "grant",
+     "reason": null,
+     "subject": "component:national-transportation",
+     "readings": [
+      {
+       "value": "grant",
+       "excerpt": "France Excellence Eiffel scholarship holders receive a monthly stipend of €2,000 (from January 2026) to which is added several services:: international transportation, national transportation, insurance, housing searches, cultural activities, etc.",
+       "evidence_id": "ev-3",
+       "snapshot_id": "www-campusfrance-org-the-france-excellence-eiffel-scholarship-program-15cf28f7"
+      }
+     ]
+    },
+    {
+     "kind": "rate_year",
+     "state": "unspecified",
+     "value": null,
+     "reason": "The source does not assign a year to this service.",
+     "subject": "component:national-transportation",
+     "readings": []
+    },
+    {
+     "kind": "description",
+     "state": "stated",
+     "value": "Insurance is included among the services added to the doctoral stipend.",
+     "reason": null,
+     "subject": "component:insurance",
+     "readings": [
+      {
+       "value": "Insurance is included among the services added to the doctoral stipend.",
+       "excerpt": "France Excellence Eiffel scholarship holders receive a monthly stipend of €2,000 (from January 2026) to which is added several services:: international transportation, national transportation, insurance, housing searches, cultural activities, etc.",
+       "evidence_id": "ev-3",
+       "snapshot_id": "www-campusfrance-org-the-france-excellence-eiffel-scholarship-program-15cf28f7"
+      }
+     ]
+    },
+    {
+     "kind": "conditions",
+     "state": "stated",
+     "value": "The scholarship is awarded for a maximum of 12 to 36 months, starting on September 1 of the year the scholarship is awarded.",
+     "reason": null,
+     "subject": "component:insurance",
+     "readings": [
+      {
+       "value": "The scholarship is awarded for a maximum of 12 to 36 months, starting on September 1 of the year the scholarship is awarded.",
+       "excerpt": "The France Excellence Eiffel scholarship is awarded for a period of maximum 12 to 36 months starting on September 1 of the year the scholarship is awarded.",
+       "evidence_id": "ev-4",
+       "snapshot_id": "www-campusfrance-org-the-france-excellence-eiffel-scholarship-program-15cf28f7"
+      }
+     ]
+    },
+    {
+     "kind": "period",
+     "state": "unspecified",
+     "value": null,
+     "reason": "The source does not state a payment period for this service.",
+     "subject": "component:insurance",
+     "readings": []
+    },
+    {
+     "kind": "coverage",
+     "state": "unspecified",
+     "value": null,
+     "reason": "The source does not label this benefit as full tuition, living costs or flights.",
+     "subject": "component:insurance",
+     "readings": []
+    },
+    {
+     "kind": "amount",
+     "state": "unspecified",
+     "value": null,
+     "reason": "The source does not state a monetary value or extent for this service.",
+     "subject": "component:insurance",
+     "readings": []
+    },
+    {
+     "kind": "currency",
+     "state": "unspecified",
+     "value": null,
+     "reason": "The source does not state a currency for this service.",
+     "subject": "component:insurance",
+     "readings": []
+    },
+    {
+     "kind": "funding_relationship",
+     "state": "stated",
+     "value": "grant",
+     "reason": null,
+     "subject": "component:insurance",
+     "readings": [
+      {
+       "value": "grant",
+       "excerpt": "France Excellence Eiffel scholarship holders receive a monthly stipend of €2,000 (from January 2026) to which is added several services:: international transportation, national transportation, insurance, housing searches, cultural activities, etc.",
+       "evidence_id": "ev-3",
+       "snapshot_id": "www-campusfrance-org-the-france-excellence-eiffel-scholarship-program-15cf28f7"
+      }
+     ]
+    },
+    {
+     "kind": "rate_year",
+     "state": "unspecified",
+     "value": null,
+     "reason": "The source does not assign a year to this service.",
+     "subject": "component:insurance",
+     "readings": []
+    },
+    {
+     "kind": "description",
+     "state": "stated",
+     "value": "Housing searches are included among the services added to the doctoral stipend.",
+     "reason": null,
+     "subject": "component:housing-searches",
+     "readings": [
+      {
+       "value": "Housing searches are included among the services added to the doctoral stipend.",
+       "excerpt": "France Excellence Eiffel scholarship holders receive a monthly stipend of €2,000 (from January 2026) to which is added several services:: international transportation, national transportation, insurance, housing searches, cultural activities, etc.",
+       "evidence_id": "ev-3",
+       "snapshot_id": "www-campusfrance-org-the-france-excellence-eiffel-scholarship-program-15cf28f7"
+      }
+     ]
+    },
+    {
+     "kind": "conditions",
+     "state": "stated",
+     "value": "The scholarship is awarded for a maximum of 12 to 36 months, starting on September 1 of the year the scholarship is awarded.",
+     "reason": null,
+     "subject": "component:housing-searches",
+     "readings": [
+      {
+       "value": "The scholarship is awarded for a maximum of 12 to 36 months, starting on September 1 of the year the scholarship is awarded.",
+       "excerpt": "The France Excellence Eiffel scholarship is awarded for a period of maximum 12 to 36 months starting on September 1 of the year the scholarship is awarded.",
+       "evidence_id": "ev-4",
+       "snapshot_id": "www-campusfrance-org-the-france-excellence-eiffel-scholarship-program-15cf28f7"
+      }
+     ]
+    },
+    {
+     "kind": "period",
+     "state": "unspecified",
+     "value": null,
+     "reason": "The source does not state a payment period for this service.",
+     "subject": "component:housing-searches",
+     "readings": []
+    },
+    {
+     "kind": "coverage",
+     "state": "unspecified",
+     "value": null,
+     "reason": "The source does not label this benefit as full tuition, living costs or flights.",
+     "subject": "component:housing-searches",
+     "readings": []
+    },
+    {
+     "kind": "amount",
+     "state": "unspecified",
+     "value": null,
+     "reason": "The source does not state a monetary value or extent for this service.",
+     "subject": "component:housing-searches",
+     "readings": []
+    },
+    {
+     "kind": "currency",
+     "state": "unspecified",
+     "value": null,
+     "reason": "The source does not state a currency for this service.",
+     "subject": "component:housing-searches",
+     "readings": []
+    },
+    {
+     "kind": "funding_relationship",
+     "state": "stated",
+     "value": "grant",
+     "reason": null,
+     "subject": "component:housing-searches",
+     "readings": [
+      {
+       "value": "grant",
+       "excerpt": "France Excellence Eiffel scholarship holders receive a monthly stipend of €2,000 (from January 2026) to which is added several services:: international transportation, national transportation, insurance, housing searches, cultural activities, etc.",
+       "evidence_id": "ev-3",
+       "snapshot_id": "www-campusfrance-org-the-france-excellence-eiffel-scholarship-program-15cf28f7"
+      }
+     ]
+    },
+    {
+     "kind": "rate_year",
+     "state": "unspecified",
+     "value": null,
+     "reason": "The source does not assign a year to this service.",
+     "subject": "component:housing-searches",
+     "readings": []
+    },
+    {
+     "kind": "description",
+     "state": "stated",
+     "value": "Cultural activities are included among the services added to the doctoral stipend.",
+     "reason": null,
+     "subject": "component:cultural-activities",
+     "readings": [
+      {
+       "value": "Cultural activities are included among the services added to the doctoral stipend.",
+       "excerpt": "France Excellence Eiffel scholarship holders receive a monthly stipend of €2,000 (from January 2026) to which is added several services:: international transportation, national transportation, insurance, housing searches, cultural activities, etc.",
+       "evidence_id": "ev-3",
+       "snapshot_id": "www-campusfrance-org-the-france-excellence-eiffel-scholarship-program-15cf28f7"
+      }
+     ]
+    },
+    {
+     "kind": "conditions",
+     "state": "stated",
+     "value": "The scholarship is awarded for a maximum of 12 to 36 months, starting on September 1 of the year the scholarship is awarded.",
+     "reason": null,
+     "subject": "component:cultural-activities",
+     "readings": [
+      {
+       "value": "The scholarship is awarded for a maximum of 12 to 36 months, starting on September 1 of the year the scholarship is awarded.",
+       "excerpt": "The France Excellence Eiffel scholarship is awarded for a period of maximum 12 to 36 months starting on September 1 of the year the scholarship is awarded.",
+       "evidence_id": "ev-4",
+       "snapshot_id": "www-campusfrance-org-the-france-excellence-eiffel-scholarship-program-15cf28f7"
+      }
+     ]
+    },
+    {
+     "kind": "period",
+     "state": "unspecified",
+     "value": null,
+     "reason": "The source does not state a payment period for this service.",
+     "subject": "component:cultural-activities",
+     "readings": []
+    },
+    {
+     "kind": "coverage",
+     "state": "unspecified",
+     "value": null,
+     "reason": "The source does not label this benefit as full tuition, living costs or flights.",
+     "subject": "component:cultural-activities",
+     "readings": []
+    },
+    {
+     "kind": "amount",
+     "state": "unspecified",
+     "value": null,
+     "reason": "The source does not state a monetary value or extent for this service.",
+     "subject": "component:cultural-activities",
+     "readings": []
+    },
+    {
+     "kind": "currency",
+     "state": "unspecified",
+     "value": null,
+     "reason": "The source does not state a currency for this service.",
+     "subject": "component:cultural-activities",
+     "readings": []
+    },
+    {
+     "kind": "funding_relationship",
+     "state": "stated",
+     "value": "grant",
+     "reason": null,
+     "subject": "component:cultural-activities",
+     "readings": [
+      {
+       "value": "grant",
+       "excerpt": "France Excellence Eiffel scholarship holders receive a monthly stipend of €2,000 (from January 2026) to which is added several services:: international transportation, national transportation, insurance, housing searches, cultural activities, etc.",
+       "evidence_id": "ev-3",
+       "snapshot_id": "www-campusfrance-org-the-france-excellence-eiffel-scholarship-program-15cf28f7"
+      }
+     ]
+    },
+    {
+     "kind": "rate_year",
+     "state": "unspecified",
+     "value": null,
+     "reason": "The source does not assign a year to this service.",
+     "subject": "component:cultural-activities",
+     "readings": []
+    },
+    {
+     "kind": "label",
+     "state": "stated",
+     "value": "Institution-submitted application for the France Excellence Eiffel scholarship",
+     "reason": null,
+     "subject": "round:institution-submitted-application",
+     "readings": [
+      {
+       "value": "Institution-submitted application for the France Excellence Eiffel scholarship",
+       "excerpt": "The institution accepts and supports your application for the France Excellence Eiffel scholarship\nThe institution submits your application online via the dedicated Campus France website",
+       "evidence_id": "ev-5",
+       "snapshot_id": "www-campusfrance-org-the-france-excellence-eiffel-scholarship-program-15cf28f7"
+      }
+     ]
+    },
+    {
+     "kind": "intake",
+     "state": "stated",
+     "value": "September 1",
+     "reason": null,
+     "subject": "round:institution-submitted-application",
+     "readings": [
+      {
+       "value": "September 1",
+       "excerpt": "The France Excellence Eiffel scholarship is awarded for a period of maximum 12 to 36 months starting on September 1 of the year the scholarship is awarded.",
+       "evidence_id": "ev-4",
+       "snapshot_id": "www-campusfrance-org-the-france-excellence-eiffel-scholarship-program-15cf28f7"
+      }
+     ]
+    },
+    {
+     "kind": "application_route",
+     "state": "stated",
+     "value": "The institution submits your application online via the dedicated Campus France website",
+     "reason": null,
+     "subject": "round:institution-submitted-application",
+     "readings": [
+      {
+       "value": "The institution submits your application online via the dedicated Campus France website",
+       "excerpt": "The institution submits your application online via the dedicated Campus France website",
+       "evidence_id": "ev-6",
+       "snapshot_id": "www-campusfrance-org-the-france-excellence-eiffel-scholarship-program-15cf28f7"
+      }
+     ]
+    },
+    {
+     "kind": "deadline",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No application deadline is stated on the page.",
+     "subject": "round:institution-submitted-application",
+     "readings": []
+    },
+    {
+     "kind": "stage",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No deadline is stated, so no deadline stage applies.",
+     "subject": "round:institution-submitted-application",
+     "readings": []
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "The award is for doctoral study.",
+     "reason": null,
+     "subject": "rule:doctoral-level",
+     "readings": [
+      {
+       "value": "The award is for doctoral study.",
+       "excerpt": "Doctorate level\nThe France Excellence Eiffel scholarship is awarded for a period of maximum 12 to 36 months starting on September 1 of the year the scholarship is awarded.",
+       "evidence_id": "ev-7",
+       "snapshot_id": "www-campusfrance-org-the-france-excellence-eiffel-scholarship-program-15cf28f7"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Applicants must be foreign students.",
+     "reason": null,
+     "subject": "rule:foreign-student",
+     "readings": [
+      {
+       "value": "Applicants must be foreign students.",
+       "excerpt": "The France Excellence Eiffel scholarship program is a tool developed by the French Ministry of Foreign Affairs to assist French institutions of higher education in attracting the best foreign students to Master's and Doctoral/Phd degree programs.",
+       "evidence_id": "ev-8",
+       "snapshot_id": "www-campusfrance-org-the-france-excellence-eiffel-scholarship-program-15cf28f7"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Doctoral applicants must be in a joint doctoral program (joint supervision of dissertation and/or dual degree) in partnership with a partner institution abroad.",
+     "reason": null,
+     "subject": "rule:joint-doctoral-programme",
+     "readings": [
+      {
+       "value": "Doctoral applicants must be in a joint doctoral program (joint supervision of dissertation and/or dual degree) in partnership with a partner institution abroad.",
+       "excerpt": "in a joint doctoral program (joint supervision of dissertation and/or dual degree), in partnership with a partner institution abroad.",
+       "evidence_id": "ev-2",
+       "snapshot_id": "www-campusfrance-org-the-france-excellence-eiffel-scholarship-program-15cf28f7"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Study must be in one of the areas listed for the doctoral element: Science and Technology—Biology and Health, Ecological Transition, Mathematics and Digital, Engineering Sciences; Humanities and Social Sciences—History, French language and civilization, Law and political science, Economics and management.",
+     "reason": null,
+     "subject": "rule:listed-study-areas",
+     "readings": [
+      {
+       "value": "Study must be in one of the areas listed for the doctoral element: Science and Technology—Biology and Health, Ecological Transition, Mathematics and Digital, Engineering Sciences; Humanities and Social Sciences—History, French language and civilization, Law and political science, Economics and management.",
+       "excerpt": "The two main disciplinary fields for the France Excellence Eiffel scholarships cover the following seven areas of study for the Master's and Doctorate elements:\nFor Science and Technology\nBiology and Health\nEcological Transition\nMathematics and Digital\nEngineering Sciences\nFor Humanities and Social Sciences\nHistory, French language and civilization\nLaw and political science\nEconomics and management",
+       "evidence_id": "ev-9",
+       "snapshot_id": "www-campusfrance-org-the-france-excellence-eiffel-scholarship-program-15cf28f7"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Applications are submitted exclusively by French higher education institutions.",
+     "reason": null,
+     "subject": "rule:french-institution-submission",
+     "readings": [
+      {
+       "value": "Applications are submitted exclusively by French higher education institutions.",
+       "excerpt": "Developed by the Ministry of Foreign Affairs, the France Excellence Eiffel Scholarship Program provides annual training for future foreign decision-makers in the public and private sectors in degree programs at the Master's and Doctoral levels. Applications are submitted exclusively by French higher education institutions.",
+       "evidence_id": "ev-10",
+       "snapshot_id": "www-campusfrance-org-the-france-excellence-eiffel-scholarship-program-15cf28f7"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Applications sent directly by students or by foreign institutions will be declared ineligible.",
+     "reason": null,
+     "subject": "rule:direct-applications-ineligible",
+     "readings": [
+      {
+       "value": "Applications sent directly by students or by foreign institutions will be declared ineligible.",
+       "excerpt": "Applications sent directly by students or by foreign institutions will be declared ineligible.",
+       "evidence_id": "ev-11",
+       "snapshot_id": "www-campusfrance-org-the-france-excellence-eiffel-scholarship-program-15cf28f7"
+      }
+     ]
+    }
+   ]
+  },
+  "checks": [
+   {
+    "fact": "record.summary",
+    "claim": "summary for record",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Developed by the Ministry of Foreign Affairs, the France Excellence Eiffel Scholarship Program provides annual training for future foreign decision-makers in the public and private sectors in degree programs at the Master's and Doctoral levels. Applications are submitted exclusively by French higher education institutions.\nPresentation of the France Excellence Eiffel Scholarship\nProgram objectives\nThe France Excellence Eiffel scholarship program is a tool developed by the French Ministry of Foreign Affairs to assist French institutions of higher education in attracting the best foreign students to Master's and Doctoral/Phd degree programs.\nIt trains future foreign decision-makers from the private and public sectors in priority areas of study.\nAreas of Study\nThe two main disciplinary fields for the France Excellence Eiffel scholarships cover the following seven areas of study for the Master's and Doctorate elements:\nFor Science and Technology\nBiology and Health\nEcological Transition\nMathematics and Digital\nEngineering Sciences\nFor Humanities and Social Sciences\nHistory, French language and civilization\nLaw and political science\nEconomics and management\nLevels of Study\nFrench higher education institutions who submit candidates to the France Excellence Eiffel program agree to enroll them:\nin courses leading to a master's degree\nin an engineering program\nin a joint doctoral program (joint supervision of dissertation and/or dual degree), in partnership with a partner institution abroad.\nDuration of the scholarship\nMaster's level\na maximum of 12 months when enrolling in an M2\na maximum of 24 months when enrolling in an M1\na maximum of 36 months for the completion of an engineering degree\nDoctorate level\nThe France Excellence Eiffel scholarship is awarded for a period of maximum 12 to 36 months starting on September 1 of the year the scholarship is awarded.\nBenefits included\nMaster's level\nFrance Excellence Eiffel scholarship holders receive a monthly allowance of €1,200 (from January 2026), to which is added several services: International transportation, national transportation, insurance, housing searches, cultural activities, etc.\nDoctorate level\nFrance Excellence Eiffel scholarship holders receive a monthly stipend of €2,000 (from January 2026) to which is added several services:: international transportation, national transportation, insurance, housing searches, cultural activities, etc.\nFor both elements of the program, tuition fees are not covered by the France Excellence Eiffel program.",
+    "applies_to": {
+     "note": "The programme concerns Master's and Doctoral/PhD students, including foreign students. At doctorate level, scholarship holders receive a monthly stipend of €2,000 from January 2026, plus international transportation, national transportation, insurance, housing searches, cultural activities and similar services. Tuition fees are not covered for either element.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "France Excellence Eiffel Scholarship - Doctorate",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-1",
+    "snapshot_id": "www-campusfrance-org-the-france-excellence-eiffel-scholarship-program-15cf28f7"
+   },
+   {
+    "fact": "programme:doctoral-joint-programme.programme",
+    "claim": "programme for programme:doctoral-joint-programme",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "in a joint doctoral program (joint supervision of dissertation and/or dual degree), in partnership with a partner institution abroad.",
+    "applies_to": {
+     "note": "The doctoral route is a joint doctoral programme involving joint supervision of a dissertation and/or a dual degree, in partnership with an institution abroad; the context is French higher education.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "France Excellence Eiffel Scholarship - Doctorate",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-2",
+    "snapshot_id": "www-campusfrance-org-the-france-excellence-eiffel-scholarship-program-15cf28f7"
+   },
+   {
+    "fact": "component:doctoral-stipend.description",
+    "claim": "description for component:doctoral-stipend",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "France Excellence Eiffel scholarship holders receive a monthly stipend of €2,000 (from January 2026) to which is added several services:: international transportation, national transportation, insurance, housing searches, cultural activities, etc.",
+    "applies_to": {
+     "note": "Doctoral scholarship holders receive a monthly stipend of €2,000, effective from January 2026.",
+     "rounds": [],
+     "rate_year": "2026",
+     "scholarship": "France Excellence Eiffel Scholarship - Doctorate",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-3",
+    "snapshot_id": "www-campusfrance-org-the-france-excellence-eiffel-scholarship-program-15cf28f7"
+   },
+   {
+    "fact": "component:doctoral-stipend.conditions",
+    "claim": "conditions for component:doctoral-stipend",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "The France Excellence Eiffel scholarship is awarded for a period of maximum 12 to 36 months starting on September 1 of the year the scholarship is awarded.",
+    "applies_to": {
+     "note": "The doctoral scholarship is awarded for a maximum period of 12 to 36 months, beginning on September 1 of the award year.",
+     "rounds": [],
+     "rate_year": "2026",
+     "scholarship": "France Excellence Eiffel Scholarship - Doctorate",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-4",
+    "snapshot_id": "www-campusfrance-org-the-france-excellence-eiffel-scholarship-program-15cf28f7"
+   },
+   {
+    "fact": "component:doctoral-stipend.period",
+    "claim": "period for component:doctoral-stipend",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "France Excellence Eiffel scholarship holders receive a monthly stipend of €2,000 (from January 2026) to which is added several services:: international transportation, national transportation, insurance, housing searches, cultural activities, etc.",
+    "applies_to": {
+     "note": "The doctoral stipend is monthly.",
+     "rounds": [],
+     "rate_year": "2026",
+     "scholarship": "France Excellence Eiffel Scholarship - Doctorate",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-3",
+    "snapshot_id": "www-campusfrance-org-the-france-excellence-eiffel-scholarship-program-15cf28f7"
+   },
+   {
+    "fact": "component:doctoral-stipend.coverage",
+    "claim": "coverage for component:doctoral-stipend",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "France Excellence Eiffel scholarship holders receive a monthly stipend of €2,000 (from January 2026) to which is added several services:: international transportation, national transportation, insurance, housing searches, cultural activities, etc.",
+    "applies_to": {
+     "note": "The doctoral award includes a monthly stipend, which is living support.",
+     "rounds": [],
+     "rate_year": "2026",
+     "scholarship": "France Excellence Eiffel Scholarship - Doctorate",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-3",
+    "snapshot_id": "www-campusfrance-org-the-france-excellence-eiffel-scholarship-program-15cf28f7"
+   },
+   {
+    "fact": "component:doctoral-stipend.amount",
+    "claim": "amount for component:doctoral-stipend",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "France Excellence Eiffel scholarship holders receive a monthly stipend of €2,000 (from January 2026) to which is added several services:: international transportation, national transportation, insurance, housing searches, cultural activities, etc.",
+    "applies_to": {
+     "note": "The monthly doctoral stipend is €2,000.",
+     "rounds": [],
+     "rate_year": "2026",
+     "scholarship": "France Excellence Eiffel Scholarship - Doctorate",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-3",
+    "snapshot_id": "www-campusfrance-org-the-france-excellence-eiffel-scholarship-program-15cf28f7"
+   },
+   {
+    "fact": "component:doctoral-stipend.currency",
+    "claim": "currency for component:doctoral-stipend",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "France Excellence Eiffel scholarship holders receive a monthly stipend of €2,000 (from January 2026) to which is added several services:: international transportation, national transportation, insurance, housing searches, cultural activities, etc.",
+    "applies_to": {
+     "note": "The stipend is denominated in euros (€).",
+     "rounds": [],
+     "rate_year": "2026",
+     "scholarship": "France Excellence Eiffel Scholarship - Doctorate",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-3",
+    "snapshot_id": "www-campusfrance-org-the-france-excellence-eiffel-scholarship-program-15cf28f7"
+   },
+   {
+    "fact": "component:doctoral-stipend.funding_relationship",
+    "claim": "funding relationship for component:doctoral-stipend",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "France Excellence Eiffel scholarship holders receive a monthly stipend of €2,000 (from January 2026) to which is added several services:: international transportation, national transportation, insurance, housing searches, cultural activities, etc.",
+    "applies_to": {
+     "note": "The stipend is paid to scholarship holders as non-repayable scholarship support.",
+     "rounds": [],
+     "rate_year": "2026",
+     "scholarship": "France Excellence Eiffel Scholarship - Doctorate",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-3",
+    "snapshot_id": "www-campusfrance-org-the-france-excellence-eiffel-scholarship-program-15cf28f7"
+   },
+   {
+    "fact": "component:doctoral-stipend.rate_year",
+    "claim": "rate year for component:doctoral-stipend",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "France Excellence Eiffel scholarship holders receive a monthly stipend of €2,000 (from January 2026) to which is added several services:: international transportation, national transportation, insurance, housing searches, cultural activities, etc.",
+    "applies_to": {
+     "note": "The €2,000 monthly stipend is stated to apply from January 2026.",
+     "rounds": [],
+     "rate_year": "2026",
+     "scholarship": "France Excellence Eiffel Scholarship - Doctorate",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-3",
+    "snapshot_id": "www-campusfrance-org-the-france-excellence-eiffel-scholarship-program-15cf28f7"
+   },
+   {
+    "fact": "component:international-transportation.description",
+    "claim": "description for component:international-transportation",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "France Excellence Eiffel scholarship holders receive a monthly stipend of €2,000 (from January 2026) to which is added several services:: international transportation, national transportation, insurance, housing searches, cultural activities, etc.",
+    "applies_to": {
+     "note": "International transportation is one of the services added to the doctoral stipend.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "France Excellence Eiffel Scholarship - Doctorate",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-3",
+    "snapshot_id": "www-campusfrance-org-the-france-excellence-eiffel-scholarship-program-15cf28f7"
+   },
+   {
+    "fact": "component:international-transportation.conditions",
+    "claim": "conditions for component:international-transportation",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "The France Excellence Eiffel scholarship is awarded for a period of maximum 12 to 36 months starting on September 1 of the year the scholarship is awarded.",
+    "applies_to": {
+     "note": "The scholarship is awarded for a maximum of 12 to 36 months, starting on September 1 of the year of award.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "France Excellence Eiffel Scholarship - Doctorate",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-4",
+    "snapshot_id": "www-campusfrance-org-the-france-excellence-eiffel-scholarship-program-15cf28f7"
+   },
+   {
+    "fact": "component:international-transportation.funding_relationship",
+    "claim": "funding relationship for component:international-transportation",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "France Excellence Eiffel scholarship holders receive a monthly stipend of €2,000 (from January 2026) to which is added several services:: international transportation, national transportation, insurance, housing searches, cultural activities, etc.",
+    "applies_to": {
+     "note": "International transportation is provided as part of the non-repayable scholarship package.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "France Excellence Eiffel Scholarship - Doctorate",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-3",
+    "snapshot_id": "www-campusfrance-org-the-france-excellence-eiffel-scholarship-program-15cf28f7"
+   },
+   {
+    "fact": "component:national-transportation.description",
+    "claim": "description for component:national-transportation",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "France Excellence Eiffel scholarship holders receive a monthly stipend of €2,000 (from January 2026) to which is added several services:: international transportation, national transportation, insurance, housing searches, cultural activities, etc.",
+    "applies_to": {
+     "note": "National transportation is one of the services added to the doctoral stipend.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "France Excellence Eiffel Scholarship - Doctorate",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-3",
+    "snapshot_id": "www-campusfrance-org-the-france-excellence-eiffel-scholarship-program-15cf28f7"
+   },
+   {
+    "fact": "component:national-transportation.conditions",
+    "claim": "conditions for component:national-transportation",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "The France Excellence Eiffel scholarship is awarded for a period of maximum 12 to 36 months starting on September 1 of the year the scholarship is awarded.",
+    "applies_to": {
+     "note": "The scholarship is awarded for a maximum of 12 to 36 months, starting on September 1 of the year of award.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "France Excellence Eiffel Scholarship - Doctorate",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-4",
+    "snapshot_id": "www-campusfrance-org-the-france-excellence-eiffel-scholarship-program-15cf28f7"
+   },
+   {
+    "fact": "component:national-transportation.funding_relationship",
+    "claim": "funding relationship for component:national-transportation",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "France Excellence Eiffel scholarship holders receive a monthly stipend of €2,000 (from January 2026) to which is added several services:: international transportation, national transportation, insurance, housing searches, cultural activities, etc.",
+    "applies_to": {
+     "note": "National transportation is provided as part of the non-repayable scholarship package.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "France Excellence Eiffel Scholarship - Doctorate",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-3",
+    "snapshot_id": "www-campusfrance-org-the-france-excellence-eiffel-scholarship-program-15cf28f7"
+   },
+   {
+    "fact": "component:insurance.description",
+    "claim": "description for component:insurance",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "France Excellence Eiffel scholarship holders receive a monthly stipend of €2,000 (from January 2026) to which is added several services:: international transportation, national transportation, insurance, housing searches, cultural activities, etc.",
+    "applies_to": {
+     "note": "Insurance is one of the services added to the doctoral stipend.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "France Excellence Eiffel Scholarship - Doctorate",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-3",
+    "snapshot_id": "www-campusfrance-org-the-france-excellence-eiffel-scholarship-program-15cf28f7"
+   },
+   {
+    "fact": "component:insurance.conditions",
+    "claim": "conditions for component:insurance",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "The France Excellence Eiffel scholarship is awarded for a period of maximum 12 to 36 months starting on September 1 of the year the scholarship is awarded.",
+    "applies_to": {
+     "note": "The scholarship is awarded for a maximum of 12 to 36 months, starting on September 1 of the year of award.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "France Excellence Eiffel Scholarship - Doctorate",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-4",
+    "snapshot_id": "www-campusfrance-org-the-france-excellence-eiffel-scholarship-program-15cf28f7"
+   },
+   {
+    "fact": "component:insurance.funding_relationship",
+    "claim": "funding relationship for component:insurance",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "France Excellence Eiffel scholarship holders receive a monthly stipend of €2,000 (from January 2026) to which is added several services:: international transportation, national transportation, insurance, housing searches, cultural activities, etc.",
+    "applies_to": {
+     "note": "Insurance is provided as part of the non-repayable scholarship package.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "France Excellence Eiffel Scholarship - Doctorate",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-3",
+    "snapshot_id": "www-campusfrance-org-the-france-excellence-eiffel-scholarship-program-15cf28f7"
+   },
+   {
+    "fact": "component:housing-searches.description",
+    "claim": "description for component:housing-searches",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "France Excellence Eiffel scholarship holders receive a monthly stipend of €2,000 (from January 2026) to which is added several services:: international transportation, national transportation, insurance, housing searches, cultural activities, etc.",
+    "applies_to": {
+     "note": "Housing searches are among the services added to the doctoral stipend.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "France Excellence Eiffel Scholarship - Doctorate",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-3",
+    "snapshot_id": "www-campusfrance-org-the-france-excellence-eiffel-scholarship-program-15cf28f7"
+   },
+   {
+    "fact": "component:housing-searches.conditions",
+    "claim": "conditions for component:housing-searches",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "The France Excellence Eiffel scholarship is awarded for a period of maximum 12 to 36 months starting on September 1 of the year the scholarship is awarded.",
+    "applies_to": {
+     "note": "The scholarship is awarded for a maximum of 12 to 36 months, starting on September 1 of the year of award.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "France Excellence Eiffel Scholarship - Doctorate",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-4",
+    "snapshot_id": "www-campusfrance-org-the-france-excellence-eiffel-scholarship-program-15cf28f7"
+   },
+   {
+    "fact": "component:housing-searches.funding_relationship",
+    "claim": "funding relationship for component:housing-searches",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "France Excellence Eiffel scholarship holders receive a monthly stipend of €2,000 (from January 2026) to which is added several services:: international transportation, national transportation, insurance, housing searches, cultural activities, etc.",
+    "applies_to": {
+     "note": "Housing-search support is provided as part of the non-repayable scholarship package.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "France Excellence Eiffel Scholarship - Doctorate",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-3",
+    "snapshot_id": "www-campusfrance-org-the-france-excellence-eiffel-scholarship-program-15cf28f7"
+   },
+   {
+    "fact": "component:cultural-activities.description",
+    "claim": "description for component:cultural-activities",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "France Excellence Eiffel scholarship holders receive a monthly stipend of €2,000 (from January 2026) to which is added several services:: international transportation, national transportation, insurance, housing searches, cultural activities, etc.",
+    "applies_to": {
+     "note": "Cultural activities are among the services added to the doctoral stipend.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "France Excellence Eiffel Scholarship - Doctorate",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-3",
+    "snapshot_id": "www-campusfrance-org-the-france-excellence-eiffel-scholarship-program-15cf28f7"
+   },
+   {
+    "fact": "component:cultural-activities.conditions",
+    "claim": "conditions for component:cultural-activities",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "The France Excellence Eiffel scholarship is awarded for a period of maximum 12 to 36 months starting on September 1 of the year the scholarship is awarded.",
+    "applies_to": {
+     "note": "The scholarship is awarded for a maximum of 12 to 36 months, starting on September 1 of the year of award.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "France Excellence Eiffel Scholarship - Doctorate",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-4",
+    "snapshot_id": "www-campusfrance-org-the-france-excellence-eiffel-scholarship-program-15cf28f7"
+   },
+   {
+    "fact": "component:cultural-activities.funding_relationship",
+    "claim": "funding relationship for component:cultural-activities",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "France Excellence Eiffel scholarship holders receive a monthly stipend of €2,000 (from January 2026) to which is added several services:: international transportation, national transportation, insurance, housing searches, cultural activities, etc.",
+    "applies_to": {
+     "note": "Cultural activities are provided as part of the non-repayable scholarship package.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "France Excellence Eiffel Scholarship - Doctorate",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-3",
+    "snapshot_id": "www-campusfrance-org-the-france-excellence-eiffel-scholarship-program-15cf28f7"
+   },
+   {
+    "fact": "round:institution-submitted-application.label",
+    "claim": "label for round:institution-submitted-application",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "The institution accepts and supports your application for the France Excellence Eiffel scholarship\nThe institution submits your application online via the dedicated Campus France website",
+    "applies_to": {
+     "note": "The second step is that the host institution accepts and supports the application, then submits it for the Eiffel scholarship.",
+     "rounds": [
+      "institution-submitted-application"
+     ],
+     "rate_year": null,
+     "scholarship": "France Excellence Eiffel Scholarship - Doctorate",
+     "degree_level": null,
+     "application_route": "The institution submits your application online via the dedicated Campus France website",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-5",
+    "snapshot_id": "www-campusfrance-org-the-france-excellence-eiffel-scholarship-program-15cf28f7"
+   },
+   {
+    "fact": "round:institution-submitted-application.intake",
+    "claim": "intake for round:institution-submitted-application",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "The France Excellence Eiffel scholarship is awarded for a period of maximum 12 to 36 months starting on September 1 of the year the scholarship is awarded.",
+    "applies_to": {
+     "note": "The award period starts on September 1 of the year in which the scholarship is awarded.",
+     "rounds": [
+      "institution-submitted-application"
+     ],
+     "rate_year": null,
+     "scholarship": "France Excellence Eiffel Scholarship - Doctorate",
+     "degree_level": null,
+     "application_route": "The institution submits your application online via the dedicated Campus France website",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-4",
+    "snapshot_id": "www-campusfrance-org-the-france-excellence-eiffel-scholarship-program-15cf28f7"
+   },
+   {
+    "fact": "round:institution-submitted-application.application_route",
+    "claim": "application route for round:institution-submitted-application",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "The institution submits your application online via the dedicated Campus France website",
+    "applies_to": {
+     "note": "The institution submits the application online through the dedicated Campus France website.",
+     "rounds": [
+      "institution-submitted-application"
+     ],
+     "rate_year": null,
+     "scholarship": "France Excellence Eiffel Scholarship - Doctorate",
+     "degree_level": null,
+     "application_route": "The institution submits your application online via the dedicated Campus France website",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-6",
+    "snapshot_id": "www-campusfrance-org-the-france-excellence-eiffel-scholarship-program-15cf28f7"
+   },
+   {
+    "fact": "rule:doctoral-level.eligibility_restriction",
+    "claim": "eligibility restriction for rule:doctoral-level",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Doctorate level\nThe France Excellence Eiffel scholarship is awarded for a period of maximum 12 to 36 months starting on September 1 of the year the scholarship is awarded.",
+    "applies_to": {
+     "note": "The quoted section is about the doctorate level and its scholarship period.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "France Excellence Eiffel Scholarship - Doctorate",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-7",
+    "snapshot_id": "www-campusfrance-org-the-france-excellence-eiffel-scholarship-program-15cf28f7"
+   },
+   {
+    "fact": "rule:foreign-student.eligibility_restriction",
+    "claim": "eligibility restriction for rule:foreign-student",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "The France Excellence Eiffel scholarship program is a tool developed by the French Ministry of Foreign Affairs to assist French institutions of higher education in attracting the best foreign students to Master's and Doctoral/Phd degree programs.",
+    "applies_to": {
+     "note": "The programme aims to attract the best foreign students and train future foreign decision-makers at Master's and Doctoral/PhD levels.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "France Excellence Eiffel Scholarship - Doctorate",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-8",
+    "snapshot_id": "www-campusfrance-org-the-france-excellence-eiffel-scholarship-program-15cf28f7"
+   },
+   {
+    "fact": "rule:joint-doctoral-programme.eligibility_restriction",
+    "claim": "eligibility restriction for rule:joint-doctoral-programme",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "in a joint doctoral program (joint supervision of dissertation and/or dual degree), in partnership with a partner institution abroad.",
+    "applies_to": {
+     "note": "Candidates enrolled at doctoral level are in a joint doctoral programme involving joint dissertation supervision and/or a dual degree with an institution abroad.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "France Excellence Eiffel Scholarship - Doctorate",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-2",
+    "snapshot_id": "www-campusfrance-org-the-france-excellence-eiffel-scholarship-program-15cf28f7"
+   },
+   {
+    "fact": "rule:listed-study-areas.eligibility_restriction",
+    "claim": "eligibility restriction for rule:listed-study-areas",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "The two main disciplinary fields for the France Excellence Eiffel scholarships cover the following seven areas of study for the Master's and Doctorate elements:\nFor Science and Technology\nBiology and Health\nEcological Transition\nMathematics and Digital\nEngineering Sciences\nFor Humanities and Social Sciences\nHistory, French language and civilization\nLaw and political science\nEconomics and management",
+    "applies_to": {
+     "note": "The programme lists seven study areas for the Master's and Doctorate elements: Biology and Health, Ecological Transition, Mathematics and Digital, Engineering Sciences, History/French language and civilization, Law and political science, and Economics and management.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "France Excellence Eiffel Scholarship - Doctorate",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-9",
+    "snapshot_id": "www-campusfrance-org-the-france-excellence-eiffel-scholarship-program-15cf28f7"
+   },
+   {
+    "fact": "rule:french-institution-submission.eligibility_restriction",
+    "claim": "eligibility restriction for rule:french-institution-submission",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Developed by the Ministry of Foreign Affairs, the France Excellence Eiffel Scholarship Program provides annual training for future foreign decision-makers in the public and private sectors in degree programs at the Master's and Doctoral levels. Applications are submitted exclusively by French higher education institutions.",
+    "applies_to": {
+     "note": "Applications are submitted exclusively through French higher education institutions.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "France Excellence Eiffel Scholarship - Doctorate",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-10",
+    "snapshot_id": "www-campusfrance-org-the-france-excellence-eiffel-scholarship-program-15cf28f7"
+   },
+   {
+    "fact": "rule:direct-applications-ineligible.eligibility_restriction",
+    "claim": "eligibility restriction for rule:direct-applications-ineligible",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Applications sent directly by students or by foreign institutions will be declared ineligible.",
+    "applies_to": {
+     "note": "Applications sent directly by students or by foreign institutions are declared ineligible.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "France Excellence Eiffel Scholarship - Doctorate",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-11",
+    "snapshot_id": "www-campusfrance-org-the-france-excellence-eiffel-scholarship-program-15cf28f7"
+   }
+  ],
+  "omissions": [
+   {
+    "fact": "component:international-transportation.coverage",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:international-transportation.amount",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:national-transportation.coverage",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:national-transportation.amount",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:insurance.coverage",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:insurance.amount",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:housing-searches.coverage",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:housing-searches.amount",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:cultural-activities.coverage",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:cultural-activities.amount",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "round:institution-submitted-application.deadline",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   }
+  ],
+  "checked_at": "2026-12-23T12:11:30.991088Z",
+  "facts_hash": "ad9dc207e42f065b336ac24416b109c247b05420e5069ae22ac7e9b428ea2673",
+  "content_hash": "020caa125b73e2d923bc63bfcc760659fdaac11597714bdc440aa627906ca117",
+  "opportunity_id": "france-excellence-eiffel-scholarship-doctorate",
+  "policy_version": "s01.publication.12",
+  "snapshot_hashes": {
+   "www-campusfrance-org-the-france-excellence-eiffel-scholarship-program-15cf28f7": "9851be902fc57d7bde3b468622e1f527f3a682b00aa7ac8dce3b0979502c0f3d"
+  }
+ },
+ "sources": [
+  {
+   "id": "www-campusfrance-org-the-france-excellence-eiffel-scholarship-program-15cf28f7",
+   "url": "https://www.campusfrance.org/en/the-france-excellence-eiffel-scholarship-program",
+   "response_status": 200,
+   "retrieved_at": "2026-12-23T12:07:38Z",
+   "parser_version": "html-text/3",
+   "text_sha256": "15cf28f782eba95e24cc7e546cb8533523d6d06bd7cafef0934081b203c80896",
+   "fingerprint": "9851be902fc57d7bde3b468622e1f527f3a682b00aa7ac8dce3b0979502c0f3d"
+  }
+ ]
+}

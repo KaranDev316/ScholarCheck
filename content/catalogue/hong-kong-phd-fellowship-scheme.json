@@ -1,0 +1,1214 @@
+{
+ "record": {
+  "id": "hong-kong-phd-fellowship-scheme",
+  "links": {
+   "portal_url": "https://www.ugc.edu.hk/eng/rgc/funding_opport/hkpfs/index.html",
+   "summary_url": "https://www.ugc.edu.hk/eng/rgc/funding_opport/hkpfs/index.html",
+   "requirements_url": "https://www.ugc.edu.hk/eng/rgc/funding_opport/hkpfs/index.html"
+  },
+  "funder": "Research Grants Council of Hong Kong",
+  "rounds": [
+   {
+    "id": "call-2027-28",
+    "label": "HKPFS 2027/28 calls for applications from 1 September 2026 to 1 December 2026",
+    "route": "Applications for PhD admission must be submitted to relevant university(ies) directly for the selected programme(s).",
+    "intake": "2027/28"
+   }
+  ],
+  "summary": "The Hong Kong PhD Fellowship Scheme, established in 2009 by the Research Grants Council, supports students pursuing PhD programmes at Hong Kong universities. It is open to applicants from all over seeking admission as a new full-time PhD student in a Hong Kong university. For the 2026/27 academic year, each awardee is entitled to an annual stipend of HK$344,400 and annual conference and research-related travel allowances of HK$14,400 for a period of up to three years. 400 PhD Fellowships will be granted in the 2027/28 academic year.",
+  "evidence": [
+   {
+    "id": "ev-1",
+    "url": "https://www.ugc.edu.hk/eng/rgc/funding_opport/hkpfs/index.html",
+    "passage": "Established in 2009 by the Research Grants Council (RGC), the Hong Kong PhD Fellowship Scheme (HKPFS) aims to attract the world’s best and brightest minds to pursue their PhD programmes in Hong Kong universities.\nWhat Makes It Special?\n400 PhD Fellowships will be granted in the 2027/28 academic year1. In the 2026/27 academic year, each awardee is entitled to an annual stipend of HK$344,400 (approximately US$44,150) and annual conference and research-related travel allowances of HK$14,400 (approximately US$1,840) for a period of up to three years. Awardees requiring more than three years to complete their PhD degree, additional support may be provided by the chosen universities.\n1\nThe academic year usually begins in September for Hong Kong universities\nWho Is Eligible?\nApplicants from all over, seeking admission as a new full-time PhD student in a Hong Kong university, are eligible and invited to apply. Applicants must be able to demonstrate outstanding academic performance, exceptional research ability/potential, acute communication and interpersonal skills, and excellent leadership abilities.",
+    "retrieved_at": "2026-12-23T12:38:41Z"
+   },
+   {
+    "id": "ev-2",
+    "url": "https://www.ugc.edu.hk/eng/rgc/funding_opport/hkpfs/index.html",
+    "passage": "400 PhD Fellowships will be granted in the 2027/28 academic year1. In the 2026/27 academic year, each awardee is entitled to an annual stipend of HK$344,400 (approximately US$44,150) and annual conference and research-related travel allowances of HK$14,400 (approximately US$1,840) for a period of up to three years. Awardees requiring more than three years to complete their PhD degree, additional support may be provided by the chosen universities.",
+    "retrieved_at": "2026-12-23T12:38:41Z"
+   },
+   {
+    "id": "ev-3",
+    "url": "https://www.ugc.edu.hk/eng/rgc/funding_opport/hkpfs/index.html",
+    "passage": "Applicants may choose a maximum of two programmes within one or two universities for PhD study. Applications for PhD admission must be submitted to relevant university(ies) directly for the selected programme(s). Applicants are obliged to fully comply with the admission requirements of their selected universities and programmes. The HKPFS 2027/28 calls for applications from 1 September 2026 to 1 December 2026 (12:00 noon, Hong Kong Time). Details on application procedures will be available at http://www.rgc.edu.hk/hkphd.",
+    "retrieved_at": "2026-12-23T12:38:41Z"
+   },
+   {
+    "id": "ev-4",
+    "url": "https://www.ugc.edu.hk/eng/rgc/funding_opport/hkpfs/index.html",
+    "passage": "Applicants from all over, seeking admission as a new full-time PhD student in a Hong Kong university, are eligible and invited to apply. Applicants must be able to demonstrate outstanding academic performance, exceptional research ability/potential, acute communication and interpersonal skills, and excellent leadership abilities.",
+    "retrieved_at": "2026-12-23T12:38:41Z"
+   }
+  ],
+  "programmes": [
+   {
+    "id": "doctoral-study",
+    "name": "Doctoral study (PhD)",
+    "country": "HK",
+    "institution": null,
+    "degree_level": "doctoral",
+    "duration_years": null,
+    "research_component": null
+   }
+  ],
+  "scheme_name": "Hong Kong PhD Fellowship Scheme",
+  "destinations": [
+   "HK"
+  ],
+  "eligibility_rules": [
+   {
+    "id": "open-to-all-nationalities",
+    "kind": "nationality",
+    "blocking": false,
+    "requirement": "Applicants from all over are eligible and invited to apply.",
+    "evidence_refs": [
+     "ev-4"
+    ]
+   },
+   {
+    "id": "new-full-time-phd",
+    "kind": "degree_level",
+    "blocking": true,
+    "requirement": "Must be seeking admission as a new full-time PhD student in a Hong Kong university.",
+    "evidence_refs": [
+     "ev-4"
+    ]
+   },
+   {
+    "id": "outstanding-academic-performance",
+    "kind": "grade",
+    "blocking": true,
+    "requirement": "Must be able to demonstrate outstanding academic performance.",
+    "evidence_refs": [
+     "ev-4"
+    ]
+   },
+   {
+    "id": "research-ability",
+    "kind": "other",
+    "blocking": true,
+    "requirement": "Must be able to demonstrate exceptional research ability/potential.",
+    "evidence_refs": [
+     "ev-4"
+    ]
+   },
+   {
+    "id": "communication-skills",
+    "kind": "other",
+    "blocking": true,
+    "requirement": "Must be able to demonstrate acute communication and interpersonal skills.",
+    "evidence_refs": [
+     "ev-4"
+    ]
+   },
+   {
+    "id": "leadership-abilities",
+    "kind": "other",
+    "blocking": true,
+    "requirement": "Must be able to demonstrate excellent leadership abilities.",
+    "evidence_refs": [
+     "ev-4"
+    ]
+   },
+   {
+    "id": "university-admission-requirements",
+    "kind": "other",
+    "blocking": true,
+    "requirement": "Applicants are obliged to fully comply with the admission requirements of their selected universities and programmes.",
+    "evidence_refs": [
+     "ev-3"
+    ]
+   },
+   {
+    "id": "maximum-two-programmes",
+    "kind": "other",
+    "blocking": true,
+    "requirement": "Applicants may choose a maximum of two programmes within one or two universities for PhD study.",
+    "evidence_refs": [
+     "ev-3"
+    ]
+   }
+  ],
+  "last_retrieved_at": "2026-12-23T12:38:41Z",
+  "funding_components": [
+   {
+    "id": "annual-stipend",
+    "kind": "living_support",
+    "amount": "344400",
+    "period": "annual",
+    "status": "specified",
+    "currency": "HKD",
+    "conditions": [
+     "For a period of up to three years. Awardees requiring more than three years to complete their PhD degree, additional support may be provided by the chosen universities."
+    ],
+    "description": "Annual stipend of HK$344,400 in the 2026/27 academic year (the source also prints an approximate US$44,150 equivalent).",
+    "relationship": "grant",
+    "evidence_refs": [
+     "ev-2"
+    ]
+   },
+   {
+    "id": "travel-allowance",
+    "kind": "travel",
+    "amount": "14400",
+    "period": "annual",
+    "status": "specified",
+    "currency": "HKD",
+    "conditions": [
+     "For a period of up to three years. Awardees requiring more than three years to complete their PhD degree, additional support may be provided by the chosen universities."
+    ],
+    "description": "Annual conference and research-related travel allowances of HK$14,400 in the 2026/27 academic year (the source also prints an approximate US$1,840 equivalent).",
+    "relationship": "grant",
+    "evidence_refs": [
+     "ev-2"
+    ]
+   }
+  ]
+ },
+ "report": {
+  "facts": {
+   "facts": [
+    {
+     "kind": "summary",
+     "state": "stated",
+     "value": "The Hong Kong PhD Fellowship Scheme, established in 2009 by the Research Grants Council, supports students pursuing PhD programmes at Hong Kong universities. It is open to applicants from all over seeking admission as a new full-time PhD student in a Hong Kong university. For the 2026/27 academic year, each awardee is entitled to an annual stipend of HK$344,400 and annual conference and research-related travel allowances of HK$14,400 for a period of up to three years. 400 PhD Fellowships will be granted in the 2027/28 academic year.",
+     "reason": null,
+     "subject": "record",
+     "readings": [
+      {
+       "value": "The Hong Kong PhD Fellowship Scheme, established in 2009 by the Research Grants Council, supports students pursuing PhD programmes at Hong Kong universities. It is open to applicants from all over seeking admission as a new full-time PhD student in a Hong Kong university. For the 2026/27 academic year, each awardee is entitled to an annual stipend of HK$344,400 and annual conference and research-related travel allowances of HK$14,400 for a period of up to three years. 400 PhD Fellowships will be granted in the 2027/28 academic year.",
+       "excerpt": "Established in 2009 by the Research Grants Council (RGC), the Hong Kong PhD Fellowship Scheme (HKPFS) aims to attract the world’s best and brightest minds to pursue their PhD programmes in Hong Kong universities.\nWhat Makes It Special?\n400 PhD Fellowships will be granted in the 2027/28 academic year1. In the 2026/27 academic year, each awardee is entitled to an annual stipend of HK$344,400 (approximately US$44,150) and annual conference and research-related travel allowances of HK$14,400 (approximately US$1,840) for a period of up to three years. Awardees requiring more than three years to complete their PhD degree, additional support may be provided by the chosen universities.\n1\nThe academic year usually begins in September for Hong Kong universities\nWho Is Eligible?\nApplicants from all over, seeking admission as a new full-time PhD student in a Hong Kong university, are eligible and invited to apply. Applicants must be able to demonstrate outstanding academic performance, exceptional research ability/potential, acute communication and interpersonal skills, and excellent leadership abilities.",
+       "evidence_id": "ev-1",
+       "snapshot_id": "www-ugc-edu-hk-eng-rgc-funding-opport-hkpfs-index-html-9028346e"
+      }
+     ]
+    },
+    {
+     "kind": "programme",
+     "state": "stated",
+     "value": "{\"name\":\"Doctoral study (PhD)\",\"degree_level\":\"doctoral\",\"institution\":null,\"country\":\"HK\",\"duration_years\":null,\"research_component\":null}",
+     "reason": null,
+     "subject": "programme:doctoral-study",
+     "readings": [
+      {
+       "value": "{\"name\":\"Doctoral study (PhD)\",\"degree_level\":\"doctoral\",\"institution\":null,\"country\":\"HK\",\"duration_years\":null,\"research_component\":null}",
+       "excerpt": "Established in 2009 by the Research Grants Council (RGC), the Hong Kong PhD Fellowship Scheme (HKPFS) aims to attract the world’s best and brightest minds to pursue their PhD programmes in Hong Kong universities.\nWhat Makes It Special?\n400 PhD Fellowships will be granted in the 2027/28 academic year1. In the 2026/27 academic year, each awardee is entitled to an annual stipend of HK$344,400 (approximately US$44,150) and annual conference and research-related travel allowances of HK$14,400 (approximately US$1,840) for a period of up to three years. Awardees requiring more than three years to complete their PhD degree, additional support may be provided by the chosen universities.\n1\nThe academic year usually begins in September for Hong Kong universities\nWho Is Eligible?\nApplicants from all over, seeking admission as a new full-time PhD student in a Hong Kong university, are eligible and invited to apply. Applicants must be able to demonstrate outstanding academic performance, exceptional research ability/potential, acute communication and interpersonal skills, and excellent leadership abilities.",
+       "evidence_id": "ev-1",
+       "snapshot_id": "www-ugc-edu-hk-eng-rgc-funding-opport-hkpfs-index-html-9028346e"
+      }
+     ]
+    },
+    {
+     "kind": "description",
+     "state": "stated",
+     "value": "Annual stipend of HK$344,400 in the 2026/27 academic year (the source also prints an approximate US$44,150 equivalent).",
+     "reason": null,
+     "subject": "component:annual-stipend",
+     "readings": [
+      {
+       "value": "Annual stipend of HK$344,400 in the 2026/27 academic year (the source also prints an approximate US$44,150 equivalent).",
+       "excerpt": "400 PhD Fellowships will be granted in the 2027/28 academic year1. In the 2026/27 academic year, each awardee is entitled to an annual stipend of HK$344,400 (approximately US$44,150) and annual conference and research-related travel allowances of HK$14,400 (approximately US$1,840) for a period of up to three years. Awardees requiring more than three years to complete their PhD degree, additional support may be provided by the chosen universities.",
+       "evidence_id": "ev-2",
+       "snapshot_id": "www-ugc-edu-hk-eng-rgc-funding-opport-hkpfs-index-html-9028346e"
+      }
+     ]
+    },
+    {
+     "kind": "conditions",
+     "state": "stated",
+     "value": "For a period of up to three years. Awardees requiring more than three years to complete their PhD degree, additional support may be provided by the chosen universities.",
+     "reason": null,
+     "subject": "component:annual-stipend",
+     "readings": [
+      {
+       "value": "For a period of up to three years. Awardees requiring more than three years to complete their PhD degree, additional support may be provided by the chosen universities.",
+       "excerpt": "400 PhD Fellowships will be granted in the 2027/28 academic year1. In the 2026/27 academic year, each awardee is entitled to an annual stipend of HK$344,400 (approximately US$44,150) and annual conference and research-related travel allowances of HK$14,400 (approximately US$1,840) for a period of up to three years. Awardees requiring more than three years to complete their PhD degree, additional support may be provided by the chosen universities.",
+       "evidence_id": "ev-2",
+       "snapshot_id": "www-ugc-edu-hk-eng-rgc-funding-opport-hkpfs-index-html-9028346e"
+      }
+     ]
+    },
+    {
+     "kind": "period",
+     "state": "stated",
+     "value": "annual",
+     "reason": null,
+     "subject": "component:annual-stipend",
+     "readings": [
+      {
+       "value": "annual",
+       "excerpt": "400 PhD Fellowships will be granted in the 2027/28 academic year1. In the 2026/27 academic year, each awardee is entitled to an annual stipend of HK$344,400 (approximately US$44,150) and annual conference and research-related travel allowances of HK$14,400 (approximately US$1,840) for a period of up to three years. Awardees requiring more than three years to complete their PhD degree, additional support may be provided by the chosen universities.",
+       "evidence_id": "ev-2",
+       "snapshot_id": "www-ugc-edu-hk-eng-rgc-funding-opport-hkpfs-index-html-9028346e"
+      }
+     ]
+    },
+    {
+     "kind": "coverage",
+     "state": "stated",
+     "value": "living costs",
+     "reason": null,
+     "subject": "component:annual-stipend",
+     "readings": [
+      {
+       "value": "living costs",
+       "excerpt": "400 PhD Fellowships will be granted in the 2027/28 academic year1. In the 2026/27 academic year, each awardee is entitled to an annual stipend of HK$344,400 (approximately US$44,150) and annual conference and research-related travel allowances of HK$14,400 (approximately US$1,840) for a period of up to three years. Awardees requiring more than three years to complete their PhD degree, additional support may be provided by the chosen universities.",
+       "evidence_id": "ev-2",
+       "snapshot_id": "www-ugc-edu-hk-eng-rgc-funding-opport-hkpfs-index-html-9028346e"
+      }
+     ]
+    },
+    {
+     "kind": "amount",
+     "state": "stated",
+     "value": "344400",
+     "reason": null,
+     "subject": "component:annual-stipend",
+     "readings": [
+      {
+       "value": "344400",
+       "excerpt": "400 PhD Fellowships will be granted in the 2027/28 academic year1. In the 2026/27 academic year, each awardee is entitled to an annual stipend of HK$344,400 (approximately US$44,150) and annual conference and research-related travel allowances of HK$14,400 (approximately US$1,840) for a period of up to three years. Awardees requiring more than three years to complete their PhD degree, additional support may be provided by the chosen universities.",
+       "evidence_id": "ev-2",
+       "snapshot_id": "www-ugc-edu-hk-eng-rgc-funding-opport-hkpfs-index-html-9028346e"
+      }
+     ]
+    },
+    {
+     "kind": "currency",
+     "state": "stated",
+     "value": "HKD",
+     "reason": null,
+     "subject": "component:annual-stipend",
+     "readings": [
+      {
+       "value": "HKD",
+       "excerpt": "400 PhD Fellowships will be granted in the 2027/28 academic year1. In the 2026/27 academic year, each awardee is entitled to an annual stipend of HK$344,400 (approximately US$44,150) and annual conference and research-related travel allowances of HK$14,400 (approximately US$1,840) for a period of up to three years. Awardees requiring more than three years to complete their PhD degree, additional support may be provided by the chosen universities.",
+       "evidence_id": "ev-2",
+       "snapshot_id": "www-ugc-edu-hk-eng-rgc-funding-opport-hkpfs-index-html-9028346e"
+      }
+     ]
+    },
+    {
+     "kind": "funding_relationship",
+     "state": "stated",
+     "value": "grant",
+     "reason": null,
+     "subject": "component:annual-stipend",
+     "readings": [
+      {
+       "value": "grant",
+       "excerpt": "400 PhD Fellowships will be granted in the 2027/28 academic year1. In the 2026/27 academic year, each awardee is entitled to an annual stipend of HK$344,400 (approximately US$44,150) and annual conference and research-related travel allowances of HK$14,400 (approximately US$1,840) for a period of up to three years. Awardees requiring more than three years to complete their PhD degree, additional support may be provided by the chosen universities.",
+       "evidence_id": "ev-2",
+       "snapshot_id": "www-ugc-edu-hk-eng-rgc-funding-opport-hkpfs-index-html-9028346e"
+      }
+     ]
+    },
+    {
+     "kind": "rate_year",
+     "state": "stated",
+     "value": "2026",
+     "reason": null,
+     "subject": "component:annual-stipend",
+     "readings": [
+      {
+       "value": "2026",
+       "excerpt": "400 PhD Fellowships will be granted in the 2027/28 academic year1. In the 2026/27 academic year, each awardee is entitled to an annual stipend of HK$344,400 (approximately US$44,150) and annual conference and research-related travel allowances of HK$14,400 (approximately US$1,840) for a period of up to three years. Awardees requiring more than three years to complete their PhD degree, additional support may be provided by the chosen universities.",
+       "evidence_id": "ev-2",
+       "snapshot_id": "www-ugc-edu-hk-eng-rgc-funding-opport-hkpfs-index-html-9028346e"
+      }
+     ]
+    },
+    {
+     "kind": "description",
+     "state": "stated",
+     "value": "Annual conference and research-related travel allowances of HK$14,400 in the 2026/27 academic year (the source also prints an approximate US$1,840 equivalent).",
+     "reason": null,
+     "subject": "component:travel-allowance",
+     "readings": [
+      {
+       "value": "Annual conference and research-related travel allowances of HK$14,400 in the 2026/27 academic year (the source also prints an approximate US$1,840 equivalent).",
+       "excerpt": "400 PhD Fellowships will be granted in the 2027/28 academic year1. In the 2026/27 academic year, each awardee is entitled to an annual stipend of HK$344,400 (approximately US$44,150) and annual conference and research-related travel allowances of HK$14,400 (approximately US$1,840) for a period of up to three years. Awardees requiring more than three years to complete their PhD degree, additional support may be provided by the chosen universities.",
+       "evidence_id": "ev-2",
+       "snapshot_id": "www-ugc-edu-hk-eng-rgc-funding-opport-hkpfs-index-html-9028346e"
+      }
+     ]
+    },
+    {
+     "kind": "conditions",
+     "state": "stated",
+     "value": "For a period of up to three years. Awardees requiring more than three years to complete their PhD degree, additional support may be provided by the chosen universities.",
+     "reason": null,
+     "subject": "component:travel-allowance",
+     "readings": [
+      {
+       "value": "For a period of up to three years. Awardees requiring more than three years to complete their PhD degree, additional support may be provided by the chosen universities.",
+       "excerpt": "400 PhD Fellowships will be granted in the 2027/28 academic year1. In the 2026/27 academic year, each awardee is entitled to an annual stipend of HK$344,400 (approximately US$44,150) and annual conference and research-related travel allowances of HK$14,400 (approximately US$1,840) for a period of up to three years. Awardees requiring more than three years to complete their PhD degree, additional support may be provided by the chosen universities.",
+       "evidence_id": "ev-2",
+       "snapshot_id": "www-ugc-edu-hk-eng-rgc-funding-opport-hkpfs-index-html-9028346e"
+      }
+     ]
+    },
+    {
+     "kind": "period",
+     "state": "stated",
+     "value": "annual",
+     "reason": null,
+     "subject": "component:travel-allowance",
+     "readings": [
+      {
+       "value": "annual",
+       "excerpt": "400 PhD Fellowships will be granted in the 2027/28 academic year1. In the 2026/27 academic year, each awardee is entitled to an annual stipend of HK$344,400 (approximately US$44,150) and annual conference and research-related travel allowances of HK$14,400 (approximately US$1,840) for a period of up to three years. Awardees requiring more than three years to complete their PhD degree, additional support may be provided by the chosen universities.",
+       "evidence_id": "ev-2",
+       "snapshot_id": "www-ugc-edu-hk-eng-rgc-funding-opport-hkpfs-index-html-9028346e"
+      }
+     ]
+    },
+    {
+     "kind": "coverage",
+     "state": "unspecified",
+     "value": null,
+     "reason": "The lines describe conference and research-related travel allowances; they do not state that air travel is paid.",
+     "subject": "component:travel-allowance",
+     "readings": []
+    },
+    {
+     "kind": "amount",
+     "state": "stated",
+     "value": "14400",
+     "reason": null,
+     "subject": "component:travel-allowance",
+     "readings": [
+      {
+       "value": "14400",
+       "excerpt": "400 PhD Fellowships will be granted in the 2027/28 academic year1. In the 2026/27 academic year, each awardee is entitled to an annual stipend of HK$344,400 (approximately US$44,150) and annual conference and research-related travel allowances of HK$14,400 (approximately US$1,840) for a period of up to three years. Awardees requiring more than three years to complete their PhD degree, additional support may be provided by the chosen universities.",
+       "evidence_id": "ev-2",
+       "snapshot_id": "www-ugc-edu-hk-eng-rgc-funding-opport-hkpfs-index-html-9028346e"
+      }
+     ]
+    },
+    {
+     "kind": "currency",
+     "state": "stated",
+     "value": "HKD",
+     "reason": null,
+     "subject": "component:travel-allowance",
+     "readings": [
+      {
+       "value": "HKD",
+       "excerpt": "400 PhD Fellowships will be granted in the 2027/28 academic year1. In the 2026/27 academic year, each awardee is entitled to an annual stipend of HK$344,400 (approximately US$44,150) and annual conference and research-related travel allowances of HK$14,400 (approximately US$1,840) for a period of up to three years. Awardees requiring more than three years to complete their PhD degree, additional support may be provided by the chosen universities.",
+       "evidence_id": "ev-2",
+       "snapshot_id": "www-ugc-edu-hk-eng-rgc-funding-opport-hkpfs-index-html-9028346e"
+      }
+     ]
+    },
+    {
+     "kind": "funding_relationship",
+     "state": "stated",
+     "value": "grant",
+     "reason": null,
+     "subject": "component:travel-allowance",
+     "readings": [
+      {
+       "value": "grant",
+       "excerpt": "400 PhD Fellowships will be granted in the 2027/28 academic year1. In the 2026/27 academic year, each awardee is entitled to an annual stipend of HK$344,400 (approximately US$44,150) and annual conference and research-related travel allowances of HK$14,400 (approximately US$1,840) for a period of up to three years. Awardees requiring more than three years to complete their PhD degree, additional support may be provided by the chosen universities.",
+       "evidence_id": "ev-2",
+       "snapshot_id": "www-ugc-edu-hk-eng-rgc-funding-opport-hkpfs-index-html-9028346e"
+      }
+     ]
+    },
+    {
+     "kind": "rate_year",
+     "state": "stated",
+     "value": "2026",
+     "reason": null,
+     "subject": "component:travel-allowance",
+     "readings": [
+      {
+       "value": "2026",
+       "excerpt": "400 PhD Fellowships will be granted in the 2027/28 academic year1. In the 2026/27 academic year, each awardee is entitled to an annual stipend of HK$344,400 (approximately US$44,150) and annual conference and research-related travel allowances of HK$14,400 (approximately US$1,840) for a period of up to three years. Awardees requiring more than three years to complete their PhD degree, additional support may be provided by the chosen universities.",
+       "evidence_id": "ev-2",
+       "snapshot_id": "www-ugc-edu-hk-eng-rgc-funding-opport-hkpfs-index-html-9028346e"
+      }
+     ]
+    },
+    {
+     "kind": "label",
+     "state": "stated",
+     "value": "HKPFS 2027/28 calls for applications from 1 September 2026 to 1 December 2026",
+     "reason": null,
+     "subject": "round:call-2027-28",
+     "readings": [
+      {
+       "value": "HKPFS 2027/28 calls for applications from 1 September 2026 to 1 December 2026",
+       "excerpt": "Applicants may choose a maximum of two programmes within one or two universities for PhD study. Applications for PhD admission must be submitted to relevant university(ies) directly for the selected programme(s). Applicants are obliged to fully comply with the admission requirements of their selected universities and programmes. The HKPFS 2027/28 calls for applications from 1 September 2026 to 1 December 2026 (12:00 noon, Hong Kong Time). Details on application procedures will be available at http://www.rgc.edu.hk/hkphd.",
+       "evidence_id": "ev-3",
+       "snapshot_id": "www-ugc-edu-hk-eng-rgc-funding-opport-hkpfs-index-html-9028346e"
+      }
+     ]
+    },
+    {
+     "kind": "intake",
+     "state": "stated",
+     "value": "2027/28",
+     "reason": null,
+     "subject": "round:call-2027-28",
+     "readings": [
+      {
+       "value": "2027/28",
+       "excerpt": "Applicants may choose a maximum of two programmes within one or two universities for PhD study. Applications for PhD admission must be submitted to relevant university(ies) directly for the selected programme(s). Applicants are obliged to fully comply with the admission requirements of their selected universities and programmes. The HKPFS 2027/28 calls for applications from 1 September 2026 to 1 December 2026 (12:00 noon, Hong Kong Time). Details on application procedures will be available at http://www.rgc.edu.hk/hkphd.",
+       "evidence_id": "ev-3",
+       "snapshot_id": "www-ugc-edu-hk-eng-rgc-funding-opport-hkpfs-index-html-9028346e"
+      }
+     ]
+    },
+    {
+     "kind": "application_route",
+     "state": "stated",
+     "value": "Applications for PhD admission must be submitted to relevant university(ies) directly for the selected programme(s).",
+     "reason": null,
+     "subject": "round:call-2027-28",
+     "readings": [
+      {
+       "value": "Applications for PhD admission must be submitted to relevant university(ies) directly for the selected programme(s).",
+       "excerpt": "Applicants may choose a maximum of two programmes within one or two universities for PhD study. Applications for PhD admission must be submitted to relevant university(ies) directly for the selected programme(s). Applicants are obliged to fully comply with the admission requirements of their selected universities and programmes. The HKPFS 2027/28 calls for applications from 1 September 2026 to 1 December 2026 (12:00 noon, Hong Kong Time). Details on application procedures will be available at http://www.rgc.edu.hk/hkphd.",
+       "evidence_id": "ev-3",
+       "snapshot_id": "www-ugc-edu-hk-eng-rgc-funding-opport-hkpfs-index-html-9028346e"
+      }
+     ]
+    },
+    {
+     "kind": "deadline",
+     "state": "stated",
+     "value": "1 December 2026 (12:00 noon, Hong Kong Time)",
+     "reason": null,
+     "subject": "round:call-2027-28",
+     "readings": [
+      {
+       "value": "1 December 2026 (12:00 noon, Hong Kong Time)",
+       "excerpt": "Applicants may choose a maximum of two programmes within one or two universities for PhD study. Applications for PhD admission must be submitted to relevant university(ies) directly for the selected programme(s). Applicants are obliged to fully comply with the admission requirements of their selected universities and programmes. The HKPFS 2027/28 calls for applications from 1 September 2026 to 1 December 2026 (12:00 noon, Hong Kong Time). Details on application procedures will be available at http://www.rgc.edu.hk/hkphd.",
+       "evidence_id": "ev-3",
+       "snapshot_id": "www-ugc-edu-hk-eng-rgc-funding-opport-hkpfs-index-html-9028346e"
+      }
+     ]
+    },
+    {
+     "kind": "stage",
+     "state": "stated",
+     "value": "scholarship",
+     "reason": null,
+     "subject": "round:call-2027-28",
+     "readings": [
+      {
+       "value": "scholarship",
+       "excerpt": "Applicants may choose a maximum of two programmes within one or two universities for PhD study. Applications for PhD admission must be submitted to relevant university(ies) directly for the selected programme(s). Applicants are obliged to fully comply with the admission requirements of their selected universities and programmes. The HKPFS 2027/28 calls for applications from 1 September 2026 to 1 December 2026 (12:00 noon, Hong Kong Time). Details on application procedures will be available at http://www.rgc.edu.hk/hkphd.",
+       "evidence_id": "ev-3",
+       "snapshot_id": "www-ugc-edu-hk-eng-rgc-funding-opport-hkpfs-index-html-9028346e"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Applicants from all over are eligible and invited to apply.",
+     "reason": null,
+     "subject": "rule:open-to-all-nationalities",
+     "readings": [
+      {
+       "value": "Applicants from all over are eligible and invited to apply.",
+       "excerpt": "Applicants from all over, seeking admission as a new full-time PhD student in a Hong Kong university, are eligible and invited to apply. Applicants must be able to demonstrate outstanding academic performance, exceptional research ability/potential, acute communication and interpersonal skills, and excellent leadership abilities.",
+       "evidence_id": "ev-4",
+       "snapshot_id": "www-ugc-edu-hk-eng-rgc-funding-opport-hkpfs-index-html-9028346e"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Must be seeking admission as a new full-time PhD student in a Hong Kong university.",
+     "reason": null,
+     "subject": "rule:new-full-time-phd",
+     "readings": [
+      {
+       "value": "Must be seeking admission as a new full-time PhD student in a Hong Kong university.",
+       "excerpt": "Applicants from all over, seeking admission as a new full-time PhD student in a Hong Kong university, are eligible and invited to apply. Applicants must be able to demonstrate outstanding academic performance, exceptional research ability/potential, acute communication and interpersonal skills, and excellent leadership abilities.",
+       "evidence_id": "ev-4",
+       "snapshot_id": "www-ugc-edu-hk-eng-rgc-funding-opport-hkpfs-index-html-9028346e"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Must be able to demonstrate outstanding academic performance.",
+     "reason": null,
+     "subject": "rule:outstanding-academic-performance",
+     "readings": [
+      {
+       "value": "Must be able to demonstrate outstanding academic performance.",
+       "excerpt": "Applicants from all over, seeking admission as a new full-time PhD student in a Hong Kong university, are eligible and invited to apply. Applicants must be able to demonstrate outstanding academic performance, exceptional research ability/potential, acute communication and interpersonal skills, and excellent leadership abilities.",
+       "evidence_id": "ev-4",
+       "snapshot_id": "www-ugc-edu-hk-eng-rgc-funding-opport-hkpfs-index-html-9028346e"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Must be able to demonstrate exceptional research ability/potential.",
+     "reason": null,
+     "subject": "rule:research-ability",
+     "readings": [
+      {
+       "value": "Must be able to demonstrate exceptional research ability/potential.",
+       "excerpt": "Applicants from all over, seeking admission as a new full-time PhD student in a Hong Kong university, are eligible and invited to apply. Applicants must be able to demonstrate outstanding academic performance, exceptional research ability/potential, acute communication and interpersonal skills, and excellent leadership abilities.",
+       "evidence_id": "ev-4",
+       "snapshot_id": "www-ugc-edu-hk-eng-rgc-funding-opport-hkpfs-index-html-9028346e"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Must be able to demonstrate acute communication and interpersonal skills.",
+     "reason": null,
+     "subject": "rule:communication-skills",
+     "readings": [
+      {
+       "value": "Must be able to demonstrate acute communication and interpersonal skills.",
+       "excerpt": "Applicants from all over, seeking admission as a new full-time PhD student in a Hong Kong university, are eligible and invited to apply. Applicants must be able to demonstrate outstanding academic performance, exceptional research ability/potential, acute communication and interpersonal skills, and excellent leadership abilities.",
+       "evidence_id": "ev-4",
+       "snapshot_id": "www-ugc-edu-hk-eng-rgc-funding-opport-hkpfs-index-html-9028346e"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Must be able to demonstrate excellent leadership abilities.",
+     "reason": null,
+     "subject": "rule:leadership-abilities",
+     "readings": [
+      {
+       "value": "Must be able to demonstrate excellent leadership abilities.",
+       "excerpt": "Applicants from all over, seeking admission as a new full-time PhD student in a Hong Kong university, are eligible and invited to apply. Applicants must be able to demonstrate outstanding academic performance, exceptional research ability/potential, acute communication and interpersonal skills, and excellent leadership abilities.",
+       "evidence_id": "ev-4",
+       "snapshot_id": "www-ugc-edu-hk-eng-rgc-funding-opport-hkpfs-index-html-9028346e"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Applicants are obliged to fully comply with the admission requirements of their selected universities and programmes.",
+     "reason": null,
+     "subject": "rule:university-admission-requirements",
+     "readings": [
+      {
+       "value": "Applicants are obliged to fully comply with the admission requirements of their selected universities and programmes.",
+       "excerpt": "Applicants may choose a maximum of two programmes within one or two universities for PhD study. Applications for PhD admission must be submitted to relevant university(ies) directly for the selected programme(s). Applicants are obliged to fully comply with the admission requirements of their selected universities and programmes. The HKPFS 2027/28 calls for applications from 1 September 2026 to 1 December 2026 (12:00 noon, Hong Kong Time). Details on application procedures will be available at http://www.rgc.edu.hk/hkphd.",
+       "evidence_id": "ev-3",
+       "snapshot_id": "www-ugc-edu-hk-eng-rgc-funding-opport-hkpfs-index-html-9028346e"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Applicants may choose a maximum of two programmes within one or two universities for PhD study.",
+     "reason": null,
+     "subject": "rule:maximum-two-programmes",
+     "readings": [
+      {
+       "value": "Applicants may choose a maximum of two programmes within one or two universities for PhD study.",
+       "excerpt": "Applicants may choose a maximum of two programmes within one or two universities for PhD study. Applications for PhD admission must be submitted to relevant university(ies) directly for the selected programme(s). Applicants are obliged to fully comply with the admission requirements of their selected universities and programmes. The HKPFS 2027/28 calls for applications from 1 September 2026 to 1 December 2026 (12:00 noon, Hong Kong Time). Details on application procedures will be available at http://www.rgc.edu.hk/hkphd.",
+       "evidence_id": "ev-3",
+       "snapshot_id": "www-ugc-edu-hk-eng-rgc-funding-opport-hkpfs-index-html-9028346e"
+      }
+     ]
+    }
+   ]
+  },
+  "checks": [
+   {
+    "fact": "record.summary",
+    "claim": "summary for record",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Established in 2009 by the Research Grants Council (RGC), the Hong Kong PhD Fellowship Scheme (HKPFS) aims to attract the world’s best and brightest minds to pursue their PhD programmes in Hong Kong universities.\nWhat Makes It Special?\n400 PhD Fellowships will be granted in the 2027/28 academic year1. In the 2026/27 academic year, each awardee is entitled to an annual stipend of HK$344,400 (approximately US$44,150) and annual conference and research-related travel allowances of HK$14,400 (approximately US$1,840) for a period of up to three years. Awardees requiring more than three years to complete their PhD degree, additional support may be provided by the chosen universities.\n1\nThe academic year usually begins in September for Hong Kong universities\nWho Is Eligible?\nApplicants from all over, seeking admission as a new full-time PhD student in a Hong Kong university, are eligible and invited to apply. Applicants must be able to demonstrate outstanding academic performance, exceptional research ability/potential, acute communication and interpersonal skills, and excellent leadership abilities.",
+    "applies_to": {
+     "note": "The scheme, established in 2009 by the Research Grants Council, aims to attract students to pursue PhD programmes at Hong Kong universities. Applicants from all over seeking admission as a new full-time PhD student in a Hong Kong university are eligible and invited to apply. In 2026/27, awardees are entitled to an annual stipend of HK$344,400 and annual conference and research-related travel allow",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Hong Kong PhD Fellowship Scheme",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-1",
+    "snapshot_id": "www-ugc-edu-hk-eng-rgc-funding-opport-hkpfs-index-html-9028346e"
+   },
+   {
+    "fact": "programme:doctoral-study.programme",
+    "claim": "programme for programme:doctoral-study",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Established in 2009 by the Research Grants Council (RGC), the Hong Kong PhD Fellowship Scheme (HKPFS) aims to attract the world’s best and brightest minds to pursue their PhD programmes in Hong Kong universities.\nWhat Makes It Special?\n400 PhD Fellowships will be granted in the 2027/28 academic year1. In the 2026/27 academic year, each awardee is entitled to an annual stipend of HK$344,400 (approximately US$44,150) and annual conference and research-related travel allowances of HK$14,400 (approximately US$1,840) for a period of up to three years. Awardees requiring more than three years to complete their PhD degree, additional support may be provided by the chosen universities.\n1\nThe academic year usually begins in September for Hong Kong universities\nWho Is Eligible?\nApplicants from all over, seeking admission as a new full-time PhD student in a Hong Kong university, are eligible and invited to apply. Applicants must be able to demonstrate outstanding academic performance, exceptional research ability/potential, acute communication and interpersonal skills, and excellent leadership abilities.",
+    "applies_to": {
+     "note": "The scheme is for students pursuing PhD programmes at Hong Kong universities.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Hong Kong PhD Fellowship Scheme",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-1",
+    "snapshot_id": "www-ugc-edu-hk-eng-rgc-funding-opport-hkpfs-index-html-9028346e"
+   },
+   {
+    "fact": "component:annual-stipend.description",
+    "claim": "description for component:annual-stipend",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "400 PhD Fellowships will be granted in the 2027/28 academic year1. In the 2026/27 academic year, each awardee is entitled to an annual stipend of HK$344,400 (approximately US$44,150) and annual conference and research-related travel allowances of HK$14,400 (approximately US$1,840) for a period of up to three years. Awardees requiring more than three years to complete their PhD degree, additional support may be provided by the chosen universities.",
+    "applies_to": {
+     "note": "In the 2026/27 academic year, each awardee is entitled to an annual stipend of HK$344,400, approximately US$44,150.",
+     "rounds": [],
+     "rate_year": "2026",
+     "scholarship": "Hong Kong PhD Fellowship Scheme",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-2",
+    "snapshot_id": "www-ugc-edu-hk-eng-rgc-funding-opport-hkpfs-index-html-9028346e"
+   },
+   {
+    "fact": "component:annual-stipend.conditions",
+    "claim": "conditions for component:annual-stipend",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "400 PhD Fellowships will be granted in the 2027/28 academic year1. In the 2026/27 academic year, each awardee is entitled to an annual stipend of HK$344,400 (approximately US$44,150) and annual conference and research-related travel allowances of HK$14,400 (approximately US$1,840) for a period of up to three years. Awardees requiring more than three years to complete their PhD degree, additional support may be provided by the chosen universities.",
+    "applies_to": {
+     "note": "The entitlement is for a period of up to three years. Awardees needing more than three years to complete their PhD may be provided additional support by the chosen universities.",
+     "rounds": [],
+     "rate_year": "2026",
+     "scholarship": "Hong Kong PhD Fellowship Scheme",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-2",
+    "snapshot_id": "www-ugc-edu-hk-eng-rgc-funding-opport-hkpfs-index-html-9028346e"
+   },
+   {
+    "fact": "component:annual-stipend.currency",
+    "claim": "currency for component:annual-stipend",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "400 PhD Fellowships will be granted in the 2027/28 academic year1. In the 2026/27 academic year, each awardee is entitled to an annual stipend of HK$344,400 (approximately US$44,150) and annual conference and research-related travel allowances of HK$14,400 (approximately US$1,840) for a period of up to three years. Awardees requiring more than three years to complete their PhD degree, additional support may be provided by the chosen universities.",
+    "applies_to": {
+     "note": "The annual stipend is stated as HK$344,400, approximately US$44,150.",
+     "rounds": [],
+     "rate_year": "2026",
+     "scholarship": "Hong Kong PhD Fellowship Scheme",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-2",
+    "snapshot_id": "www-ugc-edu-hk-eng-rgc-funding-opport-hkpfs-index-html-9028346e"
+   },
+   {
+    "fact": "component:travel-allowance.description",
+    "claim": "description for component:travel-allowance",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "400 PhD Fellowships will be granted in the 2027/28 academic year1. In the 2026/27 academic year, each awardee is entitled to an annual stipend of HK$344,400 (approximately US$44,150) and annual conference and research-related travel allowances of HK$14,400 (approximately US$1,840) for a period of up to three years. Awardees requiring more than three years to complete their PhD degree, additional support may be provided by the chosen universities.",
+    "applies_to": {
+     "note": "In the 2026/27 academic year, each awardee is entitled to annual conference and research-related travel allowances of HK$14,400, approximately US$1,840.",
+     "rounds": [],
+     "rate_year": "2026",
+     "scholarship": "Hong Kong PhD Fellowship Scheme",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-2",
+    "snapshot_id": "www-ugc-edu-hk-eng-rgc-funding-opport-hkpfs-index-html-9028346e"
+   },
+   {
+    "fact": "component:travel-allowance.conditions",
+    "claim": "conditions for component:travel-allowance",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "400 PhD Fellowships will be granted in the 2027/28 academic year1. In the 2026/27 academic year, each awardee is entitled to an annual stipend of HK$344,400 (approximately US$44,150) and annual conference and research-related travel allowances of HK$14,400 (approximately US$1,840) for a period of up to three years. Awardees requiring more than three years to complete their PhD degree, additional support may be provided by the chosen universities.",
+    "applies_to": {
+     "note": "The entitlement is for a period of up to three years. Awardees needing more than three years to complete their PhD may be provided additional support by the chosen universities.",
+     "rounds": [],
+     "rate_year": "2026",
+     "scholarship": "Hong Kong PhD Fellowship Scheme",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-2",
+    "snapshot_id": "www-ugc-edu-hk-eng-rgc-funding-opport-hkpfs-index-html-9028346e"
+   },
+   {
+    "fact": "component:travel-allowance.currency",
+    "claim": "currency for component:travel-allowance",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "400 PhD Fellowships will be granted in the 2027/28 academic year1. In the 2026/27 academic year, each awardee is entitled to an annual stipend of HK$344,400 (approximately US$44,150) and annual conference and research-related travel allowances of HK$14,400 (approximately US$1,840) for a period of up to three years. Awardees requiring more than three years to complete their PhD degree, additional support may be provided by the chosen universities.",
+    "applies_to": {
+     "note": "The travel allowances are stated as HK$14,400, approximately US$1,840.",
+     "rounds": [],
+     "rate_year": "2026",
+     "scholarship": "Hong Kong PhD Fellowship Scheme",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-2",
+    "snapshot_id": "www-ugc-edu-hk-eng-rgc-funding-opport-hkpfs-index-html-9028346e"
+   },
+   {
+    "fact": "component:annual-stipend.period",
+    "claim": "period for component:annual-stipend",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "400 PhD Fellowships will be granted in the 2027/28 academic year1. In the 2026/27 academic year, each awardee is entitled to an annual stipend of HK$344,400 (approximately US$44,150) and annual conference and research-related travel allowances of HK$14,400 (approximately US$1,840) for a period of up to three years. Awardees requiring more than three years to complete their PhD degree, additional support may be provided by the chosen universities.",
+    "applies_to": {
+     "note": "The benefit is an annual stipend, provided for up to three years.",
+     "rounds": [],
+     "rate_year": "2026",
+     "scholarship": "Hong Kong PhD Fellowship Scheme",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-2",
+    "snapshot_id": "www-ugc-edu-hk-eng-rgc-funding-opport-hkpfs-index-html-9028346e"
+   },
+   {
+    "fact": "component:annual-stipend.coverage",
+    "claim": "coverage for component:annual-stipend",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "400 PhD Fellowships will be granted in the 2027/28 academic year1. In the 2026/27 academic year, each awardee is entitled to an annual stipend of HK$344,400 (approximately US$44,150) and annual conference and research-related travel allowances of HK$14,400 (approximately US$1,840) for a period of up to three years. Awardees requiring more than three years to complete their PhD degree, additional support may be provided by the chosen universities.",
+    "applies_to": {
+     "note": "Each awardee in 2026/27 is entitled to an annual stipend of HK$344,400 (approx. US$44,150).",
+     "rounds": [],
+     "rate_year": "2026",
+     "scholarship": "Hong Kong PhD Fellowship Scheme",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-2",
+    "snapshot_id": "www-ugc-edu-hk-eng-rgc-funding-opport-hkpfs-index-html-9028346e"
+   },
+   {
+    "fact": "component:annual-stipend.amount",
+    "claim": "amount for component:annual-stipend",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "400 PhD Fellowships will be granted in the 2027/28 academic year1. In the 2026/27 academic year, each awardee is entitled to an annual stipend of HK$344,400 (approximately US$44,150) and annual conference and research-related travel allowances of HK$14,400 (approximately US$1,840) for a period of up to three years. Awardees requiring more than three years to complete their PhD degree, additional support may be provided by the chosen universities.",
+    "applies_to": {
+     "note": "The annual stipend is HK$344,400 in the 2026/27 academic year.",
+     "rounds": [],
+     "rate_year": "2026",
+     "scholarship": "Hong Kong PhD Fellowship Scheme",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-2",
+    "snapshot_id": "www-ugc-edu-hk-eng-rgc-funding-opport-hkpfs-index-html-9028346e"
+   },
+   {
+    "fact": "component:annual-stipend.funding_relationship",
+    "claim": "funding relationship for component:annual-stipend",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "400 PhD Fellowships will be granted in the 2027/28 academic year1. In the 2026/27 academic year, each awardee is entitled to an annual stipend of HK$344,400 (approximately US$44,150) and annual conference and research-related travel allowances of HK$14,400 (approximately US$1,840) for a period of up to three years. Awardees requiring more than three years to complete their PhD degree, additional support may be provided by the chosen universities.",
+    "applies_to": {
+     "note": "Each awardee is entitled to an annual stipend of HK$344,400 for up to three years.",
+     "rounds": [],
+     "rate_year": "2026",
+     "scholarship": "Hong Kong PhD Fellowship Scheme",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-2",
+    "snapshot_id": "www-ugc-edu-hk-eng-rgc-funding-opport-hkpfs-index-html-9028346e"
+   },
+   {
+    "fact": "component:annual-stipend.rate_year",
+    "claim": "rate year for component:annual-stipend",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "400 PhD Fellowships will be granted in the 2027/28 academic year1. In the 2026/27 academic year, each awardee is entitled to an annual stipend of HK$344,400 (approximately US$44,150) and annual conference and research-related travel allowances of HK$14,400 (approximately US$1,840) for a period of up to three years. Awardees requiring more than three years to complete their PhD degree, additional support may be provided by the chosen universities.",
+    "applies_to": {
+     "note": "The stipend of HK$344,400 is stated for the 2026/27 academic year.",
+     "rounds": [],
+     "rate_year": "2026",
+     "scholarship": "Hong Kong PhD Fellowship Scheme",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-2",
+    "snapshot_id": "www-ugc-edu-hk-eng-rgc-funding-opport-hkpfs-index-html-9028346e"
+   },
+   {
+    "fact": "component:travel-allowance.period",
+    "claim": "period for component:travel-allowance",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "400 PhD Fellowships will be granted in the 2027/28 academic year1. In the 2026/27 academic year, each awardee is entitled to an annual stipend of HK$344,400 (approximately US$44,150) and annual conference and research-related travel allowances of HK$14,400 (approximately US$1,840) for a period of up to three years. Awardees requiring more than three years to complete their PhD degree, additional support may be provided by the chosen universities.",
+    "applies_to": {
+     "note": "The travel allowances are annual, of HK$14,400 per year, for up to three years.",
+     "rounds": [],
+     "rate_year": "2026",
+     "scholarship": "Hong Kong PhD Fellowship Scheme",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-2",
+    "snapshot_id": "www-ugc-edu-hk-eng-rgc-funding-opport-hkpfs-index-html-9028346e"
+   },
+   {
+    "fact": "component:travel-allowance.amount",
+    "claim": "amount for component:travel-allowance",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "400 PhD Fellowships will be granted in the 2027/28 academic year1. In the 2026/27 academic year, each awardee is entitled to an annual stipend of HK$344,400 (approximately US$44,150) and annual conference and research-related travel allowances of HK$14,400 (approximately US$1,840) for a period of up to three years. Awardees requiring more than three years to complete their PhD degree, additional support may be provided by the chosen universities.",
+    "applies_to": {
+     "note": "The annual conference and research-related travel allowances are HK$14,400 in the 2026/27 academic year.",
+     "rounds": [],
+     "rate_year": "2026",
+     "scholarship": "Hong Kong PhD Fellowship Scheme",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-2",
+    "snapshot_id": "www-ugc-edu-hk-eng-rgc-funding-opport-hkpfs-index-html-9028346e"
+   },
+   {
+    "fact": "component:travel-allowance.funding_relationship",
+    "claim": "funding relationship for component:travel-allowance",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "400 PhD Fellowships will be granted in the 2027/28 academic year1. In the 2026/27 academic year, each awardee is entitled to an annual stipend of HK$344,400 (approximately US$44,150) and annual conference and research-related travel allowances of HK$14,400 (approximately US$1,840) for a period of up to three years. Awardees requiring more than three years to complete their PhD degree, additional support may be provided by the chosen universities.",
+    "applies_to": {
+     "note": "Each awardee is entitled to annual conference and research-related travel allowances of HK$14,400 for up to three years.",
+     "rounds": [],
+     "rate_year": "2026",
+     "scholarship": "Hong Kong PhD Fellowship Scheme",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-2",
+    "snapshot_id": "www-ugc-edu-hk-eng-rgc-funding-opport-hkpfs-index-html-9028346e"
+   },
+   {
+    "fact": "component:travel-allowance.rate_year",
+    "claim": "rate year for component:travel-allowance",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "400 PhD Fellowships will be granted in the 2027/28 academic year1. In the 2026/27 academic year, each awardee is entitled to an annual stipend of HK$344,400 (approximately US$44,150) and annual conference and research-related travel allowances of HK$14,400 (approximately US$1,840) for a period of up to three years. Awardees requiring more than three years to complete their PhD degree, additional support may be provided by the chosen universities.",
+    "applies_to": {
+     "note": "The travel allowances of HK$14,400 are stated for the 2026/27 academic year.",
+     "rounds": [],
+     "rate_year": "2026",
+     "scholarship": "Hong Kong PhD Fellowship Scheme",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-2",
+    "snapshot_id": "www-ugc-edu-hk-eng-rgc-funding-opport-hkpfs-index-html-9028346e"
+   },
+   {
+    "fact": "round:call-2027-28.label",
+    "claim": "label for round:call-2027-28",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Applicants may choose a maximum of two programmes within one or two universities for PhD study. Applications for PhD admission must be submitted to relevant university(ies) directly for the selected programme(s). Applicants are obliged to fully comply with the admission requirements of their selected universities and programmes. The HKPFS 2027/28 calls for applications from 1 September 2026 to 1 December 2026 (12:00 noon, Hong Kong Time). Details on application procedures will be available at http://www.rgc.edu.hk/hkphd.",
+    "applies_to": {
+     "note": "The HKPFS 2027/28 calls for applications from 1 September 2026 to 1 December 2026 (12:00 noon Hong Kong Time); the page also displays an alert that it is open for application now.",
+     "rounds": [
+      "call-2027-28"
+     ],
+     "rate_year": null,
+     "scholarship": "Hong Kong PhD Fellowship Scheme",
+     "degree_level": null,
+     "application_route": "Applications for PhD admission must be submitted to relevant university(ies) directly for the selected programme(s).",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-3",
+    "snapshot_id": "www-ugc-edu-hk-eng-rgc-funding-opport-hkpfs-index-html-9028346e"
+   },
+   {
+    "fact": "round:call-2027-28.intake",
+    "claim": "intake for round:call-2027-28",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Applicants may choose a maximum of two programmes within one or two universities for PhD study. Applications for PhD admission must be submitted to relevant university(ies) directly for the selected programme(s). Applicants are obliged to fully comply with the admission requirements of their selected universities and programmes. The HKPFS 2027/28 calls for applications from 1 September 2026 to 1 December 2026 (12:00 noon, Hong Kong Time). Details on application procedures will be available at http://www.rgc.edu.hk/hkphd.",
+    "applies_to": {
+     "note": "The call is the HKPFS 2027/28 call, for the 2027/28 intake.",
+     "rounds": [
+      "call-2027-28"
+     ],
+     "rate_year": null,
+     "scholarship": "Hong Kong PhD Fellowship Scheme",
+     "degree_level": null,
+     "application_route": "Applications for PhD admission must be submitted to relevant university(ies) directly for the selected programme(s).",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-3",
+    "snapshot_id": "www-ugc-edu-hk-eng-rgc-funding-opport-hkpfs-index-html-9028346e"
+   },
+   {
+    "fact": "round:call-2027-28.application_route",
+    "claim": "application route for round:call-2027-28",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Applicants may choose a maximum of two programmes within one or two universities for PhD study. Applications for PhD admission must be submitted to relevant university(ies) directly for the selected programme(s). Applicants are obliged to fully comply with the admission requirements of their selected universities and programmes. The HKPFS 2027/28 calls for applications from 1 September 2026 to 1 December 2026 (12:00 noon, Hong Kong Time). Details on application procedures will be available at http://www.rgc.edu.hk/hkphd.",
+    "applies_to": {
+     "note": "Applications for PhD admission must be submitted directly to the relevant university(ies) for the selected programme(s).",
+     "rounds": [
+      "call-2027-28"
+     ],
+     "rate_year": null,
+     "scholarship": "Hong Kong PhD Fellowship Scheme",
+     "degree_level": null,
+     "application_route": "Applications for PhD admission must be submitted to relevant university(ies) directly for the selected programme(s).",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-3",
+    "snapshot_id": "www-ugc-edu-hk-eng-rgc-funding-opport-hkpfs-index-html-9028346e"
+   },
+   {
+    "fact": "round:call-2027-28.deadline",
+    "claim": "deadline for round:call-2027-28",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Applicants may choose a maximum of two programmes within one or two universities for PhD study. Applications for PhD admission must be submitted to relevant university(ies) directly for the selected programme(s). Applicants are obliged to fully comply with the admission requirements of their selected universities and programmes. The HKPFS 2027/28 calls for applications from 1 September 2026 to 1 December 2026 (12:00 noon, Hong Kong Time). Details on application procedures will be available at http://www.rgc.edu.hk/hkphd.",
+    "applies_to": {
+     "note": "The HKPFS 2027/28 call closes on 1 December 2026 at 12:00 noon Hong Kong Time.",
+     "rounds": [
+      "call-2027-28"
+     ],
+     "rate_year": null,
+     "scholarship": "Hong Kong PhD Fellowship Scheme",
+     "degree_level": null,
+     "application_route": "Applications for PhD admission must be submitted to relevant university(ies) directly for the selected programme(s).",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-3",
+    "snapshot_id": "www-ugc-edu-hk-eng-rgc-funding-opport-hkpfs-index-html-9028346e"
+   },
+   {
+    "fact": "round:call-2027-28.stage",
+    "claim": "stage for round:call-2027-28",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Applicants may choose a maximum of two programmes within one or two universities for PhD study. Applications for PhD admission must be submitted to relevant university(ies) directly for the selected programme(s). Applicants are obliged to fully comply with the admission requirements of their selected universities and programmes. The HKPFS 2027/28 calls for applications from 1 September 2026 to 1 December 2026 (12:00 noon, Hong Kong Time). Details on application procedures will be available at http://www.rgc.edu.hk/hkphd.",
+    "applies_to": {
+     "note": "The HKPFS 2027/28 calls for applications from 1 September 2026 to 1 December 2026; applications for PhD admission go directly to the universities.",
+     "rounds": [
+      "call-2027-28"
+     ],
+     "rate_year": null,
+     "scholarship": "Hong Kong PhD Fellowship Scheme",
+     "degree_level": null,
+     "application_route": "Applications for PhD admission must be submitted to relevant university(ies) directly for the selected programme(s).",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-3",
+    "snapshot_id": "www-ugc-edu-hk-eng-rgc-funding-opport-hkpfs-index-html-9028346e"
+   },
+   {
+    "fact": "rule:open-to-all-nationalities.eligibility_restriction",
+    "claim": "eligibility restriction for rule:open-to-all-nationalities",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Applicants from all over, seeking admission as a new full-time PhD student in a Hong Kong university, are eligible and invited to apply. Applicants must be able to demonstrate outstanding academic performance, exceptional research ability/potential, acute communication and interpersonal skills, and excellent leadership abilities.",
+    "applies_to": {
+     "note": "Applicants from all over, seeking admission as a new full-time PhD student in a Hong Kong university, are eligible and invited to apply.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Hong Kong PhD Fellowship Scheme",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-4",
+    "snapshot_id": "www-ugc-edu-hk-eng-rgc-funding-opport-hkpfs-index-html-9028346e"
+   },
+   {
+    "fact": "rule:new-full-time-phd.eligibility_restriction",
+    "claim": "eligibility restriction for rule:new-full-time-phd",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Applicants from all over, seeking admission as a new full-time PhD student in a Hong Kong university, are eligible and invited to apply. Applicants must be able to demonstrate outstanding academic performance, exceptional research ability/potential, acute communication and interpersonal skills, and excellent leadership abilities.",
+    "applies_to": {
+     "note": "Applicants must be seeking admission as a new full-time PhD student in a Hong Kong university.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Hong Kong PhD Fellowship Scheme",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-4",
+    "snapshot_id": "www-ugc-edu-hk-eng-rgc-funding-opport-hkpfs-index-html-9028346e"
+   },
+   {
+    "fact": "rule:outstanding-academic-performance.eligibility_restriction",
+    "claim": "eligibility restriction for rule:outstanding-academic-performance",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Applicants from all over, seeking admission as a new full-time PhD student in a Hong Kong university, are eligible and invited to apply. Applicants must be able to demonstrate outstanding academic performance, exceptional research ability/potential, acute communication and interpersonal skills, and excellent leadership abilities.",
+    "applies_to": {
+     "note": "Applicants must be able to demonstrate outstanding academic performance.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Hong Kong PhD Fellowship Scheme",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-4",
+    "snapshot_id": "www-ugc-edu-hk-eng-rgc-funding-opport-hkpfs-index-html-9028346e"
+   },
+   {
+    "fact": "rule:research-ability.eligibility_restriction",
+    "claim": "eligibility restriction for rule:research-ability",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Applicants from all over, seeking admission as a new full-time PhD student in a Hong Kong university, are eligible and invited to apply. Applicants must be able to demonstrate outstanding academic performance, exceptional research ability/potential, acute communication and interpersonal skills, and excellent leadership abilities.",
+    "applies_to": {
+     "note": "Applicants must be able to demonstrate exceptional research ability/potential.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Hong Kong PhD Fellowship Scheme",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-4",
+    "snapshot_id": "www-ugc-edu-hk-eng-rgc-funding-opport-hkpfs-index-html-9028346e"
+   },
+   {
+    "fact": "rule:communication-skills.eligibility_restriction",
+    "claim": "eligibility restriction for rule:communication-skills",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Applicants from all over, seeking admission as a new full-time PhD student in a Hong Kong university, are eligible and invited to apply. Applicants must be able to demonstrate outstanding academic performance, exceptional research ability/potential, acute communication and interpersonal skills, and excellent leadership abilities.",
+    "applies_to": {
+     "note": "Applicants must be able to demonstrate acute communication and interpersonal skills.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Hong Kong PhD Fellowship Scheme",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-4",
+    "snapshot_id": "www-ugc-edu-hk-eng-rgc-funding-opport-hkpfs-index-html-9028346e"
+   },
+   {
+    "fact": "rule:leadership-abilities.eligibility_restriction",
+    "claim": "eligibility restriction for rule:leadership-abilities",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Applicants from all over, seeking admission as a new full-time PhD student in a Hong Kong university, are eligible and invited to apply. Applicants must be able to demonstrate outstanding academic performance, exceptional research ability/potential, acute communication and interpersonal skills, and excellent leadership abilities.",
+    "applies_to": {
+     "note": "Applicants must be able to demonstrate excellent leadership abilities.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Hong Kong PhD Fellowship Scheme",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-4",
+    "snapshot_id": "www-ugc-edu-hk-eng-rgc-funding-opport-hkpfs-index-html-9028346e"
+   },
+   {
+    "fact": "rule:university-admission-requirements.eligibility_restriction",
+    "claim": "eligibility restriction for rule:university-admission-requirements",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Applicants may choose a maximum of two programmes within one or two universities for PhD study. Applications for PhD admission must be submitted to relevant university(ies) directly for the selected programme(s). Applicants are obliged to fully comply with the admission requirements of their selected universities and programmes. The HKPFS 2027/28 calls for applications from 1 September 2026 to 1 December 2026 (12:00 noon, Hong Kong Time). Details on application procedures will be available at http://www.rgc.edu.hk/hkphd.",
+    "applies_to": {
+     "note": "Applicants are obliged to fully comply with the admission requirements of their selected universities and programmes.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Hong Kong PhD Fellowship Scheme",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-3",
+    "snapshot_id": "www-ugc-edu-hk-eng-rgc-funding-opport-hkpfs-index-html-9028346e"
+   },
+   {
+    "fact": "rule:maximum-two-programmes.eligibility_restriction",
+    "claim": "eligibility restriction for rule:maximum-two-programmes",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Applicants may choose a maximum of two programmes within one or two universities for PhD study. Applications for PhD admission must be submitted to relevant university(ies) directly for the selected programme(s). Applicants are obliged to fully comply with the admission requirements of their selected universities and programmes. The HKPFS 2027/28 calls for applications from 1 September 2026 to 1 December 2026 (12:00 noon, Hong Kong Time). Details on application procedures will be available at http://www.rgc.edu.hk/hkphd.",
+    "applies_to": {
+     "note": "Applicants may choose a maximum of two programmes within one or two universities for PhD study.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Hong Kong PhD Fellowship Scheme",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-3",
+    "snapshot_id": "www-ugc-edu-hk-eng-rgc-funding-opport-hkpfs-index-html-9028346e"
+   }
+  ],
+  "omissions": [
+   {
+    "fact": "component:travel-allowance.coverage",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   }
+  ],
+  "checked_at": "2026-12-23T15:22:15.697062Z",
+  "facts_hash": "c80a7db5cbb9493fb5dfd0f773887675dab17603f29fa429c01902c732a44daf",
+  "content_hash": "4e4b9bd212a4ec0f06ecc797f480903394229f957ca81000894fe7908f10153c",
+  "opportunity_id": "hong-kong-phd-fellowship-scheme",
+  "policy_version": "s01.publication.12",
+  "snapshot_hashes": {
+   "www-ugc-edu-hk-eng-rgc-funding-opport-hkpfs-index-html-9028346e": "395eb2f3f77c65193dbdbed7e23003fddf534317ecba36ffeccb5b6e2907da2e"
+  }
+ },
+ "sources": [
+  {
+   "id": "www-ugc-edu-hk-eng-rgc-funding-opport-hkpfs-index-html-9028346e",
+   "url": "https://www.ugc.edu.hk/eng/rgc/funding_opport/hkpfs/index.html",
+   "response_status": 200,
+   "retrieved_at": "2026-12-23T12:38:41Z",
+   "parser_version": "html-text/3",
+   "text_sha256": "9028346e79b0226004ae2b4fff64a0732c56e91cf5985c17039c53f9297ecf7b",
+   "fingerprint": "395eb2f3f77c65193dbdbed7e23003fddf534317ecba36ffeccb5b6e2907da2e"
+  }
+ ]
+}

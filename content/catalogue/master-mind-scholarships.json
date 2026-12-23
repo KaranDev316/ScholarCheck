@@ -1,0 +1,1325 @@
+{
+ "record": {
+  "id": "master-mind-scholarships",
+  "links": {
+   "portal_url": "https://www.studyinflanders.be/scholarships/master-mind-scholarships",
+   "summary_url": "https://www.studyinflanders.be/scholarships/master-mind-scholarships",
+   "requirements_url": "https://www.studyinflanders.be/scholarships/master-mind-scholarships"
+  },
+  "funder": "Flemish Ministry of Education and Training",
+  "rounds": [
+   {
+    "id": "call-2027-2028",
+    "label": "The call for the academic year 2027-2028 is now open.",
+    "route": "The student may apply for the scholarship directly with the host institution.",
+    "intake": "academic year 2027-2028"
+   }
+  ],
+  "summary": "Master Mind Scholarships are awarded by the Flemish Ministry of Education and Training to outstanding students from around the world for master's programmes in Flanders and Brussels. A scholarship provides a grant of €5.375 or €10.750 per academic year, depending on the host institution's policy. It grants EEA tuition fee status for the whole duration of the master programme, and non-EEA Master Mind students receive a tuition fee waiver for the remaining amount of the non-EEA fee. The call for the academic year 2027-2028 is now open.",
+  "evidence": [
+   {
+    "id": "ev-1",
+    "url": "https://www.studyinflanders.be/scholarships/master-mind-scholarships",
+    "passage": "The Flemish Ministry of Education and Training awards scholarships for master's programmes in Flanders and Brussels to outstanding students from around the world. A Master Mind Scholarship awards a grant of €5.375 or €10.750 per academic year.\nEager to apply? Learn more about this scholarship below!\nThe call for the academic year 2027-2028 is now open.\nGeneral information\nA Master Mind Scholarship awards a grant of €5.375 or €10.750 per academic year. This amount depends on the policy of the Flemish host institution. Please check their page on the Master Mind scholarship for the latest information. See \"Host Institutions for the Scholarship\".\nA Master Mind scholarship grants EEA tuition fee status for the whole duration of the master programme. Master Mind students pay the EEA tuition fee for the whole study programme. Non-EEA Master Mind students receive a tuition fee waiver for the remaining amount of the non-EEA fee for their study programme.",
+    "retrieved_at": "2026-12-23T12:33:54Z"
+   },
+   {
+    "id": "ev-2",
+    "url": "https://www.studyinflanders.be/scholarships/master-mind-scholarships",
+    "passage": "The Flemish Ministry of Education and Training awards scholarships for master's programmes in Flanders and Brussels to outstanding students from around the world. A Master Mind Scholarship awards a grant of €5.375 or €10.750 per academic year.",
+    "retrieved_at": "2026-12-23T12:33:54Z"
+   },
+   {
+    "id": "ev-3",
+    "url": "https://www.studyinflanders.be/scholarships/master-mind-scholarships",
+    "passage": "A Master Mind Scholarship awards a grant of €5.375 or €10.750 per academic year. This amount depends on the policy of the Flemish host institution. Please check their page on the Master Mind scholarship for the latest information. See \"Host Institutions for the Scholarship\".",
+    "retrieved_at": "2026-12-23T12:33:54Z"
+   },
+   {
+    "id": "ev-4",
+    "url": "https://www.studyinflanders.be/scholarships/master-mind-scholarships",
+    "passage": "Scholarships are conditional upon effective enrolment and satisfactory academic progress, which will be monitored by the host institution.",
+    "retrieved_at": "2026-12-23T12:33:54Z"
+   },
+   {
+    "id": "ev-5",
+    "url": "https://www.studyinflanders.be/scholarships/master-mind-scholarships",
+    "passage": "A Master Mind scholarship grants EEA tuition fee status for the whole duration of the master programme. Master Mind students pay the EEA tuition fee for the whole study programme. Non-EEA Master Mind students receive a tuition fee waiver for the remaining amount of the non-EEA fee for their study programme.",
+    "retrieved_at": "2026-12-23T12:33:54Z"
+   },
+   {
+    "id": "ev-6",
+    "url": "https://www.studyinflanders.be/scholarships/master-mind-scholarships",
+    "passage": "Scholarships are conditional upon effective enrolment and satisfactory academic progress, which will be monitored by the host institution.\nIf a student loses their Master Mind scholarship status, the student will also loose the tuition fee waiver and will have to pay the full tuition fee if they want to continue the programme without the scholarship.",
+    "retrieved_at": "2026-12-23T12:33:54Z"
+   },
+   {
+    "id": "ev-7",
+    "url": "https://www.studyinflanders.be/scholarships/master-mind-scholarships",
+    "passage": "The call for the academic year 2027-2028 is now open.",
+    "retrieved_at": "2026-12-23T12:33:54Z"
+   },
+   {
+    "id": "ev-8",
+    "url": "https://www.studyinflanders.be/scholarships/master-mind-scholarships",
+    "passage": "The student may apply for the scholarship directly with the host institution. See \"How to apply\" for more information.",
+    "retrieved_at": "2026-12-23T12:33:54Z"
+   },
+   {
+    "id": "ev-9",
+    "url": "https://www.studyinflanders.be/scholarships/master-mind-scholarships",
+    "passage": "The applicant applies to take up a master’s programme or a preparatory programme for a specific master's degree at a Flemish higher education institution.",
+    "retrieved_at": "2026-12-23T12:33:54Z"
+   },
+   {
+    "id": "ev-10",
+    "url": "https://www.studyinflanders.be/scholarships/master-mind-scholarships",
+    "passage": "The previous degree should not have been obtained at a Flemish higher education institution. International students who have been on credit mobility in a hosting Flemish higher education institution are still eligible for a Master Mind Scholarship.",
+    "retrieved_at": "2026-12-23T12:33:54Z"
+   },
+   {
+    "id": "ev-11",
+    "url": "https://www.studyinflanders.be/scholarships/master-mind-scholarships",
+    "passage": "Students who are already enrolled in a Flemish higher education institution cannot apply. The only exception is made for international students who, at the moment of their application, are already enrolled in a specific preparatory programme in order to start a master’s programme the next academic year.",
+    "retrieved_at": "2026-12-23T12:33:54Z"
+   },
+   {
+    "id": "ev-12",
+    "url": "https://www.studyinflanders.be/scholarships/master-mind-scholarships",
+    "passage": "Student mobility during the master’s programme is allowed. However, at least half of the credits of the master’s programme must be obtained at the Flemish host institution.",
+    "retrieved_at": "2026-12-23T12:33:54Z"
+   },
+   {
+    "id": "ev-13",
+    "url": "https://www.studyinflanders.be/scholarships/master-mind-scholarships",
+    "passage": "Students cannot combine the Master Mind scholarship with:\nanother scholarship from the Flemish Government;",
+    "retrieved_at": "2026-12-23T12:33:54Z"
+   },
+   {
+    "id": "ev-14",
+    "url": "https://www.studyinflanders.be/scholarships/master-mind-scholarships",
+    "passage": "Students cannot combine the Master Mind scholarship with:\nanother scholarship from the Flemish Government;\nan Erasmus Mundus scholarship;",
+    "retrieved_at": "2026-12-23T12:33:54Z"
+   },
+   {
+    "id": "ev-15",
+    "url": "https://www.studyinflanders.be/scholarships/master-mind-scholarships",
+    "passage": "Students cannot combine the Master Mind scholarship with:\nanother scholarship from the Flemish Government;\nan Erasmus Mundus scholarship;\na BAEF scholarship;",
+    "retrieved_at": "2026-12-23T12:33:54Z"
+   },
+   {
+    "id": "ev-16",
+    "url": "https://www.studyinflanders.be/scholarships/master-mind-scholarships",
+    "passage": "Students cannot combine the Master Mind scholarship with:\nanother scholarship from the Flemish Government;\nan Erasmus Mundus scholarship;\na BAEF scholarship;\na Fullbright scholarship.",
+    "retrieved_at": "2026-12-23T12:33:54Z"
+   }
+  ],
+  "programmes": [
+   {
+    "id": "taught-master",
+    "name": "Master's programme",
+    "country": "BE",
+    "institution": null,
+    "degree_level": "taught_master",
+    "duration_years": null,
+    "research_component": null
+   },
+   {
+    "id": "research-master",
+    "name": "Master's programme",
+    "country": "BE",
+    "institution": null,
+    "degree_level": "research_master",
+    "duration_years": null,
+    "research_component": null
+   }
+  ],
+  "scheme_name": "Master Mind Scholarships",
+  "destinations": [
+   "BE"
+  ],
+  "eligibility_rules": [
+   {
+    "id": "outstanding-students",
+    "kind": "other",
+    "blocking": true,
+    "requirement": "Applicants are outstanding students from around the world.",
+    "evidence_refs": [
+     "ev-2"
+    ]
+   },
+   {
+    "id": "master-programme-application",
+    "kind": "degree_level",
+    "blocking": true,
+    "requirement": "The applicant applies to take up a master's programme or a preparatory programme for a specific master's degree at a Flemish higher education institution.",
+    "evidence_refs": [
+     "ev-9"
+    ]
+   },
+   {
+    "id": "previous-degree-not-flemish",
+    "kind": "other",
+    "blocking": true,
+    "requirement": "The previous degree should not have been obtained at a Flemish higher education institution.",
+    "evidence_refs": [
+     "ev-10"
+    ]
+   },
+   {
+    "id": "credit-mobility-eligible",
+    "kind": "other",
+    "blocking": false,
+    "requirement": "International students who have been on credit mobility in a hosting Flemish higher education institution are still eligible for a Master Mind Scholarship.",
+    "evidence_refs": [
+     "ev-10"
+    ]
+   },
+   {
+    "id": "already-enrolled-excluded",
+    "kind": "enrolment_status",
+    "blocking": true,
+    "requirement": "Students who are already enrolled in a Flemish higher education institution cannot apply.",
+    "evidence_refs": [
+     "ev-11"
+    ]
+   },
+   {
+    "id": "preparatory-programme-exception",
+    "kind": "enrolment_status",
+    "blocking": false,
+    "requirement": "The only exception is for international students who, at the moment of their application, are already enrolled in a specific preparatory programme in order to start a master's programme the next academic year.",
+    "evidence_refs": [
+     "ev-11"
+    ]
+   },
+   {
+    "id": "half-credits-flemish-host",
+    "kind": "other",
+    "blocking": true,
+    "requirement": "Student mobility during the master's programme is allowed, but at least half of the credits of the master's programme must be obtained at the Flemish host institution.",
+    "evidence_refs": [
+     "ev-12"
+    ]
+   },
+   {
+    "id": "enrolment-and-progress-condition",
+    "kind": "enrolment_status",
+    "blocking": true,
+    "requirement": "Scholarships are conditional upon effective enrolment and satisfactory academic progress, which will be monitored by the host institution.",
+    "evidence_refs": [
+     "ev-4"
+    ]
+   },
+   {
+    "id": "exclude-flemish-government-scholarship",
+    "kind": "other",
+    "blocking": true,
+    "requirement": "Students cannot combine the Master Mind scholarship with another scholarship from the Flemish Government.",
+    "evidence_refs": [
+     "ev-13"
+    ]
+   },
+   {
+    "id": "exclude-erasmus-mundus",
+    "kind": "other",
+    "blocking": true,
+    "requirement": "Students cannot combine the Master Mind scholarship with an Erasmus Mundus scholarship.",
+    "evidence_refs": [
+     "ev-14"
+    ]
+   },
+   {
+    "id": "exclude-baef",
+    "kind": "other",
+    "blocking": true,
+    "requirement": "Students cannot combine the Master Mind scholarship with a BAEF scholarship.",
+    "evidence_refs": [
+     "ev-15"
+    ]
+   },
+   {
+    "id": "exclude-fullbright",
+    "kind": "other",
+    "blocking": true,
+    "requirement": "Students cannot combine the Master Mind scholarship with a Fullbright scholarship.",
+    "evidence_refs": [
+     "ev-16"
+    ]
+   }
+  ],
+  "last_retrieved_at": "2026-12-23T12:33:54Z",
+  "funding_components": [
+   {
+    "id": "grant-5-375",
+    "kind": "other",
+    "amount": null,
+    "period": "per academic year",
+    "status": "specified",
+    "currency": null,
+    "conditions": [
+     "Scholarships are conditional upon effective enrolment and satisfactory academic progress, which will be monitored by the host institution."
+    ],
+    "description": "A grant of €5.375 or €10.750 per academic year; the amount depends on the policy of the Flemish host institution.",
+    "relationship": "grant",
+    "evidence_refs": [
+     "ev-3",
+     "ev-4"
+    ]
+   },
+   {
+    "id": "tuition-fee-status-and-waiver",
+    "kind": "tuition",
+    "amount": null,
+    "period": "whole duration of the master programme",
+    "status": "specified",
+    "currency": null,
+    "conditions": [
+     "Scholarships are conditional upon effective enrolment and satisfactory academic progress, which will be monitored by the host institution.",
+     "If a student loses their Master Mind scholarship status, the student will also loose the tuition fee waiver and will have to pay the full tuition fee if they want to continue the programme without the scholarship."
+    ],
+    "description": "Grants EEA tuition fee status for the whole duration of the master programme. Master Mind students pay the EEA tuition fee for the whole study programme, and non-EEA Master Mind students receive a tuition fee waiver for the remaining amount of the non-EEA fee for their study programme.",
+    "relationship": "tuition_reduction",
+    "evidence_refs": [
+     "ev-5",
+     "ev-6"
+    ]
+   }
+  ]
+ },
+ "report": {
+  "facts": {
+   "facts": [
+    {
+     "kind": "summary",
+     "state": "stated",
+     "value": "Master Mind Scholarships are awarded by the Flemish Ministry of Education and Training to outstanding students from around the world for master's programmes in Flanders and Brussels. A scholarship provides a grant of €5.375 or €10.750 per academic year, depending on the host institution's policy. It grants EEA tuition fee status for the whole duration of the master programme, and non-EEA Master Mind students receive a tuition fee waiver for the remaining amount of the non-EEA fee. The call for the academic year 2027-2028 is now open.",
+     "reason": null,
+     "subject": "record",
+     "readings": [
+      {
+       "value": "Master Mind Scholarships are awarded by the Flemish Ministry of Education and Training to outstanding students from around the world for master's programmes in Flanders and Brussels. A scholarship provides a grant of €5.375 or €10.750 per academic year, depending on the host institution's policy. It grants EEA tuition fee status for the whole duration of the master programme, and non-EEA Master Mind students receive a tuition fee waiver for the remaining amount of the non-EEA fee. The call for the academic year 2027-2028 is now open.",
+       "excerpt": "The Flemish Ministry of Education and Training awards scholarships for master's programmes in Flanders and Brussels to outstanding students from around the world. A Master Mind Scholarship awards a grant of €5.375 or €10.750 per academic year.\nEager to apply? Learn more about this scholarship below!\nThe call for the academic year 2027-2028 is now open.\nGeneral information\nA Master Mind Scholarship awards a grant of €5.375 or €10.750 per academic year. This amount depends on the policy of the Flemish host institution. Please check their page on the Master Mind scholarship for the latest information. See \"Host Institutions for the Scholarship\".\nA Master Mind scholarship grants EEA tuition fee status for the whole duration of the master programme. Master Mind students pay the EEA tuition fee for the whole study programme. Non-EEA Master Mind students receive a tuition fee waiver for the remaining amount of the non-EEA fee for their study programme.",
+       "evidence_id": "ev-1",
+       "snapshot_id": "www-studyinflanders-be-scholarships-master-mind-scholarships-6d7fe5c1"
+      }
+     ]
+    },
+    {
+     "kind": "programme",
+     "state": "stated",
+     "value": "{\"name\":\"Master's programme\",\"degree_level\":\"taught_master\",\"institution\":null,\"country\":\"BE\",\"duration_years\":null,\"research_component\":null}",
+     "reason": null,
+     "subject": "programme:taught-master",
+     "readings": [
+      {
+       "value": "{\"name\":\"Master's programme\",\"degree_level\":\"taught_master\",\"institution\":null,\"country\":\"BE\",\"duration_years\":null,\"research_component\":null}",
+       "excerpt": "The Flemish Ministry of Education and Training awards scholarships for master's programmes in Flanders and Brussels to outstanding students from around the world. A Master Mind Scholarship awards a grant of €5.375 or €10.750 per academic year.",
+       "evidence_id": "ev-2",
+       "snapshot_id": "www-studyinflanders-be-scholarships-master-mind-scholarships-6d7fe5c1"
+      }
+     ]
+    },
+    {
+     "kind": "programme",
+     "state": "stated",
+     "value": "{\"name\":\"Master's programme\",\"degree_level\":\"research_master\",\"institution\":null,\"country\":\"BE\",\"duration_years\":null,\"research_component\":null}",
+     "reason": null,
+     "subject": "programme:research-master",
+     "readings": [
+      {
+       "value": "{\"name\":\"Master's programme\",\"degree_level\":\"research_master\",\"institution\":null,\"country\":\"BE\",\"duration_years\":null,\"research_component\":null}",
+       "excerpt": "The Flemish Ministry of Education and Training awards scholarships for master's programmes in Flanders and Brussels to outstanding students from around the world. A Master Mind Scholarship awards a grant of €5.375 or €10.750 per academic year.",
+       "evidence_id": "ev-2",
+       "snapshot_id": "www-studyinflanders-be-scholarships-master-mind-scholarships-6d7fe5c1"
+      }
+     ]
+    },
+    {
+     "kind": "description",
+     "state": "stated",
+     "value": "A grant of €5.375 or €10.750 per academic year; the amount depends on the policy of the Flemish host institution.",
+     "reason": null,
+     "subject": "component:grant-5-375",
+     "readings": [
+      {
+       "value": "A grant of €5.375 or €10.750 per academic year; the amount depends on the policy of the Flemish host institution.",
+       "excerpt": "A Master Mind Scholarship awards a grant of €5.375 or €10.750 per academic year. This amount depends on the policy of the Flemish host institution. Please check their page on the Master Mind scholarship for the latest information. See \"Host Institutions for the Scholarship\".",
+       "evidence_id": "ev-3",
+       "snapshot_id": "www-studyinflanders-be-scholarships-master-mind-scholarships-6d7fe5c1"
+      }
+     ]
+    },
+    {
+     "kind": "conditions",
+     "state": "stated",
+     "value": "Scholarships are conditional upon effective enrolment and satisfactory academic progress, which will be monitored by the host institution.",
+     "reason": null,
+     "subject": "component:grant-5-375",
+     "readings": [
+      {
+       "value": "Scholarships are conditional upon effective enrolment and satisfactory academic progress, which will be monitored by the host institution.",
+       "excerpt": "Scholarships are conditional upon effective enrolment and satisfactory academic progress, which will be monitored by the host institution.",
+       "evidence_id": "ev-4",
+       "snapshot_id": "www-studyinflanders-be-scholarships-master-mind-scholarships-6d7fe5c1"
+      }
+     ]
+    },
+    {
+     "kind": "period",
+     "state": "stated",
+     "value": "per academic year",
+     "reason": null,
+     "subject": "component:grant-5-375",
+     "readings": [
+      {
+       "value": "per academic year",
+       "excerpt": "A Master Mind Scholarship awards a grant of €5.375 or €10.750 per academic year. This amount depends on the policy of the Flemish host institution. Please check their page on the Master Mind scholarship for the latest information. See \"Host Institutions for the Scholarship\".",
+       "evidence_id": "ev-3",
+       "snapshot_id": "www-studyinflanders-be-scholarships-master-mind-scholarships-6d7fe5c1"
+      }
+     ]
+    },
+    {
+     "kind": "coverage",
+     "state": "unspecified",
+     "value": null,
+     "reason": "The source does not describe this grant as living costs, full tuition or flights.",
+     "subject": "component:grant-5-375",
+     "readings": []
+    },
+    {
+     "kind": "amount",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No single sum is stated: the source gives two figures (€5.375 or €10.750) and says the amount depends on the policy of the Flemish host institution.",
+     "subject": "component:grant-5-375",
+     "readings": []
+    },
+    {
+     "kind": "currency",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No single amount is stated.",
+     "subject": "component:grant-5-375",
+     "readings": []
+    },
+    {
+     "kind": "funding_relationship",
+     "state": "stated",
+     "value": "grant",
+     "reason": null,
+     "subject": "component:grant-5-375",
+     "readings": [
+      {
+       "value": "grant",
+       "excerpt": "A Master Mind Scholarship awards a grant of €5.375 or €10.750 per academic year. This amount depends on the policy of the Flemish host institution. Please check their page on the Master Mind scholarship for the latest information. See \"Host Institutions for the Scholarship\".",
+       "evidence_id": "ev-3",
+       "snapshot_id": "www-studyinflanders-be-scholarships-master-mind-scholarships-6d7fe5c1"
+      }
+     ]
+    },
+    {
+     "kind": "rate_year",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No year is stated on the amount line; the separate open call is for 2027-2028.",
+     "subject": "component:grant-5-375",
+     "readings": []
+    },
+    {
+     "kind": "description",
+     "state": "stated",
+     "value": "Grants EEA tuition fee status for the whole duration of the master programme. Master Mind students pay the EEA tuition fee for the whole study programme, and non-EEA Master Mind students receive a tuition fee waiver for the remaining amount of the non-EEA fee for their study programme.",
+     "reason": null,
+     "subject": "component:tuition-fee-status-and-waiver",
+     "readings": [
+      {
+       "value": "Grants EEA tuition fee status for the whole duration of the master programme. Master Mind students pay the EEA tuition fee for the whole study programme, and non-EEA Master Mind students receive a tuition fee waiver for the remaining amount of the non-EEA fee for their study programme.",
+       "excerpt": "A Master Mind scholarship grants EEA tuition fee status for the whole duration of the master programme. Master Mind students pay the EEA tuition fee for the whole study programme. Non-EEA Master Mind students receive a tuition fee waiver for the remaining amount of the non-EEA fee for their study programme.",
+       "evidence_id": "ev-5",
+       "snapshot_id": "www-studyinflanders-be-scholarships-master-mind-scholarships-6d7fe5c1"
+      }
+     ]
+    },
+    {
+     "kind": "conditions",
+     "state": "stated",
+     "value": "Scholarships are conditional upon effective enrolment and satisfactory academic progress, which will be monitored by the host institution.\nIf a student loses their Master Mind scholarship status, the student will also loose the tuition fee waiver and will have to pay the full tuition fee if they want to continue the programme without the scholarship.",
+     "reason": null,
+     "subject": "component:tuition-fee-status-and-waiver",
+     "readings": [
+      {
+       "value": "Scholarships are conditional upon effective enrolment and satisfactory academic progress, which will be monitored by the host institution.\nIf a student loses their Master Mind scholarship status, the student will also loose the tuition fee waiver and will have to pay the full tuition fee if they want to continue the programme without the scholarship.",
+       "excerpt": "Scholarships are conditional upon effective enrolment and satisfactory academic progress, which will be monitored by the host institution.\nIf a student loses their Master Mind scholarship status, the student will also loose the tuition fee waiver and will have to pay the full tuition fee if they want to continue the programme without the scholarship.",
+       "evidence_id": "ev-6",
+       "snapshot_id": "www-studyinflanders-be-scholarships-master-mind-scholarships-6d7fe5c1"
+      }
+     ]
+    },
+    {
+     "kind": "period",
+     "state": "stated",
+     "value": "whole duration of the master programme",
+     "reason": null,
+     "subject": "component:tuition-fee-status-and-waiver",
+     "readings": [
+      {
+       "value": "whole duration of the master programme",
+       "excerpt": "A Master Mind scholarship grants EEA tuition fee status for the whole duration of the master programme. Master Mind students pay the EEA tuition fee for the whole study programme. Non-EEA Master Mind students receive a tuition fee waiver for the remaining amount of the non-EEA fee for their study programme.",
+       "evidence_id": "ev-5",
+       "snapshot_id": "www-studyinflanders-be-scholarships-master-mind-scholarships-6d7fe5c1"
+      }
+     ]
+    },
+    {
+     "kind": "coverage",
+     "state": "unspecified",
+     "value": null,
+     "reason": "The scholarship gives EEA fee status and a waiver of the remaining non-EEA fee; it does not state that the full tuition fee is covered.",
+     "subject": "component:tuition-fee-status-and-waiver",
+     "readings": []
+    },
+    {
+     "kind": "amount",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No tuition fee amount is stated.",
+     "subject": "component:tuition-fee-status-and-waiver",
+     "readings": []
+    },
+    {
+     "kind": "currency",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No currency for tuition fees is stated.",
+     "subject": "component:tuition-fee-status-and-waiver",
+     "readings": []
+    },
+    {
+     "kind": "funding_relationship",
+     "state": "stated",
+     "value": "tuition_reduction",
+     "reason": null,
+     "subject": "component:tuition-fee-status-and-waiver",
+     "readings": [
+      {
+       "value": "tuition_reduction",
+       "excerpt": "A Master Mind scholarship grants EEA tuition fee status for the whole duration of the master programme. Master Mind students pay the EEA tuition fee for the whole study programme. Non-EEA Master Mind students receive a tuition fee waiver for the remaining amount of the non-EEA fee for their study programme.",
+       "evidence_id": "ev-5",
+       "snapshot_id": "www-studyinflanders-be-scholarships-master-mind-scholarships-6d7fe5c1"
+      }
+     ]
+    },
+    {
+     "kind": "rate_year",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No tuition fee amount is stated, so no rate year applies.",
+     "subject": "component:tuition-fee-status-and-waiver",
+     "readings": []
+    },
+    {
+     "kind": "label",
+     "state": "stated",
+     "value": "The call for the academic year 2027-2028 is now open.",
+     "reason": null,
+     "subject": "round:call-2027-2028",
+     "readings": [
+      {
+       "value": "The call for the academic year 2027-2028 is now open.",
+       "excerpt": "The call for the academic year 2027-2028 is now open.",
+       "evidence_id": "ev-7",
+       "snapshot_id": "www-studyinflanders-be-scholarships-master-mind-scholarships-6d7fe5c1"
+      }
+     ]
+    },
+    {
+     "kind": "intake",
+     "state": "stated",
+     "value": "academic year 2027-2028",
+     "reason": null,
+     "subject": "round:call-2027-2028",
+     "readings": [
+      {
+       "value": "academic year 2027-2028",
+       "excerpt": "The call for the academic year 2027-2028 is now open.",
+       "evidence_id": "ev-7",
+       "snapshot_id": "www-studyinflanders-be-scholarships-master-mind-scholarships-6d7fe5c1"
+      }
+     ]
+    },
+    {
+     "kind": "application_route",
+     "state": "stated",
+     "value": "The student may apply for the scholarship directly with the host institution.",
+     "reason": null,
+     "subject": "round:call-2027-2028",
+     "readings": [
+      {
+       "value": "The student may apply for the scholarship directly with the host institution.",
+       "excerpt": "The student may apply for the scholarship directly with the host institution. See \"How to apply\" for more information.",
+       "evidence_id": "ev-8",
+       "snapshot_id": "www-studyinflanders-be-scholarships-master-mind-scholarships-6d7fe5c1"
+      }
+     ]
+    },
+    {
+     "kind": "deadline",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No deadline date is stated.",
+     "subject": "round:call-2027-2028",
+     "readings": []
+    },
+    {
+     "kind": "stage",
+     "state": "stated",
+     "value": "scholarship",
+     "reason": null,
+     "subject": "round:call-2027-2028",
+     "readings": [
+      {
+       "value": "scholarship",
+       "excerpt": "The call for the academic year 2027-2028 is now open.",
+       "evidence_id": "ev-7",
+       "snapshot_id": "www-studyinflanders-be-scholarships-master-mind-scholarships-6d7fe5c1"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Applicants are outstanding students from around the world.",
+     "reason": null,
+     "subject": "rule:outstanding-students",
+     "readings": [
+      {
+       "value": "Applicants are outstanding students from around the world.",
+       "excerpt": "The Flemish Ministry of Education and Training awards scholarships for master's programmes in Flanders and Brussels to outstanding students from around the world. A Master Mind Scholarship awards a grant of €5.375 or €10.750 per academic year.",
+       "evidence_id": "ev-2",
+       "snapshot_id": "www-studyinflanders-be-scholarships-master-mind-scholarships-6d7fe5c1"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "The applicant applies to take up a master's programme or a preparatory programme for a specific master's degree at a Flemish higher education institution.",
+     "reason": null,
+     "subject": "rule:master-programme-application",
+     "readings": [
+      {
+       "value": "The applicant applies to take up a master's programme or a preparatory programme for a specific master's degree at a Flemish higher education institution.",
+       "excerpt": "The applicant applies to take up a master’s programme or a preparatory programme for a specific master's degree at a Flemish higher education institution.",
+       "evidence_id": "ev-9",
+       "snapshot_id": "www-studyinflanders-be-scholarships-master-mind-scholarships-6d7fe5c1"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "The previous degree should not have been obtained at a Flemish higher education institution.",
+     "reason": null,
+     "subject": "rule:previous-degree-not-flemish",
+     "readings": [
+      {
+       "value": "The previous degree should not have been obtained at a Flemish higher education institution.",
+       "excerpt": "The previous degree should not have been obtained at a Flemish higher education institution. International students who have been on credit mobility in a hosting Flemish higher education institution are still eligible for a Master Mind Scholarship.",
+       "evidence_id": "ev-10",
+       "snapshot_id": "www-studyinflanders-be-scholarships-master-mind-scholarships-6d7fe5c1"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "International students who have been on credit mobility in a hosting Flemish higher education institution are still eligible for a Master Mind Scholarship.",
+     "reason": null,
+     "subject": "rule:credit-mobility-eligible",
+     "readings": [
+      {
+       "value": "International students who have been on credit mobility in a hosting Flemish higher education institution are still eligible for a Master Mind Scholarship.",
+       "excerpt": "The previous degree should not have been obtained at a Flemish higher education institution. International students who have been on credit mobility in a hosting Flemish higher education institution are still eligible for a Master Mind Scholarship.",
+       "evidence_id": "ev-10",
+       "snapshot_id": "www-studyinflanders-be-scholarships-master-mind-scholarships-6d7fe5c1"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Students who are already enrolled in a Flemish higher education institution cannot apply.",
+     "reason": null,
+     "subject": "rule:already-enrolled-excluded",
+     "readings": [
+      {
+       "value": "Students who are already enrolled in a Flemish higher education institution cannot apply.",
+       "excerpt": "Students who are already enrolled in a Flemish higher education institution cannot apply. The only exception is made for international students who, at the moment of their application, are already enrolled in a specific preparatory programme in order to start a master’s programme the next academic year.",
+       "evidence_id": "ev-11",
+       "snapshot_id": "www-studyinflanders-be-scholarships-master-mind-scholarships-6d7fe5c1"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "The only exception is for international students who, at the moment of their application, are already enrolled in a specific preparatory programme in order to start a master's programme the next academic year.",
+     "reason": null,
+     "subject": "rule:preparatory-programme-exception",
+     "readings": [
+      {
+       "value": "The only exception is for international students who, at the moment of their application, are already enrolled in a specific preparatory programme in order to start a master's programme the next academic year.",
+       "excerpt": "Students who are already enrolled in a Flemish higher education institution cannot apply. The only exception is made for international students who, at the moment of their application, are already enrolled in a specific preparatory programme in order to start a master’s programme the next academic year.",
+       "evidence_id": "ev-11",
+       "snapshot_id": "www-studyinflanders-be-scholarships-master-mind-scholarships-6d7fe5c1"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Student mobility during the master's programme is allowed, but at least half of the credits of the master's programme must be obtained at the Flemish host institution.",
+     "reason": null,
+     "subject": "rule:half-credits-flemish-host",
+     "readings": [
+      {
+       "value": "Student mobility during the master's programme is allowed, but at least half of the credits of the master's programme must be obtained at the Flemish host institution.",
+       "excerpt": "Student mobility during the master’s programme is allowed. However, at least half of the credits of the master’s programme must be obtained at the Flemish host institution.",
+       "evidence_id": "ev-12",
+       "snapshot_id": "www-studyinflanders-be-scholarships-master-mind-scholarships-6d7fe5c1"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Scholarships are conditional upon effective enrolment and satisfactory academic progress, which will be monitored by the host institution.",
+     "reason": null,
+     "subject": "rule:enrolment-and-progress-condition",
+     "readings": [
+      {
+       "value": "Scholarships are conditional upon effective enrolment and satisfactory academic progress, which will be monitored by the host institution.",
+       "excerpt": "Scholarships are conditional upon effective enrolment and satisfactory academic progress, which will be monitored by the host institution.",
+       "evidence_id": "ev-4",
+       "snapshot_id": "www-studyinflanders-be-scholarships-master-mind-scholarships-6d7fe5c1"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Students cannot combine the Master Mind scholarship with another scholarship from the Flemish Government.",
+     "reason": null,
+     "subject": "rule:exclude-flemish-government-scholarship",
+     "readings": [
+      {
+       "value": "Students cannot combine the Master Mind scholarship with another scholarship from the Flemish Government.",
+       "excerpt": "Students cannot combine the Master Mind scholarship with:\nanother scholarship from the Flemish Government;",
+       "evidence_id": "ev-13",
+       "snapshot_id": "www-studyinflanders-be-scholarships-master-mind-scholarships-6d7fe5c1"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Students cannot combine the Master Mind scholarship with an Erasmus Mundus scholarship.",
+     "reason": null,
+     "subject": "rule:exclude-erasmus-mundus",
+     "readings": [
+      {
+       "value": "Students cannot combine the Master Mind scholarship with an Erasmus Mundus scholarship.",
+       "excerpt": "Students cannot combine the Master Mind scholarship with:\nanother scholarship from the Flemish Government;\nan Erasmus Mundus scholarship;",
+       "evidence_id": "ev-14",
+       "snapshot_id": "www-studyinflanders-be-scholarships-master-mind-scholarships-6d7fe5c1"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Students cannot combine the Master Mind scholarship with a BAEF scholarship.",
+     "reason": null,
+     "subject": "rule:exclude-baef",
+     "readings": [
+      {
+       "value": "Students cannot combine the Master Mind scholarship with a BAEF scholarship.",
+       "excerpt": "Students cannot combine the Master Mind scholarship with:\nanother scholarship from the Flemish Government;\nan Erasmus Mundus scholarship;\na BAEF scholarship;",
+       "evidence_id": "ev-15",
+       "snapshot_id": "www-studyinflanders-be-scholarships-master-mind-scholarships-6d7fe5c1"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Students cannot combine the Master Mind scholarship with a Fullbright scholarship.",
+     "reason": null,
+     "subject": "rule:exclude-fullbright",
+     "readings": [
+      {
+       "value": "Students cannot combine the Master Mind scholarship with a Fullbright scholarship.",
+       "excerpt": "Students cannot combine the Master Mind scholarship with:\nanother scholarship from the Flemish Government;\nan Erasmus Mundus scholarship;\na BAEF scholarship;\na Fullbright scholarship.",
+       "evidence_id": "ev-16",
+       "snapshot_id": "www-studyinflanders-be-scholarships-master-mind-scholarships-6d7fe5c1"
+      }
+     ]
+    }
+   ]
+  },
+  "checks": [
+   {
+    "fact": "record.summary",
+    "claim": "summary for record",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "The Flemish Ministry of Education and Training awards scholarships for master's programmes in Flanders and Brussels to outstanding students from around the world. A Master Mind Scholarship awards a grant of €5.375 or €10.750 per academic year.\nEager to apply? Learn more about this scholarship below!\nThe call for the academic year 2027-2028 is now open.\nGeneral information\nA Master Mind Scholarship awards a grant of €5.375 or €10.750 per academic year. This amount depends on the policy of the Flemish host institution. Please check their page on the Master Mind scholarship for the latest information. See \"Host Institutions for the Scholarship\".\nA Master Mind scholarship grants EEA tuition fee status for the whole duration of the master programme. Master Mind students pay the EEA tuition fee for the whole study programme. Non-EEA Master Mind students receive a tuition fee waiver for the remaining amount of the non-EEA fee for their study programme.",
+    "applies_to": {
+     "note": "The Flemish Ministry of Education and Training awards scholarships for master's programmes in Flanders and Brussels to outstanding students from around the world; a Master Mind Scholarship gives a grant of €5.375 or €10.750 per academic year depending on the Flemish host institution's policy; it grants EEA tuition fee status for the whole master's programme, and non-EEA Master Mind students get a",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Master Mind Scholarships",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-1",
+    "snapshot_id": "www-studyinflanders-be-scholarships-master-mind-scholarships-6d7fe5c1"
+   },
+   {
+    "fact": "programme:taught-master.programme",
+    "claim": "programme for programme:taught-master",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "The Flemish Ministry of Education and Training awards scholarships for master's programmes in Flanders and Brussels to outstanding students from around the world. A Master Mind Scholarship awards a grant of €5.375 or €10.750 per academic year.",
+    "applies_to": {
+     "note": "Scholarships are awarded for master's programmes in Flanders and Brussels (Belgium), with a grant of €5.375 or €10.750 per academic year.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Master Mind Scholarships",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-2",
+    "snapshot_id": "www-studyinflanders-be-scholarships-master-mind-scholarships-6d7fe5c1"
+   },
+   {
+    "fact": "programme:research-master.programme",
+    "claim": "programme for programme:research-master",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "The Flemish Ministry of Education and Training awards scholarships for master's programmes in Flanders and Brussels to outstanding students from around the world. A Master Mind Scholarship awards a grant of €5.375 or €10.750 per academic year.",
+    "applies_to": {
+     "note": "Scholarships are awarded for master's programmes in Flanders and Brussels (Belgium), with a grant of €5.375 or €10.750 per academic year.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Master Mind Scholarships",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-2",
+    "snapshot_id": "www-studyinflanders-be-scholarships-master-mind-scholarships-6d7fe5c1"
+   },
+   {
+    "fact": "component:grant-5-375.description",
+    "claim": "description for component:grant-5-375",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "A Master Mind Scholarship awards a grant of €5.375 or €10.750 per academic year. This amount depends on the policy of the Flemish host institution. Please check their page on the Master Mind scholarship for the latest information. See \"Host Institutions for the Scholarship\".",
+    "applies_to": {
+     "note": "A Master Mind Scholarship awards a grant of €5.375 or €10.750 per academic year; the amount depends on the policy of the Flemish host institution.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Master Mind Scholarships",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-3",
+    "snapshot_id": "www-studyinflanders-be-scholarships-master-mind-scholarships-6d7fe5c1"
+   },
+   {
+    "fact": "component:grant-5-375.conditions",
+    "claim": "conditions for component:grant-5-375",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Scholarships are conditional upon effective enrolment and satisfactory academic progress, which will be monitored by the host institution.",
+    "applies_to": {
+     "note": "Scholarships are conditional upon effective enrolment and satisfactory academic progress, monitored by the host institution.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Master Mind Scholarships",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-4",
+    "snapshot_id": "www-studyinflanders-be-scholarships-master-mind-scholarships-6d7fe5c1"
+   },
+   {
+    "fact": "component:grant-5-375.period",
+    "claim": "period for component:grant-5-375",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "A Master Mind Scholarship awards a grant of €5.375 or €10.750 per academic year. This amount depends on the policy of the Flemish host institution. Please check their page on the Master Mind scholarship for the latest information. See \"Host Institutions for the Scholarship\".",
+    "applies_to": {
+     "note": "The grant is €5.375 or €10.750 per academic year.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Master Mind Scholarships",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-3",
+    "snapshot_id": "www-studyinflanders-be-scholarships-master-mind-scholarships-6d7fe5c1"
+   },
+   {
+    "fact": "component:grant-5-375.funding_relationship",
+    "claim": "funding relationship for component:grant-5-375",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "A Master Mind Scholarship awards a grant of €5.375 or €10.750 per academic year. This amount depends on the policy of the Flemish host institution. Please check their page on the Master Mind scholarship for the latest information. See \"Host Institutions for the Scholarship\".",
+    "applies_to": {
+     "note": "The scholarship awards a grant (non-repayable money) of €5.375 or €10.750 per academic year.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Master Mind Scholarships",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-3",
+    "snapshot_id": "www-studyinflanders-be-scholarships-master-mind-scholarships-6d7fe5c1"
+   },
+   {
+    "fact": "component:tuition-fee-status-and-waiver.description",
+    "claim": "description for component:tuition-fee-status-and-waiver",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "A Master Mind scholarship grants EEA tuition fee status for the whole duration of the master programme. Master Mind students pay the EEA tuition fee for the whole study programme. Non-EEA Master Mind students receive a tuition fee waiver for the remaining amount of the non-EEA fee for their study programme.",
+    "applies_to": {
+     "note": "The scholarship grants EEA tuition fee status for the whole master's programme; Master Mind students pay the EEA fee for the whole programme, and non-EEA students get a waiver of the remaining non-EEA fee.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Master Mind Scholarships",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-5",
+    "snapshot_id": "www-studyinflanders-be-scholarships-master-mind-scholarships-6d7fe5c1"
+   },
+   {
+    "fact": "component:tuition-fee-status-and-waiver.conditions",
+    "claim": "conditions for component:tuition-fee-status-and-waiver",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Scholarships are conditional upon effective enrolment and satisfactory academic progress, which will be monitored by the host institution.\nIf a student loses their Master Mind scholarship status, the student will also loose the tuition fee waiver and will have to pay the full tuition fee if they want to continue the programme without the scholarship.",
+    "applies_to": {
+     "note": "Scholarships are conditional on effective enrolment and satisfactory academic progress monitored by the host institution; a student who loses the scholarship status also loses the tuition fee waiver and must pay the full tuition fee to continue without the scholarship.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Master Mind Scholarships",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-6",
+    "snapshot_id": "www-studyinflanders-be-scholarships-master-mind-scholarships-6d7fe5c1"
+   },
+   {
+    "fact": "component:tuition-fee-status-and-waiver.period",
+    "claim": "period for component:tuition-fee-status-and-waiver",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "A Master Mind scholarship grants EEA tuition fee status for the whole duration of the master programme. Master Mind students pay the EEA tuition fee for the whole study programme. Non-EEA Master Mind students receive a tuition fee waiver for the remaining amount of the non-EEA fee for their study programme.",
+    "applies_to": {
+     "note": "EEA tuition fee status is granted for the whole duration of the master's programme.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Master Mind Scholarships",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-5",
+    "snapshot_id": "www-studyinflanders-be-scholarships-master-mind-scholarships-6d7fe5c1"
+   },
+   {
+    "fact": "component:tuition-fee-status-and-waiver.funding_relationship",
+    "claim": "funding relationship for component:tuition-fee-status-and-waiver",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "A Master Mind scholarship grants EEA tuition fee status for the whole duration of the master programme. Master Mind students pay the EEA tuition fee for the whole study programme. Non-EEA Master Mind students receive a tuition fee waiver for the remaining amount of the non-EEA fee for their study programme.",
+    "applies_to": {
+     "note": "The scholarship gives EEA tuition fee status and a waiver of the remaining non-EEA fee, i.e. a reduction of tuition fees.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Master Mind Scholarships",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-5",
+    "snapshot_id": "www-studyinflanders-be-scholarships-master-mind-scholarships-6d7fe5c1"
+   },
+   {
+    "fact": "round:call-2027-2028.label",
+    "claim": "label for round:call-2027-2028",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "The call for the academic year 2027-2028 is now open.",
+    "applies_to": {
+     "note": "The call for the academic year 2027-2028 is now open.",
+     "rounds": [
+      "call-2027-2028"
+     ],
+     "rate_year": null,
+     "scholarship": "Master Mind Scholarships",
+     "degree_level": null,
+     "application_route": "The student may apply for the scholarship directly with the host institution.",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-7",
+    "snapshot_id": "www-studyinflanders-be-scholarships-master-mind-scholarships-6d7fe5c1"
+   },
+   {
+    "fact": "round:call-2027-2028.intake",
+    "claim": "intake for round:call-2027-2028",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "The call for the academic year 2027-2028 is now open.",
+    "applies_to": {
+     "note": "The call is for the academic year 2027-2028.",
+     "rounds": [
+      "call-2027-2028"
+     ],
+     "rate_year": null,
+     "scholarship": "Master Mind Scholarships",
+     "degree_level": null,
+     "application_route": "The student may apply for the scholarship directly with the host institution.",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-7",
+    "snapshot_id": "www-studyinflanders-be-scholarships-master-mind-scholarships-6d7fe5c1"
+   },
+   {
+    "fact": "round:call-2027-2028.application_route",
+    "claim": "application route for round:call-2027-2028",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "The student may apply for the scholarship directly with the host institution. See \"How to apply\" for more information.",
+    "applies_to": {
+     "note": "The student may apply for the scholarship directly with the host institution.",
+     "rounds": [
+      "call-2027-2028"
+     ],
+     "rate_year": null,
+     "scholarship": "Master Mind Scholarships",
+     "degree_level": null,
+     "application_route": "The student may apply for the scholarship directly with the host institution.",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-8",
+    "snapshot_id": "www-studyinflanders-be-scholarships-master-mind-scholarships-6d7fe5c1"
+   },
+   {
+    "fact": "round:call-2027-2028.stage",
+    "claim": "stage for round:call-2027-2028",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "The call for the academic year 2027-2028 is now open.",
+    "applies_to": {
+     "note": "The call for the academic year 2027-2028 is now open (a call for the scholarship itself).",
+     "rounds": [
+      "call-2027-2028"
+     ],
+     "rate_year": null,
+     "scholarship": "Master Mind Scholarships",
+     "degree_level": null,
+     "application_route": "The student may apply for the scholarship directly with the host institution.",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-7",
+    "snapshot_id": "www-studyinflanders-be-scholarships-master-mind-scholarships-6d7fe5c1"
+   },
+   {
+    "fact": "rule:outstanding-students.eligibility_restriction",
+    "claim": "eligibility restriction for rule:outstanding-students",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "The Flemish Ministry of Education and Training awards scholarships for master's programmes in Flanders and Brussels to outstanding students from around the world. A Master Mind Scholarship awards a grant of €5.375 or €10.750 per academic year.",
+    "applies_to": {
+     "note": "The scholarships are for outstanding students from around the world.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Master Mind Scholarships",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-2",
+    "snapshot_id": "www-studyinflanders-be-scholarships-master-mind-scholarships-6d7fe5c1"
+   },
+   {
+    "fact": "rule:master-programme-application.eligibility_restriction",
+    "claim": "eligibility restriction for rule:master-programme-application",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "The applicant applies to take up a master’s programme or a preparatory programme for a specific master's degree at a Flemish higher education institution.",
+    "applies_to": {
+     "note": "The applicant applies to take up a master's programme or a preparatory programme for a specific master's degree at a Flemish higher education institution.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Master Mind Scholarships",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-9",
+    "snapshot_id": "www-studyinflanders-be-scholarships-master-mind-scholarships-6d7fe5c1"
+   },
+   {
+    "fact": "rule:previous-degree-not-flemish.eligibility_restriction",
+    "claim": "eligibility restriction for rule:previous-degree-not-flemish",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "The previous degree should not have been obtained at a Flemish higher education institution. International students who have been on credit mobility in a hosting Flemish higher education institution are still eligible for a Master Mind Scholarship.",
+    "applies_to": {
+     "note": "The previous degree should not have been obtained at a Flemish higher education institution.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Master Mind Scholarships",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-10",
+    "snapshot_id": "www-studyinflanders-be-scholarships-master-mind-scholarships-6d7fe5c1"
+   },
+   {
+    "fact": "rule:credit-mobility-eligible.eligibility_restriction",
+    "claim": "eligibility restriction for rule:credit-mobility-eligible",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "The previous degree should not have been obtained at a Flemish higher education institution. International students who have been on credit mobility in a hosting Flemish higher education institution are still eligible for a Master Mind Scholarship.",
+    "applies_to": {
+     "note": "International students who have been on credit mobility at a hosting Flemish higher education institution remain eligible for a Master Mind Scholarship.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Master Mind Scholarships",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-10",
+    "snapshot_id": "www-studyinflanders-be-scholarships-master-mind-scholarships-6d7fe5c1"
+   },
+   {
+    "fact": "rule:already-enrolled-excluded.eligibility_restriction",
+    "claim": "eligibility restriction for rule:already-enrolled-excluded",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Students who are already enrolled in a Flemish higher education institution cannot apply. The only exception is made for international students who, at the moment of their application, are already enrolled in a specific preparatory programme in order to start a master’s programme the next academic year.",
+    "applies_to": {
+     "note": "Students already enrolled in a Flemish higher education institution cannot apply.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Master Mind Scholarships",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-11",
+    "snapshot_id": "www-studyinflanders-be-scholarships-master-mind-scholarships-6d7fe5c1"
+   },
+   {
+    "fact": "rule:preparatory-programme-exception.eligibility_restriction",
+    "claim": "eligibility restriction for rule:preparatory-programme-exception",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Students who are already enrolled in a Flemish higher education institution cannot apply. The only exception is made for international students who, at the moment of their application, are already enrolled in a specific preparatory programme in order to start a master’s programme the next academic year.",
+    "applies_to": {
+     "note": "The only exception is for international students already enrolled, at application time, in a specific preparatory programme to start a master's programme the next academic year.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Master Mind Scholarships",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-11",
+    "snapshot_id": "www-studyinflanders-be-scholarships-master-mind-scholarships-6d7fe5c1"
+   },
+   {
+    "fact": "rule:half-credits-flemish-host.eligibility_restriction",
+    "claim": "eligibility restriction for rule:half-credits-flemish-host",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Student mobility during the master’s programme is allowed. However, at least half of the credits of the master’s programme must be obtained at the Flemish host institution.",
+    "applies_to": {
+     "note": "Student mobility during the master's programme is allowed, but at least half of the credits must be obtained at the Flemish host institution.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Master Mind Scholarships",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-12",
+    "snapshot_id": "www-studyinflanders-be-scholarships-master-mind-scholarships-6d7fe5c1"
+   },
+   {
+    "fact": "rule:enrolment-and-progress-condition.eligibility_restriction",
+    "claim": "eligibility restriction for rule:enrolment-and-progress-condition",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Scholarships are conditional upon effective enrolment and satisfactory academic progress, which will be monitored by the host institution.",
+    "applies_to": {
+     "note": "Scholarships are conditional upon effective enrolment and satisfactory academic progress, monitored by the host institution.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Master Mind Scholarships",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-4",
+    "snapshot_id": "www-studyinflanders-be-scholarships-master-mind-scholarships-6d7fe5c1"
+   },
+   {
+    "fact": "rule:exclude-flemish-government-scholarship.eligibility_restriction",
+    "claim": "eligibility restriction for rule:exclude-flemish-government-scholarship",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Students cannot combine the Master Mind scholarship with:\nanother scholarship from the Flemish Government;",
+    "applies_to": {
+     "note": "Students cannot combine the Master Mind scholarship with another scholarship from the Flemish Government.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Master Mind Scholarships",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-13",
+    "snapshot_id": "www-studyinflanders-be-scholarships-master-mind-scholarships-6d7fe5c1"
+   },
+   {
+    "fact": "rule:exclude-erasmus-mundus.eligibility_restriction",
+    "claim": "eligibility restriction for rule:exclude-erasmus-mundus",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Students cannot combine the Master Mind scholarship with:\nanother scholarship from the Flemish Government;\nan Erasmus Mundus scholarship;",
+    "applies_to": {
+     "note": "Students cannot combine the Master Mind scholarship with an Erasmus Mundus scholarship.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Master Mind Scholarships",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-14",
+    "snapshot_id": "www-studyinflanders-be-scholarships-master-mind-scholarships-6d7fe5c1"
+   },
+   {
+    "fact": "rule:exclude-baef.eligibility_restriction",
+    "claim": "eligibility restriction for rule:exclude-baef",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Students cannot combine the Master Mind scholarship with:\nanother scholarship from the Flemish Government;\nan Erasmus Mundus scholarship;\na BAEF scholarship;",
+    "applies_to": {
+     "note": "Students cannot combine the Master Mind scholarship with a BAEF scholarship.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Master Mind Scholarships",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-15",
+    "snapshot_id": "www-studyinflanders-be-scholarships-master-mind-scholarships-6d7fe5c1"
+   },
+   {
+    "fact": "rule:exclude-fullbright.eligibility_restriction",
+    "claim": "eligibility restriction for rule:exclude-fullbright",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Students cannot combine the Master Mind scholarship with:\nanother scholarship from the Flemish Government;\nan Erasmus Mundus scholarship;\na BAEF scholarship;\na Fullbright scholarship.",
+    "applies_to": {
+     "note": "Students cannot combine the Master Mind scholarship with a Fullbright scholarship.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Master Mind Scholarships",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-16",
+    "snapshot_id": "www-studyinflanders-be-scholarships-master-mind-scholarships-6d7fe5c1"
+   }
+  ],
+  "omissions": [
+   {
+    "fact": "component:grant-5-375.coverage",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:grant-5-375.amount",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:tuition-fee-status-and-waiver.coverage",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:tuition-fee-status-and-waiver.amount",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "round:call-2027-2028.deadline",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   }
+  ],
+  "checked_at": "2026-12-23T12:36:27.529115Z",
+  "facts_hash": "d37150533c1705cb29f0e38e95c448f674fe41ffb78141df8f23c94279b1236c",
+  "content_hash": "2bec3d15b92f8af7ce73315ca68788da31fb13926a4f731c1f0231b0f9fb3605",
+  "opportunity_id": "master-mind-scholarships",
+  "policy_version": "s01.publication.12",
+  "snapshot_hashes": {
+   "www-studyinflanders-be-scholarships-master-mind-scholarships-6d7fe5c1": "995958d6bc38160f831a312ed90bcf9ae2f18720b38e99f7a741090a71a4b49d"
+  }
+ },
+ "sources": [
+  {
+   "id": "www-studyinflanders-be-scholarships-master-mind-scholarships-6d7fe5c1",
+   "url": "https://www.studyinflanders.be/scholarships/master-mind-scholarships",
+   "response_status": 200,
+   "retrieved_at": "2026-12-23T12:33:54Z",
+   "parser_version": "html-text/3",
+   "text_sha256": "6d7fe5c13800fc43e183ed4b377d5631fbdf89fafc3e282c5f6928f2a6f1c6b8",
+   "fingerprint": "995958d6bc38160f831a312ed90bcf9ae2f18720b38e99f7a741090a71a4b49d"
+  }
+ ]
+}

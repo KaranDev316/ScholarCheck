@@ -1,0 +1,1474 @@
+{
+ "record": {
+  "id": "nrf-doctoral-scholarships",
+  "links": {
+   "portal_url": "https://www.nrf.ac.za/dsti-nrf-postgraduate-student-funding-for-the-2027-academic-year/",
+   "summary_url": "https://www.nrf.ac.za/dsti-nrf-postgraduate-student-funding-for-the-2027-academic-year/",
+   "requirements_url": "https://www.nrf.ac.za/dsti-nrf-postgraduate-student-funding-for-the-2027-academic-year/"
+  },
+  "funder": "National Research Foundation (NRF), South Africa",
+  "rounds": [
+   {
+    "id": "first-time-doctoral",
+    "label": "First-time Doctoral",
+    "route": "apply on the NRF Connect System by accessing the link: https://nrfconnect.nrf.ac.za/. No manual applications will be accepted.",
+    "intake": "academic year 2027"
+   },
+   {
+    "id": "first-time-doctoral-da-submission",
+    "label": "Second stage: Designated Authority (DA) submission to NRF – First-time Doctoral Applications",
+    "route": "Designated Authority (DA) Submission to NRF",
+    "intake": "academic year 2027"
+   },
+   {
+    "id": "doctoral-extension-support",
+    "label": "Master’s and Doctoral Extension Support",
+    "route": "apply on the NRF Connect System by accessing the link: https://nrfconnect.nrf.ac.za/. No manual applications will be accepted.",
+    "intake": "academic year 2027"
+   },
+   {
+    "id": "doctoral-extension-support-da-submission",
+    "label": "Second stage: Designated Authority (DA) submission to NRF – Master’s and Doctoral Extension Support Applications",
+    "route": "Designated Authority (DA) Submission to NRF",
+    "intake": "academic year 2027"
+   },
+   {
+    "id": "continuing-progress-report",
+    "label": "Continuing students eligible for a second or third year of funding – Progress Report",
+    "route": "submit a Progress Report and not a new application",
+    "intake": "academic year 2027"
+   }
+  ],
+  "summary": "The DSTI and NRF call provides student funding for the 2027 academic year to master’s and doctoral candidates pursuing studies in all areas of Science, Engineering, Technology, Social Sciences, and Humanities. Doctoral applicants must meet a minimum of 65% for the previous degree. Successful applicants are funded either at Full Cost of Study (FCS) or Partial Cost of Study (PCS): FCS is awarded to South African citizens and Permanent Residents only who are financially needy (combined household family income of R350 000 or less per annum), living with a disability or exceptional academic achievers, while PCS is awarded to 5% of international students, including South African citizens and Permanent Residents who could not be funded under FCS but meet other minimum requirements. The source also describes master’s funding alongside the doctoral funding.",
+  "evidence": [
+   {
+    "id": "ev-1",
+    "url": "https://www.nrf.ac.za/dsti-nrf-postgraduate-student-funding-for-the-2027-academic-year/",
+    "passage": "The DSTI and NRF are pleased to announce a call for new applications for DSTI-NRF Master’s and Doctoral Student Funding for the academic year 2027. All continuing students who are eligible for a second or third year of funding must submit a Progress Report and not a new application.\nThe NRF minimum academic requirement for postgraduate funding is 65% for the previous degree. Successful applicants will be funded either at Full Cost of Study (FCS) or Partial Cost of Study (PCS). The FCS funding will be awarded to South African citizens and Permanent Residents only, who are either financially needy (i.e., those whose combined household family income is less than or equal to R350 000 per annum), living with a disability or exceptional academic achievers. However, the PCS funding will be awarded to 5% of international students including South African citizens and Permanent Residents who could not be funded under FCS but meet other minimum requirements for the NRF scholarship funding criteria. The scholarships are intended to support master’s and doctoral candidates to pursue studies in all areas of Science, Engineering, Technology, Social Sciences, and Humanities.",
+    "retrieved_at": "2026-12-23T12:47:54Z"
+   },
+   {
+    "id": "ev-2",
+    "url": "https://www.nrf.ac.za/dsti-nrf-postgraduate-student-funding-for-the-2027-academic-year/",
+    "passage": "The NRF minimum academic requirement for postgraduate funding is 65% for the previous degree. Successful applicants will be funded either at Full Cost of Study (FCS) or Partial Cost of Study (PCS). The FCS funding will be awarded to South African citizens and Permanent Residents only, who are either financially needy (i.e., those whose combined household family income is less than or equal to R350 000 per annum), living with a disability or exceptional academic achievers. However, the PCS funding will be awarded to 5% of international students including South African citizens and Permanent Residents who could not be funded under FCS but meet other minimum requirements for the NRF scholarship funding criteria. The scholarships are intended to support master’s and doctoral candidates to pursue studies in all areas of Science, Engineering, Technology, Social Sciences, and Humanities.",
+    "retrieved_at": "2026-12-23T12:47:54Z"
+   },
+   {
+    "id": "ev-3",
+    "url": "https://www.nrf.ac.za/dsti-nrf-postgraduate-student-funding-for-the-2027-academic-year/",
+    "passage": "The DSTI and NRF are pleased to announce a call for new applications for DSTI-NRF Master’s and Doctoral Student Funding for the academic year 2027. All continuing students who are eligible for a second or third year of funding must submit a Progress Report and not a new application.",
+    "retrieved_at": "2026-12-23T12:47:54Z"
+   },
+   {
+    "id": "ev-4",
+    "url": "https://www.nrf.ac.za/dsti-nrf-postgraduate-student-funding-for-the-2027-academic-year/",
+    "passage": "First-time Doctoral | 3 July 2026",
+    "retrieved_at": "2026-12-23T12:47:54Z"
+   },
+   {
+    "id": "ev-5",
+    "url": "https://www.nrf.ac.za/dsti-nrf-postgraduate-student-funding-for-the-2027-academic-year/",
+    "passage": "All the postgraduate students will be expected to apply on the NRF Connect System by accessing the link: https://nrfconnect.nrf.ac.za/. No manual applications will be accepted.",
+    "retrieved_at": "2026-12-23T12:47:54Z"
+   },
+   {
+    "id": "ev-6",
+    "url": "https://www.nrf.ac.za/dsti-nrf-postgraduate-student-funding-for-the-2027-academic-year/",
+    "passage": "Students’ Applications Opening and Closing Dates:\nLevel of study | Opening dates | Closing dates\nHonours (General) | 7 July 2026 | 23 November 2026\nSARAO Master’s | 1 April 2026 | 30 June 2026\nSARAO Doctoral | 1 April 2026 | 30 June 2026\nNRF-SARAO Honours | 1 June 2026 | 14 August 2026\nFirst-time Master’s | 16 April 2026 | 3 July 2026\nFirst-time Doctoral | 3 July 2026",
+    "retrieved_at": "2026-12-23T12:47:54Z"
+   },
+   {
+    "id": "ev-7",
+    "url": "https://www.nrf.ac.za/dsti-nrf-postgraduate-student-funding-for-the-2027-academic-year/",
+    "passage": "The Designated Authority (DA) Submission to NRF Closing Dates:\nLevel of study | Closing dates\nHonours Applications (Institutions to claim funds) | 29 January 2027\nFirst-time Master’s Applications | 04 September 2026\nFirst-time Doctoral Applications | 04 September 2026",
+    "retrieved_at": "2026-12-23T12:47:54Z"
+   },
+   {
+    "id": "ev-8",
+    "url": "https://www.nrf.ac.za/dsti-nrf-postgraduate-student-funding-for-the-2027-academic-year/",
+    "passage": "The Designated Authority (DA) Submission to NRF Closing Dates:",
+    "retrieved_at": "2026-12-23T12:47:54Z"
+   },
+   {
+    "id": "ev-9",
+    "url": "https://www.nrf.ac.za/dsti-nrf-postgraduate-student-funding-for-the-2027-academic-year/",
+    "passage": "First-time Doctoral Applications | 04 September 2026",
+    "retrieved_at": "2026-12-23T12:47:54Z"
+   },
+   {
+    "id": "ev-10",
+    "url": "https://www.nrf.ac.za/dsti-nrf-postgraduate-student-funding-for-the-2027-academic-year/",
+    "passage": "Master’s and Doctoral Extension Support | 14 August 2026",
+    "retrieved_at": "2026-12-23T12:47:54Z"
+   },
+   {
+    "id": "ev-11",
+    "url": "https://www.nrf.ac.za/dsti-nrf-postgraduate-student-funding-for-the-2027-academic-year/",
+    "passage": "Students’ Applications Opening and Closing Dates:\nLevel of study | Opening dates | Closing dates\nHonours (General) | 7 July 2026 | 23 November 2026\nSARAO Master’s | 1 April 2026 | 30 June 2026\nSARAO Doctoral | 1 April 2026 | 30 June 2026\nNRF-SARAO Honours | 1 June 2026 | 14 August 2026\nFirst-time Master’s | 16 April 2026 | 3 July 2026\nFirst-time Doctoral | 3 July 2026\nMaster’s and Doctoral Extension Support | 14 August 2026",
+    "retrieved_at": "2026-12-23T12:47:54Z"
+   },
+   {
+    "id": "ev-12",
+    "url": "https://www.nrf.ac.za/dsti-nrf-postgraduate-student-funding-for-the-2027-academic-year/",
+    "passage": "The Designated Authority (DA) Submission to NRF Closing Dates:\nLevel of study | Closing dates\nHonours Applications (Institutions to claim funds) | 29 January 2027\nFirst-time Master’s Applications | 04 September 2026\nFirst-time Doctoral Applications | 04 September 2026\nMaster’s and Doctoral Extension Support Applications | 30 September 2026",
+    "retrieved_at": "2026-12-23T12:47:54Z"
+   },
+   {
+    "id": "ev-13",
+    "url": "https://www.nrf.ac.za/dsti-nrf-postgraduate-student-funding-for-the-2027-academic-year/",
+    "passage": "Master’s and Doctoral Extension Support Applications | 30 September 2026",
+    "retrieved_at": "2026-12-23T12:47:54Z"
+   }
+  ],
+  "programmes": [
+   {
+    "id": "doctoral-study",
+    "name": "Doctoral study",
+    "country": "ZA",
+    "institution": null,
+    "degree_level": "doctoral",
+    "duration_years": null,
+    "research_component": null
+   }
+  ],
+  "scheme_name": "NRF Doctoral Scholarships",
+  "destinations": [
+   "ZA"
+  ],
+  "eligibility_rules": [
+   {
+    "id": "minimum-65-percent",
+    "kind": "grade",
+    "blocking": true,
+    "requirement": "Applicants must have a minimum of 65% for their previous degree.",
+    "evidence_refs": [
+     "ev-2"
+    ]
+   },
+   {
+    "id": "fcs-citizenship",
+    "kind": "nationality",
+    "blocking": false,
+    "requirement": "Full Cost of Study (FCS) funding is awarded to South African citizens and Permanent Residents only.",
+    "evidence_refs": [
+     "ev-2"
+    ]
+   },
+   {
+    "id": "fcs-need-disability-achievement",
+    "kind": "other",
+    "blocking": false,
+    "requirement": "FCS applicants must be either financially needy (combined household family income less than or equal to R350 000 per annum), living with a disability, or exceptional academic achievers.",
+    "evidence_refs": [
+     "ev-2"
+    ]
+   },
+   {
+    "id": "pcs-five-percent-international",
+    "kind": "other",
+    "blocking": false,
+    "requirement": "Partial Cost of Study (PCS) funding is awarded to 5% of international students, including South African citizens and Permanent Residents who could not be funded under FCS but meet other minimum requirements for the NRF scholarship funding criteria.",
+    "evidence_refs": [
+     "ev-2"
+    ]
+   },
+   {
+    "id": "eligible-study-fields",
+    "kind": "other",
+    "blocking": true,
+    "requirement": "The scholarships are intended to support master’s and doctoral candidates to pursue studies in all areas of Science, Engineering, Technology, Social Sciences, and Humanities.",
+    "evidence_refs": [
+     "ev-2"
+    ]
+   }
+  ],
+  "last_retrieved_at": "2026-12-23T12:47:54Z",
+  "funding_components": [
+   {
+    "id": "fcs-pcs-funding",
+    "kind": "other",
+    "amount": null,
+    "period": null,
+    "status": "unspecified",
+    "currency": null,
+    "conditions": [
+     "Continuing students who are eligible for a second or third year of funding must submit a Progress Report and not a new application."
+    ],
+    "description": "Successful applicants are funded either at Full Cost of Study (FCS) or Partial Cost of Study (PCS); the source does not itemise what either covers.",
+    "relationship": "grant",
+    "evidence_refs": [
+     "ev-2",
+     "ev-3"
+    ]
+   }
+  ]
+ },
+ "report": {
+  "facts": {
+   "facts": [
+    {
+     "kind": "summary",
+     "state": "stated",
+     "value": "The DSTI and NRF call provides student funding for the 2027 academic year to master’s and doctoral candidates pursuing studies in all areas of Science, Engineering, Technology, Social Sciences, and Humanities. Doctoral applicants must meet a minimum of 65% for the previous degree. Successful applicants are funded either at Full Cost of Study (FCS) or Partial Cost of Study (PCS): FCS is awarded to South African citizens and Permanent Residents only who are financially needy (combined household family income of R350 000 or less per annum), living with a disability or exceptional academic achievers, while PCS is awarded to 5% of international students, including South African citizens and Permanent Residents who could not be funded under FCS but meet other minimum requirements. The source also describes master’s funding alongside the doctoral funding.",
+     "reason": null,
+     "subject": "record",
+     "readings": [
+      {
+       "value": "The DSTI and NRF call provides student funding for the 2027 academic year to master’s and doctoral candidates pursuing studies in all areas of Science, Engineering, Technology, Social Sciences, and Humanities. Doctoral applicants must meet a minimum of 65% for the previous degree. Successful applicants are funded either at Full Cost of Study (FCS) or Partial Cost of Study (PCS): FCS is awarded to South African citizens and Permanent Residents only who are financially needy (combined household family income of R350 000 or less per annum), living with a disability or exceptional academic achievers, while PCS is awarded to 5% of international students, including South African citizens and Permanent Residents who could not be funded under FCS but meet other minimum requirements. The source also describes master’s funding alongside the doctoral funding.",
+       "excerpt": "The DSTI and NRF are pleased to announce a call for new applications for DSTI-NRF Master’s and Doctoral Student Funding for the academic year 2027. All continuing students who are eligible for a second or third year of funding must submit a Progress Report and not a new application.\nThe NRF minimum academic requirement for postgraduate funding is 65% for the previous degree. Successful applicants will be funded either at Full Cost of Study (FCS) or Partial Cost of Study (PCS). The FCS funding will be awarded to South African citizens and Permanent Residents only, who are either financially needy (i.e., those whose combined household family income is less than or equal to R350 000 per annum), living with a disability or exceptional academic achievers. However, the PCS funding will be awarded to 5% of international students including South African citizens and Permanent Residents who could not be funded under FCS but meet other minimum requirements for the NRF scholarship funding criteria. The scholarships are intended to support master’s and doctoral candidates to pursue studies in all areas of Science, Engineering, Technology, Social Sciences, and Humanities.",
+       "evidence_id": "ev-1",
+       "snapshot_id": "www-nrf-ac-za-dsti-nrf-postgraduate-student-funding-for-the-2027-acade-cb2b2e8b"
+      }
+     ]
+    },
+    {
+     "kind": "programme",
+     "state": "stated",
+     "value": "{\"name\":\"Doctoral study\",\"degree_level\":\"doctoral\",\"institution\":null,\"country\":\"ZA\",\"duration_years\":null,\"research_component\":null}",
+     "reason": null,
+     "subject": "programme:doctoral-study",
+     "readings": [
+      {
+       "value": "{\"name\":\"Doctoral study\",\"degree_level\":\"doctoral\",\"institution\":null,\"country\":\"ZA\",\"duration_years\":null,\"research_component\":null}",
+       "excerpt": "The NRF minimum academic requirement for postgraduate funding is 65% for the previous degree. Successful applicants will be funded either at Full Cost of Study (FCS) or Partial Cost of Study (PCS). The FCS funding will be awarded to South African citizens and Permanent Residents only, who are either financially needy (i.e., those whose combined household family income is less than or equal to R350 000 per annum), living with a disability or exceptional academic achievers. However, the PCS funding will be awarded to 5% of international students including South African citizens and Permanent Residents who could not be funded under FCS but meet other minimum requirements for the NRF scholarship funding criteria. The scholarships are intended to support master’s and doctoral candidates to pursue studies in all areas of Science, Engineering, Technology, Social Sciences, and Humanities.",
+       "evidence_id": "ev-2",
+       "snapshot_id": "www-nrf-ac-za-dsti-nrf-postgraduate-student-funding-for-the-2027-acade-cb2b2e8b"
+      }
+     ]
+    },
+    {
+     "kind": "description",
+     "state": "stated",
+     "value": "Successful applicants are funded either at Full Cost of Study (FCS) or Partial Cost of Study (PCS); the source does not itemise what either covers.",
+     "reason": null,
+     "subject": "component:fcs-pcs-funding",
+     "readings": [
+      {
+       "value": "Successful applicants are funded either at Full Cost of Study (FCS) or Partial Cost of Study (PCS); the source does not itemise what either covers.",
+       "excerpt": "The NRF minimum academic requirement for postgraduate funding is 65% for the previous degree. Successful applicants will be funded either at Full Cost of Study (FCS) or Partial Cost of Study (PCS). The FCS funding will be awarded to South African citizens and Permanent Residents only, who are either financially needy (i.e., those whose combined household family income is less than or equal to R350 000 per annum), living with a disability or exceptional academic achievers. However, the PCS funding will be awarded to 5% of international students including South African citizens and Permanent Residents who could not be funded under FCS but meet other minimum requirements for the NRF scholarship funding criteria. The scholarships are intended to support master’s and doctoral candidates to pursue studies in all areas of Science, Engineering, Technology, Social Sciences, and Humanities.",
+       "evidence_id": "ev-2",
+       "snapshot_id": "www-nrf-ac-za-dsti-nrf-postgraduate-student-funding-for-the-2027-acade-cb2b2e8b"
+      }
+     ]
+    },
+    {
+     "kind": "conditions",
+     "state": "stated",
+     "value": "Continuing students who are eligible for a second or third year of funding must submit a Progress Report and not a new application.",
+     "reason": null,
+     "subject": "component:fcs-pcs-funding",
+     "readings": [
+      {
+       "value": "Continuing students who are eligible for a second or third year of funding must submit a Progress Report and not a new application.",
+       "excerpt": "The DSTI and NRF are pleased to announce a call for new applications for DSTI-NRF Master’s and Doctoral Student Funding for the academic year 2027. All continuing students who are eligible for a second or third year of funding must submit a Progress Report and not a new application.",
+       "evidence_id": "ev-3",
+       "snapshot_id": "www-nrf-ac-za-dsti-nrf-postgraduate-student-funding-for-the-2027-acade-cb2b2e8b"
+      }
+     ]
+    },
+    {
+     "kind": "period",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No payment period is stated.",
+     "subject": "component:fcs-pcs-funding",
+     "readings": []
+    },
+    {
+     "kind": "coverage",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No coverage category is stated for this un-itemised funding.",
+     "subject": "component:fcs-pcs-funding",
+     "readings": []
+    },
+    {
+     "kind": "amount",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No funding amount is stated; the source names only FCS and PCS funding levels.",
+     "subject": "component:fcs-pcs-funding",
+     "readings": []
+    },
+    {
+     "kind": "currency",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No currency is stated for a funding amount; R350 000 is a household income threshold, not a funding amount.",
+     "subject": "component:fcs-pcs-funding",
+     "readings": []
+    },
+    {
+     "kind": "funding_relationship",
+     "state": "stated",
+     "value": "grant",
+     "reason": null,
+     "subject": "component:fcs-pcs-funding",
+     "readings": [
+      {
+       "value": "grant",
+       "excerpt": "The NRF minimum academic requirement for postgraduate funding is 65% for the previous degree. Successful applicants will be funded either at Full Cost of Study (FCS) or Partial Cost of Study (PCS). The FCS funding will be awarded to South African citizens and Permanent Residents only, who are either financially needy (i.e., those whose combined household family income is less than or equal to R350 000 per annum), living with a disability or exceptional academic achievers. However, the PCS funding will be awarded to 5% of international students including South African citizens and Permanent Residents who could not be funded under FCS but meet other minimum requirements for the NRF scholarship funding criteria. The scholarships are intended to support master’s and doctoral candidates to pursue studies in all areas of Science, Engineering, Technology, Social Sciences, and Humanities.",
+       "evidence_id": "ev-2",
+       "snapshot_id": "www-nrf-ac-za-dsti-nrf-postgraduate-student-funding-for-the-2027-acade-cb2b2e8b"
+      }
+     ]
+    },
+    {
+     "kind": "rate_year",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No funding amount is stated, so no rate year applies.",
+     "subject": "component:fcs-pcs-funding",
+     "readings": []
+    },
+    {
+     "kind": "label",
+     "state": "stated",
+     "value": "First-time Doctoral",
+     "reason": null,
+     "subject": "round:first-time-doctoral",
+     "readings": [
+      {
+       "value": "First-time Doctoral",
+       "excerpt": "First-time Doctoral | 3 July 2026",
+       "evidence_id": "ev-4",
+       "snapshot_id": "www-nrf-ac-za-dsti-nrf-postgraduate-student-funding-for-the-2027-acade-cb2b2e8b"
+      }
+     ]
+    },
+    {
+     "kind": "intake",
+     "state": "stated",
+     "value": "academic year 2027",
+     "reason": null,
+     "subject": "round:first-time-doctoral",
+     "readings": [
+      {
+       "value": "academic year 2027",
+       "excerpt": "The DSTI and NRF are pleased to announce a call for new applications for DSTI-NRF Master’s and Doctoral Student Funding for the academic year 2027. All continuing students who are eligible for a second or third year of funding must submit a Progress Report and not a new application.",
+       "evidence_id": "ev-3",
+       "snapshot_id": "www-nrf-ac-za-dsti-nrf-postgraduate-student-funding-for-the-2027-acade-cb2b2e8b"
+      }
+     ]
+    },
+    {
+     "kind": "application_route",
+     "state": "stated",
+     "value": "apply on the NRF Connect System by accessing the link: https://nrfconnect.nrf.ac.za/. No manual applications will be accepted.",
+     "reason": null,
+     "subject": "round:first-time-doctoral",
+     "readings": [
+      {
+       "value": "apply on the NRF Connect System by accessing the link: https://nrfconnect.nrf.ac.za/. No manual applications will be accepted.",
+       "excerpt": "All the postgraduate students will be expected to apply on the NRF Connect System by accessing the link: https://nrfconnect.nrf.ac.za/. No manual applications will be accepted.",
+       "evidence_id": "ev-5",
+       "snapshot_id": "www-nrf-ac-za-dsti-nrf-postgraduate-student-funding-for-the-2027-acade-cb2b2e8b"
+      }
+     ]
+    },
+    {
+     "kind": "deadline",
+     "state": "stated",
+     "value": "3 July 2026",
+     "reason": null,
+     "subject": "round:first-time-doctoral",
+     "readings": [
+      {
+       "value": "3 July 2026",
+       "excerpt": "First-time Doctoral | 3 July 2026",
+       "evidence_id": "ev-4",
+       "snapshot_id": "www-nrf-ac-za-dsti-nrf-postgraduate-student-funding-for-the-2027-acade-cb2b2e8b"
+      }
+     ]
+    },
+    {
+     "kind": "stage",
+     "state": "stated",
+     "value": "scholarship",
+     "reason": null,
+     "subject": "round:first-time-doctoral",
+     "readings": [
+      {
+       "value": "scholarship",
+       "excerpt": "Students’ Applications Opening and Closing Dates:\nLevel of study | Opening dates | Closing dates\nHonours (General) | 7 July 2026 | 23 November 2026\nSARAO Master’s | 1 April 2026 | 30 June 2026\nSARAO Doctoral | 1 April 2026 | 30 June 2026\nNRF-SARAO Honours | 1 June 2026 | 14 August 2026\nFirst-time Master’s | 16 April 2026 | 3 July 2026\nFirst-time Doctoral | 3 July 2026",
+       "evidence_id": "ev-6",
+       "snapshot_id": "www-nrf-ac-za-dsti-nrf-postgraduate-student-funding-for-the-2027-acade-cb2b2e8b"
+      }
+     ]
+    },
+    {
+     "kind": "label",
+     "state": "stated",
+     "value": "Second stage: Designated Authority (DA) submission to NRF – First-time Doctoral Applications",
+     "reason": null,
+     "subject": "round:first-time-doctoral-da-submission",
+     "readings": [
+      {
+       "value": "Second stage: Designated Authority (DA) submission to NRF – First-time Doctoral Applications",
+       "excerpt": "The Designated Authority (DA) Submission to NRF Closing Dates:\nLevel of study | Closing dates\nHonours Applications (Institutions to claim funds) | 29 January 2027\nFirst-time Master’s Applications | 04 September 2026\nFirst-time Doctoral Applications | 04 September 2026",
+       "evidence_id": "ev-7",
+       "snapshot_id": "www-nrf-ac-za-dsti-nrf-postgraduate-student-funding-for-the-2027-acade-cb2b2e8b"
+      }
+     ]
+    },
+    {
+     "kind": "intake",
+     "state": "stated",
+     "value": "academic year 2027",
+     "reason": null,
+     "subject": "round:first-time-doctoral-da-submission",
+     "readings": [
+      {
+       "value": "academic year 2027",
+       "excerpt": "The DSTI and NRF are pleased to announce a call for new applications for DSTI-NRF Master’s and Doctoral Student Funding for the academic year 2027. All continuing students who are eligible for a second or third year of funding must submit a Progress Report and not a new application.",
+       "evidence_id": "ev-3",
+       "snapshot_id": "www-nrf-ac-za-dsti-nrf-postgraduate-student-funding-for-the-2027-acade-cb2b2e8b"
+      }
+     ]
+    },
+    {
+     "kind": "application_route",
+     "state": "stated",
+     "value": "Designated Authority (DA) Submission to NRF",
+     "reason": null,
+     "subject": "round:first-time-doctoral-da-submission",
+     "readings": [
+      {
+       "value": "Designated Authority (DA) Submission to NRF",
+       "excerpt": "The Designated Authority (DA) Submission to NRF Closing Dates:",
+       "evidence_id": "ev-8",
+       "snapshot_id": "www-nrf-ac-za-dsti-nrf-postgraduate-student-funding-for-the-2027-acade-cb2b2e8b"
+      }
+     ]
+    },
+    {
+     "kind": "deadline",
+     "state": "stated",
+     "value": "04 September 2026",
+     "reason": null,
+     "subject": "round:first-time-doctoral-da-submission",
+     "readings": [
+      {
+       "value": "04 September 2026",
+       "excerpt": "First-time Doctoral Applications | 04 September 2026",
+       "evidence_id": "ev-9",
+       "snapshot_id": "www-nrf-ac-za-dsti-nrf-postgraduate-student-funding-for-the-2027-acade-cb2b2e8b"
+      }
+     ]
+    },
+    {
+     "kind": "stage",
+     "state": "stated",
+     "value": "nomination",
+     "reason": null,
+     "subject": "round:first-time-doctoral-da-submission",
+     "readings": [
+      {
+       "value": "nomination",
+       "excerpt": "The Designated Authority (DA) Submission to NRF Closing Dates:\nLevel of study | Closing dates\nHonours Applications (Institutions to claim funds) | 29 January 2027\nFirst-time Master’s Applications | 04 September 2026\nFirst-time Doctoral Applications | 04 September 2026",
+       "evidence_id": "ev-7",
+       "snapshot_id": "www-nrf-ac-za-dsti-nrf-postgraduate-student-funding-for-the-2027-acade-cb2b2e8b"
+      }
+     ]
+    },
+    {
+     "kind": "label",
+     "state": "stated",
+     "value": "Master’s and Doctoral Extension Support",
+     "reason": null,
+     "subject": "round:doctoral-extension-support",
+     "readings": [
+      {
+       "value": "Master’s and Doctoral Extension Support",
+       "excerpt": "Master’s and Doctoral Extension Support | 14 August 2026",
+       "evidence_id": "ev-10",
+       "snapshot_id": "www-nrf-ac-za-dsti-nrf-postgraduate-student-funding-for-the-2027-acade-cb2b2e8b"
+      }
+     ]
+    },
+    {
+     "kind": "intake",
+     "state": "stated",
+     "value": "academic year 2027",
+     "reason": null,
+     "subject": "round:doctoral-extension-support",
+     "readings": [
+      {
+       "value": "academic year 2027",
+       "excerpt": "The DSTI and NRF are pleased to announce a call for new applications for DSTI-NRF Master’s and Doctoral Student Funding for the academic year 2027. All continuing students who are eligible for a second or third year of funding must submit a Progress Report and not a new application.",
+       "evidence_id": "ev-3",
+       "snapshot_id": "www-nrf-ac-za-dsti-nrf-postgraduate-student-funding-for-the-2027-acade-cb2b2e8b"
+      }
+     ]
+    },
+    {
+     "kind": "application_route",
+     "state": "stated",
+     "value": "apply on the NRF Connect System by accessing the link: https://nrfconnect.nrf.ac.za/. No manual applications will be accepted.",
+     "reason": null,
+     "subject": "round:doctoral-extension-support",
+     "readings": [
+      {
+       "value": "apply on the NRF Connect System by accessing the link: https://nrfconnect.nrf.ac.za/. No manual applications will be accepted.",
+       "excerpt": "All the postgraduate students will be expected to apply on the NRF Connect System by accessing the link: https://nrfconnect.nrf.ac.za/. No manual applications will be accepted.",
+       "evidence_id": "ev-5",
+       "snapshot_id": "www-nrf-ac-za-dsti-nrf-postgraduate-student-funding-for-the-2027-acade-cb2b2e8b"
+      }
+     ]
+    },
+    {
+     "kind": "deadline",
+     "state": "stated",
+     "value": "14 August 2026",
+     "reason": null,
+     "subject": "round:doctoral-extension-support",
+     "readings": [
+      {
+       "value": "14 August 2026",
+       "excerpt": "Master’s and Doctoral Extension Support | 14 August 2026",
+       "evidence_id": "ev-10",
+       "snapshot_id": "www-nrf-ac-za-dsti-nrf-postgraduate-student-funding-for-the-2027-acade-cb2b2e8b"
+      }
+     ]
+    },
+    {
+     "kind": "stage",
+     "state": "stated",
+     "value": "scholarship",
+     "reason": null,
+     "subject": "round:doctoral-extension-support",
+     "readings": [
+      {
+       "value": "scholarship",
+       "excerpt": "Students’ Applications Opening and Closing Dates:\nLevel of study | Opening dates | Closing dates\nHonours (General) | 7 July 2026 | 23 November 2026\nSARAO Master’s | 1 April 2026 | 30 June 2026\nSARAO Doctoral | 1 April 2026 | 30 June 2026\nNRF-SARAO Honours | 1 June 2026 | 14 August 2026\nFirst-time Master’s | 16 April 2026 | 3 July 2026\nFirst-time Doctoral | 3 July 2026\nMaster’s and Doctoral Extension Support | 14 August 2026",
+       "evidence_id": "ev-11",
+       "snapshot_id": "www-nrf-ac-za-dsti-nrf-postgraduate-student-funding-for-the-2027-acade-cb2b2e8b"
+      }
+     ]
+    },
+    {
+     "kind": "label",
+     "state": "stated",
+     "value": "Second stage: Designated Authority (DA) submission to NRF – Master’s and Doctoral Extension Support Applications",
+     "reason": null,
+     "subject": "round:doctoral-extension-support-da-submission",
+     "readings": [
+      {
+       "value": "Second stage: Designated Authority (DA) submission to NRF – Master’s and Doctoral Extension Support Applications",
+       "excerpt": "The Designated Authority (DA) Submission to NRF Closing Dates:\nLevel of study | Closing dates\nHonours Applications (Institutions to claim funds) | 29 January 2027\nFirst-time Master’s Applications | 04 September 2026\nFirst-time Doctoral Applications | 04 September 2026\nMaster’s and Doctoral Extension Support Applications | 30 September 2026",
+       "evidence_id": "ev-12",
+       "snapshot_id": "www-nrf-ac-za-dsti-nrf-postgraduate-student-funding-for-the-2027-acade-cb2b2e8b"
+      }
+     ]
+    },
+    {
+     "kind": "intake",
+     "state": "stated",
+     "value": "academic year 2027",
+     "reason": null,
+     "subject": "round:doctoral-extension-support-da-submission",
+     "readings": [
+      {
+       "value": "academic year 2027",
+       "excerpt": "The DSTI and NRF are pleased to announce a call for new applications for DSTI-NRF Master’s and Doctoral Student Funding for the academic year 2027. All continuing students who are eligible for a second or third year of funding must submit a Progress Report and not a new application.",
+       "evidence_id": "ev-3",
+       "snapshot_id": "www-nrf-ac-za-dsti-nrf-postgraduate-student-funding-for-the-2027-acade-cb2b2e8b"
+      }
+     ]
+    },
+    {
+     "kind": "application_route",
+     "state": "stated",
+     "value": "Designated Authority (DA) Submission to NRF",
+     "reason": null,
+     "subject": "round:doctoral-extension-support-da-submission",
+     "readings": [
+      {
+       "value": "Designated Authority (DA) Submission to NRF",
+       "excerpt": "The Designated Authority (DA) Submission to NRF Closing Dates:",
+       "evidence_id": "ev-8",
+       "snapshot_id": "www-nrf-ac-za-dsti-nrf-postgraduate-student-funding-for-the-2027-acade-cb2b2e8b"
+      }
+     ]
+    },
+    {
+     "kind": "deadline",
+     "state": "stated",
+     "value": "30 September 2026",
+     "reason": null,
+     "subject": "round:doctoral-extension-support-da-submission",
+     "readings": [
+      {
+       "value": "30 September 2026",
+       "excerpt": "Master’s and Doctoral Extension Support Applications | 30 September 2026",
+       "evidence_id": "ev-13",
+       "snapshot_id": "www-nrf-ac-za-dsti-nrf-postgraduate-student-funding-for-the-2027-acade-cb2b2e8b"
+      }
+     ]
+    },
+    {
+     "kind": "stage",
+     "state": "stated",
+     "value": "nomination",
+     "reason": null,
+     "subject": "round:doctoral-extension-support-da-submission",
+     "readings": [
+      {
+       "value": "nomination",
+       "excerpt": "The Designated Authority (DA) Submission to NRF Closing Dates:\nLevel of study | Closing dates\nHonours Applications (Institutions to claim funds) | 29 January 2027\nFirst-time Master’s Applications | 04 September 2026\nFirst-time Doctoral Applications | 04 September 2026\nMaster’s and Doctoral Extension Support Applications | 30 September 2026",
+       "evidence_id": "ev-12",
+       "snapshot_id": "www-nrf-ac-za-dsti-nrf-postgraduate-student-funding-for-the-2027-acade-cb2b2e8b"
+      }
+     ]
+    },
+    {
+     "kind": "label",
+     "state": "stated",
+     "value": "Continuing students eligible for a second or third year of funding – Progress Report",
+     "reason": null,
+     "subject": "round:continuing-progress-report",
+     "readings": [
+      {
+       "value": "Continuing students eligible for a second or third year of funding – Progress Report",
+       "excerpt": "The DSTI and NRF are pleased to announce a call for new applications for DSTI-NRF Master’s and Doctoral Student Funding for the academic year 2027. All continuing students who are eligible for a second or third year of funding must submit a Progress Report and not a new application.",
+       "evidence_id": "ev-3",
+       "snapshot_id": "www-nrf-ac-za-dsti-nrf-postgraduate-student-funding-for-the-2027-acade-cb2b2e8b"
+      }
+     ]
+    },
+    {
+     "kind": "intake",
+     "state": "stated",
+     "value": "academic year 2027",
+     "reason": null,
+     "subject": "round:continuing-progress-report",
+     "readings": [
+      {
+       "value": "academic year 2027",
+       "excerpt": "The DSTI and NRF are pleased to announce a call for new applications for DSTI-NRF Master’s and Doctoral Student Funding for the academic year 2027. All continuing students who are eligible for a second or third year of funding must submit a Progress Report and not a new application.",
+       "evidence_id": "ev-3",
+       "snapshot_id": "www-nrf-ac-za-dsti-nrf-postgraduate-student-funding-for-the-2027-acade-cb2b2e8b"
+      }
+     ]
+    },
+    {
+     "kind": "application_route",
+     "state": "stated",
+     "value": "submit a Progress Report and not a new application",
+     "reason": null,
+     "subject": "round:continuing-progress-report",
+     "readings": [
+      {
+       "value": "submit a Progress Report and not a new application",
+       "excerpt": "The DSTI and NRF are pleased to announce a call for new applications for DSTI-NRF Master’s and Doctoral Student Funding for the academic year 2027. All continuing students who are eligible for a second or third year of funding must submit a Progress Report and not a new application.",
+       "evidence_id": "ev-3",
+       "snapshot_id": "www-nrf-ac-za-dsti-nrf-postgraduate-student-funding-for-the-2027-acade-cb2b2e8b"
+      }
+     ]
+    },
+    {
+     "kind": "deadline",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No deadline is stated for continuing students submitting a Progress Report.",
+     "subject": "round:continuing-progress-report",
+     "readings": []
+    },
+    {
+     "kind": "stage",
+     "state": "stated",
+     "value": "scholarship",
+     "reason": null,
+     "subject": "round:continuing-progress-report",
+     "readings": [
+      {
+       "value": "scholarship",
+       "excerpt": "The DSTI and NRF are pleased to announce a call for new applications for DSTI-NRF Master’s and Doctoral Student Funding for the academic year 2027. All continuing students who are eligible for a second or third year of funding must submit a Progress Report and not a new application.",
+       "evidence_id": "ev-3",
+       "snapshot_id": "www-nrf-ac-za-dsti-nrf-postgraduate-student-funding-for-the-2027-acade-cb2b2e8b"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Applicants must have a minimum of 65% for their previous degree.",
+     "reason": null,
+     "subject": "rule:minimum-65-percent",
+     "readings": [
+      {
+       "value": "Applicants must have a minimum of 65% for their previous degree.",
+       "excerpt": "The NRF minimum academic requirement for postgraduate funding is 65% for the previous degree. Successful applicants will be funded either at Full Cost of Study (FCS) or Partial Cost of Study (PCS). The FCS funding will be awarded to South African citizens and Permanent Residents only, who are either financially needy (i.e., those whose combined household family income is less than or equal to R350 000 per annum), living with a disability or exceptional academic achievers. However, the PCS funding will be awarded to 5% of international students including South African citizens and Permanent Residents who could not be funded under FCS but meet other minimum requirements for the NRF scholarship funding criteria. The scholarships are intended to support master’s and doctoral candidates to pursue studies in all areas of Science, Engineering, Technology, Social Sciences, and Humanities.",
+       "evidence_id": "ev-2",
+       "snapshot_id": "www-nrf-ac-za-dsti-nrf-postgraduate-student-funding-for-the-2027-acade-cb2b2e8b"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Full Cost of Study (FCS) funding is awarded to South African citizens and Permanent Residents only.",
+     "reason": null,
+     "subject": "rule:fcs-citizenship",
+     "readings": [
+      {
+       "value": "Full Cost of Study (FCS) funding is awarded to South African citizens and Permanent Residents only.",
+       "excerpt": "The NRF minimum academic requirement for postgraduate funding is 65% for the previous degree. Successful applicants will be funded either at Full Cost of Study (FCS) or Partial Cost of Study (PCS). The FCS funding will be awarded to South African citizens and Permanent Residents only, who are either financially needy (i.e., those whose combined household family income is less than or equal to R350 000 per annum), living with a disability or exceptional academic achievers. However, the PCS funding will be awarded to 5% of international students including South African citizens and Permanent Residents who could not be funded under FCS but meet other minimum requirements for the NRF scholarship funding criteria. The scholarships are intended to support master’s and doctoral candidates to pursue studies in all areas of Science, Engineering, Technology, Social Sciences, and Humanities.",
+       "evidence_id": "ev-2",
+       "snapshot_id": "www-nrf-ac-za-dsti-nrf-postgraduate-student-funding-for-the-2027-acade-cb2b2e8b"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "FCS applicants must be either financially needy (combined household family income less than or equal to R350 000 per annum), living with a disability, or exceptional academic achievers.",
+     "reason": null,
+     "subject": "rule:fcs-need-disability-achievement",
+     "readings": [
+      {
+       "value": "FCS applicants must be either financially needy (combined household family income less than or equal to R350 000 per annum), living with a disability, or exceptional academic achievers.",
+       "excerpt": "The NRF minimum academic requirement for postgraduate funding is 65% for the previous degree. Successful applicants will be funded either at Full Cost of Study (FCS) or Partial Cost of Study (PCS). The FCS funding will be awarded to South African citizens and Permanent Residents only, who are either financially needy (i.e., those whose combined household family income is less than or equal to R350 000 per annum), living with a disability or exceptional academic achievers. However, the PCS funding will be awarded to 5% of international students including South African citizens and Permanent Residents who could not be funded under FCS but meet other minimum requirements for the NRF scholarship funding criteria. The scholarships are intended to support master’s and doctoral candidates to pursue studies in all areas of Science, Engineering, Technology, Social Sciences, and Humanities.",
+       "evidence_id": "ev-2",
+       "snapshot_id": "www-nrf-ac-za-dsti-nrf-postgraduate-student-funding-for-the-2027-acade-cb2b2e8b"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Partial Cost of Study (PCS) funding is awarded to 5% of international students, including South African citizens and Permanent Residents who could not be funded under FCS but meet other minimum requirements for the NRF scholarship funding criteria.",
+     "reason": null,
+     "subject": "rule:pcs-five-percent-international",
+     "readings": [
+      {
+       "value": "Partial Cost of Study (PCS) funding is awarded to 5% of international students, including South African citizens and Permanent Residents who could not be funded under FCS but meet other minimum requirements for the NRF scholarship funding criteria.",
+       "excerpt": "The NRF minimum academic requirement for postgraduate funding is 65% for the previous degree. Successful applicants will be funded either at Full Cost of Study (FCS) or Partial Cost of Study (PCS). The FCS funding will be awarded to South African citizens and Permanent Residents only, who are either financially needy (i.e., those whose combined household family income is less than or equal to R350 000 per annum), living with a disability or exceptional academic achievers. However, the PCS funding will be awarded to 5% of international students including South African citizens and Permanent Residents who could not be funded under FCS but meet other minimum requirements for the NRF scholarship funding criteria. The scholarships are intended to support master’s and doctoral candidates to pursue studies in all areas of Science, Engineering, Technology, Social Sciences, and Humanities.",
+       "evidence_id": "ev-2",
+       "snapshot_id": "www-nrf-ac-za-dsti-nrf-postgraduate-student-funding-for-the-2027-acade-cb2b2e8b"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "The scholarships are intended to support master’s and doctoral candidates to pursue studies in all areas of Science, Engineering, Technology, Social Sciences, and Humanities.",
+     "reason": null,
+     "subject": "rule:eligible-study-fields",
+     "readings": [
+      {
+       "value": "The scholarships are intended to support master’s and doctoral candidates to pursue studies in all areas of Science, Engineering, Technology, Social Sciences, and Humanities.",
+       "excerpt": "The NRF minimum academic requirement for postgraduate funding is 65% for the previous degree. Successful applicants will be funded either at Full Cost of Study (FCS) or Partial Cost of Study (PCS). The FCS funding will be awarded to South African citizens and Permanent Residents only, who are either financially needy (i.e., those whose combined household family income is less than or equal to R350 000 per annum), living with a disability or exceptional academic achievers. However, the PCS funding will be awarded to 5% of international students including South African citizens and Permanent Residents who could not be funded under FCS but meet other minimum requirements for the NRF scholarship funding criteria. The scholarships are intended to support master’s and doctoral candidates to pursue studies in all areas of Science, Engineering, Technology, Social Sciences, and Humanities.",
+       "evidence_id": "ev-2",
+       "snapshot_id": "www-nrf-ac-za-dsti-nrf-postgraduate-student-funding-for-the-2027-acade-cb2b2e8b"
+      }
+     ]
+    }
+   ]
+  },
+  "checks": [
+   {
+    "fact": "record.summary",
+    "claim": "summary for record",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "The DSTI and NRF are pleased to announce a call for new applications for DSTI-NRF Master’s and Doctoral Student Funding for the academic year 2027. All continuing students who are eligible for a second or third year of funding must submit a Progress Report and not a new application.\nThe NRF minimum academic requirement for postgraduate funding is 65% for the previous degree. Successful applicants will be funded either at Full Cost of Study (FCS) or Partial Cost of Study (PCS). The FCS funding will be awarded to South African citizens and Permanent Residents only, who are either financially needy (i.e., those whose combined household family income is less than or equal to R350 000 per annum), living with a disability or exceptional academic achievers. However, the PCS funding will be awarded to 5% of international students including South African citizens and Permanent Residents who could not be funded under FCS but meet other minimum requirements for the NRF scholarship funding criteria. The scholarships are intended to support master’s and doctoral candidates to pursue studies in all areas of Science, Engineering, Technology, Social Sciences, and Humanities.",
+    "applies_to": {
+     "note": "The source announces DSTI-NRF Master’s and Doctoral funding for academic year 2027; postgraduate applicants need at least 65% for the previous degree. Successful applicants receive either Full Cost of Study (FCS) or Partial Cost of Study (PCS). FCS is for South African citizens and Permanent Residents only, who are financially needy (household income at most R350,000 per annum), living with a disa",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "NRF Doctoral Scholarships",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-1",
+    "snapshot_id": "www-nrf-ac-za-dsti-nrf-postgraduate-student-funding-for-the-2027-acade-cb2b2e8b"
+   },
+   {
+    "fact": "programme:doctoral-study.programme",
+    "claim": "programme for programme:doctoral-study",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "The NRF minimum academic requirement for postgraduate funding is 65% for the previous degree. Successful applicants will be funded either at Full Cost of Study (FCS) or Partial Cost of Study (PCS). The FCS funding will be awarded to South African citizens and Permanent Residents only, who are either financially needy (i.e., those whose combined household family income is less than or equal to R350 000 per annum), living with a disability or exceptional academic achievers. However, the PCS funding will be awarded to 5% of international students including South African citizens and Permanent Residents who could not be funded under FCS but meet other minimum requirements for the NRF scholarship funding criteria. The scholarships are intended to support master’s and doctoral candidates to pursue studies in all areas of Science, Engineering, Technology, Social Sciences, and Humanities.",
+    "applies_to": {
+     "note": "The scholarships support master’s and doctoral candidates in all areas of Science, Engineering, Technology, Social Sciences and Humanities, in the context of an NRF South African funding call.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "NRF Doctoral Scholarships",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-2",
+    "snapshot_id": "www-nrf-ac-za-dsti-nrf-postgraduate-student-funding-for-the-2027-acade-cb2b2e8b"
+   },
+   {
+    "fact": "component:fcs-pcs-funding.description",
+    "claim": "description for component:fcs-pcs-funding",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "The NRF minimum academic requirement for postgraduate funding is 65% for the previous degree. Successful applicants will be funded either at Full Cost of Study (FCS) or Partial Cost of Study (PCS). The FCS funding will be awarded to South African citizens and Permanent Residents only, who are either financially needy (i.e., those whose combined household family income is less than or equal to R350 000 per annum), living with a disability or exceptional academic achievers. However, the PCS funding will be awarded to 5% of international students including South African citizens and Permanent Residents who could not be funded under FCS but meet other minimum requirements for the NRF scholarship funding criteria. The scholarships are intended to support master’s and doctoral candidates to pursue studies in all areas of Science, Engineering, Technology, Social Sciences, and Humanities.",
+    "applies_to": {
+     "note": "Successful applicants will be funded either at Full Cost of Study or Partial Cost of Study; the source gives no itemised list of what either category covers.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "NRF Doctoral Scholarships",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-2",
+    "snapshot_id": "www-nrf-ac-za-dsti-nrf-postgraduate-student-funding-for-the-2027-acade-cb2b2e8b"
+   },
+   {
+    "fact": "component:fcs-pcs-funding.conditions",
+    "claim": "conditions for component:fcs-pcs-funding",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "The DSTI and NRF are pleased to announce a call for new applications for DSTI-NRF Master’s and Doctoral Student Funding for the academic year 2027. All continuing students who are eligible for a second or third year of funding must submit a Progress Report and not a new application.",
+    "applies_to": {
+     "note": "Continuing students eligible for a second or third year of funding must submit a Progress Report rather than a new application.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "NRF Doctoral Scholarships",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-3",
+    "snapshot_id": "www-nrf-ac-za-dsti-nrf-postgraduate-student-funding-for-the-2027-acade-cb2b2e8b"
+   },
+   {
+    "fact": "component:fcs-pcs-funding.funding_relationship",
+    "claim": "funding relationship for component:fcs-pcs-funding",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "The NRF minimum academic requirement for postgraduate funding is 65% for the previous degree. Successful applicants will be funded either at Full Cost of Study (FCS) or Partial Cost of Study (PCS). The FCS funding will be awarded to South African citizens and Permanent Residents only, who are either financially needy (i.e., those whose combined household family income is less than or equal to R350 000 per annum), living with a disability or exceptional academic achievers. However, the PCS funding will be awarded to 5% of international students including South African citizens and Permanent Residents who could not be funded under FCS but meet other minimum requirements for the NRF scholarship funding criteria. The scholarships are intended to support master’s and doctoral candidates to pursue studies in all areas of Science, Engineering, Technology, Social Sciences, and Humanities.",
+    "applies_to": {
+     "note": "The successful applicants receive scholarship funding at either FCS or PCS level; the source describes scholarships and funding rather than repayable loans.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "NRF Doctoral Scholarships",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-2",
+    "snapshot_id": "www-nrf-ac-za-dsti-nrf-postgraduate-student-funding-for-the-2027-acade-cb2b2e8b"
+   },
+   {
+    "fact": "round:first-time-doctoral.label",
+    "claim": "label for round:first-time-doctoral",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "First-time Doctoral | 3 July 2026",
+    "applies_to": {
+     "note": "The table includes a row labelled First-time Doctoral.",
+     "rounds": [
+      "first-time-doctoral"
+     ],
+     "rate_year": null,
+     "scholarship": "NRF Doctoral Scholarships",
+     "degree_level": null,
+     "application_route": "apply on the NRF Connect System by accessing the link: https://nrfconnect.nrf.ac.za/. No manual applications will be accepted.",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-4",
+    "snapshot_id": "www-nrf-ac-za-dsti-nrf-postgraduate-student-funding-for-the-2027-acade-cb2b2e8b"
+   },
+   {
+    "fact": "round:first-time-doctoral.intake",
+    "claim": "intake for round:first-time-doctoral",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "The DSTI and NRF are pleased to announce a call for new applications for DSTI-NRF Master’s and Doctoral Student Funding for the academic year 2027. All continuing students who are eligible for a second or third year of funding must submit a Progress Report and not a new application.",
+    "applies_to": {
+     "note": "The call is for DSTI-NRF Master’s and Doctoral student funding for the 2027 academic year.",
+     "rounds": [
+      "first-time-doctoral"
+     ],
+     "rate_year": null,
+     "scholarship": "NRF Doctoral Scholarships",
+     "degree_level": null,
+     "application_route": "apply on the NRF Connect System by accessing the link: https://nrfconnect.nrf.ac.za/. No manual applications will be accepted.",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-3",
+    "snapshot_id": "www-nrf-ac-za-dsti-nrf-postgraduate-student-funding-for-the-2027-acade-cb2b2e8b"
+   },
+   {
+    "fact": "round:first-time-doctoral.application_route",
+    "claim": "application route for round:first-time-doctoral",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "All the postgraduate students will be expected to apply on the NRF Connect System by accessing the link: https://nrfconnect.nrf.ac.za/. No manual applications will be accepted.",
+    "applies_to": {
+     "note": "All postgraduate students are expected to apply through the NRF Connect System at the given link, and no manual applications will be accepted.",
+     "rounds": [
+      "first-time-doctoral"
+     ],
+     "rate_year": null,
+     "scholarship": "NRF Doctoral Scholarships",
+     "degree_level": null,
+     "application_route": "apply on the NRF Connect System by accessing the link: https://nrfconnect.nrf.ac.za/. No manual applications will be accepted.",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-5",
+    "snapshot_id": "www-nrf-ac-za-dsti-nrf-postgraduate-student-funding-for-the-2027-acade-cb2b2e8b"
+   },
+   {
+    "fact": "round:first-time-doctoral.deadline",
+    "claim": "deadline for round:first-time-doctoral",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "First-time Doctoral | 3 July 2026",
+    "applies_to": {
+     "note": "The First-time Doctoral row in the students’ applications date table lists 3 July 2026.",
+     "rounds": [
+      "first-time-doctoral"
+     ],
+     "rate_year": null,
+     "scholarship": "NRF Doctoral Scholarships",
+     "degree_level": null,
+     "application_route": "apply on the NRF Connect System by accessing the link: https://nrfconnect.nrf.ac.za/. No manual applications will be accepted.",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-4",
+    "snapshot_id": "www-nrf-ac-za-dsti-nrf-postgraduate-student-funding-for-the-2027-acade-cb2b2e8b"
+   },
+   {
+    "fact": "round:first-time-doctoral.stage",
+    "claim": "stage for round:first-time-doctoral",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Students’ Applications Opening and Closing Dates:\nLevel of study | Opening dates | Closing dates\nHonours (General) | 7 July 2026 | 23 November 2026\nSARAO Master’s | 1 April 2026 | 30 June 2026\nSARAO Doctoral | 1 April 2026 | 30 June 2026\nNRF-SARAO Honours | 1 June 2026 | 14 August 2026\nFirst-time Master’s | 16 April 2026 | 3 July 2026\nFirst-time Doctoral | 3 July 2026",
+    "applies_to": {
+     "note": "The First-time Doctoral date appears in the table of students’ applications opening and closing dates, so it concerns the student application to the scholarship.",
+     "rounds": [
+      "first-time-doctoral"
+     ],
+     "rate_year": null,
+     "scholarship": "NRF Doctoral Scholarships",
+     "degree_level": null,
+     "application_route": "apply on the NRF Connect System by accessing the link: https://nrfconnect.nrf.ac.za/. No manual applications will be accepted.",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-6",
+    "snapshot_id": "www-nrf-ac-za-dsti-nrf-postgraduate-student-funding-for-the-2027-acade-cb2b2e8b"
+   },
+   {
+    "fact": "round:first-time-doctoral-da-submission.label",
+    "claim": "label for round:first-time-doctoral-da-submission",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "The Designated Authority (DA) Submission to NRF Closing Dates:\nLevel of study | Closing dates\nHonours Applications (Institutions to claim funds) | 29 January 2027\nFirst-time Master’s Applications | 04 September 2026\nFirst-time Doctoral Applications | 04 September 2026",
+    "applies_to": {
+     "note": "A separate Designated Authority submission-to-NRF table has a closing date for First-time Doctoral Applications, following the students’ application stage.",
+     "rounds": [
+      "first-time-doctoral-da-submission"
+     ],
+     "rate_year": null,
+     "scholarship": "NRF Doctoral Scholarships",
+     "degree_level": null,
+     "application_route": "Designated Authority (DA) Submission to NRF",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-7",
+    "snapshot_id": "www-nrf-ac-za-dsti-nrf-postgraduate-student-funding-for-the-2027-acade-cb2b2e8b"
+   },
+   {
+    "fact": "round:first-time-doctoral-da-submission.intake",
+    "claim": "intake for round:first-time-doctoral-da-submission",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "The DSTI and NRF are pleased to announce a call for new applications for DSTI-NRF Master’s and Doctoral Student Funding for the academic year 2027. All continuing students who are eligible for a second or third year of funding must submit a Progress Report and not a new application.",
+    "applies_to": {
+     "note": "The call and its application tables concern DSTI-NRF Master’s and Doctoral funding for academic year 2027.",
+     "rounds": [
+      "first-time-doctoral-da-submission"
+     ],
+     "rate_year": null,
+     "scholarship": "NRF Doctoral Scholarships",
+     "degree_level": null,
+     "application_route": "Designated Authority (DA) Submission to NRF",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-3",
+    "snapshot_id": "www-nrf-ac-za-dsti-nrf-postgraduate-student-funding-for-the-2027-acade-cb2b2e8b"
+   },
+   {
+    "fact": "round:first-time-doctoral-da-submission.application_route",
+    "claim": "application route for round:first-time-doctoral-da-submission",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "The Designated Authority (DA) Submission to NRF Closing Dates:",
+    "applies_to": {
+     "note": "The table is headed Designated Authority (DA) Submission to NRF Closing Dates.",
+     "rounds": [
+      "first-time-doctoral-da-submission"
+     ],
+     "rate_year": null,
+     "scholarship": "NRF Doctoral Scholarships",
+     "degree_level": null,
+     "application_route": "Designated Authority (DA) Submission to NRF",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-8",
+    "snapshot_id": "www-nrf-ac-za-dsti-nrf-postgraduate-student-funding-for-the-2027-acade-cb2b2e8b"
+   },
+   {
+    "fact": "round:first-time-doctoral-da-submission.deadline",
+    "claim": "deadline for round:first-time-doctoral-da-submission",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "First-time Doctoral Applications | 04 September 2026",
+    "applies_to": {
+     "note": "The Designated Authority submission closing date for First-time Doctoral Applications is 04 September 2026.",
+     "rounds": [
+      "first-time-doctoral-da-submission"
+     ],
+     "rate_year": null,
+     "scholarship": "NRF Doctoral Scholarships",
+     "degree_level": null,
+     "application_route": "Designated Authority (DA) Submission to NRF",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-9",
+    "snapshot_id": "www-nrf-ac-za-dsti-nrf-postgraduate-student-funding-for-the-2027-acade-cb2b2e8b"
+   },
+   {
+    "fact": "round:first-time-doctoral-da-submission.stage",
+    "claim": "stage for round:first-time-doctoral-da-submission",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "The Designated Authority (DA) Submission to NRF Closing Dates:\nLevel of study | Closing dates\nHonours Applications (Institutions to claim funds) | 29 January 2027\nFirst-time Master’s Applications | 04 September 2026\nFirst-time Doctoral Applications | 04 September 2026",
+    "applies_to": {
+     "note": "The Designated Authority submits First-time Doctoral Applications to NRF by the listed institutional closing date, a subsequent nomination/submission step after the student application.",
+     "rounds": [
+      "first-time-doctoral-da-submission"
+     ],
+     "rate_year": null,
+     "scholarship": "NRF Doctoral Scholarships",
+     "degree_level": null,
+     "application_route": "Designated Authority (DA) Submission to NRF",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-7",
+    "snapshot_id": "www-nrf-ac-za-dsti-nrf-postgraduate-student-funding-for-the-2027-acade-cb2b2e8b"
+   },
+   {
+    "fact": "round:doctoral-extension-support.label",
+    "claim": "label for round:doctoral-extension-support",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Master’s and Doctoral Extension Support | 14 August 2026",
+    "applies_to": {
+     "note": "The student application table includes a row labelled Master’s and Doctoral Extension Support.",
+     "rounds": [
+      "doctoral-extension-support"
+     ],
+     "rate_year": null,
+     "scholarship": "NRF Doctoral Scholarships",
+     "degree_level": null,
+     "application_route": "apply on the NRF Connect System by accessing the link: https://nrfconnect.nrf.ac.za/. No manual applications will be accepted.",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-10",
+    "snapshot_id": "www-nrf-ac-za-dsti-nrf-postgraduate-student-funding-for-the-2027-acade-cb2b2e8b"
+   },
+   {
+    "fact": "round:doctoral-extension-support.intake",
+    "claim": "intake for round:doctoral-extension-support",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "The DSTI and NRF are pleased to announce a call for new applications for DSTI-NRF Master’s and Doctoral Student Funding for the academic year 2027. All continuing students who are eligible for a second or third year of funding must submit a Progress Report and not a new application.",
+    "applies_to": {
+     "note": "The funding call is for academic year 2027, and a linked guide refers to Extension Support for Master’s and Doctoral Scholarships 2027.",
+     "rounds": [
+      "doctoral-extension-support"
+     ],
+     "rate_year": null,
+     "scholarship": "NRF Doctoral Scholarships",
+     "degree_level": null,
+     "application_route": "apply on the NRF Connect System by accessing the link: https://nrfconnect.nrf.ac.za/. No manual applications will be accepted.",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-3",
+    "snapshot_id": "www-nrf-ac-za-dsti-nrf-postgraduate-student-funding-for-the-2027-acade-cb2b2e8b"
+   },
+   {
+    "fact": "round:doctoral-extension-support.application_route",
+    "claim": "application route for round:doctoral-extension-support",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "All the postgraduate students will be expected to apply on the NRF Connect System by accessing the link: https://nrfconnect.nrf.ac.za/. No manual applications will be accepted.",
+    "applies_to": {
+     "note": "All postgraduate students are expected to apply on the NRF Connect System, and no manual applications are accepted.",
+     "rounds": [
+      "doctoral-extension-support"
+     ],
+     "rate_year": null,
+     "scholarship": "NRF Doctoral Scholarships",
+     "degree_level": null,
+     "application_route": "apply on the NRF Connect System by accessing the link: https://nrfconnect.nrf.ac.za/. No manual applications will be accepted.",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-5",
+    "snapshot_id": "www-nrf-ac-za-dsti-nrf-postgraduate-student-funding-for-the-2027-acade-cb2b2e8b"
+   },
+   {
+    "fact": "round:doctoral-extension-support.deadline",
+    "claim": "deadline for round:doctoral-extension-support",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Master’s and Doctoral Extension Support | 14 August 2026",
+    "applies_to": {
+     "note": "The Master’s and Doctoral Extension Support row in the students’ applications date table lists 14 August 2026.",
+     "rounds": [
+      "doctoral-extension-support"
+     ],
+     "rate_year": null,
+     "scholarship": "NRF Doctoral Scholarships",
+     "degree_level": null,
+     "application_route": "apply on the NRF Connect System by accessing the link: https://nrfconnect.nrf.ac.za/. No manual applications will be accepted.",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-10",
+    "snapshot_id": "www-nrf-ac-za-dsti-nrf-postgraduate-student-funding-for-the-2027-acade-cb2b2e8b"
+   },
+   {
+    "fact": "round:doctoral-extension-support.stage",
+    "claim": "stage for round:doctoral-extension-support",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Students’ Applications Opening and Closing Dates:\nLevel of study | Opening dates | Closing dates\nHonours (General) | 7 July 2026 | 23 November 2026\nSARAO Master’s | 1 April 2026 | 30 June 2026\nSARAO Doctoral | 1 April 2026 | 30 June 2026\nNRF-SARAO Honours | 1 June 2026 | 14 August 2026\nFirst-time Master’s | 16 April 2026 | 3 July 2026\nFirst-time Doctoral | 3 July 2026\nMaster’s and Doctoral Extension Support | 14 August 2026",
+    "applies_to": {
+     "note": "The date appears in the table of students’ applications opening and closing dates for the Master’s and Doctoral Extension Support round.",
+     "rounds": [
+      "doctoral-extension-support"
+     ],
+     "rate_year": null,
+     "scholarship": "NRF Doctoral Scholarships",
+     "degree_level": null,
+     "application_route": "apply on the NRF Connect System by accessing the link: https://nrfconnect.nrf.ac.za/. No manual applications will be accepted.",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-11",
+    "snapshot_id": "www-nrf-ac-za-dsti-nrf-postgraduate-student-funding-for-the-2027-acade-cb2b2e8b"
+   },
+   {
+    "fact": "round:doctoral-extension-support-da-submission.label",
+    "claim": "label for round:doctoral-extension-support-da-submission",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "The Designated Authority (DA) Submission to NRF Closing Dates:\nLevel of study | Closing dates\nHonours Applications (Institutions to claim funds) | 29 January 2027\nFirst-time Master’s Applications | 04 September 2026\nFirst-time Doctoral Applications | 04 September 2026\nMaster’s and Doctoral Extension Support Applications | 30 September 2026",
+    "applies_to": {
+     "note": "The separate Designated Authority submission-to-NRF closing-date table includes Master’s and Doctoral Extension Support Applications.",
+     "rounds": [
+      "doctoral-extension-support-da-submission"
+     ],
+     "rate_year": null,
+     "scholarship": "NRF Doctoral Scholarships",
+     "degree_level": null,
+     "application_route": "Designated Authority (DA) Submission to NRF",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-12",
+    "snapshot_id": "www-nrf-ac-za-dsti-nrf-postgraduate-student-funding-for-the-2027-acade-cb2b2e8b"
+   },
+   {
+    "fact": "round:doctoral-extension-support-da-submission.intake",
+    "claim": "intake for round:doctoral-extension-support-da-submission",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "The DSTI and NRF are pleased to announce a call for new applications for DSTI-NRF Master’s and Doctoral Student Funding for the academic year 2027. All continuing students who are eligible for a second or third year of funding must submit a Progress Report and not a new application.",
+    "applies_to": {
+     "note": "The call and its tables concern funding for academic year 2027.",
+     "rounds": [
+      "doctoral-extension-support-da-submission"
+     ],
+     "rate_year": null,
+     "scholarship": "NRF Doctoral Scholarships",
+     "degree_level": null,
+     "application_route": "Designated Authority (DA) Submission to NRF",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-3",
+    "snapshot_id": "www-nrf-ac-za-dsti-nrf-postgraduate-student-funding-for-the-2027-acade-cb2b2e8b"
+   },
+   {
+    "fact": "round:doctoral-extension-support-da-submission.application_route",
+    "claim": "application route for round:doctoral-extension-support-da-submission",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "The Designated Authority (DA) Submission to NRF Closing Dates:",
+    "applies_to": {
+     "note": "The relevant table is headed Designated Authority (DA) Submission to NRF Closing Dates.",
+     "rounds": [
+      "doctoral-extension-support-da-submission"
+     ],
+     "rate_year": null,
+     "scholarship": "NRF Doctoral Scholarships",
+     "degree_level": null,
+     "application_route": "Designated Authority (DA) Submission to NRF",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-8",
+    "snapshot_id": "www-nrf-ac-za-dsti-nrf-postgraduate-student-funding-for-the-2027-acade-cb2b2e8b"
+   },
+   {
+    "fact": "round:doctoral-extension-support-da-submission.deadline",
+    "claim": "deadline for round:doctoral-extension-support-da-submission",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Master’s and Doctoral Extension Support Applications | 30 September 2026",
+    "applies_to": {
+     "note": "The Designated Authority submission closing date for Master’s and Doctoral Extension Support Applications is 30 September 2026.",
+     "rounds": [
+      "doctoral-extension-support-da-submission"
+     ],
+     "rate_year": null,
+     "scholarship": "NRF Doctoral Scholarships",
+     "degree_level": null,
+     "application_route": "Designated Authority (DA) Submission to NRF",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-13",
+    "snapshot_id": "www-nrf-ac-za-dsti-nrf-postgraduate-student-funding-for-the-2027-acade-cb2b2e8b"
+   },
+   {
+    "fact": "round:doctoral-extension-support-da-submission.stage",
+    "claim": "stage for round:doctoral-extension-support-da-submission",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "The Designated Authority (DA) Submission to NRF Closing Dates:\nLevel of study | Closing dates\nHonours Applications (Institutions to claim funds) | 29 January 2027\nFirst-time Master’s Applications | 04 September 2026\nFirst-time Doctoral Applications | 04 September 2026\nMaster’s and Doctoral Extension Support Applications | 30 September 2026",
+    "applies_to": {
+     "note": "The Designated Authority submits Extension Support Applications to NRF by the listed institutional closing date, a subsequent nomination/submission step.",
+     "rounds": [
+      "doctoral-extension-support-da-submission"
+     ],
+     "rate_year": null,
+     "scholarship": "NRF Doctoral Scholarships",
+     "degree_level": null,
+     "application_route": "Designated Authority (DA) Submission to NRF",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-12",
+    "snapshot_id": "www-nrf-ac-za-dsti-nrf-postgraduate-student-funding-for-the-2027-acade-cb2b2e8b"
+   },
+   {
+    "fact": "round:continuing-progress-report.label",
+    "claim": "label for round:continuing-progress-report",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "The DSTI and NRF are pleased to announce a call for new applications for DSTI-NRF Master’s and Doctoral Student Funding for the academic year 2027. All continuing students who are eligible for a second or third year of funding must submit a Progress Report and not a new application.",
+    "applies_to": {
+     "note": "Continuing students eligible for a second or third year of funding must submit a Progress Report and not a new application.",
+     "rounds": [
+      "continuing-progress-report"
+     ],
+     "rate_year": null,
+     "scholarship": "NRF Doctoral Scholarships",
+     "degree_level": null,
+     "application_route": "submit a Progress Report and not a new application",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-3",
+    "snapshot_id": "www-nrf-ac-za-dsti-nrf-postgraduate-student-funding-for-the-2027-acade-cb2b2e8b"
+   },
+   {
+    "fact": "round:continuing-progress-report.intake",
+    "claim": "intake for round:continuing-progress-report",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "The DSTI and NRF are pleased to announce a call for new applications for DSTI-NRF Master’s and Doctoral Student Funding for the academic year 2027. All continuing students who are eligible for a second or third year of funding must submit a Progress Report and not a new application.",
+    "applies_to": {
+     "note": "The call for DSTI-NRF Master’s and Doctoral funding is for academic year 2027, and the continuing-student instruction appears within that call.",
+     "rounds": [
+      "continuing-progress-report"
+     ],
+     "rate_year": null,
+     "scholarship": "NRF Doctoral Scholarships",
+     "degree_level": null,
+     "application_route": "submit a Progress Report and not a new application",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-3",
+    "snapshot_id": "www-nrf-ac-za-dsti-nrf-postgraduate-student-funding-for-the-2027-acade-cb2b2e8b"
+   },
+   {
+    "fact": "round:continuing-progress-report.application_route",
+    "claim": "application route for round:continuing-progress-report",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "The DSTI and NRF are pleased to announce a call for new applications for DSTI-NRF Master’s and Doctoral Student Funding for the academic year 2027. All continuing students who are eligible for a second or third year of funding must submit a Progress Report and not a new application.",
+    "applies_to": {
+     "note": "Eligible continuing students must submit a Progress Report rather than a new application.",
+     "rounds": [
+      "continuing-progress-report"
+     ],
+     "rate_year": null,
+     "scholarship": "NRF Doctoral Scholarships",
+     "degree_level": null,
+     "application_route": "submit a Progress Report and not a new application",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-3",
+    "snapshot_id": "www-nrf-ac-za-dsti-nrf-postgraduate-student-funding-for-the-2027-acade-cb2b2e8b"
+   },
+   {
+    "fact": "round:continuing-progress-report.stage",
+    "claim": "stage for round:continuing-progress-report",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "The DSTI and NRF are pleased to announce a call for new applications for DSTI-NRF Master’s and Doctoral Student Funding for the academic year 2027. All continuing students who are eligible for a second or third year of funding must submit a Progress Report and not a new application.",
+    "applies_to": {
+     "note": "The instruction concerns continuation of scholarship funding for an eligible second or third year and is not an admission application step.",
+     "rounds": [
+      "continuing-progress-report"
+     ],
+     "rate_year": null,
+     "scholarship": "NRF Doctoral Scholarships",
+     "degree_level": null,
+     "application_route": "submit a Progress Report and not a new application",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-3",
+    "snapshot_id": "www-nrf-ac-za-dsti-nrf-postgraduate-student-funding-for-the-2027-acade-cb2b2e8b"
+   },
+   {
+    "fact": "rule:minimum-65-percent.eligibility_restriction",
+    "claim": "eligibility restriction for rule:minimum-65-percent",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "The NRF minimum academic requirement for postgraduate funding is 65% for the previous degree. Successful applicants will be funded either at Full Cost of Study (FCS) or Partial Cost of Study (PCS). The FCS funding will be awarded to South African citizens and Permanent Residents only, who are either financially needy (i.e., those whose combined household family income is less than or equal to R350 000 per annum), living with a disability or exceptional academic achievers. However, the PCS funding will be awarded to 5% of international students including South African citizens and Permanent Residents who could not be funded under FCS but meet other minimum requirements for the NRF scholarship funding criteria. The scholarships are intended to support master’s and doctoral candidates to pursue studies in all areas of Science, Engineering, Technology, Social Sciences, and Humanities.",
+    "applies_to": {
+     "note": "The NRF minimum academic requirement for postgraduate funding is 65% for the previous degree.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "NRF Doctoral Scholarships",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-2",
+    "snapshot_id": "www-nrf-ac-za-dsti-nrf-postgraduate-student-funding-for-the-2027-acade-cb2b2e8b"
+   },
+   {
+    "fact": "rule:fcs-citizenship.eligibility_restriction",
+    "claim": "eligibility restriction for rule:fcs-citizenship",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "The NRF minimum academic requirement for postgraduate funding is 65% for the previous degree. Successful applicants will be funded either at Full Cost of Study (FCS) or Partial Cost of Study (PCS). The FCS funding will be awarded to South African citizens and Permanent Residents only, who are either financially needy (i.e., those whose combined household family income is less than or equal to R350 000 per annum), living with a disability or exceptional academic achievers. However, the PCS funding will be awarded to 5% of international students including South African citizens and Permanent Residents who could not be funded under FCS but meet other minimum requirements for the NRF scholarship funding criteria. The scholarships are intended to support master’s and doctoral candidates to pursue studies in all areas of Science, Engineering, Technology, Social Sciences, and Humanities.",
+    "applies_to": {
+     "note": "FCS funding is awarded only to South African citizens and Permanent Residents, subject to the further FCS conditions.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "NRF Doctoral Scholarships",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-2",
+    "snapshot_id": "www-nrf-ac-za-dsti-nrf-postgraduate-student-funding-for-the-2027-acade-cb2b2e8b"
+   },
+   {
+    "fact": "rule:fcs-need-disability-achievement.eligibility_restriction",
+    "claim": "eligibility restriction for rule:fcs-need-disability-achievement",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "The NRF minimum academic requirement for postgraduate funding is 65% for the previous degree. Successful applicants will be funded either at Full Cost of Study (FCS) or Partial Cost of Study (PCS). The FCS funding will be awarded to South African citizens and Permanent Residents only, who are either financially needy (i.e., those whose combined household family income is less than or equal to R350 000 per annum), living with a disability or exceptional academic achievers. However, the PCS funding will be awarded to 5% of international students including South African citizens and Permanent Residents who could not be funded under FCS but meet other minimum requirements for the NRF scholarship funding criteria. The scholarships are intended to support master’s and doctoral candidates to pursue studies in all areas of Science, Engineering, Technology, Social Sciences, and Humanities.",
+    "applies_to": {
+     "note": "FCS recipients must be South African citizens or Permanent Residents who are either financially needy (combined household income at most R350,000 per annum), living with a disability, or exceptional academic achievers.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "NRF Doctoral Scholarships",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-2",
+    "snapshot_id": "www-nrf-ac-za-dsti-nrf-postgraduate-student-funding-for-the-2027-acade-cb2b2e8b"
+   },
+   {
+    "fact": "rule:pcs-five-percent-international.eligibility_restriction",
+    "claim": "eligibility restriction for rule:pcs-five-percent-international",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "The NRF minimum academic requirement for postgraduate funding is 65% for the previous degree. Successful applicants will be funded either at Full Cost of Study (FCS) or Partial Cost of Study (PCS). The FCS funding will be awarded to South African citizens and Permanent Residents only, who are either financially needy (i.e., those whose combined household family income is less than or equal to R350 000 per annum), living with a disability or exceptional academic achievers. However, the PCS funding will be awarded to 5% of international students including South African citizens and Permanent Residents who could not be funded under FCS but meet other minimum requirements for the NRF scholarship funding criteria. The scholarships are intended to support master’s and doctoral candidates to pursue studies in all areas of Science, Engineering, Technology, Social Sciences, and Humanities.",
+    "applies_to": {
+     "note": "PCS funding is awarded to 5% of international students, including South African citizens and Permanent Residents who could not be funded under FCS but meet the other minimum NRF scholarship criteria.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "NRF Doctoral Scholarships",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-2",
+    "snapshot_id": "www-nrf-ac-za-dsti-nrf-postgraduate-student-funding-for-the-2027-acade-cb2b2e8b"
+   },
+   {
+    "fact": "rule:eligible-study-fields.eligibility_restriction",
+    "claim": "eligibility restriction for rule:eligible-study-fields",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "The NRF minimum academic requirement for postgraduate funding is 65% for the previous degree. Successful applicants will be funded either at Full Cost of Study (FCS) or Partial Cost of Study (PCS). The FCS funding will be awarded to South African citizens and Permanent Residents only, who are either financially needy (i.e., those whose combined household family income is less than or equal to R350 000 per annum), living with a disability or exceptional academic achievers. However, the PCS funding will be awarded to 5% of international students including South African citizens and Permanent Residents who could not be funded under FCS but meet other minimum requirements for the NRF scholarship funding criteria. The scholarships are intended to support master’s and doctoral candidates to pursue studies in all areas of Science, Engineering, Technology, Social Sciences, and Humanities.",
+    "applies_to": {
+     "note": "The scholarships are intended to support master’s and doctoral candidates studying in all areas of Science, Engineering, Technology, Social Sciences and Humanities.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "NRF Doctoral Scholarships",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-2",
+    "snapshot_id": "www-nrf-ac-za-dsti-nrf-postgraduate-student-funding-for-the-2027-acade-cb2b2e8b"
+   }
+  ],
+  "omissions": [
+   {
+    "fact": "component:fcs-pcs-funding.coverage",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:fcs-pcs-funding.amount",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "round:continuing-progress-report.deadline",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   }
+  ],
+  "checked_at": "2026-12-23T12:53:53.733378Z",
+  "facts_hash": "0d43d548ab5df72cb8d95d56e7108f6ac06c0fd63ec2e2b1a783b6dc9b76deed",
+  "content_hash": "3c36078835a5cac62c2e0d84e670bff30196bd7c271313aba540473605b2e0b7",
+  "opportunity_id": "nrf-doctoral-scholarships",
+  "policy_version": "s01.publication.12",
+  "snapshot_hashes": {
+   "www-nrf-ac-za-dsti-nrf-postgraduate-student-funding-for-the-2027-acade-cb2b2e8b": "c44056407c53463f5478847dab469f2a678bb6ce6227f372e68693d12a528851"
+  }
+ },
+ "sources": [
+  {
+   "id": "www-nrf-ac-za-dsti-nrf-postgraduate-student-funding-for-the-2027-acade-cb2b2e8b",
+   "url": "https://www.nrf.ac.za/dsti-nrf-postgraduate-student-funding-for-the-2027-academic-year/",
+   "response_status": 200,
+   "retrieved_at": "2026-12-23T12:47:54Z",
+   "parser_version": "html-text/3",
+   "text_sha256": "cb2b2e8bf8fbdeb7b48b604cae41929da27ee703b4c70dd047c34f56b159884e",
+   "fingerprint": "c44056407c53463f5478847dab469f2a678bb6ce6227f372e68693d12a528851"
+  }
+ ]
+}

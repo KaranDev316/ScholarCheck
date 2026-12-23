@@ -1,0 +1,1579 @@
+{
+ "record": {
+  "id": "marie-skodowska-curie-doctoral-networks",
+  "links": {
+   "portal_url": "https://marie-sklodowska-curie-actions.ec.europa.eu/actions/doctoral-networks",
+   "summary_url": "https://marie-sklodowska-curie-actions.ec.europa.eu/actions/doctoral-networks",
+   "requirements_url": "https://marie-sklodowska-curie-actions.ec.europa.eu/actions/doctoral-networks"
+  },
+  "funder": "European Commission",
+  "rounds": [
+   {
+    "id": "open-vacancies",
+    "label": "PhD vacancies funded by MSCA Doctoral Networks projects",
+    "route": "apply to funded Doctoral Network projects by consulting their open vacancies advertised internationally, including on the EURAXESS portal",
+    "intake": null
+   }
+  ],
+  "summary": "Doctoral Networks fund PhD positions, and candidates apply to funded Doctoral Network projects by consulting open vacancies advertised internationally, including on the EURAXESS portal. Recruited researchers must not have a doctoral degree at recruitment, can be of any nationality, should be enrolled in a doctoral programme during the project and generally must comply with the mobility rule; for Industrial Doctorates they should spend at least 50% of their time outside academia. The EU supports each recruited researcher with a living allowance, a mobility allowance, and, if applicable, family, long-term leave and special needs allowances.",
+  "evidence": [
+   {
+    "id": "ev-1",
+    "url": "https://marie-sklodowska-curie-actions.ec.europa.eu/actions/doctoral-networks",
+    "passage": "Candidates wishing to apply for PhD positions under Doctoral Networks should apply to funded Doctoral Network projects by consulting their open vacancies advertised internationally, including on the EURAXESS portal.\nWhat does the funding cover?\nAll areas of research may be funded and Doctoral Networks can last for up to 4 years (up to 5 years in the case of Joint Doctorate projects).\nThe duration of each fellowship is between 3 and 36 months (between 3 and 48 months in the case of Joint Doctorate fellowships).\nEach beneficiary must recruit at least one doctoral candidate and can also organise secondments for them anywhere in the world.\nResearchers funded by Doctoral Networks\nmust not have a doctoral degree at the date of their recruitment\ncan be of any nationality\nshould be enrolled in a doctoral programme during the project\nshould spend at least 50% of their time outside academia, for Industrial Doctorates\nshould comply with the mobility rules: in general, they must not have resided or carried out their main activity (work, studies, etc.) in the country of the recruiting organisation for more than 12 months in the 36 months immediately before their recruitment date\nThe EU provides support for each recruited researcher in the form of\na living allowance\na mobility allowance\nif applicable, family, long-term leave and special needs allowances",
+    "retrieved_at": "2026-12-23T13:52:48Z"
+   },
+   {
+    "id": "ev-2",
+    "url": "https://marie-sklodowska-curie-actions.ec.europa.eu/actions/doctoral-networks",
+    "passage": "The objective of Doctoral Networks is to implement doctoral programmes by partnerships of organisations from different sectors across Europe and beyond to train highly skilled doctoral candidates, stimulate their creativity, enhance their innovation capacities and boost their employability in the long-term.\nTypes of Doctoral Networks\nDoctoral Networks implement doctoral programmes, by partnerships of universities, research institutions and infrastructures, businesses including SMEs, and other socio-economic actors from different countries across Europe and beyond. These doctoral programmes will respond to well-identified needs in various research and innovation areas, expose the researchers to the academic and non-academic sectors, and offer research training, as well as transferable skills and competences relevant for innovation and long-term employability.",
+    "retrieved_at": "2026-12-23T13:52:48Z"
+   },
+   {
+    "id": "ev-3",
+    "url": "https://marie-sklodowska-curie-actions.ec.europa.eu/actions/doctoral-networks",
+    "passage": "The EU provides support for each recruited researcher in the form of\na living allowance",
+    "retrieved_at": "2026-12-23T13:52:48Z"
+   },
+   {
+    "id": "ev-4",
+    "url": "https://marie-sklodowska-curie-actions.ec.europa.eu/actions/doctoral-networks",
+    "passage": "The duration of each fellowship is between 3 and 36 months (between 3 and 48 months in the case of Joint Doctorate fellowships).",
+    "retrieved_at": "2026-12-23T13:52:48Z"
+   },
+   {
+    "id": "ev-5",
+    "url": "https://marie-sklodowska-curie-actions.ec.europa.eu/actions/doctoral-networks",
+    "passage": "a living allowance",
+    "retrieved_at": "2026-12-23T13:52:48Z"
+   },
+   {
+    "id": "ev-6",
+    "url": "https://marie-sklodowska-curie-actions.ec.europa.eu/actions/doctoral-networks",
+    "passage": "The EU provides support for each recruited researcher in the form of\na living allowance\na mobility allowance",
+    "retrieved_at": "2026-12-23T13:52:48Z"
+   },
+   {
+    "id": "ev-7",
+    "url": "https://marie-sklodowska-curie-actions.ec.europa.eu/actions/doctoral-networks",
+    "passage": "a mobility allowance",
+    "retrieved_at": "2026-12-23T13:52:48Z"
+   },
+   {
+    "id": "ev-8",
+    "url": "https://marie-sklodowska-curie-actions.ec.europa.eu/actions/doctoral-networks",
+    "passage": "The EU provides support for each recruited researcher in the form of\na living allowance\na mobility allowance\nif applicable, family, long-term leave and special needs allowances",
+    "retrieved_at": "2026-12-23T13:52:48Z"
+   },
+   {
+    "id": "ev-9",
+    "url": "https://marie-sklodowska-curie-actions.ec.europa.eu/actions/doctoral-networks",
+    "passage": "The duration of each fellowship is between 3 and 36 months (between 3 and 48 months in the case of Joint Doctorate fellowships).\nEach beneficiary must recruit at least one doctoral candidate and can also organise secondments for them anywhere in the world.\nResearchers funded by Doctoral Networks\nmust not have a doctoral degree at the date of their recruitment\ncan be of any nationality\nshould be enrolled in a doctoral programme during the project\nshould spend at least 50% of their time outside academia, for Industrial Doctorates\nshould comply with the mobility rules: in general, they must not have resided or carried out their main activity (work, studies, etc.) in the country of the recruiting organisation for more than 12 months in the 36 months immediately before their recruitment date\nThe EU provides support for each recruited researcher in the form of\na living allowance\na mobility allowance\nif applicable, family, long-term leave and special needs allowances",
+    "retrieved_at": "2026-12-23T13:52:48Z"
+   },
+   {
+    "id": "ev-10",
+    "url": "https://marie-sklodowska-curie-actions.ec.europa.eu/actions/doctoral-networks",
+    "passage": "if applicable, family, long-term leave and special needs allowances",
+    "retrieved_at": "2026-12-23T13:52:48Z"
+   },
+   {
+    "id": "ev-11",
+    "url": "https://marie-sklodowska-curie-actions.ec.europa.eu/actions/doctoral-networks",
+    "passage": "Apply for PhD vacancies funded by MSCA Doctoral Networks projects",
+    "retrieved_at": "2026-12-23T13:52:48Z"
+   },
+   {
+    "id": "ev-12",
+    "url": "https://marie-sklodowska-curie-actions.ec.europa.eu/actions/doctoral-networks",
+    "passage": "Candidates wishing to apply for PhD positions under Doctoral Networks should apply to funded Doctoral Network projects by consulting their open vacancies advertised internationally, including on the EURAXESS portal.",
+    "retrieved_at": "2026-12-23T13:52:48Z"
+   },
+   {
+    "id": "ev-13",
+    "url": "https://marie-sklodowska-curie-actions.ec.europa.eu/actions/doctoral-networks",
+    "passage": "Apply for PhD vacancies funded by MSCA Doctoral Networks projects\nIf you are a researcher looking for a PhD position funded by MSCA Doctoral Networks projects, take a look at the list of vacancies published on EURAXESS updated daily.",
+    "retrieved_at": "2026-12-23T13:52:48Z"
+   },
+   {
+    "id": "ev-14",
+    "url": "https://marie-sklodowska-curie-actions.ec.europa.eu/actions/doctoral-networks",
+    "passage": "must not have a doctoral degree at the date of their recruitment",
+    "retrieved_at": "2026-12-23T13:52:48Z"
+   },
+   {
+    "id": "ev-15",
+    "url": "https://marie-sklodowska-curie-actions.ec.europa.eu/actions/doctoral-networks",
+    "passage": "can be of any nationality",
+    "retrieved_at": "2026-12-23T13:52:48Z"
+   },
+   {
+    "id": "ev-16",
+    "url": "https://marie-sklodowska-curie-actions.ec.europa.eu/actions/doctoral-networks",
+    "passage": "should be enrolled in a doctoral programme during the project",
+    "retrieved_at": "2026-12-23T13:52:48Z"
+   },
+   {
+    "id": "ev-17",
+    "url": "https://marie-sklodowska-curie-actions.ec.europa.eu/actions/doctoral-networks",
+    "passage": "should spend at least 50% of their time outside academia, for Industrial Doctorates",
+    "retrieved_at": "2026-12-23T13:52:48Z"
+   },
+   {
+    "id": "ev-18",
+    "url": "https://marie-sklodowska-curie-actions.ec.europa.eu/actions/doctoral-networks",
+    "passage": "should comply with the mobility rules: in general, they must not have resided or carried out their main activity (work, studies, etc.) in the country of the recruiting organisation for more than 12 months in the 36 months immediately before their recruitment date",
+    "retrieved_at": "2026-12-23T13:52:48Z"
+   },
+   {
+    "id": "ev-19",
+    "url": "https://marie-sklodowska-curie-actions.ec.europa.eu/actions/doctoral-networks",
+    "passage": "Industrial Doctorates. They train PhD candidates who wish develop their skills and step outside academia, in particular in industry and business. Individual participants must be enrolled in a doctoral programme and jointly supervised by the academic and non-academic partners.",
+    "retrieved_at": "2026-12-23T13:52:48Z"
+   },
+   {
+    "id": "ev-20",
+    "url": "https://marie-sklodowska-curie-actions.ec.europa.eu/actions/doctoral-networks",
+    "passage": "Joint Doctorates. They provide a highly integrated type of international, inter-sectoral and interdisciplinary collaboration in doctoral training leading to a joint doctoral degree or multiple doctoral degrees awarded by the participating institutions. PhD candidates must be enrolled in a joint programme and be jointly supervised.",
+    "retrieved_at": "2026-12-23T13:52:48Z"
+   }
+  ],
+  "programmes": [
+   {
+    "id": "doctoral-study",
+    "name": "Doctoral study",
+    "country": "XX",
+    "institution": null,
+    "degree_level": "doctoral",
+    "duration_years": null,
+    "research_component": true
+   }
+  ],
+  "scheme_name": "Marie Skłodowska-Curie Actions Doctoral Networks",
+  "destinations": [
+   "XX"
+  ],
+  "eligibility_rules": [
+   {
+    "id": "no-doctoral-degree",
+    "kind": "degree_status",
+    "blocking": true,
+    "requirement": "Researchers funded by Doctoral Networks must not have a doctoral degree at the date of their recruitment.",
+    "evidence_refs": [
+     "ev-14"
+    ]
+   },
+   {
+    "id": "any-nationality",
+    "kind": "nationality",
+    "blocking": false,
+    "requirement": "Researchers funded by Doctoral Networks can be of any nationality.",
+    "evidence_refs": [
+     "ev-15"
+    ]
+   },
+   {
+    "id": "enrolled-doctoral-programme",
+    "kind": "enrolment_status",
+    "blocking": true,
+    "requirement": "Researchers funded by Doctoral Networks should be enrolled in a doctoral programme during the project.",
+    "evidence_refs": [
+     "ev-16"
+    ]
+   },
+   {
+    "id": "industrial-outside-academia",
+    "kind": "other",
+    "blocking": true,
+    "requirement": "For Industrial Doctorates, researchers should spend at least 50% of their time outside academia.",
+    "evidence_refs": [
+     "ev-17"
+    ]
+   },
+   {
+    "id": "mobility-rule",
+    "kind": "residence",
+    "blocking": true,
+    "requirement": "In general, researchers must not have resided or carried out their main activity (work, studies, etc.) in the country of the recruiting organisation for more than 12 months in the 36 months immediately before their recruitment date.",
+    "evidence_refs": [
+     "ev-18"
+    ]
+   },
+   {
+    "id": "industrial-joint-supervision",
+    "kind": "other",
+    "blocking": true,
+    "requirement": "For Industrial Doctorates, individual participants must be jointly supervised by the academic and non-academic partners.",
+    "evidence_refs": [
+     "ev-19"
+    ]
+   },
+   {
+    "id": "joint-doctorate-enrolment",
+    "kind": "enrolment_status",
+    "blocking": true,
+    "requirement": "For Joint Doctorates, PhD candidates must be enrolled in a joint programme.",
+    "evidence_refs": [
+     "ev-20"
+    ]
+   },
+   {
+    "id": "joint-doctorate-supervision",
+    "kind": "other",
+    "blocking": true,
+    "requirement": "For Joint Doctorates, PhD candidates must be jointly supervised.",
+    "evidence_refs": [
+     "ev-20"
+    ]
+   }
+  ],
+  "last_retrieved_at": "2026-12-23T13:52:48Z",
+  "funding_components": [
+   {
+    "id": "living-allowance",
+    "kind": "living_support",
+    "amount": null,
+    "period": null,
+    "status": "partial",
+    "currency": null,
+    "conditions": [
+     "The duration of each fellowship is between 3 and 36 months (between 3 and 48 months in the case of Joint Doctorate fellowships)."
+    ],
+    "description": "A living allowance provided to each recruited researcher.",
+    "relationship": "grant",
+    "evidence_refs": [
+     "ev-3",
+     "ev-4",
+     "ev-5"
+    ]
+   },
+   {
+    "id": "mobility-allowance",
+    "kind": "other",
+    "amount": null,
+    "period": null,
+    "status": "unspecified",
+    "currency": null,
+    "conditions": [
+     "The duration of each fellowship is between 3 and 36 months (between 3 and 48 months in the case of Joint Doctorate fellowships)."
+    ],
+    "description": "A mobility allowance provided to each recruited researcher.",
+    "relationship": "grant",
+    "evidence_refs": [
+     "ev-6",
+     "ev-4",
+     "ev-7"
+    ]
+   },
+   {
+    "id": "family-allowance",
+    "kind": "other",
+    "amount": null,
+    "period": null,
+    "status": "unspecified",
+    "currency": null,
+    "conditions": [
+     "Provided if applicable.",
+     "The duration of each fellowship is between 3 and 36 months (between 3 and 48 months in the case of Joint Doctorate fellowships)."
+    ],
+    "description": "A family allowance, provided if applicable, to each recruited researcher.",
+    "relationship": "grant",
+    "evidence_refs": [
+     "ev-8",
+     "ev-9",
+     "ev-10"
+    ]
+   },
+   {
+    "id": "long-term-leave-allowance",
+    "kind": "other",
+    "amount": null,
+    "period": null,
+    "status": "unspecified",
+    "currency": null,
+    "conditions": [
+     "Provided if applicable.",
+     "The duration of each fellowship is between 3 and 36 months (between 3 and 48 months in the case of Joint Doctorate fellowships)."
+    ],
+    "description": "A long-term leave allowance, provided if applicable, to each recruited researcher.",
+    "relationship": "grant",
+    "evidence_refs": [
+     "ev-8",
+     "ev-9",
+     "ev-10"
+    ]
+   },
+   {
+    "id": "special-needs-allowance",
+    "kind": "other",
+    "amount": null,
+    "period": null,
+    "status": "unspecified",
+    "currency": null,
+    "conditions": [
+     "Provided if applicable.",
+     "The duration of each fellowship is between 3 and 36 months (between 3 and 48 months in the case of Joint Doctorate fellowships)."
+    ],
+    "description": "A special needs allowance, provided if applicable, to each recruited researcher.",
+    "relationship": "grant",
+    "evidence_refs": [
+     "ev-8",
+     "ev-9",
+     "ev-10"
+    ]
+   }
+  ]
+ },
+ "report": {
+  "facts": {
+   "facts": [
+    {
+     "kind": "summary",
+     "state": "stated",
+     "value": "Doctoral Networks fund PhD positions, and candidates apply to funded Doctoral Network projects by consulting open vacancies advertised internationally, including on the EURAXESS portal. Recruited researchers must not have a doctoral degree at recruitment, can be of any nationality, should be enrolled in a doctoral programme during the project and generally must comply with the mobility rule; for Industrial Doctorates they should spend at least 50% of their time outside academia. The EU supports each recruited researcher with a living allowance, a mobility allowance, and, if applicable, family, long-term leave and special needs allowances.",
+     "reason": null,
+     "subject": "record",
+     "readings": [
+      {
+       "value": "Doctoral Networks fund PhD positions, and candidates apply to funded Doctoral Network projects by consulting open vacancies advertised internationally, including on the EURAXESS portal. Recruited researchers must not have a doctoral degree at recruitment, can be of any nationality, should be enrolled in a doctoral programme during the project and generally must comply with the mobility rule; for Industrial Doctorates they should spend at least 50% of their time outside academia. The EU supports each recruited researcher with a living allowance, a mobility allowance, and, if applicable, family, long-term leave and special needs allowances.",
+       "excerpt": "Candidates wishing to apply for PhD positions under Doctoral Networks should apply to funded Doctoral Network projects by consulting their open vacancies advertised internationally, including on the EURAXESS portal.\nWhat does the funding cover?\nAll areas of research may be funded and Doctoral Networks can last for up to 4 years (up to 5 years in the case of Joint Doctorate projects).\nThe duration of each fellowship is between 3 and 36 months (between 3 and 48 months in the case of Joint Doctorate fellowships).\nEach beneficiary must recruit at least one doctoral candidate and can also organise secondments for them anywhere in the world.\nResearchers funded by Doctoral Networks\nmust not have a doctoral degree at the date of their recruitment\ncan be of any nationality\nshould be enrolled in a doctoral programme during the project\nshould spend at least 50% of their time outside academia, for Industrial Doctorates\nshould comply with the mobility rules: in general, they must not have resided or carried out their main activity (work, studies, etc.) in the country of the recruiting organisation for more than 12 months in the 36 months immediately before their recruitment date\nThe EU provides support for each recruited researcher in the form of\na living allowance\na mobility allowance\nif applicable, family, long-term leave and special needs allowances",
+       "evidence_id": "ev-1",
+       "snapshot_id": "marie-sklodowska-curie-actions-ec-europa-eu-actions-doctoral-networks-705d9aeb"
+      }
+     ]
+    },
+    {
+     "kind": "programme",
+     "state": "stated",
+     "value": "{\"name\":\"Doctoral study\",\"degree_level\":\"doctoral\",\"institution\":null,\"country\":\"XX\",\"duration_years\":null,\"research_component\":true}",
+     "reason": null,
+     "subject": "programme:doctoral-study",
+     "readings": [
+      {
+       "value": "{\"name\":\"Doctoral study\",\"degree_level\":\"doctoral\",\"institution\":null,\"country\":\"XX\",\"duration_years\":null,\"research_component\":true}",
+       "excerpt": "The objective of Doctoral Networks is to implement doctoral programmes by partnerships of organisations from different sectors across Europe and beyond to train highly skilled doctoral candidates, stimulate their creativity, enhance their innovation capacities and boost their employability in the long-term.\nTypes of Doctoral Networks\nDoctoral Networks implement doctoral programmes, by partnerships of universities, research institutions and infrastructures, businesses including SMEs, and other socio-economic actors from different countries across Europe and beyond. These doctoral programmes will respond to well-identified needs in various research and innovation areas, expose the researchers to the academic and non-academic sectors, and offer research training, as well as transferable skills and competences relevant for innovation and long-term employability.",
+       "evidence_id": "ev-2",
+       "snapshot_id": "marie-sklodowska-curie-actions-ec-europa-eu-actions-doctoral-networks-705d9aeb"
+      }
+     ]
+    },
+    {
+     "kind": "description",
+     "state": "stated",
+     "value": "A living allowance provided to each recruited researcher.",
+     "reason": null,
+     "subject": "component:living-allowance",
+     "readings": [
+      {
+       "value": "A living allowance provided to each recruited researcher.",
+       "excerpt": "The EU provides support for each recruited researcher in the form of\na living allowance",
+       "evidence_id": "ev-3",
+       "snapshot_id": "marie-sklodowska-curie-actions-ec-europa-eu-actions-doctoral-networks-705d9aeb"
+      }
+     ]
+    },
+    {
+     "kind": "conditions",
+     "state": "stated",
+     "value": "The duration of each fellowship is between 3 and 36 months (between 3 and 48 months in the case of Joint Doctorate fellowships).",
+     "reason": null,
+     "subject": "component:living-allowance",
+     "readings": [
+      {
+       "value": "The duration of each fellowship is between 3 and 36 months (between 3 and 48 months in the case of Joint Doctorate fellowships).",
+       "excerpt": "The duration of each fellowship is between 3 and 36 months (between 3 and 48 months in the case of Joint Doctorate fellowships).",
+       "evidence_id": "ev-4",
+       "snapshot_id": "marie-sklodowska-curie-actions-ec-europa-eu-actions-doctoral-networks-705d9aeb"
+      }
+     ]
+    },
+    {
+     "kind": "period",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No payment period is stated.",
+     "subject": "component:living-allowance",
+     "readings": []
+    },
+    {
+     "kind": "coverage",
+     "state": "unspecified",
+     "value": null,
+     "reason": "The source does not say that this cost is covered in full.",
+     "subject": "component:living-allowance",
+     "readings": []
+    },
+    {
+     "kind": "amount",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No amount is stated.",
+     "subject": "component:living-allowance",
+     "readings": []
+    },
+    {
+     "kind": "currency",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No currency is stated.",
+     "subject": "component:living-allowance",
+     "readings": []
+    },
+    {
+     "kind": "funding_relationship",
+     "state": "stated",
+     "value": "grant",
+     "reason": null,
+     "subject": "component:living-allowance",
+     "readings": [
+      {
+       "value": "grant",
+       "excerpt": "a living allowance",
+       "evidence_id": "ev-5",
+       "snapshot_id": "marie-sklodowska-curie-actions-ec-europa-eu-actions-doctoral-networks-705d9aeb"
+      }
+     ]
+    },
+    {
+     "kind": "rate_year",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No rate year is stated.",
+     "subject": "component:living-allowance",
+     "readings": []
+    },
+    {
+     "kind": "description",
+     "state": "stated",
+     "value": "A mobility allowance provided to each recruited researcher.",
+     "reason": null,
+     "subject": "component:mobility-allowance",
+     "readings": [
+      {
+       "value": "A mobility allowance provided to each recruited researcher.",
+       "excerpt": "The EU provides support for each recruited researcher in the form of\na living allowance\na mobility allowance",
+       "evidence_id": "ev-6",
+       "snapshot_id": "marie-sklodowska-curie-actions-ec-europa-eu-actions-doctoral-networks-705d9aeb"
+      }
+     ]
+    },
+    {
+     "kind": "conditions",
+     "state": "stated",
+     "value": "The duration of each fellowship is between 3 and 36 months (between 3 and 48 months in the case of Joint Doctorate fellowships).",
+     "reason": null,
+     "subject": "component:mobility-allowance",
+     "readings": [
+      {
+       "value": "The duration of each fellowship is between 3 and 36 months (between 3 and 48 months in the case of Joint Doctorate fellowships).",
+       "excerpt": "The duration of each fellowship is between 3 and 36 months (between 3 and 48 months in the case of Joint Doctorate fellowships).",
+       "evidence_id": "ev-4",
+       "snapshot_id": "marie-sklodowska-curie-actions-ec-europa-eu-actions-doctoral-networks-705d9aeb"
+      }
+     ]
+    },
+    {
+     "kind": "period",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No payment period is stated.",
+     "subject": "component:mobility-allowance",
+     "readings": []
+    },
+    {
+     "kind": "coverage",
+     "state": "unspecified",
+     "value": null,
+     "reason": "The source does not state that this covers flights or living costs.",
+     "subject": "component:mobility-allowance",
+     "readings": []
+    },
+    {
+     "kind": "amount",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No amount is stated.",
+     "subject": "component:mobility-allowance",
+     "readings": []
+    },
+    {
+     "kind": "currency",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No currency is stated.",
+     "subject": "component:mobility-allowance",
+     "readings": []
+    },
+    {
+     "kind": "funding_relationship",
+     "state": "stated",
+     "value": "grant",
+     "reason": null,
+     "subject": "component:mobility-allowance",
+     "readings": [
+      {
+       "value": "grant",
+       "excerpt": "a mobility allowance",
+       "evidence_id": "ev-7",
+       "snapshot_id": "marie-sklodowska-curie-actions-ec-europa-eu-actions-doctoral-networks-705d9aeb"
+      }
+     ]
+    },
+    {
+     "kind": "rate_year",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No rate year is stated.",
+     "subject": "component:mobility-allowance",
+     "readings": []
+    },
+    {
+     "kind": "description",
+     "state": "stated",
+     "value": "A family allowance, provided if applicable, to each recruited researcher.",
+     "reason": null,
+     "subject": "component:family-allowance",
+     "readings": [
+      {
+       "value": "A family allowance, provided if applicable, to each recruited researcher.",
+       "excerpt": "The EU provides support for each recruited researcher in the form of\na living allowance\na mobility allowance\nif applicable, family, long-term leave and special needs allowances",
+       "evidence_id": "ev-8",
+       "snapshot_id": "marie-sklodowska-curie-actions-ec-europa-eu-actions-doctoral-networks-705d9aeb"
+      }
+     ]
+    },
+    {
+     "kind": "conditions",
+     "state": "stated",
+     "value": "Provided if applicable.\nThe duration of each fellowship is between 3 and 36 months (between 3 and 48 months in the case of Joint Doctorate fellowships).",
+     "reason": null,
+     "subject": "component:family-allowance",
+     "readings": [
+      {
+       "value": "Provided if applicable.\nThe duration of each fellowship is between 3 and 36 months (between 3 and 48 months in the case of Joint Doctorate fellowships).",
+       "excerpt": "The duration of each fellowship is between 3 and 36 months (between 3 and 48 months in the case of Joint Doctorate fellowships).\nEach beneficiary must recruit at least one doctoral candidate and can also organise secondments for them anywhere in the world.\nResearchers funded by Doctoral Networks\nmust not have a doctoral degree at the date of their recruitment\ncan be of any nationality\nshould be enrolled in a doctoral programme during the project\nshould spend at least 50% of their time outside academia, for Industrial Doctorates\nshould comply with the mobility rules: in general, they must not have resided or carried out their main activity (work, studies, etc.) in the country of the recruiting organisation for more than 12 months in the 36 months immediately before their recruitment date\nThe EU provides support for each recruited researcher in the form of\na living allowance\na mobility allowance\nif applicable, family, long-term leave and special needs allowances",
+       "evidence_id": "ev-9",
+       "snapshot_id": "marie-sklodowska-curie-actions-ec-europa-eu-actions-doctoral-networks-705d9aeb"
+      }
+     ]
+    },
+    {
+     "kind": "period",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No payment period is stated.",
+     "subject": "component:family-allowance",
+     "readings": []
+    },
+    {
+     "kind": "coverage",
+     "state": "unspecified",
+     "value": null,
+     "reason": "The source does not state a coverage category.",
+     "subject": "component:family-allowance",
+     "readings": []
+    },
+    {
+     "kind": "amount",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No amount is stated.",
+     "subject": "component:family-allowance",
+     "readings": []
+    },
+    {
+     "kind": "currency",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No currency is stated.",
+     "subject": "component:family-allowance",
+     "readings": []
+    },
+    {
+     "kind": "funding_relationship",
+     "state": "stated",
+     "value": "grant",
+     "reason": null,
+     "subject": "component:family-allowance",
+     "readings": [
+      {
+       "value": "grant",
+       "excerpt": "if applicable, family, long-term leave and special needs allowances",
+       "evidence_id": "ev-10",
+       "snapshot_id": "marie-sklodowska-curie-actions-ec-europa-eu-actions-doctoral-networks-705d9aeb"
+      }
+     ]
+    },
+    {
+     "kind": "rate_year",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No rate year is stated.",
+     "subject": "component:family-allowance",
+     "readings": []
+    },
+    {
+     "kind": "description",
+     "state": "stated",
+     "value": "A long-term leave allowance, provided if applicable, to each recruited researcher.",
+     "reason": null,
+     "subject": "component:long-term-leave-allowance",
+     "readings": [
+      {
+       "value": "A long-term leave allowance, provided if applicable, to each recruited researcher.",
+       "excerpt": "The EU provides support for each recruited researcher in the form of\na living allowance\na mobility allowance\nif applicable, family, long-term leave and special needs allowances",
+       "evidence_id": "ev-8",
+       "snapshot_id": "marie-sklodowska-curie-actions-ec-europa-eu-actions-doctoral-networks-705d9aeb"
+      }
+     ]
+    },
+    {
+     "kind": "conditions",
+     "state": "stated",
+     "value": "Provided if applicable.\nThe duration of each fellowship is between 3 and 36 months (between 3 and 48 months in the case of Joint Doctorate fellowships).",
+     "reason": null,
+     "subject": "component:long-term-leave-allowance",
+     "readings": [
+      {
+       "value": "Provided if applicable.\nThe duration of each fellowship is between 3 and 36 months (between 3 and 48 months in the case of Joint Doctorate fellowships).",
+       "excerpt": "The duration of each fellowship is between 3 and 36 months (between 3 and 48 months in the case of Joint Doctorate fellowships).\nEach beneficiary must recruit at least one doctoral candidate and can also organise secondments for them anywhere in the world.\nResearchers funded by Doctoral Networks\nmust not have a doctoral degree at the date of their recruitment\ncan be of any nationality\nshould be enrolled in a doctoral programme during the project\nshould spend at least 50% of their time outside academia, for Industrial Doctorates\nshould comply with the mobility rules: in general, they must not have resided or carried out their main activity (work, studies, etc.) in the country of the recruiting organisation for more than 12 months in the 36 months immediately before their recruitment date\nThe EU provides support for each recruited researcher in the form of\na living allowance\na mobility allowance\nif applicable, family, long-term leave and special needs allowances",
+       "evidence_id": "ev-9",
+       "snapshot_id": "marie-sklodowska-curie-actions-ec-europa-eu-actions-doctoral-networks-705d9aeb"
+      }
+     ]
+    },
+    {
+     "kind": "period",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No payment period is stated.",
+     "subject": "component:long-term-leave-allowance",
+     "readings": []
+    },
+    {
+     "kind": "coverage",
+     "state": "unspecified",
+     "value": null,
+     "reason": "The source does not state a coverage category.",
+     "subject": "component:long-term-leave-allowance",
+     "readings": []
+    },
+    {
+     "kind": "amount",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No amount is stated.",
+     "subject": "component:long-term-leave-allowance",
+     "readings": []
+    },
+    {
+     "kind": "currency",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No currency is stated.",
+     "subject": "component:long-term-leave-allowance",
+     "readings": []
+    },
+    {
+     "kind": "funding_relationship",
+     "state": "stated",
+     "value": "grant",
+     "reason": null,
+     "subject": "component:long-term-leave-allowance",
+     "readings": [
+      {
+       "value": "grant",
+       "excerpt": "if applicable, family, long-term leave and special needs allowances",
+       "evidence_id": "ev-10",
+       "snapshot_id": "marie-sklodowska-curie-actions-ec-europa-eu-actions-doctoral-networks-705d9aeb"
+      }
+     ]
+    },
+    {
+     "kind": "rate_year",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No rate year is stated.",
+     "subject": "component:long-term-leave-allowance",
+     "readings": []
+    },
+    {
+     "kind": "description",
+     "state": "stated",
+     "value": "A special needs allowance, provided if applicable, to each recruited researcher.",
+     "reason": null,
+     "subject": "component:special-needs-allowance",
+     "readings": [
+      {
+       "value": "A special needs allowance, provided if applicable, to each recruited researcher.",
+       "excerpt": "The EU provides support for each recruited researcher in the form of\na living allowance\na mobility allowance\nif applicable, family, long-term leave and special needs allowances",
+       "evidence_id": "ev-8",
+       "snapshot_id": "marie-sklodowska-curie-actions-ec-europa-eu-actions-doctoral-networks-705d9aeb"
+      }
+     ]
+    },
+    {
+     "kind": "conditions",
+     "state": "stated",
+     "value": "Provided if applicable.\nThe duration of each fellowship is between 3 and 36 months (between 3 and 48 months in the case of Joint Doctorate fellowships).",
+     "reason": null,
+     "subject": "component:special-needs-allowance",
+     "readings": [
+      {
+       "value": "Provided if applicable.\nThe duration of each fellowship is between 3 and 36 months (between 3 and 48 months in the case of Joint Doctorate fellowships).",
+       "excerpt": "The duration of each fellowship is between 3 and 36 months (between 3 and 48 months in the case of Joint Doctorate fellowships).\nEach beneficiary must recruit at least one doctoral candidate and can also organise secondments for them anywhere in the world.\nResearchers funded by Doctoral Networks\nmust not have a doctoral degree at the date of their recruitment\ncan be of any nationality\nshould be enrolled in a doctoral programme during the project\nshould spend at least 50% of their time outside academia, for Industrial Doctorates\nshould comply with the mobility rules: in general, they must not have resided or carried out their main activity (work, studies, etc.) in the country of the recruiting organisation for more than 12 months in the 36 months immediately before their recruitment date\nThe EU provides support for each recruited researcher in the form of\na living allowance\na mobility allowance\nif applicable, family, long-term leave and special needs allowances",
+       "evidence_id": "ev-9",
+       "snapshot_id": "marie-sklodowska-curie-actions-ec-europa-eu-actions-doctoral-networks-705d9aeb"
+      }
+     ]
+    },
+    {
+     "kind": "period",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No payment period is stated.",
+     "subject": "component:special-needs-allowance",
+     "readings": []
+    },
+    {
+     "kind": "coverage",
+     "state": "unspecified",
+     "value": null,
+     "reason": "The source does not state a coverage category.",
+     "subject": "component:special-needs-allowance",
+     "readings": []
+    },
+    {
+     "kind": "amount",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No amount is stated.",
+     "subject": "component:special-needs-allowance",
+     "readings": []
+    },
+    {
+     "kind": "currency",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No currency is stated.",
+     "subject": "component:special-needs-allowance",
+     "readings": []
+    },
+    {
+     "kind": "funding_relationship",
+     "state": "stated",
+     "value": "grant",
+     "reason": null,
+     "subject": "component:special-needs-allowance",
+     "readings": [
+      {
+       "value": "grant",
+       "excerpt": "if applicable, family, long-term leave and special needs allowances",
+       "evidence_id": "ev-10",
+       "snapshot_id": "marie-sklodowska-curie-actions-ec-europa-eu-actions-doctoral-networks-705d9aeb"
+      }
+     ]
+    },
+    {
+     "kind": "rate_year",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No rate year is stated.",
+     "subject": "component:special-needs-allowance",
+     "readings": []
+    },
+    {
+     "kind": "label",
+     "state": "stated",
+     "value": "PhD vacancies funded by MSCA Doctoral Networks projects",
+     "reason": null,
+     "subject": "round:open-vacancies",
+     "readings": [
+      {
+       "value": "PhD vacancies funded by MSCA Doctoral Networks projects",
+       "excerpt": "Apply for PhD vacancies funded by MSCA Doctoral Networks projects",
+       "evidence_id": "ev-11",
+       "snapshot_id": "marie-sklodowska-curie-actions-ec-europa-eu-actions-doctoral-networks-705d9aeb"
+      }
+     ]
+    },
+    {
+     "kind": "intake",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No intake or start date is stated.",
+     "subject": "round:open-vacancies",
+     "readings": []
+    },
+    {
+     "kind": "application_route",
+     "state": "stated",
+     "value": "apply to funded Doctoral Network projects by consulting their open vacancies advertised internationally, including on the EURAXESS portal",
+     "reason": null,
+     "subject": "round:open-vacancies",
+     "readings": [
+      {
+       "value": "apply to funded Doctoral Network projects by consulting their open vacancies advertised internationally, including on the EURAXESS portal",
+       "excerpt": "Candidates wishing to apply for PhD positions under Doctoral Networks should apply to funded Doctoral Network projects by consulting their open vacancies advertised internationally, including on the EURAXESS portal.",
+       "evidence_id": "ev-12",
+       "snapshot_id": "marie-sklodowska-curie-actions-ec-europa-eu-actions-doctoral-networks-705d9aeb"
+      }
+     ]
+    },
+    {
+     "kind": "deadline",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No application deadline date is stated; vacancies are advertised by the funded projects.",
+     "subject": "round:open-vacancies",
+     "readings": []
+    },
+    {
+     "kind": "stage",
+     "state": "stated",
+     "value": "scholarship",
+     "reason": null,
+     "subject": "round:open-vacancies",
+     "readings": [
+      {
+       "value": "scholarship",
+       "excerpt": "Apply for PhD vacancies funded by MSCA Doctoral Networks projects\nIf you are a researcher looking for a PhD position funded by MSCA Doctoral Networks projects, take a look at the list of vacancies published on EURAXESS updated daily.",
+       "evidence_id": "ev-13",
+       "snapshot_id": "marie-sklodowska-curie-actions-ec-europa-eu-actions-doctoral-networks-705d9aeb"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Researchers funded by Doctoral Networks must not have a doctoral degree at the date of their recruitment.",
+     "reason": null,
+     "subject": "rule:no-doctoral-degree",
+     "readings": [
+      {
+       "value": "Researchers funded by Doctoral Networks must not have a doctoral degree at the date of their recruitment.",
+       "excerpt": "must not have a doctoral degree at the date of their recruitment",
+       "evidence_id": "ev-14",
+       "snapshot_id": "marie-sklodowska-curie-actions-ec-europa-eu-actions-doctoral-networks-705d9aeb"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Researchers funded by Doctoral Networks can be of any nationality.",
+     "reason": null,
+     "subject": "rule:any-nationality",
+     "readings": [
+      {
+       "value": "Researchers funded by Doctoral Networks can be of any nationality.",
+       "excerpt": "can be of any nationality",
+       "evidence_id": "ev-15",
+       "snapshot_id": "marie-sklodowska-curie-actions-ec-europa-eu-actions-doctoral-networks-705d9aeb"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Researchers funded by Doctoral Networks should be enrolled in a doctoral programme during the project.",
+     "reason": null,
+     "subject": "rule:enrolled-doctoral-programme",
+     "readings": [
+      {
+       "value": "Researchers funded by Doctoral Networks should be enrolled in a doctoral programme during the project.",
+       "excerpt": "should be enrolled in a doctoral programme during the project",
+       "evidence_id": "ev-16",
+       "snapshot_id": "marie-sklodowska-curie-actions-ec-europa-eu-actions-doctoral-networks-705d9aeb"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "For Industrial Doctorates, researchers should spend at least 50% of their time outside academia.",
+     "reason": null,
+     "subject": "rule:industrial-outside-academia",
+     "readings": [
+      {
+       "value": "For Industrial Doctorates, researchers should spend at least 50% of their time outside academia.",
+       "excerpt": "should spend at least 50% of their time outside academia, for Industrial Doctorates",
+       "evidence_id": "ev-17",
+       "snapshot_id": "marie-sklodowska-curie-actions-ec-europa-eu-actions-doctoral-networks-705d9aeb"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "In general, researchers must not have resided or carried out their main activity (work, studies, etc.) in the country of the recruiting organisation for more than 12 months in the 36 months immediately before their recruitment date.",
+     "reason": null,
+     "subject": "rule:mobility-rule",
+     "readings": [
+      {
+       "value": "In general, researchers must not have resided or carried out their main activity (work, studies, etc.) in the country of the recruiting organisation for more than 12 months in the 36 months immediately before their recruitment date.",
+       "excerpt": "should comply with the mobility rules: in general, they must not have resided or carried out their main activity (work, studies, etc.) in the country of the recruiting organisation for more than 12 months in the 36 months immediately before their recruitment date",
+       "evidence_id": "ev-18",
+       "snapshot_id": "marie-sklodowska-curie-actions-ec-europa-eu-actions-doctoral-networks-705d9aeb"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "For Industrial Doctorates, individual participants must be jointly supervised by the academic and non-academic partners.",
+     "reason": null,
+     "subject": "rule:industrial-joint-supervision",
+     "readings": [
+      {
+       "value": "For Industrial Doctorates, individual participants must be jointly supervised by the academic and non-academic partners.",
+       "excerpt": "Industrial Doctorates. They train PhD candidates who wish develop their skills and step outside academia, in particular in industry and business. Individual participants must be enrolled in a doctoral programme and jointly supervised by the academic and non-academic partners.",
+       "evidence_id": "ev-19",
+       "snapshot_id": "marie-sklodowska-curie-actions-ec-europa-eu-actions-doctoral-networks-705d9aeb"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "For Joint Doctorates, PhD candidates must be enrolled in a joint programme.",
+     "reason": null,
+     "subject": "rule:joint-doctorate-enrolment",
+     "readings": [
+      {
+       "value": "For Joint Doctorates, PhD candidates must be enrolled in a joint programme.",
+       "excerpt": "Joint Doctorates. They provide a highly integrated type of international, inter-sectoral and interdisciplinary collaboration in doctoral training leading to a joint doctoral degree or multiple doctoral degrees awarded by the participating institutions. PhD candidates must be enrolled in a joint programme and be jointly supervised.",
+       "evidence_id": "ev-20",
+       "snapshot_id": "marie-sklodowska-curie-actions-ec-europa-eu-actions-doctoral-networks-705d9aeb"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "For Joint Doctorates, PhD candidates must be jointly supervised.",
+     "reason": null,
+     "subject": "rule:joint-doctorate-supervision",
+     "readings": [
+      {
+       "value": "For Joint Doctorates, PhD candidates must be jointly supervised.",
+       "excerpt": "Joint Doctorates. They provide a highly integrated type of international, inter-sectoral and interdisciplinary collaboration in doctoral training leading to a joint doctoral degree or multiple doctoral degrees awarded by the participating institutions. PhD candidates must be enrolled in a joint programme and be jointly supervised.",
+       "evidence_id": "ev-20",
+       "snapshot_id": "marie-sklodowska-curie-actions-ec-europa-eu-actions-doctoral-networks-705d9aeb"
+      }
+     ]
+    }
+   ]
+  },
+  "checks": [
+   {
+    "fact": "record.summary",
+    "claim": "summary for record",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Candidates wishing to apply for PhD positions under Doctoral Networks should apply to funded Doctoral Network projects by consulting their open vacancies advertised internationally, including on the EURAXESS portal.\nWhat does the funding cover?\nAll areas of research may be funded and Doctoral Networks can last for up to 4 years (up to 5 years in the case of Joint Doctorate projects).\nThe duration of each fellowship is between 3 and 36 months (between 3 and 48 months in the case of Joint Doctorate fellowships).\nEach beneficiary must recruit at least one doctoral candidate and can also organise secondments for them anywhere in the world.\nResearchers funded by Doctoral Networks\nmust not have a doctoral degree at the date of their recruitment\ncan be of any nationality\nshould be enrolled in a doctoral programme during the project\nshould spend at least 50% of their time outside academia, for Industrial Doctorates\nshould comply with the mobility rules: in general, they must not have resided or carried out their main activity (work, studies, etc.) in the country of the recruiting organisation for more than 12 months in the 36 months immediately before their recruitment date\nThe EU provides support for each recruited researcher in the form of\na living allowance\na mobility allowance\nif applicable, family, long-term leave and special needs allowances",
+    "applies_to": {
+     "note": "Candidates for PhD positions under Doctoral Networks should look for open vacancies advertised internationally by funded projects, including on EURAXESS. Funded researchers must not hold a doctorate at recruitment, may be of any nationality, should be enrolled in a doctoral programme, should generally satisfy the mobility rule, and for Industrial Doctorates should spend at least 50% of their time",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Marie Skłodowska-Curie Actions Doctoral Networks",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-1",
+    "snapshot_id": "marie-sklodowska-curie-actions-ec-europa-eu-actions-doctoral-networks-705d9aeb"
+   },
+   {
+    "fact": "programme:doctoral-study.programme",
+    "claim": "programme for programme:doctoral-study",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "The objective of Doctoral Networks is to implement doctoral programmes by partnerships of organisations from different sectors across Europe and beyond to train highly skilled doctoral candidates, stimulate their creativity, enhance their innovation capacities and boost their employability in the long-term.\nTypes of Doctoral Networks\nDoctoral Networks implement doctoral programmes, by partnerships of universities, research institutions and infrastructures, businesses including SMEs, and other socio-economic actors from different countries across Europe and beyond. These doctoral programmes will respond to well-identified needs in various research and innovation areas, expose the researchers to the academic and non-academic sectors, and offer research training, as well as transferable skills and competences relevant for innovation and long-term employability.",
+    "applies_to": {
+     "note": "Doctoral Networks implement doctoral programmes through partnerships of universities, research institutions, businesses and other actors from different countries across Europe and beyond, and provide research training and transferable skills.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Marie Skłodowska-Curie Actions Doctoral Networks",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-2",
+    "snapshot_id": "marie-sklodowska-curie-actions-ec-europa-eu-actions-doctoral-networks-705d9aeb"
+   },
+   {
+    "fact": "component:living-allowance.description",
+    "claim": "description for component:living-allowance",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "The EU provides support for each recruited researcher in the form of\na living allowance",
+    "applies_to": {
+     "note": "The EU provides support to each recruited researcher in the form of a living allowance.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Marie Skłodowska-Curie Actions Doctoral Networks",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-3",
+    "snapshot_id": "marie-sklodowska-curie-actions-ec-europa-eu-actions-doctoral-networks-705d9aeb"
+   },
+   {
+    "fact": "component:living-allowance.conditions",
+    "claim": "conditions for component:living-allowance",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "The duration of each fellowship is between 3 and 36 months (between 3 and 48 months in the case of Joint Doctorate fellowships).",
+    "applies_to": {
+     "note": "Each fellowship lasts between 3 and 36 months, or between 3 and 48 months for Joint Doctorate fellowships.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Marie Skłodowska-Curie Actions Doctoral Networks",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-4",
+    "snapshot_id": "marie-sklodowska-curie-actions-ec-europa-eu-actions-doctoral-networks-705d9aeb"
+   },
+   {
+    "fact": "component:living-allowance.funding_relationship",
+    "claim": "funding relationship for component:living-allowance",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "a living allowance",
+    "applies_to": {
+     "note": "The EU provides a living allowance to each recruited researcher; no repayment is mentioned.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Marie Skłodowska-Curie Actions Doctoral Networks",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-5",
+    "snapshot_id": "marie-sklodowska-curie-actions-ec-europa-eu-actions-doctoral-networks-705d9aeb"
+   },
+   {
+    "fact": "component:mobility-allowance.description",
+    "claim": "description for component:mobility-allowance",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "The EU provides support for each recruited researcher in the form of\na living allowance\na mobility allowance",
+    "applies_to": {
+     "note": "The EU provides support to each recruited researcher in the form of a mobility allowance.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Marie Skłodowska-Curie Actions Doctoral Networks",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-6",
+    "snapshot_id": "marie-sklodowska-curie-actions-ec-europa-eu-actions-doctoral-networks-705d9aeb"
+   },
+   {
+    "fact": "component:mobility-allowance.conditions",
+    "claim": "conditions for component:mobility-allowance",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "The duration of each fellowship is between 3 and 36 months (between 3 and 48 months in the case of Joint Doctorate fellowships).",
+    "applies_to": {
+     "note": "Each fellowship lasts between 3 and 36 months, or between 3 and 48 months for Joint Doctorate fellowships.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Marie Skłodowska-Curie Actions Doctoral Networks",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-4",
+    "snapshot_id": "marie-sklodowska-curie-actions-ec-europa-eu-actions-doctoral-networks-705d9aeb"
+   },
+   {
+    "fact": "component:mobility-allowance.funding_relationship",
+    "claim": "funding relationship for component:mobility-allowance",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "a mobility allowance",
+    "applies_to": {
+     "note": "The EU provides a mobility allowance to each recruited researcher; no repayment is mentioned.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Marie Skłodowska-Curie Actions Doctoral Networks",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-7",
+    "snapshot_id": "marie-sklodowska-curie-actions-ec-europa-eu-actions-doctoral-networks-705d9aeb"
+   },
+   {
+    "fact": "component:family-allowance.description",
+    "claim": "description for component:family-allowance",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "The EU provides support for each recruited researcher in the form of\na living allowance\na mobility allowance\nif applicable, family, long-term leave and special needs allowances",
+    "applies_to": {
+     "note": "The EU provides support to each recruited researcher including, if applicable, a family allowance.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Marie Skłodowska-Curie Actions Doctoral Networks",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-8",
+    "snapshot_id": "marie-sklodowska-curie-actions-ec-europa-eu-actions-doctoral-networks-705d9aeb"
+   },
+   {
+    "fact": "component:family-allowance.conditions",
+    "claim": "conditions for component:family-allowance",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "The duration of each fellowship is between 3 and 36 months (between 3 and 48 months in the case of Joint Doctorate fellowships).\nEach beneficiary must recruit at least one doctoral candidate and can also organise secondments for them anywhere in the world.\nResearchers funded by Doctoral Networks\nmust not have a doctoral degree at the date of their recruitment\ncan be of any nationality\nshould be enrolled in a doctoral programme during the project\nshould spend at least 50% of their time outside academia, for Industrial Doctorates\nshould comply with the mobility rules: in general, they must not have resided or carried out their main activity (work, studies, etc.) in the country of the recruiting organisation for more than 12 months in the 36 months immediately before their recruitment date\nThe EU provides support for each recruited researcher in the form of\na living allowance\na mobility allowance\nif applicable, family, long-term leave and special needs allowances",
+    "applies_to": {
+     "note": "The family allowance is applicable if applicable, and each fellowship lasts between 3 and 36 months, or between 3 and 48 months for Joint Doctorate fellowships.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Marie Skłodowska-Curie Actions Doctoral Networks",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-9",
+    "snapshot_id": "marie-sklodowska-curie-actions-ec-europa-eu-actions-doctoral-networks-705d9aeb"
+   },
+   {
+    "fact": "component:family-allowance.funding_relationship",
+    "claim": "funding relationship for component:family-allowance",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "if applicable, family, long-term leave and special needs allowances",
+    "applies_to": {
+     "note": "The EU provides a family allowance, if applicable, to each recruited researcher; no repayment is mentioned.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Marie Skłodowska-Curie Actions Doctoral Networks",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-10",
+    "snapshot_id": "marie-sklodowska-curie-actions-ec-europa-eu-actions-doctoral-networks-705d9aeb"
+   },
+   {
+    "fact": "component:long-term-leave-allowance.description",
+    "claim": "description for component:long-term-leave-allowance",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "The EU provides support for each recruited researcher in the form of\na living allowance\na mobility allowance\nif applicable, family, long-term leave and special needs allowances",
+    "applies_to": {
+     "note": "The EU provides support to each recruited researcher including, if applicable, a long-term leave allowance.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Marie Skłodowska-Curie Actions Doctoral Networks",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-8",
+    "snapshot_id": "marie-sklodowska-curie-actions-ec-europa-eu-actions-doctoral-networks-705d9aeb"
+   },
+   {
+    "fact": "component:long-term-leave-allowance.conditions",
+    "claim": "conditions for component:long-term-leave-allowance",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "The duration of each fellowship is between 3 and 36 months (between 3 and 48 months in the case of Joint Doctorate fellowships).\nEach beneficiary must recruit at least one doctoral candidate and can also organise secondments for them anywhere in the world.\nResearchers funded by Doctoral Networks\nmust not have a doctoral degree at the date of their recruitment\ncan be of any nationality\nshould be enrolled in a doctoral programme during the project\nshould spend at least 50% of their time outside academia, for Industrial Doctorates\nshould comply with the mobility rules: in general, they must not have resided or carried out their main activity (work, studies, etc.) in the country of the recruiting organisation for more than 12 months in the 36 months immediately before their recruitment date\nThe EU provides support for each recruited researcher in the form of\na living allowance\na mobility allowance\nif applicable, family, long-term leave and special needs allowances",
+    "applies_to": {
+     "note": "The long-term leave allowance is applicable if applicable, and each fellowship lasts between 3 and 36 months, or between 3 and 48 months for Joint Doctorate fellowships.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Marie Skłodowska-Curie Actions Doctoral Networks",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-9",
+    "snapshot_id": "marie-sklodowska-curie-actions-ec-europa-eu-actions-doctoral-networks-705d9aeb"
+   },
+   {
+    "fact": "component:long-term-leave-allowance.funding_relationship",
+    "claim": "funding relationship for component:long-term-leave-allowance",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "if applicable, family, long-term leave and special needs allowances",
+    "applies_to": {
+     "note": "The EU provides a long-term leave allowance, if applicable, to each recruited researcher; no repayment is mentioned.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Marie Skłodowska-Curie Actions Doctoral Networks",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-10",
+    "snapshot_id": "marie-sklodowska-curie-actions-ec-europa-eu-actions-doctoral-networks-705d9aeb"
+   },
+   {
+    "fact": "component:special-needs-allowance.description",
+    "claim": "description for component:special-needs-allowance",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "The EU provides support for each recruited researcher in the form of\na living allowance\na mobility allowance\nif applicable, family, long-term leave and special needs allowances",
+    "applies_to": {
+     "note": "The EU provides support to each recruited researcher including, if applicable, a special needs allowance.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Marie Skłodowska-Curie Actions Doctoral Networks",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-8",
+    "snapshot_id": "marie-sklodowska-curie-actions-ec-europa-eu-actions-doctoral-networks-705d9aeb"
+   },
+   {
+    "fact": "component:special-needs-allowance.conditions",
+    "claim": "conditions for component:special-needs-allowance",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "The duration of each fellowship is between 3 and 36 months (between 3 and 48 months in the case of Joint Doctorate fellowships).\nEach beneficiary must recruit at least one doctoral candidate and can also organise secondments for them anywhere in the world.\nResearchers funded by Doctoral Networks\nmust not have a doctoral degree at the date of their recruitment\ncan be of any nationality\nshould be enrolled in a doctoral programme during the project\nshould spend at least 50% of their time outside academia, for Industrial Doctorates\nshould comply with the mobility rules: in general, they must not have resided or carried out their main activity (work, studies, etc.) in the country of the recruiting organisation for more than 12 months in the 36 months immediately before their recruitment date\nThe EU provides support for each recruited researcher in the form of\na living allowance\na mobility allowance\nif applicable, family, long-term leave and special needs allowances",
+    "applies_to": {
+     "note": "The special needs allowance is applicable if applicable, and each fellowship lasts between 3 and 36 months, or between 3 and 48 months for Joint Doctorate fellowships.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Marie Skłodowska-Curie Actions Doctoral Networks",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-9",
+    "snapshot_id": "marie-sklodowska-curie-actions-ec-europa-eu-actions-doctoral-networks-705d9aeb"
+   },
+   {
+    "fact": "component:special-needs-allowance.funding_relationship",
+    "claim": "funding relationship for component:special-needs-allowance",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "if applicable, family, long-term leave and special needs allowances",
+    "applies_to": {
+     "note": "The EU provides a special needs allowance, if applicable, to each recruited researcher; no repayment is mentioned.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Marie Skłodowska-Curie Actions Doctoral Networks",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-10",
+    "snapshot_id": "marie-sklodowska-curie-actions-ec-europa-eu-actions-doctoral-networks-705d9aeb"
+   },
+   {
+    "fact": "round:open-vacancies.label",
+    "claim": "label for round:open-vacancies",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Apply for PhD vacancies funded by MSCA Doctoral Networks projects",
+    "applies_to": {
+     "note": "The source section heading is 'Apply for PhD vacancies funded by MSCA Doctoral Networks projects'.",
+     "rounds": [
+      "open-vacancies"
+     ],
+     "rate_year": null,
+     "scholarship": "Marie Skłodowska-Curie Actions Doctoral Networks",
+     "degree_level": null,
+     "application_route": "apply to funded Doctoral Network projects by consulting their open vacancies advertised internationally, including on the EURAXESS portal",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-11",
+    "snapshot_id": "marie-sklodowska-curie-actions-ec-europa-eu-actions-doctoral-networks-705d9aeb"
+   },
+   {
+    "fact": "round:open-vacancies.application_route",
+    "claim": "application route for round:open-vacancies",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Candidates wishing to apply for PhD positions under Doctoral Networks should apply to funded Doctoral Network projects by consulting their open vacancies advertised internationally, including on the EURAXESS portal.",
+    "applies_to": {
+     "note": "Candidates wishing to apply for PhD positions under Doctoral Networks should apply to funded Doctoral Network projects by consulting their open vacancies advertised internationally, including on the EURAXESS portal.",
+     "rounds": [
+      "open-vacancies"
+     ],
+     "rate_year": null,
+     "scholarship": "Marie Skłodowska-Curie Actions Doctoral Networks",
+     "degree_level": null,
+     "application_route": "apply to funded Doctoral Network projects by consulting their open vacancies advertised internationally, including on the EURAXESS portal",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-12",
+    "snapshot_id": "marie-sklodowska-curie-actions-ec-europa-eu-actions-doctoral-networks-705d9aeb"
+   },
+   {
+    "fact": "round:open-vacancies.stage",
+    "claim": "stage for round:open-vacancies",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Apply for PhD vacancies funded by MSCA Doctoral Networks projects\nIf you are a researcher looking for a PhD position funded by MSCA Doctoral Networks projects, take a look at the list of vacancies published on EURAXESS updated daily.",
+    "applies_to": {
+     "note": "The heading invites researchers seeking a PhD position funded by MSCA Doctoral Networks projects to look at vacancies published on EURAXESS; this is an application for the funded position itself.",
+     "rounds": [
+      "open-vacancies"
+     ],
+     "rate_year": null,
+     "scholarship": "Marie Skłodowska-Curie Actions Doctoral Networks",
+     "degree_level": null,
+     "application_route": "apply to funded Doctoral Network projects by consulting their open vacancies advertised internationally, including on the EURAXESS portal",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-13",
+    "snapshot_id": "marie-sklodowska-curie-actions-ec-europa-eu-actions-doctoral-networks-705d9aeb"
+   },
+   {
+    "fact": "rule:no-doctoral-degree.eligibility_restriction",
+    "claim": "eligibility restriction for rule:no-doctoral-degree",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "must not have a doctoral degree at the date of their recruitment",
+    "applies_to": {
+     "note": "Researchers funded by Doctoral Networks must not have a doctoral degree at the date of their recruitment.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Marie Skłodowska-Curie Actions Doctoral Networks",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-14",
+    "snapshot_id": "marie-sklodowska-curie-actions-ec-europa-eu-actions-doctoral-networks-705d9aeb"
+   },
+   {
+    "fact": "rule:any-nationality.eligibility_restriction",
+    "claim": "eligibility restriction for rule:any-nationality",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "can be of any nationality",
+    "applies_to": {
+     "note": "Researchers funded by Doctoral Networks can be of any nationality.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Marie Skłodowska-Curie Actions Doctoral Networks",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-15",
+    "snapshot_id": "marie-sklodowska-curie-actions-ec-europa-eu-actions-doctoral-networks-705d9aeb"
+   },
+   {
+    "fact": "rule:enrolled-doctoral-programme.eligibility_restriction",
+    "claim": "eligibility restriction for rule:enrolled-doctoral-programme",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "should be enrolled in a doctoral programme during the project",
+    "applies_to": {
+     "note": "Researchers funded by Doctoral Networks should be enrolled in a doctoral programme during the project.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Marie Skłodowska-Curie Actions Doctoral Networks",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-16",
+    "snapshot_id": "marie-sklodowska-curie-actions-ec-europa-eu-actions-doctoral-networks-705d9aeb"
+   },
+   {
+    "fact": "rule:industrial-outside-academia.eligibility_restriction",
+    "claim": "eligibility restriction for rule:industrial-outside-academia",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "should spend at least 50% of their time outside academia, for Industrial Doctorates",
+    "applies_to": {
+     "note": "For Industrial Doctorates, researchers should spend at least 50% of their time outside academia.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Marie Skłodowska-Curie Actions Doctoral Networks",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-17",
+    "snapshot_id": "marie-sklodowska-curie-actions-ec-europa-eu-actions-doctoral-networks-705d9aeb"
+   },
+   {
+    "fact": "rule:mobility-rule.eligibility_restriction",
+    "claim": "eligibility restriction for rule:mobility-rule",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "should comply with the mobility rules: in general, they must not have resided or carried out their main activity (work, studies, etc.) in the country of the recruiting organisation for more than 12 months in the 36 months immediately before their recruitment date",
+    "applies_to": {
+     "note": "Under the generally applicable mobility rules, researchers must not have resided or carried out their main activity in the recruiting organisation's country for more than 12 months during the 36 months immediately before recruitment.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Marie Skłodowska-Curie Actions Doctoral Networks",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-18",
+    "snapshot_id": "marie-sklodowska-curie-actions-ec-europa-eu-actions-doctoral-networks-705d9aeb"
+   },
+   {
+    "fact": "rule:industrial-joint-supervision.eligibility_restriction",
+    "claim": "eligibility restriction for rule:industrial-joint-supervision",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Industrial Doctorates. They train PhD candidates who wish develop their skills and step outside academia, in particular in industry and business. Individual participants must be enrolled in a doctoral programme and jointly supervised by the academic and non-academic partners.",
+    "applies_to": {
+     "note": "For Industrial Doctorates, individual participants must be enrolled in a doctoral programme and jointly supervised by the academic and non-academic partners.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Marie Skłodowska-Curie Actions Doctoral Networks",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-19",
+    "snapshot_id": "marie-sklodowska-curie-actions-ec-europa-eu-actions-doctoral-networks-705d9aeb"
+   },
+   {
+    "fact": "rule:joint-doctorate-enrolment.eligibility_restriction",
+    "claim": "eligibility restriction for rule:joint-doctorate-enrolment",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Joint Doctorates. They provide a highly integrated type of international, inter-sectoral and interdisciplinary collaboration in doctoral training leading to a joint doctoral degree or multiple doctoral degrees awarded by the participating institutions. PhD candidates must be enrolled in a joint programme and be jointly supervised.",
+    "applies_to": {
+     "note": "For Joint Doctorates, PhD candidates must be enrolled in a joint programme and be jointly supervised.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Marie Skłodowska-Curie Actions Doctoral Networks",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-20",
+    "snapshot_id": "marie-sklodowska-curie-actions-ec-europa-eu-actions-doctoral-networks-705d9aeb"
+   },
+   {
+    "fact": "rule:joint-doctorate-supervision.eligibility_restriction",
+    "claim": "eligibility restriction for rule:joint-doctorate-supervision",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Joint Doctorates. They provide a highly integrated type of international, inter-sectoral and interdisciplinary collaboration in doctoral training leading to a joint doctoral degree or multiple doctoral degrees awarded by the participating institutions. PhD candidates must be enrolled in a joint programme and be jointly supervised.",
+    "applies_to": {
+     "note": "For Joint Doctorates, PhD candidates must be jointly supervised.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Marie Skłodowska-Curie Actions Doctoral Networks",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-20",
+    "snapshot_id": "marie-sklodowska-curie-actions-ec-europa-eu-actions-doctoral-networks-705d9aeb"
+   }
+  ],
+  "omissions": [
+   {
+    "fact": "component:living-allowance.amount",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:mobility-allowance.coverage",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:mobility-allowance.amount",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:family-allowance.coverage",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:family-allowance.amount",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:long-term-leave-allowance.coverage",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:long-term-leave-allowance.amount",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:special-needs-allowance.coverage",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:special-needs-allowance.amount",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "round:open-vacancies.intake",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "round:open-vacancies.deadline",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   }
+  ],
+  "checked_at": "2026-12-23T13:54:34.684850Z",
+  "facts_hash": "4c85a8e4d659d86cb39b4380bb300d03304b0a1f92da0b233dcabed46129be5f",
+  "content_hash": "a3b6515c769af5283ba5a59a5b3b95749e94dc1b45fd98d5f374de52deef8508",
+  "opportunity_id": "marie-skodowska-curie-doctoral-networks",
+  "policy_version": "s01.publication.12",
+  "snapshot_hashes": {
+   "marie-sklodowska-curie-actions-ec-europa-eu-actions-doctoral-networks-705d9aeb": "85e1cc905c23a4828763801bcef8bf4acb8c9502f4f16dc40f22e1199d76d30e"
+  }
+ },
+ "sources": [
+  {
+   "id": "marie-sklodowska-curie-actions-ec-europa-eu-actions-doctoral-networks-705d9aeb",
+   "url": "https://marie-sklodowska-curie-actions.ec.europa.eu/actions/doctoral-networks",
+   "response_status": 200,
+   "retrieved_at": "2026-12-23T13:52:48Z",
+   "parser_version": "html-text/3",
+   "text_sha256": "705d9aeb7d4602cf10f66d02be73c8fe366cbe8d6f6def680b10139398dbb0fc",
+   "fingerprint": "85e1cc905c23a4828763801bcef8bf4acb8c9502f4f16dc40f22e1199d76d30e"
+  }
+ ]
+}
