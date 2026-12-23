@@ -1,13 +1,28 @@
 # Publication policy — autonomous, evidence-first
 
-Status: **policy `s01.publication.3` implemented; local publication and
-monitoring acceptance tests complete (5 November 2026).** CGRS D has a retained
-proposal, separate source-context adjudications and a passing report in
-`content/publication/cgrs-d/complete-run/`. It has been published in disposable
-PostgreSQL. RMIT remains held. Production deployment and live model-provider
-execution are still outstanding; see `DEPLOYMENT.md`.
+Status: **policy `s01.publication.9`, running locally only (23 December 2026).**
+Nothing is deployed. The version history is in `backend/app/publication/policy.py`.
 
-The implementation below supersedes the historical `.1` and `.2` gate notes.
+Two locks apply. First the evidence gate below. Then, for a record that is already
+public, any change a student would see also waits for an operator's approval
+(`ApprovalRequired`); it is stored as pending and never discarded.
+
+Passing the gate means the claims match the quoted page as far as code and a second
+model pass can tell. It is not proof that a record is accurate. Hand grading of
+held-out sources still finds wrong records that passed; the measured rate is in
+`EXTRACTION-BENCHMARK.md`. New records should not be published unattended.
+
+Code also checks meaning (`semantics.py`): who is paid, on what condition, for which
+step, with what certainty, and whether a preference is shown as a requirement.
+Bookkeeping such as a table's currency is settled by code before judging
+(`tidy.py`), only from words printed on the page.
+
+Each revision records how it came to be: `automatic`, `operator_approved`,
+`operator_assisted` (a model wrote it and a person corrected it), `rules_revalidated`
+(unchanged content, checked again under newer rules), `imported` or `hand_authored`.
+Three early revisions were written by hand; their current revisions were extracted
+by a model. One further group of three was operator-assisted.
+
 Currency, units, rate years and routes now have conservative value checks;
 amounts use decimal parsing with token boundaries, and source rows must associate
 amount, currency, period and any stated rate year. Unsupported or ambiguous

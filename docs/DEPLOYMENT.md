@@ -5,6 +5,10 @@ published revisions, problem reports and monitoring history. Files under
 `var/` hold private extraction/checking audit artifacts and changed snapshots.
 Do not serve that directory or `content/` as static assets.
 
+Full copies of source pages are not in the repository. They live in the evidence
+directory: `SCHOLARCHECK_EVIDENCE_DIR`, by default `var/evidence`. The repository
+holds only the quoted passages, URLs, retrieval times and hashes.
+
 ## Required deployment inputs
 
 Set the real `PUBLIC_ORIGIN` and `CONTACT_EMAIL`, a PostgreSQL password and a
@@ -49,9 +53,10 @@ then retained and held rather than published.
 policy again on each record and its retained pages, and skips records the database
 already has. It does not refresh a source or invent a check date.
 
-`content/catalogue` holds 31 records approved under `s01.publication.6`. Loading them into an empty
-database was tested on 23 December 2026. When the policy version changes, older files are refused:
-recheck the records, then run `export-catalogue` again.
+It needs the evidence directory: a record whose page copy is missing or does not match its
+hash is refused, not loaded. Copy that directory to the server privately before this step.
+When the policy version changes, older files are refused: run `revalidate`, then
+`export-catalogue` again.
 
 For a native deployment, run `npm ci && npm run build` in `frontend`, install
 `backend` from `pyproject.toml`, set `DATABASE_URL`, `APP_ENV=production`,
@@ -91,10 +96,11 @@ visitors actually use.
 
 ## Backups and retention
 
-Persistent state lives in two places: the `postgres` volume (published
-revisions, problem reports, monitor state) and the `audits` volume (private
-extraction/checking artifacts and changed snapshots). `content/` is versioned in
-the repository, so it needs no backup of its own.
+Persistent state lives in three places: the `postgres` volume (published
+revisions, pending proposals, problem reports, monitor state), the `audits` volume
+(private extraction/checking artifacts and changed snapshots) and the evidence
+directory (full page copies). `content/` is versioned in the repository but cannot
+be loaded without the evidence directory, so back that directory up as well.
 
 - Database: nightly `pg_dump --format=custom`, or the platform's managed
   backups, retained at least 30 days. The published catalogue must survive a
@@ -165,7 +171,7 @@ A new validation run can be executed with:
 
 ```sh
 cd backend
-python -m app.publication.pipeline --snapshot ../content/snapshots/RETAINED_FILE.json --audit var/audits/UNIQUE_RUN_ID
+python -m app.publication.pipeline --snapshot ../var/evidence/retained/RETAINED_FILE.json --audit var/audits/UNIQUE_RUN_ID
 ```
 
 Add `--publish` only when that run should write a passing revision. The CLI

@@ -197,7 +197,7 @@ Live GPT-4.1 extraction was refused by the candidate checks for both records
 (repeated field keys; an amount its quote did not state). Extraction proposals
 were then written from the retained text, and the live GPT-4.1 checker
 adjudicated them independently through `app.publication.pipeline`; the code gate
-decided. Results, with artifacts in `content/publication/<id>/`:
+decided. Results, with artifacts in `content/publication/<id>/` (since moved to `var/evidence/publication/<id>/`):
 
 | Record | Decision | Notes |
 |---|---|---|

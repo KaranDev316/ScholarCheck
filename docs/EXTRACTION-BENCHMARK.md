@@ -209,11 +209,12 @@ development. The harness does not use the checker's objections to repair a recor
 |---|---|---|---|
 | Publish decision, first try | 0 of 9 | 0 of 9 | 3 of 9 |
 | Publish decision, after one retry | not available | 2 of 9 | 6 of 9 |
-| Published and accurate | 0 of 9 | 0 of 9 | 4 of 9 |
+| Published and accurate | 0 of 9 | 0 of 9 | 6 of 9 (corrected, see below) |
 | Correct hold (RMIT) | 1 of 3 | 1 of 3 | 3 of 3 |
 
-The two published records not counted as accurate (Sydney runs 2 and 3) omit that one 2028 deadline is
-an estimate. The instruction has since been fixed; the benchmark was not run again. The three holds:
+Correction, 23 December 2026: this table first said 4 of 9, because Sydney runs 2 and 3 were thought to
+omit that one 2028 deadline is an estimate. The saved records show both did label it. Run 1 did not, and
+it was held. The three holds:
 Sydney 1 (the same estimate), Montréal 2 (a stage called "not stated"), CGRS D 3 (a condition dropped
 from a supplement).
 

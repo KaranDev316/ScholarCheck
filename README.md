@@ -93,10 +93,10 @@ cd frontend && npm run test && npm run lint && npm run typecheck && npm run buil
 ```
 
 Retaining an official source page (checks `robots.txt` first, then keeps the
-readable text and its provenance in `content/snapshots/`):
+readable text and its provenance in the private evidence directory, which is not committed):
 
 ```bash
-cd backend && PYTHONPATH=. .venv/bin/python -m app.collect.snapshot --out ../content/snapshots 'https://www.rmit.edu.au/scholarships/research/research-stipend'
+cd backend && PYTHONPATH=. .venv/bin/python -m app.collect.snapshot --out ../var/evidence/retained 'https://www.rmit.edu.au/scholarships/research/research-stipend'
 ```
 
 PostgreSQL integration tests require a disposable database:

@@ -60,7 +60,7 @@ policies.
 |---|---|
 | Structured validation and auditing | Policy `.3`: explicit fact states; evidence per field and reading; separate extraction/checking adapters; candidate, fact-table and full snapshot fingerprints; retained proposals, adjudications, reports and decisions |
 | Publication correctness | Decimal/token amount checks reject misleading substrings, misplaced decimals, negative values and percentages; currency, period, rate year, route, associated source row, conflicts and coverage checks; public prose/programme/round-label fact coverage |
-| One real publication | CGRS D proposal and source-context adjudications in `content/publication/cgrs-d/complete-run/`; real PostgreSQL publication, unsupported-claim hold and immutable revision tests; RMIT still returns 404 |
+| One real publication | CGRS D proposal and source-context adjudications (moved on 23 December 2026 to the private evidence directory, `var/evidence/publication/cgrs-d/complete-run/`); real PostgreSQL publication, unsupported-claim hold and immutable revision tests; RMIT still returns 404 |
 | Public API/UI | Published-only list/search/filter/detail in all environments; explicit response allowlist; public API omits evidence, snapshot/report/policy/revision metadata; browser loads real records; loading/retry/report-failure UI tested |
 | Launch reporting | Problem reports persist in PostgreSQL with origin checks, input bounds, an 8 KiB body cap and five-per-hour address-hash limit; source-check dates and official links shown |
 | One-record monitoring | Real PostgreSQL tests for unchanged content, unsupported changed amount held, supported changed amount published, duplicate fetch skipped, failure/retry scheduling and prior-revision preservation |
