@@ -112,6 +112,10 @@ describe('formatScholarshipSummary', () => {
     expect(formatScholarshipSummary(known)).toBe(
       'The source lists CAD $40,000 / year for 36 months.',
     )
+
+    expect(formatScholarshipSummary({ ...known, summary: 'It pays $40,000 CAD per year.' })).toBe(
+      'It pays CAD $40,000 / year.',
+    )
   })
 })
 

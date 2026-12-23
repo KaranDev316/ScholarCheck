@@ -179,7 +179,7 @@ export function formatScholarshipSummary(record: Scholarship): string {
       : escapeRegExp(numeric)
 
   const mentionPattern = new RegExp(
-    `(?<![\\dA-Za-z])(?:(?:(?:CA|AU|US|NZ|HK|SG)\\$|[A-Z]{3}\\s*[$€£]?|[$€£])\\s*)?${numberPattern}(?!\\d)(?:\\s*\\(currency not stated\\))?(?:\\s*(?:per\\s+(?:year|month|term|week)|\\/\\s*(?:year|month|term|week)))?`,
+    `(?<![\\dA-Za-z])(?:(?:(?:CA|AU|US|NZ|HK|SG)\\$|[A-Z]{3}\\s*[$€£]?|[$€£])\\s*)?${numberPattern}(?!\\d)(?:\\s*(?:CAD|AUD|EUR|USD|GBP|NZD)\\b)?(?:\\s*\\(currency not stated\\))?(?:\\s*(?:per\\s+(?:year|month|term|week)|\\/\\s*(?:year|month|term|week)))?`,
     'gi',
   )
 
