@@ -3,21 +3,36 @@
 Status: **policy `s01.publication.12`, running locally only (23 December 2026).**
 Nothing is deployed. The version history is in `backend/app/publication/policy.py`.
 
-Two locks apply. First the evidence gate below. Then, for a record that is already
-public, any change a student would see also waits for an operator's approval
-(`ApprovalRequired`); it is stored as pending and never discarded.
+Nobody approves records. Three locks decide, and each is code:
 
-Passing the gate means the claims match the quoted page as far as code and a second
-model pass can tell. It is not proof that a record is accurate. Hand grading of
-held-out sources still finds wrong records that passed; the measured rate is in
-`EXTRACTION-BENCHMARK.md`. New records should not be published unattended.
+1. **The evidence gate** (`gates.py`), below. Every claim must agree with a quoted line of a retained official page.
+2. **An independent reading** (`assurance.py`, version `assurance.1`). It reads the saved pages without looking at
+   what the models said, and searches for the mistakes that the first two passes are known to miss: a page that says
+   applications are closed, a printed deadline that the record lacks, a date that is not an application date, a level
+   the page never names, no stated benefit, a duty to return home or to serve, an old round, an award that is not a
+   degree award, a record that contradicts another one built on the same page.
+3. **A measured release** (`release.py`). New or changed facts are published only while
+   `content/publication/reliability.json` shows a passed evaluation: unseen pages, at least 20 of them, no critical
+   error, at least 80% turned into accurate records. The result is computed from the counts and is valid only for the
+   exact rules it was measured with. Changing a rule closes the release until the evaluation is repeated.
+
+A record that passes 1 and 2 while 3 is closed is `ready`. It is published by itself when the release opens.
+An optional third model pass (`second_reading.py`, `VERIFY_MODEL`) answers a few critical questions from the page
+without seeing the record; a difference sends the record back. Agreement between models is never taken as proof.
+
+**Correction.** A finding names a field. The extractor gets the finding and answers again, at most twice. If the
+page itself says too little, up to two linked official pages or PDFs are added once.
+
+**Uncertainty.** What still fails stays private with its reason and a date for the next attempt. For a published
+record the last supported version stays; a fact whose quoted line has gone, or a date a newer rule finds wrong, is
+shown as unconfirmed. After 30 days without a successful check the record is taken off the site until one succeeds.
 
 Code also checks meaning (`semantics.py`): who is paid, on what condition, for which
 step, with what certainty, and whether a preference is shown as a requirement.
 Bookkeeping such as a table's currency is settled by code before judging
 (`tidy.py`), only from words printed on the page.
 
-Each revision records how it came to be: `automatic`, `operator_approved`,
+Each revision records how it came to be: `automatic`, `operator_approved` (optional, from the operations page),
 `operator_assisted` (a model wrote it and a person corrected it), `rules_revalidated`
 (unchanged content, checked again under newer rules), `imported` or `hand_authored`.
 Three early revisions were written by hand; their current revisions were extracted
@@ -95,12 +110,15 @@ Neither AI pass can set `source_checked` or publish a revision.
 5. **Identity and change:** Duplicate candidates are reconciled. A change to a
    published material fact is supported by a fresh snapshot and recorded as an
    immutable revision with the prior value and reason.
-6. **Funding classification:** Compute “Fully funded” only when retained
-   official evidence explicitly supports tuition, living costs **and flights**
-   coverage. Compute “Tuition + stipend” and “Tuition” from evidenced
-   components. If no category is supported, leave it untagged. A partial
-   exemption must not become full tuition coverage. Recompute and withdraw
-   labels on every supported revision.
+6. **Funding classification** (`meaning.py`), from checked cover only, never from a provider calling its award full:
+   - *Fully funded*: tuition, living costs **and** flights are each stated without a limit.
+   - *Tuition + stipend*, *Tuition*, *Stipend*: exactly those are stated without a limit.
+   - *Partial funding*: the only support is a part, a contribution or a capped amount.
+   - *Variable funding*: the cover differs between groups, categories or hosts.
+   - No label: the page does not settle it.
+   A contribution to living costs is never shown as living costs covered. A monthly time limit is not a limit on the money.
+   **Application status** is one of open, closed, upcoming, next round not announced, unconfirmed, discontinued. It comes
+   from printed dates and statements. A next round is never predicted.
 7. **Safety of output:** Public pages show the actual check date, a plain
    source-check result and official provider links. Exact excerpts, claim-level
    evidence links, retained snapshots, validation reports, claim counts, policy

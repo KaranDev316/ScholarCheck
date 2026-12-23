@@ -405,6 +405,10 @@ export function OperationsPage() {
 
       {data && (
         <>
+          <p className="muted">
+            Automatic publication:{' '}
+            {data.overview.release.paused ? 'paused' : data.overview.release.open ? 'on' : `off, ${data.overview.release.why}`}.
+          </p>
           {data.overview.health.problems.length > 0 && (
             <div className="ops-health" role="alert">
               <strong>Monitoring needs attention</strong>

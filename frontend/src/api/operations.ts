@@ -34,6 +34,7 @@ export interface Overview {
   }
   manual_interventions: number
   pending: { ready: number; held: number; waiting_for_model: number; oldest_at: string | null }
+  release: { open: boolean; why: string; paused: boolean }
   health: { scheduler_running: boolean; scheduler_seen_at: string | null; model_status: string; problems: string[] }
 }
 

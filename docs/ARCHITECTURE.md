@@ -13,13 +13,23 @@ flowchart TD
     S --> X[AI candidate extraction]
     S --> V[Separate AI evidence check]
     X --> V
-    V --> P{Deterministic publication gates}
+    V --> P{Evidence gate}
     S --> P
-    P -->|Pass| D[(Published revisions in PostgreSQL)]
-    P -->|Hold or reject| H[(Private candidates and decision reports)]
+    S --> I{Independent reading of the pages}
+    P -->|Pass| I
+    I -->|Finding: ask again for that field| X
+    I -->|Page says too little: linked official pages| C
+    I -->|Pass| L{Release: measured reliability}
+    L -->|Open| D[(Published revisions in PostgreSQL)]
+    L -->|Closed| W2[(Ready: published when it opens)]
+    P -->|Still fails| H[(Held with reason and next attempt)]
+    H --> C
+    D -->|Every 24 hours| C
     D --> A[Published-only read API]
     A --> W[Public ScholarCheck website]
 ```
+
+`app/autopilot.py` drives all of it in one process. No arrow passes through a person.
 
 ## Boundaries
 

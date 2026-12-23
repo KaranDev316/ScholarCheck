@@ -26,6 +26,8 @@ ScholarCheck remains the product name. No contact address has been invented.
 | `DATABASE_URL` | Native only | Compose builds it from the password |
 | `FRONTEND_DIST` | Native only | Absolute path to the built `frontend/dist` |
 | `DEEPSEEK_API_KEY` or `OPENAI_API_KEY`, `EXTRACT_MODEL`, `CHECK_MODEL` | Optional live model pass | Model IDs must exist for that account; without them a changed page is retained and held |
+| `VERIFY_MODEL`, `VERIFY_EFFORT` | Optional blind third pass | Empty leaves it off |
+| `DAILY_TOKEN_LIMIT` | Optional | Model tokens a day for the autopilot; empty means 3,000,000 |
 | `EXTRACT_COMMAND`, `CHECK_COMMAND` | Alternative to model IDs | Executables reading JSON on stdin and writing JSON on stdout, run without a shell |
 
 Not supplied by this repository, and not to be invented: the hosting target and
@@ -188,28 +190,19 @@ as an executed Responses API request. The built-in API adapter has transport
 and refusal tests; a live provider call remains untested without configured
 credentials/models.
 
-## One-record monitoring
-
-After publishing the launch record:
+## The autopilot
 
 ```sh
 docker compose --profile monitoring up -d monitor
 ```
 
-This polls scheduling state hourly and checks CGRS D daily. With a native
-installation, schedule `python -m app.monitoring.worker cgsd-doctoral` hourly,
-or use `--loop`. `--force` runs a check immediately, including retrying held
-content. Only registered published source URLs are monitored, and the provider
-allowlist and access rules are checked at every redirect before fetching.
+This one service finds, reads, verifies, publishes and rechecks (`python -m app.autopilot`; see `OPERATIONS.md`).
+It needs a server that stays on. Run locally, it is not continuous monitoring.
 
-Unchanged page text does no extraction/checking or publication work. Changed
-text passes through extraction, checking and the same gate. A supported change
-creates a revision; unsupported or uncertain output preserves the previous
-revision and marks `needs_recheck`. Without model configuration a changed page
-is retained and held. Failed fetches preserve the check date and mark `stale`,
-with retries after 2, 4, 8, 16 and at most 24 hours. PostgreSQL locks prevent
-concurrent workers from duplicating work. `monitor_runs` and `monitor_state`
-record outcomes and due times; audit files are on the persistent `audits` volume.
+An unchanged page uses no model. A changed page goes through the same checks as a new one; a verified change creates a
+revision, anything else keeps the published version and marks it `needs_recheck`. Without a model the change is saved
+and read later. Failed fetches retry after 2, 4, 8, 16 and at most 24 hours. PostgreSQL locks stop two workers from
+doing the same work. Audit files are on the persistent `audits` volume.
 
 The worker's unchanged, unsupported-change, supported-change, duplicate,
 failed-fetch and retry paths have PostgreSQL tests. Production scheduling and

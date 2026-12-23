@@ -29,6 +29,7 @@ const OVERVIEW = {
   monitoring: { runs: 21, successful_runs: rate(20, 21), last_run_at: null, next_run_at: null },
   manual_interventions: 2,
   pending: { ready: 1, held: 0, waiting_for_model: 1, oldest_at: null },
+  release: { open: false, why: 'no reliability evaluation is recorded', paused: false },
   health: { scheduler_running: true, scheduler_seen_at: null, model_status: 'not_configured', problems: ['No model key is set for the scheduler.'] },
 }
 const PENDING = {
@@ -137,6 +138,7 @@ describe('operations page', () => {
     render(<OperationsPage />)
     await signIn()
     const waiting = await screen.findByRole('region', { name: 'In progress' })
+    expect(screen.getByText(/Automatic publication:/)).toHaveTextContent('off, no reliability evaluation is recorded')
     expect(waiting).toHaveTextContent('5 February 2027')
     expect(waiting).toHaveTextContent('12 March 2027')
     expect(screen.getByRole('alert')).toHaveTextContent('No model key is set')
