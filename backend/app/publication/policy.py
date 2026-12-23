@@ -25,6 +25,9 @@ firm amount, a figure in words without its currency or period, an application
 season shown as an intake and a missing master's level; and no longer asks whether
 the source is silent about the currency, year or period of an amount it never gives.
 ``s01.publication.10`` refuses a benefit that says nothing.
+``s01.publication.11`` no longer asks whether living costs are covered by an
+allowance recorded as partial with no amount: the gate refuses that claim, so
+neither answer could pass. The site shows such an allowance as partial.
 
 The approved hosts are the official providers the regression fixtures and the
 launch set cite. Government portals, universities and established scholarship
@@ -43,7 +46,7 @@ from urllib.parse import urlsplit
 
 from pydantic import HttpUrl
 
-POLICY_VERSION = "s01.publication.10"
+POLICY_VERSION = "s01.publication.11"
 
 APPROVED_SOURCE_HOSTS: tuple[str, ...] = (
     "nserc-crsng.canada.ca",

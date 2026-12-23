@@ -287,16 +287,23 @@ def required_fact_keys(record: Opportunity) -> tuple[str, ...]:
 
 
 
-def not_applicable(subject: str, kind: str, stated: set[str]) -> bool:
+def not_applicable(subject: str, kind: str, stated: set[str], partial_living: set[str] = frozenset()) -> bool:
     """A field that only describes another field which is itself not stated.
 
     The currency, year and period of an amount mean nothing without the amount,
     and a stage says what a deadline is for. Nothing is shown to students for
     them, so "not stated" there is not a claim that needs its own answer. The
     amount and the deadline themselves are always asked about.
+
+    ``partial_living`` names living support recorded as partial. The gate refuses
+    to call that "living costs covered" and the site shows it as partial, in the
+    page's own terms; asking whether coverage is stated had no answer that could
+    pass. With an amount stated the question still stands.
     """
 
     if subject.startswith('component:') and kind in ('currency', 'rate_year', 'period'):
+        return f'{subject}.amount' not in stated
+    if subject in partial_living and kind == 'coverage':
         return f'{subject}.amount' not in stated
     return subject.startswith('round:') and kind == 'stage' and f'{subject}.deadline' not in stated
 
