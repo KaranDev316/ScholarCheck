@@ -1,6 +1,6 @@
 # Publication policy — autonomous, evidence-first
 
-Status: **policy `s01.publication.9`, running locally only (23 December 2026).**
+Status: **policy `s01.publication.10`, running locally only (23 December 2026).**
 Nothing is deployed. The version history is in `backend/app/publication/policy.py`.
 
 Two locks apply. First the evidence gate below. Then, for a record that is already

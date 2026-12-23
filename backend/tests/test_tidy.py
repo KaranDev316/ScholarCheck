@@ -135,3 +135,12 @@ def test_a_named_cost_is_recorded_as_covered_but_a_top_up_is_not():
     top_up = 'UOW will also provide a top-up living allowance stipend.'
     assert cover('A top-up living allowance stipend.', 'living_support', top_up) is None
     assert cover('A travel grant for conferences.', 'travel', 'A travel grant for conferences; airfare is not included.') is None
+
+
+def test_real_a_benefit_that_says_nothing_is_left_out_or_refused(monkeypatch):
+    blank = {**funding(1, 'x', relationship='grant'), 'id': 'blank', 'description': silent(), 'funding_relationship': silent()}
+    lines = ['Two awards of up to $10,000 are available.']
+    award = funding(1, 'An award of up to $10,000.')
+    assert [i.id for i in settle(lines, funding=[award, blank])[0].funding] == ['award']
+    monkeypatch.setattr('app.publication.draft.tidy', lambda draft, lines: draft)
+    assert any('says nothing' in d for d in settle(lines, funding=[award, blank])[1])

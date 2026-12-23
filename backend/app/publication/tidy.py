@@ -195,6 +195,10 @@ def _funding(page: _Page, item: DraftFunding) -> None:
     _money(page, item)
 
 
+def _says_nothing(item: DraftFunding) -> bool:
+    return not (item.description.value or item.amount.value or item.conditions.value)
+
+
 def _paid_to_others(page: _Page, item: DraftFunding) -> bool:
     field = item.amount if item.amount.value else item.description
     said = sentences(page.text(field.first_line, field.last_line))
@@ -213,7 +217,7 @@ def tidy(draft: Draft, lines) -> Draft:
 
     draft = draft.model_copy(deep=True)
     page = _Page(lines)
-    kept = [item for item in draft.funding if not _paid_to_others(page, item)]
+    kept = [item for item in draft.funding if not _paid_to_others(page, item) and not _says_nothing(item)]
     if kept:  # leaving out money that is not the student's; never the whole award
         draft.funding = kept
     for item in draft.funding:

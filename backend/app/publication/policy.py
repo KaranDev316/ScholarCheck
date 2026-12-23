@@ -24,6 +24,7 @@ preference; refuses "awarded annually" as a payment period, a "recent" value as 
 firm amount, a figure in words without its currency or period, an application
 season shown as an intake and a missing master's level; and no longer asks whether
 the source is silent about the currency, year or period of an amount it never gives.
+``s01.publication.10`` refuses a benefit that says nothing.
 
 The approved hosts are the official providers the regression fixtures and the
 launch set cite. Government portals, universities and established scholarship
@@ -42,7 +43,7 @@ from urllib.parse import urlsplit
 
 from pydantic import HttpUrl
 
-POLICY_VERSION = "s01.publication.9"
+POLICY_VERSION = "s01.publication.10"
 
 APPROVED_SOURCE_HOSTS: tuple[str, ...] = (
     "nserc-crsng.canada.ca",

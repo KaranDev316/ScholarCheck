@@ -132,6 +132,8 @@ def _funding(record, facts, pages) -> list[str]:
         relation = [s for quote in _quotes(fact('funding_relationship')) for s in sentences(quote)]
         priced = [s for quote in _quotes(fact('amount')) for s in sentences(quote) if part.amount is not None and amount_in_text(part.amount, s)]
         carrying = priced or described
+        if part.kind.value != 'upfront_cost' and part.amount is None and not (part.description or '').strip():
+            held.append(f'{name}: this benefit says nothing; describe it from the source or leave it out')
         fees = part.kind.value == 'tuition' or part.relationship.value == 'tuition_reduction'
 
         if part.relationship.value == 'loan' and _any(CONDITIONAL_LOAN, relation):
