@@ -166,7 +166,7 @@ def test_monitor_validates_a_changed_amount_and_publishes_it_only_when_approved(
         assert monitor(conn,r.id,fetch=lambda _:changed,extractor=lambda _:proposal,checker=reject,audit_root=tmp_path,force=True)=='held'
         assert conn.execute('SELECT revision FROM publication_state').fetchone()[0]==1
         assert monitor(conn,r.id,fetch=lambda _:changed,extractor=lambda _:proposal,checker=lambda p:answer(p,verdicts),audit_root=tmp_path,force=True)=='held'
-        waiting=conn.execute("SELECT id FROM pending_revisions WHERE status='awaiting_approval'").fetchone()[0]
+        waiting=conn.execute("SELECT id FROM pending_revisions WHERE status='ready'").fetchone()[0]
         assert conn.execute('SELECT revision FROM publication_state').fetchone()[0]==1
         assert approve_revision(conn,waiting)==2
         assert conn.execute('SELECT revision FROM publication_state').fetchone()[0]==2

@@ -7,7 +7,7 @@ from fastapi import APIRouter, Request, Query
 from pydantic import Field
 from app.api.errors import ApiError, ErrorCode
 from app.domain.models import DomainModel, Opportunity
-from app.monitoring.worker import STALE_AFTER
+from app.monitoring.worker import HIDE_AFTER, STALE_AFTER
 from app.models.public import PublicOpportunity, CatalogueResponse, public_record
 from app.publication.contracts import ValidationReport
 
@@ -27,13 +27,15 @@ def published(conn, identifier=None):
             CASE WHEN s.freshness = 'needs_recheck' AND m.last_outcome = 'held' THEN 'changed'
                  WHEN s.freshness = 'needs_recheck' THEN 'under_review'
                  WHEN s.freshness = 'stale' OR greatest(r.checked_at, m.last_success_at) < now() - %s THEN 'unconfirmed'
-                 ELSE 'matches' END
+                 ELSE 'matches' END, m.uncertain
         FROM opportunity_revisions r
         JOIN publication_state s ON (s.opportunity_id = r.opportunity_id AND s.revision = r.revision)
         LEFT JOIN monitor_state m ON m.opportunity_id = r.opportunity_id
         WHERE s.assurance = 'source_checked' AND (%s::text IS NULL OR r.opportunity_id = %s)
-        ORDER BY r.opportunity_id''', (STALE_AFTER, identifier, identifier)).fetchall()
-    return [public_record(Opportunity.model_validate(p), ValidationReport.model_validate(r), t, state) for p,r,t,state in rows]
+          -- A record whose source could not be read for a month is left out until it can be read again.
+          AND NOT (s.freshness = 'stale' AND greatest(r.checked_at, m.last_success_at) < now() - %s)
+        ORDER BY r.opportunity_id''', (STALE_AFTER, identifier, identifier, HIDE_AFTER)).fetchall()
+    return [public_record(Opportunity.model_validate(p), ValidationReport.model_validate(r), t, state, doubtful) for p,r,t,state,doubtful in rows]
 
 
 def unavailable(exc):

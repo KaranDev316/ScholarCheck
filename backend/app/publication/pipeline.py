@@ -18,13 +18,15 @@ import psycopg
 from pydantic import TypeAdapter
 
 from app.collect.snapshot import load_artifact
-from app.publication.approval import ApprovalRequired, current_revision, save_pending
+from app.publication.approval import NotReleased, current_revision, save_pending
+from app.publication.assurance import findings
 from app.publication.candidate import ExtractionProposal, extract_candidate
 from app.publication.checklist import settled_claims
-from app.publication.contracts import DecisionType, OmissionCheck
+from app.publication.contracts import DecisionType, OmissionCheck, PublicationAssurance
 from app.publication.evidence_check import Adjudication, check_candidate
 from app.publication.gates import evaluate, PublicationBlocked
 from app.publication.register import load_register
+from app.publication.second_reading import second_findings
 from app.publication.store import publish, retain_all
 
 JsonPass = Callable[[dict], object]
@@ -46,13 +48,18 @@ CHECK_TASK = ('Independently read the full snapshots. Check each stated reading 
 
 
 def validate(snapshots, extractor: JsonPass, checker: JsonPass, audit: Path, previous_record=None, target=None,
-             *, identity=None, study_levels=None, repairs=0):
+             *, identity=None, study_levels=None, repairs=0, reader: JsonPass | None = None):
     """Extract, check and decide; optionally let the extractor repair what the checker refused.
 
     A repair is a new proposal that starts again from the checker and the gate,
     so it can correct a claim but cannot argue with a verdict. Every attempt is
     kept in ``audit``; the top-level files hold the last one, and
     ``attempts.json`` holds what each attempt was decided and why.
+
+    A record that passes the gate is then read independently: by the rules in
+    ``assurance.py`` and, when a ``reader`` is given, by a model that never sees
+    the record (``second_reading.py``). What they find is a hold like any other,
+    and allows one more repair of the named fields.
     """
 
     audit.mkdir(parents=True, exist_ok=False)
@@ -112,12 +119,22 @@ def validate(snapshots, extractor: JsonPass, checker: JsonPass, audit: Path, pre
         report = check_candidate(candidate, verdicts, checked_at=datetime.now(UTC), omissions=omissions)
         save('report.json', report.model_dump(mode='json'))
         decision = evaluate(candidate.opportunity, report, by_id, register=load_register())
+        found = []
+        if decision.decision is DecisionType.PUBLISH:
+            found = list(findings(candidate.opportunity, report, by_id))
+            if not found and reader is not None:
+                found = second_findings(candidate.opportunity, report, by_id, call('reading', number, reader, {
+                    'task': 'read', 'award': identity or candidate.opportunity.model_dump(mode='json'), 'target_award': target, 'snapshots': pages}))
+            if found:
+                decision = decision.model_copy(update={'decision': DecisionType.HOLD, 'assurance': PublicationAssurance.INSUFFICIENT_EVIDENCE,
+                                                       'reasons': tuple(str(f) for f in found)})
         save('decision.json', decision.model_dump(mode='json'))
         tried.append({'attempt': number, 'decision': decision.decision.value, 'reasons': list(decision.reasons)})
         save('attempts.json', tried)
         # A recorded review finding is a deliberate hold that no new extraction may answer.
-        repairable = [r for r in decision.reasons if 'open review finding' not in r]
-        if decision.decision is DecisionType.PUBLISH or number > repairs or len(repairable) < len(decision.reasons):
+        repairable = [str(f) for f in found if f.action == 'correct'] if found else [r for r in decision.reasons if 'open review finding' not in r]
+        allowed = repairs + bool(found and repairs)
+        if decision.decision is DecisionType.PUBLISH or number > allowed or len(repairable) < len(decision.reasons):
             return candidate, report, decision
         result = candidate, report, decision
         current = {**request, 'problems': repairable[:40],
@@ -156,12 +173,12 @@ def main():
         with psycopg.connect(os.environ['DATABASE_URL']) as conn:
             try:
                 publish(conn, candidate.opportunity, report, snapshots)
-            except ApprovalRequired as needed:
+            except NotReleased as needed:
                 known = current_revision(conn, candidate.opportunity.id)
-                save_pending(conn, candidate.opportunity.id, kind='change' if known else 'new', status='awaiting_approval',
+                save_pending(conn, candidate.opportunity.id, kind='change' if known else 'new', status='ready',
                              base_revision=known[0] if known else None, record=candidate.opportunity, report=report,
-                             snapshot_ids=retain_all(conn, snapshots), changes=needed.changes, waiting_for='operator')
-                print('waiting for operator approval')
+                             snapshot_ids=retain_all(conn, snapshots), changes=needed.changes, waiting_for=needed.waiting_for)
+                print('verified; waiting for', needed.waiting_for)
 
 
 if __name__ == '__main__':

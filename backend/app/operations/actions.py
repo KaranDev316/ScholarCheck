@@ -65,7 +65,7 @@ def approve_revision(conn, pending_id: UUID, channel: str = 'api') -> int:
 
     with conn.transaction():
         name, kind, status, base, record, report, snapshot_ids = _waiting(conn, pending_id)
-        if status != 'awaiting_approval':
+        if status != 'ready':
             raise DecisionRefused('Only a proposal that passed the evidence checks and is still waiting can be approved.')
         conn.execute('SELECT pg_advisory_xact_lock(hashtext(%s))', (name,))
         current = current_revision(conn, name)
@@ -79,7 +79,7 @@ def approve_revision(conn, pending_id: UUID, channel: str = 'api') -> int:
             raise DecisionRefused('The evidence rules refuse this proposal now: ' + '; '.join(blocked.decision.reasons[:3])) from blocked
         conn.execute("UPDATE pending_revisions SET status = 'approved', decided_at = now(), updated_at = now() WHERE id = %s", (pending_id,))
         conn.execute("""UPDATE candidates SET state = 'published', failure_category = NULL, failure_reason = NULL, updated_at = now()
-                        WHERE id = %s AND state = 'awaiting_approval'""", (name,))
+                        WHERE id = %s AND state = 'ready'""", (name,))
         conn.execute("UPDATE monitor_state SET last_success_at = coalesce(last_run_at, now()), last_outcome = 'published', last_category = NULL, held_attempts = 0, "
                      "last_detail = 'An operator approved the revision.' WHERE opportunity_id = %s", (name,))
     return done.revision
@@ -92,10 +92,10 @@ def reject_revision(conn, pending_id: UUID, note: str, channel: str = 'api') -> 
         raise DecisionRefused('Say why it is rejected, so the next person knows.')
     with conn.transaction():
         name, kind, status, *_ = _waiting(conn, pending_id)
-        if status not in ('awaiting_approval', 'held', 'detected'):
+        if status not in ('ready', 'held', 'detected'):
             raise DecisionRefused('That proposal was already decided.')
         _log(conn, 'reject_revision', name, channel, pending=str(pending_id), kind=kind, note=note.strip()[:1000])
         conn.execute("UPDATE pending_revisions SET status = 'rejected', decided_at = now(), updated_at = now(), decision_note = %s WHERE id = %s",
                      (note.strip()[:1000], pending_id))
         conn.execute("""UPDATE candidates SET state = 'on_hold', failure_category = 'operator_rejected', failure_reason = %s, updated_at = now()
-                        WHERE id = %s AND state = 'awaiting_approval'""", (note.strip()[:1000], name))
+                        WHERE id = %s AND state = 'ready'""", (note.strip()[:1000], name))

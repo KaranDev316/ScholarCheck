@@ -23,7 +23,8 @@ from psycopg.types.json import Jsonb
 
 from app.domain.hashing import content_hash
 from app.domain.models import Opportunity
-from app.publication.approval import AUTOMATIC, ApprovalRequired, Authority, current_revision, student_changes
+from app.publication.approval import AUTOMATIC, NotReleased, Authority, current_revision, student_changes
+from app.publication.assurance import disagreements, findings
 from app.publication.contracts import (
     DecisionType,
     PublicationDecision,
@@ -34,7 +35,17 @@ from app.publication.contracts import (
 from app.publication.gates import PublicationBlocked, evaluate
 from app.publication.policy import APPROVED_SOURCE_HOSTS, POLICY_VERSION
 from app.publication.register import load_register
+from app.publication.release import closed_because, reports_on_same_pages
 from app.storage.opportunities import write_payload
+
+
+class NotAssured(Exception):
+    """The independent reading of the pages found something the gate cannot see."""
+
+    def __init__(self, found) -> None:
+        self.findings = tuple(found)
+        self.reasons = [str(f) for f in self.findings]
+        super().__init__('; '.join(self.reasons))
 
 
 class SnapshotConflict(Exception):
@@ -123,9 +134,9 @@ def publish(
 
     The review findings are loaded from their register here, so the decision
     always accounts for a recorded discrepancy. After the gate, ``authority``
-    decides whether this may go public now: without an operator's approval only
-    a revision that changes nothing a student sees may, and anything else raises
-    ``ApprovalRequired``, again without writing.
+    decides whether this may go public now. An automatic revision that changes what
+    a student sees must also pass the independent reading (``NotAssured``) and needs
+    an open release (``NotReleased``); both leave the database unchanged.
     """
 
     by_id: dict[str, SourceSnapshot] = {}
@@ -148,7 +159,7 @@ def publish(
     digest = content_hash(record)
     with conn.transaction():
         conn.execute("SELECT pg_advisory_xact_lock(hashtext(%s))", (record.id,))
-        _require_authority(conn, record, report, authority)
+        _require_authority(conn, record, report, by_id, authority)
         for snapshot in snapshots:
             _store_snapshot(conn, snapshot)
         _require_retained_content(conn, decision, by_id)
@@ -188,7 +199,7 @@ def publish(
 
 
 def _require_authority(
-    conn: psycopg.Connection, record: Opportunity, report: ValidationReport, authority: Authority
+    conn: psycopg.Connection, record: Opportunity, report: ValidationReport, by_id: dict[str, SourceSnapshot], authority: Authority
 ) -> None:
     """Refuse to publish what a student would notice without the right authority."""
 
@@ -211,7 +222,11 @@ def _require_authority(
         return
     changes = student_changes(current[1:] if current else None, record, report)
     if changes:
-        raise ApprovalRequired(changes)
+        found = [*findings(record, report, by_id), *disagreements(record, report, reports_on_same_pages(conn, record, by_id))]
+        if found:
+            raise NotAssured(found)
+        if closed := closed_because(conn):
+            raise NotReleased(changes, closed)
 
 
 def _require_retained_content(

@@ -34,6 +34,9 @@ services:
       CHECK_EFFORT: ${CHECK_EFFORT:-}
       EXTRACT_COMMAND: ${EXTRACT_COMMAND:-}
       CHECK_COMMAND: ${CHECK_COMMAND:-}
+      VERIFY_MODEL: ${VERIFY_MODEL:-}
+      VERIFY_EFFORT: ${VERIFY_EFFORT:-}
+      DAILY_TOKEN_LIMIT: ${DAILY_TOKEN_LIMIT:-}
     depends_on:
       database:
         condition: service_healthy
@@ -43,8 +46,8 @@ services:
     restart: unless-stopped
     profiles: [monitoring]
     build: .
-    # Rechecks every published record when it is due; safe to start twice.
-    command: [python, -m, app.monitoring.worker, --loop]
+    # Finds, reads, verifies, publishes and rechecks without a person; safe to start twice.
+    command: [python, -m, app.autopilot]
     environment:
       DATABASE_URL: postgresql://scholarcheck:${POSTGRES_PASSWORD}@database/scholarcheck
       DEEPSEEK_API_KEY: ${DEEPSEEK_API_KEY:-}
@@ -55,6 +58,9 @@ services:
       CHECK_EFFORT: ${CHECK_EFFORT:-}
       EXTRACT_COMMAND: ${EXTRACT_COMMAND:-}
       CHECK_COMMAND: ${CHECK_COMMAND:-}
+      VERIFY_MODEL: ${VERIFY_MODEL:-}
+      VERIFY_EFFORT: ${VERIFY_EFFORT:-}
+      DAILY_TOKEN_LIMIT: ${DAILY_TOKEN_LIMIT:-}
     depends_on:
       database:
         condition: service_healthy
@@ -75,6 +81,9 @@ services:
       CHECK_EFFORT: ${CHECK_EFFORT:-}
       EXTRACT_COMMAND: ${EXTRACT_COMMAND:-}
       CHECK_COMMAND: ${CHECK_COMMAND:-}
+      VERIFY_MODEL: ${VERIFY_MODEL:-}
+      VERIFY_EFFORT: ${VERIFY_EFFORT:-}
+      DAILY_TOKEN_LIMIT: ${DAILY_TOKEN_LIMIT:-}
     depends_on:
       database:
         condition: service_healthy

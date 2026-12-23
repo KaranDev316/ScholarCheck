@@ -33,7 +33,7 @@ export interface Overview {
     next_run_at: string | null
   }
   manual_interventions: number
-  pending: { awaiting_approval: number; held: number; waiting_for_model: number; oldest_at: string | null }
+  pending: { ready: number; held: number; waiting_for_model: number; oldest_at: string | null }
   health: { scheduler_running: boolean; scheduler_seen_at: string | null; model_status: string; problems: string[] }
 }
 
@@ -43,7 +43,7 @@ export interface PendingRevision {
   name: string | null
   provider: string | null
   kind: 'new' | 'change'
-  status: 'awaiting_approval' | 'held' | 'detected'
+  status: 'ready' | 'held' | 'detected'
   changes: { field: string; before: string[]; after: string[] }[]
   changed_lines: string[]
   reasons: string[]

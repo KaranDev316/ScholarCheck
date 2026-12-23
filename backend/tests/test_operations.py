@@ -79,7 +79,7 @@ def conn(test_dsn):
 
 def approve(conn, name='example-award'):
     """What an operator does after reading the proposal."""
-    return approve_revision(conn, conn.execute("SELECT id FROM pending_revisions WHERE opportunity_id = %s AND status = 'awaiting_approval'", (name,)).fetchone()[0])
+    return approve_revision(conn, conn.execute("SELECT id FROM pending_revisions WHERE opportunity_id = %s AND status = 'ready'", (name,)).fetchone()[0])
 
 
 def ingest(conn, tmp_path, *, extractor=None, checker=supported_checker, fetch=None, now=None):
@@ -121,8 +121,8 @@ def test_the_shipped_register_is_valid_and_free_of_duplicates(conn):
 # --------------------------------------------------------------- processing
 def test_a_supported_candidate_waits_for_approval_then_is_published_and_scheduled(conn, tmp_path):
     register(conn, AWARD)
-    assert ingest(conn, tmp_path) == 'awaiting_approval'
-    assert row(conn, 'state, evidence_status') == ('awaiting_approval', 'sufficient')
+    assert ingest(conn, tmp_path) == 'ready'
+    assert row(conn, 'state, evidence_status') == ('ready', 'sufficient')
     assert conn.execute('SELECT count(*) FROM opportunities').fetchone()[0] == 0 and claim(conn, AWARD.id) is None
     assert approve(conn) == 1
     assert row(conn, 'state, source_status, evidence_status, attempts, lease_until') == ('published', 'accessible', 'sufficient', 1, None)
@@ -142,20 +142,20 @@ def test_an_unsupported_claim_is_repaired_from_the_source_then_checked_again(con
     register(conn, AWARD)
     verdicts = iter([doubting, supported_checker])
     extractor = Extractor()
-    assert ingest(conn, tmp_path, extractor=extractor, checker=lambda p: next(verdicts)(p)) == 'awaiting_approval'
+    assert ingest(conn, tmp_path, extractor=extractor, checker=lambda p: next(verdicts)(p)) == 'ready'
     assert any('The page does not say this' in p for p in extractor.calls[1]['problems'])
-    assert row(conn, 'first_extraction_ok, first_decision, outcome, model_retries', 'candidate_attempts', 'candidate_id') == (True, 'hold', 'awaiting_approval', 1)
+    assert row(conn, 'first_extraction_ok, first_decision, outcome, model_retries', 'candidate_attempts', 'candidate_id') == (True, 'hold', 'ready', 1)
 
 
-def test_a_claim_that_stays_unsupported_is_held_with_its_reason_and_not_retried(conn, tmp_path):
+def test_a_claim_that_stays_unsupported_is_held_with_its_reason_and_read_again_later(conn, tmp_path):
     register(conn, AWARD)
     assert ingest(conn, tmp_path, checker=doubting) == 'on_hold'
     state, category, reason, next_at = row(conn, 'state, failure_category, failure_reason, next_attempt_at')
-    assert (state, category, next_at) == ('on_hold', 'unsupported_claim', None) and 'The page does not say this' in reason
+    assert (state, category) == ('on_hold', 'unsupported_claim') and timedelta(days=6) < next_at - datetime.now(UTC) < timedelta(days=8) and 'The page does not say this' in reason
     assert conn.execute('SELECT count(*) FROM opportunities').fetchone()[0] == 0
     assert row(conn, 'proposal IS NOT NULL', 'candidate_attempts', 'candidate_id') == (True,)
     assert claim(conn) is None
-    assert retry_candidate(conn, AWARD.id) and ingest(conn, tmp_path) == 'awaiting_approval'
+    assert retry_candidate(conn, AWARD.id) and ingest(conn, tmp_path) == 'ready'
     assert conn.execute('SELECT trigger FROM candidate_attempts ORDER BY number').fetchall() == [('queue',), ('operator',)]
 
 
@@ -172,7 +172,7 @@ def test_a_page_that_does_not_name_the_award_is_held(conn, tmp_path):
     assert 'does not name' in row(conn, 'failure_reason')[0]
 
 
-def test_transient_failures_back_off_and_stop(conn, tmp_path):
+def test_transient_failures_back_off_then_wait_for_days(conn, tmp_path):
     register(conn, AWARD)
     def down(url):
         raise FetchFailed('timed out', kind='unavailable')
@@ -180,30 +180,33 @@ def test_transient_failures_back_off_and_stop(conn, tmp_path):
     for _ in range(MAX_AUTOMATIC_RETRIES + 1):
         assert ingest(conn, tmp_path, fetch=down, now=now) == 'failed'
         due = row(conn, 'next_attempt_at')[0]
-        if due is None:
-            break
         assert claim(conn, AWARD.id, now=due - timedelta(minutes=1)) is None
         waits.append(due - now)
         now = due
-    assert waits == [timedelta(hours=h) for h in (1, 2, 4, 8)]
-    assert row(conn, 'next_attempt_at, source_status') == (None, 'unavailable')
+    assert waits == [*(timedelta(hours=h) for h in (1, 2, 4, 8)), timedelta(days=7)]
+    assert row(conn, 'source_status') == ('unavailable',)
 
 
 @pytest.mark.parametrize('error,category,status', [
     (FetchFailed('gone', kind='not_found'), 'source_not_found', 'not_found'),
     (FetchRefused('robots'), 'source_refused', 'blocked')])
-def test_permanent_source_failures_wait_for_an_operator(conn, tmp_path, error, category, status):
+def test_lasting_source_failures_are_tried_again_after_days_not_hours(conn, tmp_path, error, category, status):
     register(conn, AWARD)
     def fail(url):
         raise error
-    assert ingest(conn, tmp_path, fetch=fail) == 'failed'
-    assert row(conn, 'failure_category, source_status, next_attempt_at') == (category, status, None)
+    now, waits = datetime.now(UTC), []
+    for _ in range(4):
+        assert ingest(conn, tmp_path, fetch=fail, now=now) == 'failed'
+        waits.append((row(conn, 'next_attempt_at')[0] - now).days)
+        now = row(conn, 'next_attempt_at')[0]
+    assert row(conn, 'failure_category, source_status') == (category, status) and waits == [7, 30, 90, 90]
 
 
-def test_running_out_of_credit_is_named_and_not_retried(conn, tmp_path):
+def test_running_out_of_credit_is_named_and_tried_again_the_same_day(conn, tmp_path):
     register(conn, AWARD)
     assert ingest(conn, tmp_path, extractor=Extractor(ModelQuotaExhausted('no credit'))) == 'failed'
-    assert row(conn, 'failure_category, next_attempt_at, source_status') == ('model_quota', None, 'accessible')
+    category, due, source = row(conn, 'failure_category, next_attempt_at, source_status')
+    assert (category, source) == ('model_quota', 'accessible') and due - datetime.now(UTC) < timedelta(hours=7)
 
 
 def test_a_source_can_be_checked_without_a_model(conn, tmp_path):
@@ -222,7 +225,7 @@ def test_a_source_can_be_checked_without_a_model(conn, tmp_path):
 @pytest.fixture
 def live(conn, tmp_path):
     register(conn, AWARD)
-    assert ingest(conn, tmp_path) == 'awaiting_approval' and approve(conn) == 1
+    assert ingest(conn, tmp_path) == 'ready' and approve(conn) == 1
     return conn
 
 
@@ -260,7 +263,7 @@ def test_a_supported_deadline_change_is_published_only_when_an_operator_approves
     body = BODY.replace('5 February 2027', '12 March 2027')
     assert recheck(live, tmp_path, body, extractor=Extractor(changed), checker=supported_checker) == 'held'
     assert published(live) == (1, 'source_checked', 'needs_recheck')
-    changes = row(live, 'changes', 'pending_revisions', 'status', 'awaiting_approval')[0]
+    changes = row(live, 'changes', 'pending_revisions', 'status', 'ready')[0]
     assert [c['field'] for c in changes] == ['deadlines'] and '12 March 2027' in changes[0]['after'][0]
     assert approve(live) == 2
     assert row(live, 'origin, action_id IS NOT NULL', 'revision_provenance', 'revision', 2) == ('operator_approved', True)
@@ -279,7 +282,7 @@ def test_an_unsupported_change_is_held_and_never_overwrites(live, tmp_path):
     assert held[0] and held[1]
 
 
-def test_the_same_held_change_stops_using_the_model_after_its_retries(live, tmp_path):
+def test_the_same_held_change_is_read_again_only_once_a_week(live, tmp_path):
     body, extractor = BODY.replace('$40,000', '$45,000'), Extractor()
     outcome = lambda: monitor(live, AWARD.id, fetch=lambda _: page(body), extractor=extractor, checker=doubting,
                               audit_root=tmp_path / 'm', now=datetime.now(UTC) + timedelta(days=len(extractor.calls) + 2 + seen))
@@ -288,7 +291,7 @@ def test_the_same_held_change_stops_using_the_model_after_its_retries(live, tmp_
         assert outcome() == 'held'
         counts.append(len(extractor.calls))
     assert counts[-1] == counts[2]
-    assert row(live, 'last_category', 'monitor_state', 'opportunity_id')[0] == 'awaiting_review'
+    assert row(live, 'last_category', 'monitor_state', 'opportunity_id')[0] == 'unresolved_change'
 
 
 @pytest.mark.parametrize('kind', ['unavailable', 'not_found', 'blocked'])
@@ -329,7 +332,7 @@ def test_a_change_found_without_the_model_is_kept_and_read_when_it_returns(live,
     assert row(live, 'held_attempts, failures', 'monitor_state', 'opportunity_id') == (0, 0)
     assert monitor(live, AWARD.id, fetch=lambda _: page(CHANGED), extractor=Extractor(CHANGED_DRAFT), checker=supported_checker,
                    audit_root=tmp_path / 'm', now=now + timedelta(days=20)) == 'held'
-    assert row(live, 'last_category', 'monitor_state', 'opportunity_id')[0] == 'awaiting_approval' and approve(live) == 2
+    assert row(live, 'last_category', 'monitor_state', 'opportunity_id')[0] == 'ready' and approve(live) == 2
 
 
 def test_a_waiting_change_is_neither_lost_nor_processed_twice(live, tmp_path):
@@ -348,7 +351,7 @@ def test_a_rejected_change_is_not_proposed_again_until_the_page_changes(live, tm
     check = lambda days, body: monitor(live, AWARD.id, fetch=lambda _: page(body), extractor=extractor, checker=supported_checker,
                                        audit_root=tmp_path / 'm', now=datetime.now(UTC) + timedelta(days=days))
     assert check(2, CHANGED) == 'held'
-    waiting = live.execute("SELECT id FROM pending_revisions WHERE status = 'awaiting_approval'").fetchone()[0]
+    waiting = live.execute("SELECT id FROM pending_revisions WHERE status = 'ready'").fetchone()[0]
     with pytest.raises(DecisionRefused):
         reject_revision(live, waiting, ' ')
     reject_revision(live, waiting, 'This date belongs to another award.')
@@ -362,24 +365,24 @@ def test_a_rejected_change_is_not_proposed_again_until_the_page_changes(live, tm
 
 def test_an_approval_cannot_pass_what_the_evidence_rules_refuse(live, tmp_path):
     assert recheck(live, tmp_path, CHANGED, extractor=Extractor(CHANGED_DRAFT), checker=supported_checker) == 'held'
-    live.execute("UPDATE pending_revisions SET record = jsonb_set(record, '{summary}', '\"Everyone gets $90,000.\"') WHERE status = 'awaiting_approval'")
+    live.execute("UPDATE pending_revisions SET record = jsonb_set(record, '{summary}', '\"Everyone gets $90,000.\"') WHERE status = 'ready'")
     with pytest.raises(DecisionRefused, match='evidence rules refuse'):
         approve(live)
     assert published(live)[0] == 1 and live.execute("SELECT count(*) FROM operator_actions WHERE action = 'approve_revision'").fetchone()[0] == 1
-    assert row(live, 'status', 'pending_revisions', 'kind', 'change')[0] == 'awaiting_approval'
+    assert row(live, 'status', 'pending_revisions', 'kind', 'change')[0] == 'ready'
 
 
 def test_no_caller_can_publish_a_new_record_without_a_recorded_approval(conn, tmp_path):
     from uuid import uuid4
     from app.domain.models import Opportunity
-    from app.publication.approval import ApprovalRequired, Authority
+    from app.publication.approval import NotReleased, Authority
     from app.publication.contracts import ValidationReport
     from app.publication.store import publish, read_snapshot
     register(conn, AWARD)
     ingest(conn, tmp_path)
     record, report, ids = conn.execute('SELECT record, report, snapshot_ids FROM pending_revisions').fetchone()
     parts = Opportunity.model_validate(record), ValidationReport.model_validate(report), [read_snapshot(conn, i) for i in ids]
-    with pytest.raises(ApprovalRequired):
+    with pytest.raises(NotReleased):
         publish(conn, *parts)
     for claimed in (Authority('operator_approved'), Authority('operator_approved', uuid4()), Authority('rules_revalidated')):
         with pytest.raises(ValueError):
@@ -410,13 +413,13 @@ def test_newer_rules_never_push_a_waiting_proposal_aside(live, tmp_path, monkeyp
     changed = draft(rounds=[{**draft()['rounds'][0], 'deadline': stated('12 March 2027', 3)}])
     body = BODY.replace('5 February 2027', '12 March 2027')
     assert recheck(live, tmp_path, body, extractor=Extractor(changed), checker=supported_checker) == 'held'
-    waiting = row(live, 'id', 'pending_revisions', 'status', 'awaiting_approval')[0]
+    waiting = row(live, 'id', 'pending_revisions', 'status', 'ready')[0]
     live.execute("UPDATE pending_revisions SET report = jsonb_set(report, '{policy_version}', '\"s01.publication.6\"')")
     live.execute("UPDATE publication_state SET validation_policy_version = 's01.publication.6'")
     if refused:
         monkeypatch.setattr(gates, 'semantic_problems', lambda *_: ['the loan is conditional'])
     assert revalidate(live) == {} and published(live)[0] == 1
-    assert live.execute("SELECT id, status FROM pending_revisions WHERE status <> 'approved'").fetchall() == [(waiting, 'held' if refused else 'awaiting_approval')]
+    assert live.execute("SELECT id, status FROM pending_revisions WHERE status <> 'approved'").fetchall() == [(waiting, 'held' if refused else 'ready')]
     if not refused:
         assert approve(live) == 2
 
@@ -451,7 +454,7 @@ def test_an_operator_decides_through_the_api(live, client, tmp_path):
     recheck(live, tmp_path, CHANGED, extractor=Extractor(CHANGED_DRAFT), checker=supported_checker)
     assert client.get('/api/v1/operations/pending').status_code == 401
     item = client.get('/api/v1/operations/pending', headers=HEADERS).json()['pending'][0]
-    assert item['status'] == 'awaiting_approval' and item['sources'] == [URL]
+    assert item['status'] == 'ready' and item['sources'] == [URL]
     path = f"/api/v1/operations/pending/{item['id']}"
     assert client.post(path + '/approve').status_code == 401
     assert client.post(path + '/reject', headers=HEADERS, json={'note': ''}).status_code == 422
@@ -624,7 +627,7 @@ def test_loading_an_empty_catalogue_is_an_error_not_a_quiet_success(conn, tmp_pa
 def test_students_see_partial_support_and_a_tentative_date_in_the_providers_words(conn, tmp_path):
     from app.models.public import _derive_deadline, public_record
     register(conn, AWARD)
-    assert ingest(conn, tmp_path) == 'awaiting_approval' and approve(conn) == 1
+    assert ingest(conn, tmp_path) == 'ready' and approve(conn) == 1
     record, report = conn.execute('SELECT payload, report FROM opportunity_revisions').fetchone()
     from app.domain.models import Opportunity
     from app.publication.contracts import ValidationReport

@@ -4,13 +4,13 @@ import type { PendingRevision } from '../api/operations'
 import { displayUrl, formatDate } from '../data/format'
 
 const HEADINGS: Record<PendingRevision['status'], { title: string; help: string }> = {
-  awaiting_approval: {
-    title: 'Needs your approval',
-    help: 'The evidence checks passed. They have been wrong before, so compare each line with the official page.',
+  ready: {
+    title: 'Verified, published automatically when the release opens',
+    help: 'Nothing is needed from you. You may compare it with the official page and publish or reject it now.',
   },
   held: {
-    title: 'Held by the evidence checks',
-    help: 'This cannot be approved. Recheck the record, or reject it to keep the published version.',
+    title: 'Held by the checks',
+    help: 'The page does not support it yet. It is read again automatically; what is published stays.',
   },
   detected: {
     title: 'Page changed, not read yet',
@@ -86,7 +86,7 @@ function PendingItem({ item, busy, onApprove, onReject }: Omit<Props, 'items'> &
           </ul>
         </details>
       )}
-      {item.status === 'awaiting_approval' && (
+      {item.status === 'ready' && (
         <div className="ops-decide">
           <label>
             <input type="checkbox" checked={compared} onChange={(event) => setCompared(event.target.checked)} /> I compared

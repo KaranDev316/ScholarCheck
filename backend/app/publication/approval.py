@@ -1,10 +1,9 @@
-"""Who may make a checked revision public, and what waits for a person.
+"""On what basis a checked revision becomes public, and what waits.
 
-Passing the evidence gate shows that a page supports a record; it has been wrong
-before. Until automatic publication is shown to be reliable, a new scholarship
-and any change a student would see also need an operator's approval. Approval is
-a second lock, never a way round the first: ``store.publish`` runs the gate on
-an approved revision too.
+The system decides by itself: the evidence gate, the independent reading and a
+passed reliability evaluation (``release.py``) stand behind an ``automatic``
+revision. An operator can still release or reject one proposal, but nothing waits
+for that. No origin is a way round the gate: ``store.publish`` runs it for all.
 """
 
 from collections.abc import Iterable, Mapping
@@ -19,7 +18,7 @@ from app.domain.models import Opportunity
 from app.models.public import public_record
 from app.publication.contracts import ValidationReport
 
-OPEN = ('detected', 'awaiting_approval', 'held')
+OPEN = ('detected', 'ready', 'held')
 
 
 @dataclass(frozen=True)
@@ -36,12 +35,12 @@ IMPORTED = Authority('imported', note='Loaded from the checked record files.')
 REVALIDATED = Authority('rules_revalidated', note='Saved evidence checked again under newer rules; no new model answer.')
 
 
-class ApprovalRequired(Exception):
-    """The gate passed, but a person has to approve what a student would see."""
+class NotReleased(Exception):
+    """Every check passed, but the automatic release is closed. The proposal is kept until it opens."""
 
-    def __init__(self, changes: list[dict]) -> None:
-        self.changes = changes
-        super().__init__('operator approval required: ' + ', '.join(dict.fromkeys(c['field'] for c in changes)))
+    def __init__(self, changes: list[dict], waiting_for: str = 'reliability_evaluation') -> None:
+        self.changes, self.waiting_for = changes, waiting_for
+        super().__init__(f'verified, waiting for {waiting_for}: ' + ', '.join(dict.fromkeys(c['field'] for c in changes)))
 
 
 def _view(record: Opportunity, report: ValidationReport) -> dict[str, list[str]]:
@@ -109,5 +108,5 @@ def save_pending(conn, opportunity_id: str, *, kind: str, status: str, base_revi
         return identifier
 
 
-__all__ = ['AUTOMATIC', 'ApprovalRequired', 'Authority', 'IMPORTED', 'OPEN', 'REVALIDATED', 'close_pending', 'current_revision',
+__all__ = ['AUTOMATIC', 'NotReleased', 'Authority', 'IMPORTED', 'OPEN', 'REVALIDATED', 'close_pending', 'current_revision',
            'save_pending', 'student_changes']

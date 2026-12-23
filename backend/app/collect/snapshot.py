@@ -37,6 +37,8 @@ from urllib.parse import urljoin, urlsplit
 from pydantic import Field, HttpUrl
 
 from app.collect.extract import PARSER_V3, PARSER_VERSIONS, extract_text
+from app.collect.links import MAX_LINKS, PageLink, page_links, score
+from app.collect.pdf import PARSER_PDF, PDF_TYPE, UnreadablePdf, pdf_text
 from app.collect.robots import RobotsRules
 from app.collect.safety import HostPacer, UnsafeAddress, check_url, safe_opener
 from app.domain.models import DomainModel
@@ -124,6 +126,10 @@ class Fetched:
         return any(kind in self.content_type for kind in HTML_TYPES)
 
     @property
+    def is_pdf(self) -> bool:
+        return PDF_TYPE in self.content_type
+
+    @property
     def is_redirect(self) -> bool:
         return self.location is not None
 
@@ -157,6 +163,7 @@ class SnapshotProvenance(DomainModel):
     robots_url: HttpUrl
     robots_allowed: bool
     robots_detail: str = Field(min_length=1)
+    links: tuple[PageLink, ...] = Field(default=(), description='Links on the page that may answer what it leaves out.')
 
 
 class SnapshotArtifact(DomainModel):
@@ -184,12 +191,18 @@ def snapshot_from(fetched: Fetched, parser_version: str = PARSER_VERSION) -> Sou
 
     if fetched.is_redirect:
         raise FetchFailed(f"{fetched.request_url} redirects to {fetched.location}")
-    if not fetched.is_html:
-        raise FetchFailed(f"{fetched.content_type} is not an HTML page")
+    if not fetched.is_html and not fetched.is_pdf:
+        raise FetchFailed(f"{fetched.content_type} is neither an HTML page nor a PDF")
     if fetched.status >= 400:
         raise FetchFailed(f"the source answered {fetched.status}")
 
-    body = extract_text(fetched.text(), parser_version)
+    if fetched.is_pdf:
+        try:
+            body, parser_version = pdf_text(fetched.payload), PARSER_PDF
+        except UnreadablePdf as error:
+            raise FetchFailed(f"{fetched.url}: {error}") from error
+    else:
+        body = extract_text(fetched.text(), parser_version)
     if len(body) < 200:
         raise FetchFailed(
             f"only {len(body)} characters of page text were readable; "
@@ -370,10 +383,11 @@ def collect(
             raw_sha256=fetched.raw_sha256,
             raw_bytes=len(fetched.payload),
             user_agent=user_agent,
-            parser_version=parser_version,
+            parser_version=snapshot.parser_version,
             robots_url=decision.robots_url,
             robots_allowed=decision.allowed,
             robots_detail=decision.detail,
+            links=sorted(page_links(fetched.text(), fetched.url), key=lambda x: -score(x.text, str(x.url)))[:MAX_LINKS] if fetched.is_html else (),
         ),
     )
 

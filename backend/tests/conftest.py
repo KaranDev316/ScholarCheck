@@ -35,6 +35,26 @@ from app.storage.opportunities import create_schema
 RETRIEVED_AT = datetime(2026, 10, 20, 9, 0, tzinfo=UTC)
 
 
+@pytest.fixture(autouse=True)
+def closed_release(monkeypatch, tmp_path):
+    """Tests start with a closed release, whatever the repository's evaluation says."""
+
+    from app.publication import release
+    monkeypatch.setattr(release, "RESULT", tmp_path / "no-evaluation.json")
+
+
+@pytest.fixture
+def released(closed_release, monkeypatch, tmp_path):
+    """The reliability evaluation has passed with the current rules."""
+
+    import json
+
+    from app.publication import release
+    path = tmp_path / "evaluation.json"
+    path.write_text(json.dumps({"rules": release.rules(), "unseen": True, "sources": 25, "published": 21, "accurate": 21, "critical_errors": 0}))
+    monkeypatch.setattr(release, "RESULT", path)
+
+
 @pytest.fixture
 def settings() -> Settings:
     """Deterministic settings so tests never read the real environment."""

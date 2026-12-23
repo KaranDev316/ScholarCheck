@@ -169,14 +169,14 @@ def _month_passed(shown: PublicRound, today: date) -> bool:
     return bool(years and months) and (int(max(years)), max(months)) < (today.year, today.month)
 
 
-def _status(record, rounds: list[PublicRound], excerpts: dict[str, str], source_state: str) -> ApplicationStatus:
+def _status(record, rounds: list[PublicRound], excerpts: dict[str, str], dates_doubtful: bool) -> ApplicationStatus:
     """Open, closed or not known, from what the pages print and today's date."""
 
     own = [r for r in rounds if not r.later_step]
     today = meaning.today()
     if meaning.DISCONTINUED.search(record.summary):
         return ApplicationStatus(state='discontinued', note='The official page says that this award is no longer offered.')
-    if source_state == 'changed':
+    if dates_doubtful:
         return ApplicationStatus(state='unconfirmed', note='The official page changed since our last full check. Confirm the dates there.')
     live = [r for r in own if r.status != 'Closed' and not (meaning.SAYS_CLOSED.search(excerpts.get(r.id, '')) and len(own) == 1)]
     ahead = sorted((date.fromisoformat(r.closes_on), r) for r in live if r.closes_on and date.fromisoformat(r.closes_on) >= today) \
@@ -207,9 +207,9 @@ def _status(record, rounds: list[PublicRound], excerpts: dict[str, str], source_
     return ApplicationStatus(state='unconfirmed', note='The official page does not settle whether applications are open. Confirm with the provider.')
 
 
-def _derive_deadline(record, rounds: list[PublicRound], source_state: str = 'matches') -> PublicDeadline:
+def _derive_deadline(record, rounds: list[PublicRound], dates_doubtful: bool = False) -> PublicDeadline:
     source_url = str(record.links.requirements_url)
-    if source_state == 'changed':
+    if dates_doubtful:
         # Keep what was last confirmed, but never as a date to rely on.
         known = [r.date_as_published for r in rounds if not r.later_step and r.closes_on]
         return PublicDeadline(type='unknown', source_url=source_url, note=(
@@ -270,7 +270,12 @@ def _current(rounds: list[PublicRound]) -> list[PublicRound]:
     return kept or rounds
 
 
-def public_record(record, report, checked_at, source_state='matches'):
+def public_record(record, report, checked_at, source_state='matches', uncertain=None):
+    """What a student may see. ``uncertain`` names the facts whose line left a changed page;
+    None with a changed page means that nobody knows which, so every date is doubtful."""
+
+    dates_doubtful = source_state == 'changed' and (uncertain is None or any(x.startswith('round:') for x in uncertain))
+    uncertain = frozenset(uncertain or ()) if source_state == 'changed' else frozenset()
     facts = report.facts
     def value(key):
         fact = facts.find(key)
@@ -282,7 +287,7 @@ def public_record(record, report, checked_at, source_state='matches'):
     words = ' '.join([record.summary, *(meaning.benefit_text(c) for c in record.funding_components)])
     coverage, varies, limited = {}, False, False
     for field, expected, kind in [('tuition', 'full tuition', 'tuition'), ('living_costs', 'living costs', 'living_support'), ('flights', 'flights', 'travel')]:
-        covered = {c.id for c in record.funding_components if value(f'component:{c.id}.coverage') == expected}
+        covered = {c.id for c in record.funding_components if f'component:{c.id}' not in uncertain and value(f'component:{c.id}.coverage') == expected}
         state, detail, changes, short = meaning.cover(record.funding_components, kind, covered, words)
         coverage[field] = Coverage(state=state, detail=plain(detail))
         varies = varies or changes
@@ -315,8 +320,8 @@ def public_record(record, report, checked_at, source_state='matches'):
     main = [c for i, c in enumerate(components) if c.amount and not any(
         earlier.label == c.label and not earlier.amount for earlier in components[:i])]
     headline = next((Headline(component=c.label, amount=c.amount, currency=c.currency, basis=c.basis or '') for c in main), None)
-    deadline_info = _derive_deadline(record, rounds, source_state)
-    status = _status(record, rounds, {r.id: excerpt(f'round:{r.id}.deadline') or excerpt(f'round:{r.id}.label') for r in record.rounds}, source_state)
+    deadline_info = _derive_deadline(record, rounds, dates_doubtful)
+    status = _status(record, rounds, {r.id: excerpt(f'round:{r.id}.deadline') or excerpt(f'round:{r.id}.label') for r in record.rounds}, dates_doubtful)
     country, countries = _countries(record.destinations)
     return PublicOpportunity(id=record.id, title=record.scheme_name, provider=record.funder,
         country=country, countries=countries,

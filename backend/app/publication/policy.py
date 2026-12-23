@@ -132,6 +132,20 @@ APPROVED_SOURCE_HOSTS: tuple[str, ...] = (
 )
 
 
+# Second-level domains that a country keeps for its public bodies and accredited
+# universities. A page there is an official source without anyone adding its host.
+# Only domains with a closed registration are listed: "go.co" is open to anyone.
+_RESERVED = {
+    'gov': 'uk au sg in za br cn tr pl ng ph my vn pk bd lk eg sa ae qa hk tw il ie it pt gr cz hu ro bg rs lt ua ge az am kz gh rw zm zw mw na et jm tt cy mt co',
+    'gob': 'mx ar pe cl ec es gt sv hn pa do ve bo py uy', 'gouv': 'fr sn ci bj tg cm', 'govt': 'nz', 'go': 'jp kr th id ke tz ug',
+    'ac': 'uk jp kr th nz za at be cn il in id ke tz ug rw lk', 'edu': 'au sg hk my cn tw in pk bd ng gh tr mx ar pe co ec br uy vn ph lb jo eg sa qa pl',
+}
+PUBLIC_BODIES = ('gov', 'edu', 'gc.ca', 'europa.eu', 'admin.ch', *(f'{name}.{country}' for name, countries in _RESERVED.items() for country in countries.split()))
+# Hosts somebody confirmed for a provider. On any other official host the page itself has to name the provider.
+CONFIRMED_HOSTS = APPROVED_SOURCE_HOSTS
+APPROVED_SOURCE_HOSTS = tuple(dict.fromkeys([*APPROVED_SOURCE_HOSTS, *PUBLIC_BODIES]))
+
+
 def source_host(url: HttpUrl | str) -> str:
     """The lower-case host of a source URL, without a trailing dot."""
 

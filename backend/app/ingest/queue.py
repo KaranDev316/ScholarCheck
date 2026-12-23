@@ -5,13 +5,15 @@ A candidate is one award on one official page. It moves
 ``published``, ``on_hold`` (read, but the evidence does not support a record) or
 ``failed`` (could not be read or processed). Each step is committed as it
 happens and every attempt keeps its outcome, reasons and proposal, so nothing
-disappears silently.
+disappears silently. ``ready`` is a verified record that waits for the automatic
+release to open (``publication/release.py``).
 
 Workers claim rows with ``FOR UPDATE SKIP LOCKED`` and a lease, so two workers
-never process one candidate and a crashed one is picked up again. Only faults
-that may pass are retried automatically, with backoff and a limit. A hold waits
-for a changed source or an operator: asking again until a model agrees would
-turn the gate into a lottery.
+never process one candidate and a crashed one is picked up again. Nothing waits
+for a person. A fault that may pass is retried within hours; everything else is
+read again after days, then months (``LATER``). A page that has not changed since
+the rules refused it is not sent to a model again: asking until a model agrees
+would turn the gate into a lottery.
 """
 
 from __future__ import annotations
@@ -29,26 +31,33 @@ from uuid import uuid4
 import psycopg
 from psycopg.types.json import Jsonb
 
+from app.collect.links import rank_links
 from app.collect.safety import UnsafeAddress, check_url
 from app.collect.snapshot import (
     FetchFailed, FetchRefused, SnapshotExists, collect, write_artifact,
 )
 from app.domain.models import VARIES
 from app.models.public import COUNTRIES
-from app.publication.approval import ApprovalRequired, close_pending, current_revision, save_pending
+from app.publication.approval import NotReleased, close_pending, current_revision, save_pending
+from app.publication.assurance import SOURCE_CODES, code_of
 from app.publication.contracts import DecisionType
 from app.publication.draft import DraftRefused
 from app.publication.model_pass import ModelNotConfigured, ModelQuotaExhausted, ModelUnavailable
 from app.publication.pipeline import validate
 from app.publication.policy import APPROVED_SOURCE_HOSTS, is_approved_source
+from app.publication.release import rules
 from app.publication.self_check import SelfCorrecting, describe
-from app.publication.store import SnapshotConflict, publish, read_snapshot, store_snapshot
+from app.publication.store import NotAssured, SnapshotConflict, publish, read_snapshot, store_snapshot
 
 log = logging.getLogger('scholarcheck.ingest')
 
 LEASE = timedelta(minutes=30)
 MAX_AUTOMATIC_RETRIES = 4
 TRANSIENT = frozenset({'source_unavailable', 'source_rate_limited', 'model_unavailable'})
+# When a held or blocked candidate is read again: pages change, sites come back.
+LATER = tuple(timedelta(days=d) for d in (7, 30, 90))
+SOON = {'model_quota': timedelta(hours=6), 'model_not_configured': timedelta(hours=6), 'internal': timedelta(hours=24)}
+NEVER = frozenset({'out_of_scope'})
 SOURCE_STATUS = {'source_not_found': 'not_found', 'source_blocked': 'blocked', 'source_refused': 'blocked',
                  'source_unavailable': 'unavailable', 'source_rate_limited': 'unavailable',
                  'source_unreadable': 'unreadable'}
@@ -168,7 +177,7 @@ def claim(conn: psycopg.Connection, candidate_id: str | None = None, *, now: dat
                WHERE (%(id)s::text IS NULL OR id = %(id)s)
                  AND (lease_until IS NULL OR lease_until < %(now)s)
                  AND (state IN ('queued','fetched','extracted','validating')
-                      OR (state = 'failed' AND next_attempt_at IS NOT NULL))
+                      OR (state IN ('failed','on_hold') AND next_attempt_at IS NOT NULL))
                  AND (next_attempt_at IS NULL OR next_attempt_at <= %(now)s)
                ORDER BY created_at, id FOR UPDATE SKIP LOCKED LIMIT 1''',
             {'id': candidate_id, 'now': now}).fetchone()
@@ -181,7 +190,7 @@ def claim(conn: psycopg.Connection, candidate_id: str | None = None, *, now: dat
 
 
 def requeue(conn: psycopg.Connection, candidate_id: str) -> bool:
-    """An operator's explicit retry of a candidate that is held or failed."""
+    """Put a held or failed candidate back in the queue now."""
 
     with conn.transaction():
         row = conn.execute(
@@ -212,6 +221,11 @@ def classify(error: BaseException) -> str:
 
 
 def hold_category(reasons: list[str]) -> str:
+    codes = {code_of(r) for r in reasons} - {None}
+    if 'not_a_degree' in codes:
+        return 'out_of_scope'
+    if codes:
+        return 'incomplete_source' if codes <= SOURCE_CODES else 'second_reading' if any(c.startswith('second_') for c in codes) else 'assurance'
     text = ' '.join(reasons)
     if 'open review finding' in text:
         return 'review_finding'
@@ -222,6 +236,24 @@ def hold_category(reasons: list[str]) -> str:
     if 'evidence check returned' in text:
         return 'unsupported_claim'
     return 'gate_rule'
+
+
+def later(category: str | None, deferrals: int) -> timedelta | None:
+    """How long to wait before a candidate that ended without a record is tried again."""
+
+    if category in NEVER:
+        return None
+    return SOON.get(category) or LATER[min(deferrals, len(LATER) - 1)]
+
+
+def defer(conn: psycopg.Connection, candidate_id: str, reasons: list[str]) -> None:
+    """Hold a candidate whose verified proposal no longer passes. The page may hold the
+    answer, so the first new reading is due at once."""
+
+    category = hold_category(reasons)
+    conn.execute("""UPDATE candidates SET state = 'on_hold', evidence_status = 'insufficient', failure_category = %s, failure_reason = %s,
+                    next_attempt_at = CASE WHEN %s THEN NULL ELSE now() END, updated_at = now() WHERE id = %s AND state = 'ready'""",
+                 (category, '; '.join(reasons)[:2000], category in NEVER, candidate_id))
 
 
 def retained(conn: psycopg.Connection, snapshot):
@@ -274,6 +306,46 @@ def check_source(conn: psycopg.Connection, candidate: Candidate, *, fetch=None,
     return status, problem
 
 
+class SamePageRefused(Exception):
+    """The pages and the rules are those of the last refusal, so its reasons still stand."""
+
+    def __init__(self, category: str, reasons: list[str]) -> None:
+        self.category, self.reasons = category, reasons
+        super().__init__(category)
+
+
+def _refused_before(conn, candidate_id: str, snapshots) -> tuple[str, list[str]] | None:
+    row = conn.execute("""SELECT outcome, category, reasons, snapshot_ids, rules FROM candidate_attempts
+                          WHERE candidate_id = %s ORDER BY number DESC LIMIT 1""", (candidate_id,)).fetchone()
+    if row and row[0] == 'on_hold' and row[4] == rules() and {s.id for s in snapshots} <= set(row[3]):
+        return row[1], row[2]
+    return None
+
+
+def _supporting(candidate: Candidate, artifacts, fetch, audit_root: Path, conn) -> list:
+    """Up to two more official pages that the award's own page links to."""
+
+    held, found = {url_key(str(a.snapshot.url)) for a in artifacts}, []
+    links = {link.url: link for a in artifacts for link in a.provenance.links if url_key(str(link.url)) not in held}
+    for link in rank_links(links.values(), candidate.source_name):
+        if len(found) == 2:
+            break
+        try:
+            artifact = fetch(str(link.url))
+        except (FetchFailed, FetchRefused):
+            continue
+        # A page of the same site that never mentions the award may describe another one.
+        if page_names(candidate.source_name) not in page_names(artifact.snapshot.body):
+            continue
+        try:
+            write_artifact(artifact, audit_root / 'snapshots')
+        except SnapshotExists as exists:
+            if not exists.same_text:
+                continue
+        found.append(retained(conn, artifact.snapshot))
+    return found
+
+
 class _Progress:
     """An adapter wrapper that records how far a candidate has got."""
 
@@ -294,8 +366,8 @@ class _Progress:
 
 
 def process(conn: psycopg.Connection, candidate: Candidate, extractor, checker, *, fetch=None,
-            audit_root: Path = Path('var/ingest'), trigger: str = 'queue', now: datetime | None = None) -> str:
-    """Run one claimed candidate through to published, on hold or failed.
+            audit_root: Path = Path('var/ingest'), trigger: str = 'queue', now: datetime | None = None, reader=None) -> str:
+    """Run one claimed candidate through to published, ready, on hold or failed.
 
     ``conn`` must be in autocommit so each step is visible while work continues.
     """
@@ -308,7 +380,7 @@ def process(conn: psycopg.Connection, candidate: Candidate, extractor, checker, 
     number = conn.execute('SELECT coalesce(max(number), 0) + 1 FROM candidate_attempts WHERE candidate_id = %s',
                           (candidate.id,)).fetchone()[0]
     audit = audit_root / candidate.id / f'{number:03d}-{uuid4().hex[:8]}'
-    snapshots, outcome, category, reasons = [], 'failed', None, []
+    snapshots, artifacts, outcome, category, reasons = [], [], 'failed', None, []
     fetched = False
     try:
         for url in candidate.urls:
@@ -318,16 +390,27 @@ def process(conn: psycopg.Connection, candidate: Candidate, extractor, checker, 
             except SnapshotExists as exists:
                 if not exists.same_text:
                     raise
+            artifacts.append(artifact)
             snapshots.append(retained(conn, artifact.snapshot))
         fetched = True
         _state(conn, candidate.id, 'fetched', source_status='accessible')
         if not any(page_names(candidate.source_name) in page_names(s.body) for s in snapshots):
             raise DraftRefused([f'the page does not name {candidate.source_name!r}'])
-        retrying = SelfCorrecting(extractor, retries=1)
-        result = validate(
-            snapshots, retrying,
-            _Progress(checker, lambda: _state(conn, candidate.id, 'validating')), audit,
-            target=candidate.target, identity=candidate.identity, study_levels=list(candidate.study_levels), repairs=1)
+        if trigger == 'queue' and (known := _refused_before(conn, candidate.id, snapshots)):
+            raise SamePageRefused(*known)
+        def read(pages, folder):
+            return validate(
+                pages, SelfCorrecting(extractor, retries=1),
+                _Progress(checker, lambda: _state(conn, candidate.id, 'validating')), folder,
+                target=candidate.target, identity=candidate.identity, study_levels=list(candidate.study_levels), repairs=1, reader=reader)
+        result = read(snapshots, audit)
+        if any(code_of(r) in SOURCE_CODES for r in result[2].reasons):
+            # The page itself does not say enough. One look at the pages it links to, then decide.
+            more = _supporting(candidate, artifacts, fetch, audit_root, conn)
+            if more:
+                snapshots += more
+                audit = audit.with_name(audit.name + '-more')
+                result = read(snapshots, audit)
         record, report, decision = result[0].opportunity, result[1], result[2]
         _state(conn, candidate.id, 'extracted')
         if decision.decision is DecisionType.PUBLISH:
@@ -335,17 +418,22 @@ def process(conn: psycopg.Connection, candidate: Candidate, extractor, checker, 
                 publish(conn, record, report, snapshots)
                 outcome = 'published'
                 close_pending(conn, record.id, 'resolved')
-            except ApprovalRequired as needed:
+            except NotReleased as needed:
                 known = current_revision(conn, record.id)
-                save_pending(conn, record.id, kind='change' if known else 'new', status='awaiting_approval',
+                save_pending(conn, record.id, kind='change' if known else 'new', status='ready',
                              base_revision=known[0] if known else None, hashes={str(s.url): s.content_hash for s in snapshots},
                              record=record, report=report, snapshot_ids=[s.id for s in snapshots], changes=needed.changes,
-                             waiting_for='operator')
-                outcome, category = 'awaiting_approval', 'awaiting_approval'
-                reasons = ['The evidence checks passed. An operator has to approve it before students can see it.']
+                             waiting_for=needed.waiting_for)
+                outcome, category = 'ready', 'ready'
+                reasons = [f'Every check passed. It is published automatically when the release opens ({needed.waiting_for}).']
+            except NotAssured as refused:
+                outcome, reasons = 'on_hold', refused.reasons
+                category = hold_category(reasons)
         else:
             outcome, reasons = 'on_hold', list(decision.reasons)
             category = hold_category(reasons)
+    except SamePageRefused as same:
+        outcome, category, reasons = 'on_hold', same.category, same.reasons
     except Exception as error:
         category = classify(error)
         reasons = list(getattr(error, 'problems', None) or [describe(error)])
@@ -355,25 +443,31 @@ def process(conn: psycopg.Connection, candidate: Candidate, extractor, checker, 
             log.exception('candidate %s failed', candidate.id)
 
     measures = attempt_measures(audit)
-    retry_at, retries = None, conn.execute('SELECT retries FROM candidates WHERE id = %s', (candidate.id,)).fetchone()[0]
+    retry_at = None
+    retries, deferrals = conn.execute('SELECT retries, deferrals FROM candidates WHERE id = %s', (candidate.id,)).fetchone()
     if outcome == 'failed' and category in TRANSIENT and retries < MAX_AUTOMATIC_RETRIES:
         retries += 1
         retry_at = started + timedelta(hours=min(24, 2 ** (retries - 1)))
+    elif outcome in ('failed', 'on_hold'):
+        if wait := later(category, deferrals):
+            retry_at, deferrals = started + wait, deferrals + (category not in SOON)
+    else:
+        retries = deferrals = 0
     with conn.transaction():
         conn.execute(
             '''INSERT INTO candidate_attempts (id, candidate_id, number, trigger, started_at, seconds, fetched,
                    first_extraction_ok, first_decision, model_retries, outcome, category, reasons, snapshot_ids,
-                   proposal, models, tokens, audit)
-               VALUES (%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s)''',
+                   proposal, models, tokens, audit, rules)
+               VALUES (%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s)''',
             (uuid4(), candidate.id, number, trigger, started, round((datetime.now(UTC) - clock).total_seconds(), 1),
              fetched, measures['first_extraction_ok'], measures['first_decision'], measures['model_retries'], outcome,
              category, Jsonb(reasons), Jsonb([s.id for s in snapshots]),
              Jsonb(measures['proposal']) if measures['proposal'] else None,
              Jsonb({'extract': getattr(extractor, 'model', None), 'check': getattr(checker, 'model', None)}),
-             measures['tokens'], str(audit)))
-        _state(conn, candidate.id, outcome, attempts=number, retries=retries, next_attempt_at=retry_at, lease_until=None, next_trigger='queue',
+             measures['tokens'], str(audit), rules()))
+        _state(conn, candidate.id, outcome, attempts=number, retries=retries, deferrals=deferrals, next_attempt_at=retry_at, lease_until=None, next_trigger='queue',
                failure_category=category, failure_reason='; '.join(reasons)[:2000] or None,
-               evidence_status={'published': 'sufficient', 'awaiting_approval': 'sufficient', 'on_hold': 'insufficient'}.get(outcome, 'unknown'),
+               evidence_status={'published': 'sufficient', 'ready': 'sufficient', 'on_hold': 'insufficient'}.get(outcome, 'unknown'),
                source_status='accessible' if fetched else SOURCE_STATUS.get(category, 'unknown'))
     log.info('candidate=%s attempt=%s outcome=%s category=%s', candidate.id, number, outcome, category)
     return outcome
@@ -400,5 +494,5 @@ def attempt_measures(audit: Path) -> dict:
             'tokens': (usage.get('totals') or {}).get('total_tokens')}
 
 
-__all__ = ['Candidate', 'DuplicateCandidate', 'check_source', 'claim', 'classify', 'hold_category', 'load_candidates',
+__all__ = ['Candidate', 'DuplicateCandidate', 'check_source', 'claim', 'classify', 'defer', 'hold_category', 'load_candidates',
            'process', 'register', 'requeue', 'retained', 'text_key', 'url_key']

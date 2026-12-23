@@ -116,7 +116,7 @@ def candidates(request: Request):
             return {'candidates': rows(conn, """
                 SELECT id, name, provider, country, official_url, study_levels, state, source_status, evidence_status,
                        failure_category, failure_reason, attempts, retries, last_attempt_at, next_attempt_at
-                FROM candidates ORDER BY array_position(ARRAY['awaiting_approval','failed','on_hold','validating','extracted','fetched','queued',
+                FROM candidates ORDER BY array_position(ARRAY['ready','failed','on_hold','validating','extracted','fetched','queued',
                     'discovered','published'], state), id""")}
     except psycopg.Error as exc:
         raise unavailable(exc) from exc
@@ -142,8 +142,8 @@ PENDING = """SELECT q.id, q.opportunity_id, coalesce(q.record->>'scheme_name', o
                     q.changed_lines, q.reasons, q.created_at, q.updated_at,
                     coalesce((SELECT jsonb_agg(DISTINCT s.url) FROM source_snapshots s WHERE q.snapshot_ids ? s.id), '[]') AS sources
              FROM pending_revisions q LEFT JOIN opportunities o ON o.id = q.opportunity_id
-             WHERE q.status IN ('awaiting_approval','held','detected')
-             ORDER BY array_position(ARRAY['awaiting_approval','held','detected'], q.status), q.created_at LIMIT 200"""
+             WHERE q.status IN ('ready','held','detected')
+             ORDER BY array_position(ARRAY['ready','held','detected'], q.status), q.created_at LIMIT 200"""
 
 
 @router.get('/pending')

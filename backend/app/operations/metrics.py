@@ -8,6 +8,7 @@ attempt: one that read the page and reached a decision about its content.
 from datetime import UTC, datetime, timedelta
 
 from app.monitoring.worker import STALE_AFTER
+from app.publication.release import paused, reliability
 
 INFRASTRUCTURE = ('source_unavailable', 'source_rate_limited', 'source_not_found', 'source_blocked', 'source_refused',
                   'source_unreadable', 'model_unavailable', 'model_quota', 'model_not_configured', 'internal')
@@ -54,7 +55,7 @@ def pipeline_metrics(conn, cohort: str | None = None, now: datetime | None = Non
         SELECT count(*),
                count(*) FILTER (WHERE c.source_status = 'accessible' OR EXISTS (SELECT 1 FROM candidate_attempts a WHERE a.candidate_id = c.id AND a.fetched)),
                count(*) FILTER (WHERE EXISTS (SELECT 1 FROM candidate_attempts a WHERE a.candidate_id = c.id AND a.proposal IS NOT NULL)),
-               count(*) FILTER (WHERE EXISTS (SELECT 1 FROM candidate_attempts a WHERE a.candidate_id = c.id AND a.outcome IN ('published', 'awaiting_approval')))
+               count(*) FILTER (WHERE EXISTS (SELECT 1 FROM candidate_attempts a WHERE a.candidate_id = c.id AND a.outcome IN ('published', 'ready')))
         FROM candidates c WHERE {mine}""")
     completed, first_extract, first_publish, after_retry, refused, retried = one(f"""
         WITH first AS (
@@ -63,7 +64,7 @@ def pipeline_metrics(conn, cohort: str | None = None, now: datetime | None = Non
             ORDER BY a.candidate_id, a.number)
         SELECT count(*), count(*) FILTER (WHERE first_extraction_ok),
                count(*) FILTER (WHERE first_extraction_ok AND first_decision = 'publish'),
-               count(*) FILTER (WHERE outcome IN ('published', 'awaiting_approval')),
+               count(*) FILTER (WHERE outcome IN ('published', 'ready')),
                count(*) FILTER (WHERE outcome = 'on_hold' AND category <> 'extraction'),
                count(*) FILTER (WHERE model_retries > 0) FROM first""")
     attempts, fetch_failures, seconds, tokens = one(f"""
@@ -88,8 +89,8 @@ def pipeline_metrics(conn, cohort: str | None = None, now: datetime | None = Non
     next_run = one("""SELECT min(m.next_run_at) FROM monitor_state m JOIN publication_state p USING (opportunity_id)
                       WHERE p.assurance = 'source_checked'""")[0]
     waiting = dict(conn.execute("""SELECT status, count(*) FROM pending_revisions
-                                   WHERE status IN ('detected','awaiting_approval','held') GROUP BY 1""").fetchall())
-    oldest = one("SELECT min(created_at) FROM pending_revisions WHERE status IN ('detected','awaiting_approval','held')")[0]
+                                   WHERE status IN ('detected','ready','held') GROUP BY 1""").fetchall())
+    oldest = one("SELECT min(created_at) FROM pending_revisions WHERE status IN ('detected','ready','held')")[0]
     origins = dict(conn.execute("""SELECT coalesce(v.origin, 'unrecorded'), count(*) FROM publication_state p
         LEFT JOIN revision_provenance v USING (opportunity_id, revision) WHERE p.assurance = 'source_checked' GROUP BY 1""").fetchall())
     actions = dict(conn.execute('SELECT action, count(*) FROM operator_actions GROUP BY 1').fetchall())
@@ -115,8 +116,9 @@ def pipeline_metrics(conn, cohort: str | None = None, now: datetime | None = Non
         'monitoring': {'runs': sum(runs.values()), 'outcomes': runs, 'successful_runs': _rate(good_runs, sum(runs.values())),
                        'last_run_at': last_run.isoformat() if last_run else None,
                        'next_run_at': next_run.isoformat() if next_run else None},
-        'pending': {'awaiting_approval': waiting.get('awaiting_approval', 0), 'held': waiting.get('held', 0),
+        'pending': {'ready': waiting.get('ready', 0), 'held': waiting.get('held', 0),
                     'waiting_for_model': waiting.get('detected', 0), 'oldest_at': oldest.isoformat() if oldest else None},
+        'release': dict(zip(('open', 'why'), reliability())) | {'paused': paused(conn)},
         'health': monitoring_health(conn, now, overdue, stale),
         'origins': origins, 'operator_actions': actions,
         'manual_interventions': interventions,

@@ -35,8 +35,12 @@ const CATEGORIES: Record<string, { label: string; action: string }> = {
   conflicting_source: { label: 'Source conflicts', action: 'Official pages disagree. Wait for the provider to correct them.' },
   review_finding: { label: 'Open review finding', action: 'Resolve the recorded finding first.' },
   gate_rule: { label: 'Publication rule', action: 'Read the reasons, then retry.' },
-  awaiting_review: { label: 'Waiting for you', action: 'Automatic retries are finished. Review the proposal, then recheck.' },
-  awaiting_approval: { label: 'Needs your approval', action: 'Read it under “Waiting for a decision”.' },
+  unresolved_change: { label: 'Change not resolved', action: 'Read again within a week, or as soon as the page changes.' },
+  ready: { label: 'Verified', action: 'Published automatically when the release opens.' },
+  incomplete_source: { label: 'Page says too little', action: 'Linked official pages were read too. Tried again later.' },
+  assurance: { label: 'Second check found a mistake', action: 'Read again automatically.' },
+  second_reading: { label: 'Two readings differ', action: 'Read again automatically.' },
+  out_of_scope: { label: 'Not a degree award', action: 'Left out of the catalogue.' },
   change_rejected: { label: 'Change rejected', action: 'Read again when the page changes. Recheck to reconsider now.' },
   operator_rejected: { label: 'Rejected by an operator', action: 'Retry to extract it again.' },
   rules_changed: { label: 'Needs full recheck', action: 'Checked under older rules. Recheck when the models are available.' },
@@ -47,7 +51,7 @@ const OUTCOMES: Record<string, { label: string; tone: string }> = {
   unchanged: { label: 'No change', tone: 'stated' },
   immaterial: { label: 'Minor page change', tone: 'stated' },
   published: { label: 'Published', tone: 'stated' },
-  awaiting_approval: { label: 'Needs approval', tone: 'deadline-closing-soon' },
+  ready: { label: 'Verified', tone: 'deadline-closing-soon' },
   held: { label: 'On hold', tone: 'deadline-closing-soon' },
   on_hold: { label: 'On hold', tone: 'deadline-closing-soon' },
   failed: { label: 'Failed', tone: 'conflict' },
@@ -369,8 +373,8 @@ export function OperationsPage() {
         <div>
           <h1>Operations</h1>
           <p className="muted">
-            What the pipeline did, what it could not do, and why. Retrying asks for a new attempt. Only your
-            approval makes a new scholarship or a changed detail public.
+            What the pipeline did, what it could not do, and why. Verified records are published
+            automatically; nothing here waits for you.
           </p>
         </div>
         {data && (
@@ -413,7 +417,7 @@ export function OperationsPage() {
           )}
 
           <section aria-labelledby="ops-pending">
-            <h2 id="ops-pending">Waiting for a decision</h2>
+            <h2 id="ops-pending">In progress</h2>
             <PendingRevisions
               items={data.pending}
               busy={busy}

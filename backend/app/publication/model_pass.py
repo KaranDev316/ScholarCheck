@@ -27,6 +27,7 @@ from app.publication.contracts import SourceSnapshot
 from app.publication.draft import (
     EXTRACT_INSTRUCTIONS, REPAIR_INSTRUCTIONS, Draft, DraftPatch, DraftRefused, apply_patch, compile_draft, source_view,
 )
+from app.publication.second_reading import READ_INSTRUCTIONS, Reading
 
 MAX_OUTPUT_TOKENS = 32_000
 MAX_RESPONSE_BYTES = 4_000_000
@@ -112,6 +113,8 @@ class ModelPass:
             return self._extract(payload, snapshots)
         if payload.get('task') == 'check':
             return self._check(payload, snapshots)
+        if payload.get('task') == 'read':
+            return self._read(payload, snapshots)
         raise ValueError('Unknown model task')
 
     def _extract(self, payload: dict, snapshots: list[SourceSnapshot]) -> dict:
@@ -163,6 +166,20 @@ class ModelPass:
                 instructions = CHECK_INSTRUCTIONS + (
                     '\nAn earlier answer was incomplete or did not follow the schema. Answer every claim_id and question_id '
                     'exactly once, with every field. The problem was: ' + _form_problem(error))
+        raise AssertionError('unreachable')
+
+    def _read(self, payload: dict, snapshots: list[SourceSnapshot]) -> dict:
+        # The record is never part of this request; that is what makes the reading independent.
+        award = payload['award']
+        body = {'award': {'name': award['scheme_name'], 'provider': award['funder'], 'exact_target': payload.get('target_award')},
+                'source': source_view(snapshots)}
+        for attempt in range(1, REPLY_ATTEMPTS + 1):
+            raw = self._call('scholarcheck_read', READ_INSTRUCTIONS, body, Reading.model_json_schema())
+            try:
+                return Reading.model_validate(raw).model_dump(mode='json')
+            except ValidationError:
+                if attempt == REPLY_ATTEMPTS:
+                    raise
         raise AssertionError('unreachable')
 
     def _call(self, name: str, instructions: str, body: dict, schema: dict) -> dict:

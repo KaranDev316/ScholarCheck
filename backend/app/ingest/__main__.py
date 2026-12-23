@@ -19,7 +19,7 @@ def work(dsn: str, only: str | None = None) -> list[tuple[str, str]]:
     done = []
     with psycopg.connect(dsn, autocommit=True) as conn:
         while (candidate := claim(conn, only)) is not None:
-            outcome = process(conn, candidate, configured_pass('EXTRACT'), configured_pass('CHECK'))
+            outcome = process(conn, candidate, configured_pass('EXTRACT'), configured_pass('CHECK'), reader=configured_pass('VERIFY'))
             print(f'{candidate.id}\t{outcome}', flush=True)
             done.append((candidate.id, outcome))
             if only:

@@ -275,7 +275,7 @@ CREATE TABLE IF NOT EXISTS pending_revisions (
  id uuid PRIMARY KEY,
  opportunity_id text NOT NULL,
  kind text NOT NULL CHECK (kind IN ('new','change')),
- status text NOT NULL CHECK (status IN ('detected','awaiting_approval','held','approved','rejected','superseded','resolved')),
+ status text NOT NULL CHECK (status IN ('detected','ready','held','approved','rejected','superseded','resolved')),
  base_revision integer,
  source_hashes jsonb NOT NULL DEFAULT '{}',
  changed_lines jsonb NOT NULL DEFAULT '[]',
@@ -289,10 +289,17 @@ CREATE TABLE IF NOT EXISTS pending_revisions (
  updated_at timestamptz NOT NULL DEFAULT now(),
  decided_at timestamptz,
  decision_note text,
- CHECK (status NOT IN ('awaiting_approval','approved') OR (record IS NOT NULL AND report IS NOT NULL))
+ CHECK (status NOT IN ('ready','approved') OR (record IS NOT NULL AND report IS NOT NULL))
 );
+-- "ready" was called awaiting_approval while a person released each record.
+ALTER TABLE pending_revisions DROP CONSTRAINT IF EXISTS pending_revisions_status_check, DROP CONSTRAINT IF EXISTS pending_revisions_check;
+UPDATE pending_revisions SET status = 'ready', waiting_for = 'reliability_evaluation' WHERE status = 'awaiting_approval';
+ALTER TABLE pending_revisions
+ ADD CONSTRAINT pending_revisions_status_check CHECK (status IN ('detected','ready','held','approved','rejected','superseded','resolved')),
+ ADD CONSTRAINT pending_revisions_check CHECK (status NOT IN ('ready','approved') OR (record IS NOT NULL AND report IS NOT NULL));
+DROP INDEX IF EXISTS pending_revisions_open;
 CREATE UNIQUE INDEX IF NOT EXISTS pending_revisions_open ON pending_revisions(opportunity_id)
- WHERE status IN ('detected','awaiting_approval','held');
+ WHERE status IN ('detected','ready','held');
 
 -- How each published revision came to be. Kept beside the immutable revision.
 CREATE TABLE IF NOT EXISTS revision_provenance (
@@ -316,11 +323,13 @@ CREATE TABLE IF NOT EXISTS worker_heartbeats (
 );
 
 ALTER TABLE candidates DROP CONSTRAINT IF EXISTS candidates_state_check;
+UPDATE candidates SET state = 'ready' WHERE state = 'awaiting_approval';
 ALTER TABLE candidates ADD CONSTRAINT candidates_state_check CHECK (state IN
- ('discovered','queued','fetched','extracted','validating','awaiting_approval','published','on_hold','failed'));
+ ('discovered','queued','fetched','extracted','validating','ready','published','on_hold','failed'));
 ALTER TABLE candidate_attempts DROP CONSTRAINT IF EXISTS candidate_attempts_outcome_check;
+UPDATE candidate_attempts SET outcome = 'ready' WHERE outcome = 'awaiting_approval';
 ALTER TABLE candidate_attempts ADD CONSTRAINT candidate_attempts_outcome_check
- CHECK (outcome IN ('published','awaiting_approval','on_hold','failed'));
+ CHECK (outcome IN ('published','ready','on_hold','failed'));
 ALTER TABLE operator_actions DROP CONSTRAINT IF EXISTS operator_actions_action_check;
 ALTER TABLE operator_actions ADD CONSTRAINT operator_actions_action_check
  CHECK (action IN ('retry_candidate','recheck_record','approve_revision','reject_revision'));
@@ -328,3 +337,29 @@ ALTER TABLE operator_actions ADD COLUMN IF NOT EXISTS detail jsonb NOT NULL DEFA
 ALTER TABLE revision_provenance DROP CONSTRAINT IF EXISTS revision_provenance_origin_check;
 ALTER TABLE revision_provenance ADD CONSTRAINT revision_provenance_origin_check CHECK (origin IN
  ('automatic','operator_approved','operator_assisted','rules_revalidated','imported','hand_authored'));
+
+-- What the platform needs to run without a person.
+-- A held candidate is read again later; nothing waits for an operator.
+ALTER TABLE candidates ADD COLUMN IF NOT EXISTS deferrals integer NOT NULL DEFAULT 0;
+UPDATE candidates SET next_attempt_at = now() + interval '7 days'
+ WHERE state IN ('on_hold','failed') AND next_attempt_at IS NULL AND failure_category IS DISTINCT FROM 'out_of_scope'
+   AND failure_category IS DISTINCT FROM 'operator_rejected';
+-- The rules an attempt was judged by: with the same page and rules, a new attempt needs no model.
+ALTER TABLE candidate_attempts ADD COLUMN IF NOT EXISTS rules text;
+ALTER TABLE monitor_runs ADD COLUMN IF NOT EXISTS tokens integer;
+-- Facts whose quoted line is gone from a changed page: not shown as confirmed until the change is read.
+ALTER TABLE monitor_state ADD COLUMN IF NOT EXISTS uncertain jsonb NOT NULL DEFAULT '[]';
+CREATE TABLE IF NOT EXISTS platform_settings (
+ name text PRIMARY KEY,
+ value jsonb NOT NULL,
+ updated_at timestamptz NOT NULL DEFAULT now()
+);
+-- Official pages that list awards, read on a schedule to find new ones.
+CREATE TABLE IF NOT EXISTS listing_state (
+ url text PRIMARY KEY,
+ next_run_at timestamptz NOT NULL DEFAULT now(),
+ last_run_at timestamptz,
+ last_hash text,
+ last_result text,
+ found integer NOT NULL DEFAULT 0
+);

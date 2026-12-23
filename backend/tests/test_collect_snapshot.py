@@ -149,7 +149,8 @@ def test_a_snapshot_records_the_page_it_came_from() -> None:
     ("kwargs", "reason"),
     [
         ({"status": 500}, "answered 500"),
-        ({"content_type": "application/pdf"}, "not an HTML page"),
+        ({"content_type": "application/msword"}, "neither an HTML page nor a PDF"),
+        ({"content_type": "application/pdf"}, "the PDF could not be read"),
         ({"html": "<html><body>too thin</body></html>"}, "cannot support a claim"),
     ],
 )

@@ -28,11 +28,11 @@ const OVERVIEW = {
   failures: [],
   monitoring: { runs: 21, successful_runs: rate(20, 21), last_run_at: null, next_run_at: null },
   manual_interventions: 2,
-  pending: { awaiting_approval: 1, held: 0, waiting_for_model: 1, oldest_at: null },
+  pending: { ready: 1, held: 0, waiting_for_model: 1, oldest_at: null },
   health: { scheduler_running: true, scheduler_seen_at: null, model_status: 'not_configured', problems: ['No model key is set for the scheduler.'] },
 }
 const PENDING = {
-  id: 'p1', opportunity_id: 'live-award', name: 'Live Award', provider: 'Example University', kind: 'change', status: 'awaiting_approval',
+  id: 'p1', opportunity_id: 'live-award', name: 'Live Award', provider: 'Example University', kind: 'change', status: 'ready',
   changes: [{ field: 'deadlines', before: ['Applications | 5 February 2027'], after: ['Applications | 12 March 2027'] }],
   changed_lines: ['+ Apply by 12 March 2027'], reasons: [], sources: ['https://example.org/award'], created_at: '2026-11-20T09:00:00Z',
 }
