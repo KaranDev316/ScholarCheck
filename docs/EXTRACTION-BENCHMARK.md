@@ -29,7 +29,7 @@ Cases: CGRS D, UdeM and Sydney (expected publish, with the hand-written B05
 references) and RMIT (expected hold). Four cases is too few for a stable rate;
 add retained pages as they are collected.
 
-## Baseline — 23 December 2026 (free, from saved outputs)
+## Historical data — rescored 23 December 2026 (free, from saved outputs)
 
 Seven saved live GPT-4.1 extractions of CGRS D (19 November 2026) were rescored
 against the snapshots each run used, and the two B05 live attempts (UdeM,
@@ -65,6 +65,30 @@ the CGRS D reference: 0.33–0.67.
    cheap. Returning them to the extractor once before the checker runs should
    be measured as a separate "passed after one automatic retry" rate.
 
-Next: a live baseline (`run --repeats 3`, about 360k tokens) to replace the
-historical data, then parser `html-text/2` and the extraction changes above,
-each measured against it.
+## Live baseline — 23 December 2026
+
+GPT-4.1 for both passes, `html-text/1`, the original prompt, no retry; 4 cases,
+3 runs each, 298,860 tokens. Outputs are in the ignored `var/eval/baseline-20261223/`.
+
+| Measure | Value |
+|---|---|
+| Unassisted publish rate | 0 of 9 |
+| Mechanical pass rate (publish cases) | 0 of 9 |
+| Correct hold rate (RMIT) | 1 of 3; the other two failed before a decision |
+| Mean value recall | 0.474 |
+| Stage reached, all 12 | decided 6, candidate 4, proposal schema 2 |
+
+UdeM's page describes several awards by study level. Runs extracted the
+bachelor tiers while the reference is the doctoral award, so its recall partly
+measures scope choice. The pipeline does not tell the extractor which award is
+wanted; that needs deciding before UdeM's score is read as extraction quality.
+
+## Changes made since, not yet measured live
+
+- Parser `html-text/2`: table rows on one line, template residue removed.
+- Prompt: states the gate rules the runs above broke.
+- One automatic retry listing every mechanical problem. `first try publish
+  rate` counts only runs that needed no retry. The monitor does not use it yet.
+
+The next live run (`run --repeats 3`) uses all three. `--parser html-text/1
+--retries 0` isolates the prompt change.
