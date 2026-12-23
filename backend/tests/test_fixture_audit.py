@@ -11,6 +11,7 @@ quotes must occur in the snapshot retained for that page. A citation that names 
 page we never retained, or text the page does not contain, is not evidence.
 """
 
+import json
 from datetime import datetime
 from pathlib import Path
 
@@ -49,7 +50,8 @@ FINDING_CASES = [
     for opportunity_id, findings in FINDINGS["findings"].items()
     for finding in findings
 ]
-HELD_IDS = sorted(FINDINGS["findings"])
+# Findings on queued candidates have no seed file; the tests below read seed files.
+HELD_IDS = sorted(name for name in FINDINGS["findings"] if (CONTENT_DIR / f"{name}.yaml").exists())
 
 
 def _record(opportunity_id: str) -> Opportunity:
@@ -97,7 +99,15 @@ def test_the_register_is_readable_and_names_only_real_fixtures() -> None:
     register = load_register()
 
     assert register.problem is None
-    assert set(register.entries) <= {read_seed(path).id for path in SEED_FILES}
+    queued = {row["id"] for row in json.loads((CONTENT_DIR.parent / "candidates.json").read_text())["candidates"]}
+    assert set(register.entries) <= {read_seed(path).id for path in SEED_FILES} | queued
+
+
+def test_a_finding_on_a_queued_candidate_blocks_its_page() -> None:
+    from types import SimpleNamespace
+    page = "https://anid.cl/concursos/doctorado-becas-chile-2026/"
+    record = SimpleNamespace(id="renamed", evidence=[SimpleNamespace(url=page)])
+    assert "rules PDF" in load_register().holds(record)[0]
 
 
 def test_the_unresolved_round_is_recorded_as_a_hold() -> None:
