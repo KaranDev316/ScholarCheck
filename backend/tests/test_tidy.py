@@ -144,3 +144,33 @@ def test_real_a_benefit_that_says_nothing_is_left_out_or_refused(monkeypatch):
     assert [i.id for i in settle(lines, funding=[award, blank])[0].funding] == ['award']
     monkeypatch.setattr('app.publication.draft.tidy', lambda draft, lines: draft)
     assert any('says nothing' in d for d in settle(lines, funding=[award, blank])[1])
+
+
+def test_real_an_allowance_without_a_figure_is_partial_and_has_an_answer_that_passes():
+    """China Scholarship Council pages: "covered" was refused by the gate, "not stated" by the checker."""
+    from app.publication.facts import not_applicable
+    line = 'CSC will provide each student with a living allowance for the term of the scholarship, a return airfare to Australia and health cover.'
+    done = settle([line], funding=[funding(1, 'A living allowance for the term of the scholarship.', kind='living_support', status='unspecified'),
+                                   {**funding(1, 'A return airfare to Australia.', kind='travel', status='unspecified'), 'id': 'fare'}])[0].funding
+    assert [(i.status.value, i.coverage.value) for i in done] == [('partial', None), ('specified', 'flights')]
+    assert not_applicable('component:a', 'coverage', set(), {'component:a'})
+    assert not not_applicable('component:a', 'coverage', {'component:a.amount'}, {'component:a'})
+    assert not not_applicable('component:a', 'coverage', set())
+
+
+@pytest.mark.parametrize('line', ['A contribution towards airfare.', 'Airfare up to $2,000.', 'A one-way airfare.', 'Airfare may be paid.'])
+def test_a_limited_airfare_is_never_called_covered(line):
+    item = settle([line], funding=[funding(1, line, kind='travel', status='partial')])[0].funding[0]
+    assert (item.status.value, item.coverage.value) == ('partial', None)
+
+
+def test_only_partial_living_support_is_spared_the_coverage_question():
+    page = SourceSnapshot(id='snap-page', url=URL, body='Example Award for doctoral students\nPays a living allowance, some tuition and a services fee.',
+                          retrieved_at=datetime(2026, 12, 23, tzinfo=UTC), parser_version='html-text/3')
+    parts = [{**funding(1, text, kind=kind, relationship=relation, status='partial'), 'id': name} for name, text, kind, relation in (
+        ('living', 'A living allowance.', 'living_support', 'grant'), ('fees', 'Some tuition.', 'tuition', 'tuition_reduction'), ('other', 'A services fee.', 'other', 'grant'))]
+    body = Draft.model_validate(draft(summary=stated('An award for doctoral students.', 0), rounds=[], funding=parts, eligibility=[rule(0, 'Be a doctoral student.')]))
+    from app.publication.candidate import ExtractionProposal, extract_candidate
+    made = extract_candidate(ExtractionProposal.model_validate(compile_draft(body, [page], IDENTITY)), {page.id: page}).model_dump(mode='json')
+    asked = {s['field']: s['question'] for s in build_checklist(made, [page])[0]['silences'] if s['field'].endswith('.coverage')}
+    assert sorted(asked) == ['component:fees.coverage', 'component:other.coverage'] and 'WHOLE tuition' in asked['component:fees.coverage']

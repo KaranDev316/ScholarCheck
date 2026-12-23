@@ -70,8 +70,15 @@ For every item in `claims`, read the quoted lines and their surroundings in `sou
 - about_this_award: whether the lines apply to the award in `award`, at the claimed study level.
 - result: supported only when the source fully states the claim; unsupported when it contradicts or does not state it; unclear when you cannot tell.
 A claim may draw on the quoted lines plus headings and context around them. `programme` claims are structured: null fields mean "not stated" and are not claims.
-For every item in `silences`, decide whether the source states that value for this award anywhere. stated_in_source is true only if it plainly does; then give the line and what it says. A bare "$" does not state a currency. A figure or date recorded elsewhere in `record` is not an omission. If a figure is a range, varies, or is qualified ("up to", "no less than", "approximately"), no single amount is stated. Coverage is stated only when the source says the full tuition fee, living costs or flights are covered by this benefit. A rate year is stated only when a year is attached to the figure itself, on its line or in the note directly above or below its own table; a year given for another table does not count. Rules and rates kept for students admitted in earlier years are not omissions.
+For every item in `silences`, decide whether the source states that value for this award anywhere; when the item has a `question`, answer exactly that question, for that benefit only. stated_in_source is true only if it plainly does; then give the line and what it says. A bare "$" does not state a currency. A figure or date recorded elsewhere in `record` is not an omission. If a figure is a range, varies, or is qualified ("up to", "no less than", "approximately"), no single amount is stated. Coverage is stated only when the source says the full tuition fee, living costs or flights are covered by this benefit. A rate year is stated only when a year is attached to the figure itself, on its line or in the note directly above or below its own table; a year given for another table does not count. Rules and rates kept for students admitted in earlier years are not omissions.
 In `missing`, list only material facts for this award that `record` leaves out altogether: a requirement or exclusion that would make an applicant ineligible, a dated deadline on or after `today`, or a separate benefit with its own value. Do not list documents to upload, administrative steps, contact details, rules about holding the award once granted, narrow special cases, supplements for a subgroup, deadlines marked as estimates, or anything already covered by the record. Leave it empty when nothing material is missing."""
+
+
+COVERAGE_QUESTIONS = {
+    'tuition': 'Does the source say that this benefit pays the WHOLE tuition fee? Part of tuition, or a fee other than tuition, does not count. Benefit: {}',
+    'living_support': 'Does the source say that this benefit is a stipend or living allowance in its own right? A top-up or supplement to other support does not count. Benefit: {}',
+    'travel': 'Does the source say that this benefit covers airfare? A capped or partial contribution does not count. Benefit: {}'}
+OTHER_COVERAGE = 'Does the source say that this benefit itself pays the whole tuition fee, living costs or airfare? Naming the benefit is not enough. Benefit: {}'
 
 
 def _statement(fact: dict, record: dict) -> str:
@@ -116,6 +123,8 @@ def build_checklist(candidate: dict, snapshots: list[SourceSnapshot], settled: d
     record, facts = candidate['opportunity'], candidate['facts']['facts']
     claims, claim_keys, silences, silence_keys = [], {}, [], {}
     stated = {f"{f['subject']}.{f['kind']}" for f in facts if f['state'] == 'stated'}
+    parts = {f"component:{c['id']}": c for c in record['funding_components']}
+    partial = {name for name, c in parts.items() if c['kind'] == 'living_support' and c['status'] == 'partial'}
     for fact in facts:
         key = f"{fact['subject']}.{fact['kind']}"
         if fact['state'] == 'stated':
@@ -126,10 +135,14 @@ def build_checklist(candidate: dict, snapshots: list[SourceSnapshot], settled: d
                 claim_keys[identifier] = (fact, reading)
                 claims.append({'claim_id': identifier, 'claim': _statement(fact, record),
                                'quoted_lines': reading['excerpt']})
-        elif fact['state'] == 'unspecified' and not not_applicable(fact['subject'], fact['kind'], stated):
+        elif fact['state'] == 'unspecified' and not not_applicable(fact['subject'], fact['kind'], stated, partial):
             identifier = f's{len(silences)}'
             silence_keys[identifier] = fact
-            silences.append({'question_id': identifier, 'field': key, 'extractor_reason': fact['reason']})
+            asked = {'question_id': identifier, 'field': key, 'extractor_reason': fact['reason']}
+            if fact['kind'] == 'coverage':
+                part = parts[fact['subject']]
+                asked['question'] = COVERAGE_QUESTIONS.get(part['kind'], OTHER_COVERAGE).format(part['description'])
+            silences.append(asked)
     shown = {k: record[k] for k in ('summary', 'programmes', 'rounds', 'eligibility_rules', 'funding_components')}
     shown['stated_dates'] = [{'round': f['subject'], f['kind']: f['value']} for f in facts
                              if f['state'] == 'stated' and f['kind'] in ('deadline', 'stage')]

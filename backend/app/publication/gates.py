@@ -240,7 +240,7 @@ def evaluate(
                     f"{reading.snapshot_id}"
                 )
     held.extend(_record_fact_disagreements(record, report.facts))
-    held.extend(_silence_problems(report))
+    held.extend(_silence_problems(record, report))
     held.extend(_quoted_but_unstated(record, report.facts))
     held.extend(_qualifier_problems(record, report.facts, snapshots))
     held.extend(semantic_problems(record, report.facts, snapshots))
@@ -477,14 +477,16 @@ MONEY = re.compile(r"(?:[$€£]\s?|\b(?:CAD|AUD|EUR|USD|CA\$|A\$)\s?\$?)(\d[\d,
 QUALIFIER = re.compile(r"\b(up to|at least|minimum(?: of)?|maximum(?: of)?|from|approximately|approx\.?|about|between|starting at)\s*(?:[A-Z]{0,3}\s?[$€£]?\s?)?$", re.I)
 
 
-def _silence_problems(report: ValidationReport) -> list[str]:
+def _silence_problems(record: Opportunity, report: ValidationReport) -> list[str]:
     """"Not stated" is a claim about the source, so it needs its own check."""
 
     held: list[str] = []
     answers = {entry.fact: entry for entry in report.omissions if entry.fact is not None}
     stated = {fact.key for fact in report.facts.facts if fact.state is FactState.STATED}
+    partial = {f"component:{c.id}" for c in record.funding_components
+               if c.kind.value == "living_support" and c.status.value == "partial"}
     for fact in report.facts.unspecified:
-        if not_applicable(fact.subject, fact.kind.value, stated):
+        if not_applicable(fact.subject, fact.kind.value, stated, partial):
             continue
         answer = answers.get(fact.key)
         if answer is None:

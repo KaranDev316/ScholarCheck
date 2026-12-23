@@ -13,6 +13,7 @@ from __future__ import annotations
 import re
 from typing import TYPE_CHECKING
 
+from app.domain.enums import FundingStatus
 from app.publication.semantics import (
     AWARDED_EVERY, BODY_GETS, MANDATORY, PER_TIME, WHEN_TO_APPLY, PREFERENCE, SAYS_ESTIMATE, TO_BODY, TO_STUDENT, marked_estimate, sentences,
 )
@@ -28,6 +29,9 @@ MONEY = re.compile(r'[$€£]\s?\d|\d\s?[$€£]|\b(?:CAD|AUD|EUR|USD)\s?\$?\s?\
 ALL_AMOUNTS = re.compile(r'\b(?:all (?:the )?(?:amounts|figures|values)|tous les montants|les montants indiqués)\b', re.I)
 NEARBY = 4
 COVERAGE = {'tuition': 'full tuition', 'living_support': 'living costs', 'travel': 'flights'}
+
+FLIGHT = re.compile(r'\b(?:airfares?|flights?|air tickets?)\b', re.I)
+LIMITED = re.compile(r'\b(?:up to|at most|max(?:imum)?|capped?|contribut\w+|towards?|one[- ]way|half|part(?:ial(?:ly)?)?|subsid\w+|may|not|no|exclud\w+)\b|%|[$€£]\s?\d', re.I)
 
 
 class _Page:
@@ -146,10 +150,26 @@ def _money(page: _Page, item: DraftFunding) -> None:
                 break
 
 
+def _extent(page: _Page, item: DraftFunding) -> None:
+    """A named allowance is at least partly described; a plain airfare is described in full."""
+
+    if item.status.value == 'specified' or not item.description.value:
+        return
+    said, quote = item.description.value, page.text(item.description.first_line, item.description.last_line)
+    if item.kind.value == 'living_support' and item.status.value == 'unspecified':
+        if value_in_text('coverage', 'living costs', said) and value_in_text('coverage', 'living costs', quote):
+            item.status = FundingStatus.PARTIAL
+    elif item.kind.value == 'travel' and not item.conditions.value:
+        named = [part for part in re.split(r'[,;\n]|\.\s', quote) if FLIGHT.search(part)]
+        if FLIGHT.search(said) and named and not any(LIMITED.search(part) for part in (said, *named)):
+            item.status = FundingStatus.SPECIFIED
+
+
 def _funding(page: _Page, item: DraftFunding) -> None:
     fields = [item.description, item.conditions, item.amount, item.currency, item.period, item.rate_year, item.coverage, item.funding_relationship]
     for field in fields:
         _locate(page, field, fields)
+    _extent(page, item)
     quote = page.text(item.description.first_line, item.description.last_line)
     if not item.funding_relationship.value and quote and 'loan' not in quote.casefold():
         for relation in (('tuition_reduction',) if item.kind.value == 'tuition' else ('grant',)):
