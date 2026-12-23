@@ -37,6 +37,8 @@ class PublicRound(DomainModel):
     date_as_published: str
     status: str
     note: str
+    closes_on: str | None = None  # the complete date, when the source prints one
+    later_step: bool = False  # a nomination, second stage or document date, not "apply by"
 
 class Application(DomainModel):
     kind: Literal['confirm'] = 'confirm'
@@ -118,13 +120,13 @@ def _parse_iso_deadline(text: str | None) -> str | None:
 LATER_STEP = re.compile(r'\b(?:second[- ]stage|stage (?:2|two)|nominations?|transcripts?|supporting documents|finalists?|interviews?)\b', re.I)
 
 
-def _is_later_step(round_: PublicRound) -> bool:
-    return round_.note.split('; ')[-1] == 'nomination' or bool(LATER_STEP.search(round_.round))
+def _is_later_step(label: str, stage: str | None) -> bool:
+    return stage == 'nomination' or bool(LATER_STEP.search(label))
 
 
 def _derive_deadline(record, rounds: list[PublicRound]) -> PublicDeadline:
     source_url = str(record.links.requirements_url)
-    own = [r for r in rounds if not _is_later_step(r)]
+    own = [r for r in rounds if not r.later_step]
     fixed_dates = sorted(
         iso for iso in (_parse_iso_deadline(r.date_as_published) for r in own) if iso
     )
@@ -183,10 +185,11 @@ def public_record(record, report, checked_at):
         deadline = value(f'round:{r.id}.deadline')
         stage = value(f'round:{r.id}.stage')
         # No year -> no inference of an open round. Client only ages complete dates.
-        dated = _parse_iso_deadline(deadline) is not None
+        closes_on = _parse_iso_deadline(deadline)
         rounds.append(PublicRound(id=r.id, round=r.label, date_as_published=deadline or 'Not stated',
-            status='Deadline published' if dated else 'Confirm with provider',
-            note='; '.join(x for x in [r.route, stage] if x)))
+            status='Deadline published' if closes_on else 'Confirm with provider',
+            note='; '.join(x for x in [r.route, stage] if x),
+            closes_on=closes_on, later_step=_is_later_step(r.label, stage)))
     # A small extra (a family allowance) must not stand in for a main benefit of
     # the same kind whose amount the source only gives as "up to".
     main = [c for i, c in enumerate(components) if c.amount and not any(

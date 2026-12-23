@@ -65,6 +65,10 @@ export interface RoundView {
   /** Published round status, e.g. 'Date passed' or 'No separate application'. */
   status: string
   note: string
+  /** The complete closing date (YYYY-MM-DD), when the source prints one. */
+  closesOn?: string | null
+  /** A nomination, second-stage or document date rather than an apply-by date. */
+  laterStep?: boolean
 }
 
 export type ApplicationRoute =

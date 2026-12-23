@@ -160,7 +160,7 @@ export function Card({
             </span>
             <div>
               <div className="finder-meta-label">Deadline</div>
-              <div className="finder-meta-value">{deadline.text ?? deadline.badgeLabel}</div>
+              <div className="finder-meta-value">{deadline.badgeTone === 'closed' ? `Closed ${deadline.text}` : (deadline.text ?? deadline.badgeLabel)}</div>
             </div>
           </div>
           {showBookmark && onToggleSave ? (

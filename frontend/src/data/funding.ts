@@ -41,15 +41,17 @@ export function isPassedStatus(status: string): boolean {
   return /passed/i.test(status)
 }
 
-function publishedDeadline(dateAsPublished: string): Date | null {
+function publishedDeadline({ dateAsPublished, closesOn }: Scholarship['rounds'][number]): Date | null {
+  if (closesOn) return new Date(`${closesOn}T00:00:00Z`)
   if (!/^\d{1,2} [A-Za-z]+ \d{4}$/.test(dateAsPublished)) return null
   const date = new Date(`${dateAsPublished} 00:00:00 GMT`)
   return Number.isNaN(date.getTime()) ? null : date
 }
 
 export function isOpenRound(round: Scholarship['rounds'][number], now = new Date()): boolean {
+  if (round.laterStep) return false
   if (round.status !== 'Deadline published') return false
-  const deadline = publishedDeadline(round.dateAsPublished)
+  const deadline = publishedDeadline(round)
   if (!deadline) return false
   const today = Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), now.getUTCDate())
   return deadline.getTime() >= today
@@ -58,7 +60,7 @@ export function isOpenRound(round: Scholarship['rounds'][number], now = new Date
 export function isPassedRound(round: Scholarship['rounds'][number], now = new Date()): boolean {
   if (isPassedStatus(round.status)) return true
   if (round.status !== 'Deadline published') return false
-  const deadline = publishedDeadline(round.dateAsPublished)
+  const deadline = publishedDeadline(round)
   if (!deadline) return false
   const today = Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), now.getUTCDate())
   return deadline.getTime() < today
@@ -66,10 +68,17 @@ export function isPassedRound(round: Scholarship['rounds'][number], now = new Da
 
 export function passedRoundDates(record: Scholarship): string[] {
   return record.rounds
-    .filter((round) => isPassedRound(round))
+    .filter((round) => !round.laterStep && isPassedRound(round))
     .map((round) => round.dateAsPublished)
 }
 
 export function hasOpenRound(record: Scholarship): boolean {
   return record.rounds.some((round) => isOpenRound(round))
+}
+
+/** Upcoming dates first, then records without one date, then dates that have passed. */
+export function deadlineOrder(record: Scholarship, now = new Date()): string {
+  const date = record.deadline?.type === 'fixed' ? record.deadline.date : null
+  if (!date) return '1'
+  return date >= now.toISOString().slice(0, 10) ? `0${date}` : `2${date}`
 }

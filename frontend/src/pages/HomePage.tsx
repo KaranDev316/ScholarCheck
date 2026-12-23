@@ -7,7 +7,7 @@ import { readHashParams, replaceHashParams } from '../routing/hashParams'
 import { useDocumentTitle } from '../routing/useDocumentTitle'
 import { availableCountries, matchesQuery } from '../data/filters'
 import { countryFlag } from '../data/format'
-import { fundingTypeFor } from '../data/funding'
+import { deadlineOrder, fundingTypeFor } from '../data/funding'
 import {
   FUNDING_TYPES,
   type FundingType,
@@ -344,9 +344,7 @@ export function HomePage({ records, isDevelopment }: HomePageProps) {
       )
     }
     return [...base].sort((a, b) => {
-      const aDate = a.deadline?.type === 'fixed' && a.deadline.date ? a.deadline.date : '9999-99-99'
-      const bDate = b.deadline?.type === 'fixed' && b.deadline.date ? b.deadline.date : '9999-99-99'
-      return aDate.localeCompare(bDate) || a.title.localeCompare(b.title)
+      return deadlineOrder(a).localeCompare(deadlineOrder(b)) || a.title.localeCompare(b.title)
     })
   }, [recordsForCountryCounts, selectedCountries, sortBy])
 
@@ -615,7 +613,7 @@ export function HomePage({ records, isDevelopment }: HomePageProps) {
                   value={sortBy}
                   onChange={(event) => setSortBy(event.target.value as SortOption)}
                 >
-                  <option value="deadline">Deadline (Earliest)</option>
+                  <option value="deadline">Deadline (Soonest)</option>
                   <option value="title">Title (A–Z)</option>
                   <option value="country">Country (A–Z)</option>
                 </select>

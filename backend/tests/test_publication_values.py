@@ -21,9 +21,10 @@ def test_a_fee_reduction_is_a_tuition_reduction():
 
 
 def _round(name, date, stage='scholarship'):
-    from app.models.public import PublicRound
+    from app.models.public import PublicRound, _is_later_step
     return PublicRound(id=name.lower().replace(' ', '-'), round=name, date_as_published=date,
-                       status='Deadline published', note=f'Apply online; {stage}')
+                       status='Deadline published', note=f'Apply online; {stage}',
+                       later_step=_is_later_step(name, stage))
 
 
 def _deadline(*rounds):

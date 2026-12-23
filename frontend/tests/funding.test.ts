@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest'
 
-import { isCovered, isFullyFunded, fundingTypeFor, passedRoundDates } from '../src/data/funding'
+import { deadlineOrder, fundingTypeFor, isCovered, isFullyFunded, isOpenRound, isPassedRound, passedRoundDates } from '../src/data/funding'
 import { makeRecord } from './fixtures'
 
 describe('funding rules', () => {
@@ -77,5 +77,22 @@ describe('funding rules', () => {
     })
 
     expect(passedRoundDates(record)).toEqual(['11 September 2026'])
+  })
+
+  it('reads the exact closing date and ignores later steps', () => {
+    const now = new Date('2026-12-23T12:00:00Z')
+    const application = { id: 'a', round: 'Application', dateAsPublished: '1 December 2026 before 5:00 pm PT', status: 'Deadline published', note: '', closesOn: '2026-12-01' }
+    const nomination = { ...application, id: 'n', round: 'Nomination', dateAsPublished: '20 January 2027', closesOn: '2027-01-20', laterStep: true }
+    expect(isPassedRound(application, now)).toBe(true)
+    expect(isOpenRound(nomination, now)).toBe(false)
+  })
+
+  it('lists upcoming deadlines first and passed ones last', () => {
+    const now = new Date('2026-12-23T12:00:00Z')
+    const on = (date: string | null) =>
+      makeRecord({ deadline: date ? { type: 'fixed', date } : { type: 'unknown' } })
+    const dates = ['2026-09-23', null, '2027-09-10', '2027-01-20']
+    const sorted = dates.map(on).sort((a, b) => deadlineOrder(a, now).localeCompare(deadlineOrder(b, now)))
+    expect(sorted.map((r) => r.deadline?.date ?? null)).toEqual(['2027-01-20', '2027-09-10', null, '2026-09-23'])
   })
 })
