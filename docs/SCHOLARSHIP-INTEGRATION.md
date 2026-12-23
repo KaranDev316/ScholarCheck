@@ -53,9 +53,7 @@ records, it was checked that the record says who may apply. No model was used.
 local database `integration` (35 `operator_approved`, 26 `imported`), each with a date for its next check. The API returns
 exactly these 61. The automatic release stays closed. Nothing was deployed.
 
-**Before going live:** `publish-catalogue` would also load Adelaide, Böll and KAAD Programme 2, because it runs the gate
-but not the independent reading. Fix or remove these files first. The 35 are only in the local database, not yet in
-`content/catalogue`.
+The five records to fix are in `content/catalogue-held`, which `publish-catalogue` does not read.
 
 **Gap in the checks:** two of the three passed every rule because the page that was read leaves out who may apply, and
 nothing asks whether that is missing. A rule for it is still to be written.

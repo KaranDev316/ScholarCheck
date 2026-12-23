@@ -59,8 +59,7 @@ It needs the evidence directory: a record whose page copy is missing or does not
 hash is refused, not loaded. Copy that directory to the server privately before this step.
 When the policy version changes, older files are refused: run `revalidate`, then
 `export-catalogue` again. A record the gate holds is reported and left out; the others load.
-On 23 December 2026, 29 of 31 loaded into an empty database: `utoronto-connaught-doctoral` and
-`utoronto-sandra-irving` wait for a correction. To move all 31, restore a database backup.
+Records with a known fault are kept in `content/catalogue-held` with the reason; they are not loaded.
 
 For a native deployment, run `npm ci && npm run build` in `frontend`, install
 `backend` from `pyproject.toml`, set `DATABASE_URL`, `APP_ENV=production`,
