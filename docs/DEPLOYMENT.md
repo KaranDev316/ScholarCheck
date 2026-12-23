@@ -51,7 +51,7 @@ already has. It does not refresh a source or invent a check date.
 
 **Not ready yet:** `content/catalogue` is empty, so this command currently stops with an
 error and a new deployment has no records. The first three records were approved under
-`s01.publication.3`, which the current policy (`s01.publication.5`) does not accept.
+`s01.publication.3`, which the current policy (`s01.publication.6`) does not accept.
 Extract them again, then run `export-catalogue` and commit the files.
 
 For a native deployment, run `npm ci && npm run build` in `frontend`, install

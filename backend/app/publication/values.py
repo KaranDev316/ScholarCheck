@@ -55,13 +55,14 @@ def value_in_text(kind: str, value: str, excerpt: str) -> bool:
         return any(term in text for term in aliases.get(value, (value,)))
     if kind == 'funding_relationship':
         aliases = {'grant': ('scholarship', 'stipend', 'award', 'grant', 'bourse', 'fellowship', 'bursary', 'allowance'),
-                   'tuition reduction': ('tuition', 'fee offset', 'fees offset', 'exemption', 'fee waiver', 'course fee', 'program fee'),
+                   'tuition reduction': ('tuition', 'fee offset', 'fees offset', 'exemption', 'fee waiver', 'course fee', 'program fee', 'fee reduction'),
                    'loan': ('loan',), 'employment': ('employment', 'salary')}
         return any(term in text for term in aliases.get(value, (value,)))
     if kind == 'coverage':
+        text = re.sub(r'\b(?:no|not) (?:less|fewer) than\b', 'at least', text)  # a minimum, not a denial
         if re.search(r'\b(not|no|partial|partially|excluding|excludes)\b', text):
             return False
-        patterns = {'full tuition': ('100% tuition', '100% of tuition', '100 per cent of tuition', '100 percent of tuition', 'full tuition', 'full course fee', 'all tuition'),
+        patterns = {'full tuition': ('100% tuition', '100% of tuition', '100 per cent of tuition', '100 percent of tuition', 'full tuition', 'full cost of tuition', 'full course fee', 'all tuition'),
                     'living costs': ('stipend', 'living allowance', 'living costs', 'living expenses'),
                     'flights': ('airfare', 'flights', 'air ticket')}
         return value in patterns and any(term in text for term in patterns[value])
