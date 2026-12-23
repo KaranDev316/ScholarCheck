@@ -375,3 +375,24 @@ def test_the_release_file_is_counted_from_grades_and_opens_only_on_enough_accura
     assert not opened({**good, 'prize': 'accurate'})  # published although it is no degree award
     with pytest.raises(ValueError):
         score(cohort, {k: g for k, g in good.items() if k != 'a3'})
+
+
+def test_discovery_does_not_offer_what_is_already_known_or_published(conn, tmp_path, released):
+    from dataclasses import replace
+
+    from app.ingest.queue import DuplicateCandidate
+    register(conn, AWARD)
+    assert ingest(conn, tmp_path) == 'published'
+    conn.execute('DELETE FROM candidate_attempts')
+    conn.execute('DELETE FROM candidates')  # as after loading the catalogue from files
+    with pytest.raises(DuplicateCandidate):
+        register(conn, replace(AWARD, id='listed-again', name='The Example Doctoral Award (EDA)', provider='Example Council'))
+    assert register(conn, replace(AWARD, id='another-on-the-page', name='Example Travel Prize for Masters'))
+
+
+def test_no_listed_candidate_of_the_repository_is_taken_for_another(conn):
+    from pathlib import Path
+
+    from app.ingest.queue import load_candidates
+    for candidate in load_candidates(Path(__file__).resolve().parents[2] / 'content/candidates.json'):
+        assert register(conn, candidate), candidate.id

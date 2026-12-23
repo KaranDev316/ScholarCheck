@@ -119,6 +119,37 @@ def page_names(text: str) -> str:
     return ' '.join(re.sub(r'[’‘]', "'", re.sub(r'[–—‑]', '-', text)).casefold().split())
 
 
+# Words that do not tell two awards on one page apart.
+COMMON = frozenset('a an the of for in at and to by with award awards scholarship scholarships fellowship fellowships grant grants bursary bursaries program programme programs programmes international university'.split())
+
+
+def _same_award(conn, candidate: Candidate, keys: tuple[str, str, str]) -> str | None:
+    """The candidate or published record that is this award under a slightly different name.
+
+    One page may describe several awards, so the same address is not enough: one name
+    must also hold every telling word of the other.
+    """
+
+    words = lambda name: set(text_key(name).split()) - COMMON
+    mine = words(candidate.name)
+    for identifier, name, provider, urls in conn.execute(
+            """SELECT id, name, provider, ARRAY[official_url] FROM candidates WHERE url_key = %s
+               UNION ALL
+               SELECT r.opportunity_id, r.payload->>'scheme_name', r.payload->>'funder',
+                      (SELECT array_agg(s.url) FROM revision_snapshots v JOIN source_snapshots s ON s.id = v.snapshot_id
+                       WHERE v.opportunity_id = r.opportunity_id AND v.revision = r.revision)
+               FROM opportunity_revisions r JOIN publication_state p ON (p.opportunity_id = r.opportunity_id AND p.revision = r.revision)
+               WHERE p.assurance = 'source_checked'""", (keys[0],)).fetchall():
+        if identifier == candidate.id:
+            continue
+        if (text_key(name or ''), text_key(provider or '')) == keys[1:]:
+            return identifier
+        theirs = words(name or '')
+        if keys[0] in {url_key(u) for u in urls or ()} and mine and theirs and (mine <= theirs or theirs <= mine):
+            return identifier
+    return None
+
+
 def register(conn: psycopg.Connection, candidate: Candidate) -> bool:
     """Add a candidate; False when this exact one is already registered."""
 
@@ -148,6 +179,8 @@ def register(conn: psycopg.Connection, candidate: Candidate) -> bool:
             (keys[1], keys[0], keys[2])).fetchone()
         if twin:
             raise DuplicateCandidate(f'{candidate.id} duplicates {twin[0]}')
+        if known := _same_award(conn, candidate, keys):
+            raise DuplicateCandidate(f'{candidate.id} duplicates {known}')
         conn.execute(
             '''INSERT INTO candidates (id, name, provider, country, official_url, supporting_urls, apply_url,
                    study_levels, target, source_name, cohort, destinations, url_key, name_key, provider_key)
