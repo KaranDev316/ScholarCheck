@@ -194,6 +194,44 @@ def test_a_date_for_transcripts_or_references_says_so():
     assert not problems([line], rounds=[round_(1, 'Referee reports', '15 December 2026')])
 
 
+IRANIAN = ('Demonstrates financial need through the application process; priority will be given to applicants not receiving other '
+           'major sources of graduate funding or financial support.')
+SUMNER = ('Be a resident of Canada (although at the time of application, a candidate may be studying outside the country); preference will be '
+          'given to those born in Nova Scotia, followed by those born in any of the other Atlantic provinces;')
+
+
+@pytest.mark.parametrize('line,requirement', [(IRANIAN, 'Must demonstrate financial need through the application process.'),
+                                              (SUMNER, 'Be a resident of Canada; a candidate may be studying outside the country when applying.')])
+def test_real_a_requirement_beside_a_preference_is_still_a_requirement(line, requirement):
+    assert not problems([line], eligibility=[rule(1, requirement)])
+
+
+@pytest.mark.parametrize('line,requirement', [(IRANIAN, 'Not be receiving other major sources of graduate funding or financial support.'),
+                                              (SUMNER, 'Be born in Nova Scotia or any of the other Atlantic provinces.')])
+def test_real_the_preference_half_is_still_not_a_requirement(line, requirement):
+    assert 'preference' in problems([line], eligibility=[rule(1, requirement)])
+
+
+MACKENZIE = 'Recently four scholarships of $20,750 each have been awarded annually, but the number and the amount are subject to change.'
+
+
+def test_real_how_often_awards_are_made_is_not_a_yearly_payment():
+    part = funding(1, 'Recently $20,750 each; subject to change.', amount='20,750')
+    said = problems([MACKENZIE], funding=[{**part, 'period': stated('annually', 1)}])
+    assert 'how often awards are made' in said and 'recent value' in said
+    assert not problems([MACKENZIE], funding=[funding(1, 'Recently scholarships of $20,750 each; subject to change.')])
+    assert 'how often' not in problems(['The award pays $20,750 annually to the student.'], funding=[
+        {**funding(1, 'An award of $20,750.', amount='20,750'), 'period': stated('annually', 1)}])
+
+
+def test_real_a_figure_in_words_keeps_its_currency_and_period():
+    assert 'keep the currency' in problems(['Up to 10 awards of maximum CAD30,000'], funding=[funding(1, 'Up to 30,000 for field research.')])
+    assert not problems(['Up to 10 awards of maximum CAD30,000'], funding=[funding(1, 'Up to CAD30,000 for field research.')])
+    line = 'The scholarship provides up to €1,400 per month.'
+    assert 'what period' in problems([line], funding=[funding(1, 'A scholarship of up to €1,400.')])
+    assert not problems([line], funding=[funding(1, 'A scholarship of up to €1,400 per month.')])
+
+
 def test_real_a_nomination_round_without_a_date_has_the_nomination_stage():
     line = 'Nominations are made by graduate units in the Winter session based on admission applications.'
     rounds = lambda stage: [round_(1, 'Nominations by graduate units', None, stage=stage)]
@@ -261,3 +299,22 @@ def test_an_overlong_route_is_a_repairable_problem_not_a_crash():
     proposal['opportunity']['rounds'][0]['route'] = long
     result = mechanical(proposal, [page])
     assert not result['ok']
+
+
+def test_real_when_to_apply_is_not_when_study_starts():
+    label = 'Student Deadline'
+    assert 'when to apply' in problems(['Application Dates: Winter'], rounds=[round_(1, label, None, intake='Winter')])
+    assert 'when to apply' not in problems(['Research degrees starting Winter 2027'], rounds=[round_(1, label, None, intake='Winter 2027')])
+
+
+NAYLOR = 'have been or will be offered admission to the first year of a full-time master’s (research-stream or professional) or doctoral program;'
+
+
+@pytest.mark.parametrize('line,found', [(NAYLOR, True), ('Open to coursework or research master’s students', True),
+                                        ('Be admitted to a research master’s or doctoral program', False)])
+def test_real_both_kinds_of_masters_degree_are_recorded(line, found):
+    study = lambda level: {'id': level.replace('_', '-'), 'name': 'Study', 'degree_level': level, 'institution': None, 'country': 'CA',
+                           'duration_years': None, 'research_component': None, 'first_line': 1, 'last_line': 1}
+    requirement = [rule(1, line.rstrip(';'))]
+    assert ('record both levels' in problems([line], programmes=[study('research_master'), study('doctoral')], eligibility=requirement)) is found
+    assert 'record both levels' not in problems([line], programmes=[study('research_master'), study('taught_master')], eligibility=requirement)

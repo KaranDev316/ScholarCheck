@@ -49,6 +49,7 @@ from app.publication.facts import (
     MaterialFact,
     MaterialFactKind,
     MaterialFacts,
+    not_applicable,
     required_fact_keys,
     programme_value,
     subject,
@@ -481,7 +482,10 @@ def _silence_problems(report: ValidationReport) -> list[str]:
 
     held: list[str] = []
     answers = {entry.fact: entry for entry in report.omissions if entry.fact is not None}
+    stated = {fact.key for fact in report.facts.facts if fact.state is FactState.STATED}
     for fact in report.facts.unspecified:
+        if not_applicable(fact.subject, fact.kind.value, stated):
+            continue
         answer = answers.get(fact.key)
         if answer is None:
             held.append(f"{fact.key}: no check confirms that the source does not state this")

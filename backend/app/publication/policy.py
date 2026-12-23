@@ -19,6 +19,11 @@ qualifies ("up to") must keep its qualifier in the description.
 says about who is paid, on what condition, for which step and with what certainty.
 ``s01.publication.8`` also refuses a cost shown as a benefit and a nomination round
 with another stage.
+``s01.publication.9`` judges each half of a line that mixes a requirement with a
+preference; refuses "awarded annually" as a payment period, a "recent" value as a
+firm amount, a figure in words without its currency or period, an application
+season shown as an intake and a missing master's level; and no longer asks whether
+the source is silent about the currency, year or period of an amount it never gives.
 
 The approved hosts are the official providers the regression fixtures and the
 launch set cite. Government portals, universities and established scholarship
@@ -37,7 +42,7 @@ from urllib.parse import urlsplit
 
 from pydantic import HttpUrl
 
-POLICY_VERSION = "s01.publication.8"
+POLICY_VERSION = "s01.publication.9"
 
 APPROVED_SOURCE_HOSTS: tuple[str, ...] = (
     "nserc-crsng.canada.ca",

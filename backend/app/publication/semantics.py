@@ -41,6 +41,12 @@ ONE_TIME = _re(r'\bone[- ](?:time|off)\b|\blump[- ]sum\b|\bsingle payment\b|\bno
 GUARANTEE = _re(r'\bguarant\w*|\bgaranti\w*')
 NO_GUARANTEE = _re(r"\b(?:not|no|cannot|never|n't|without)\b[^.;]{0,30}\bguarant\w*")
 EXTRA_COST = _re(r'\b(?:costs?|fees?|premiums?)\b[^.;]{0,80}\b(?:in addition to|not (?:covered|included)|extra|must be paid|responsib)|\b(?:is|are) not (?:covered|included)\b|\bresponsible for (?:paying|the cost|their)')
+# "Four scholarships are awarded annually" is how often awards are made, not a yearly payment.
+AWARDED_EVERY = _re(r'\b(?:awards?|scholarships?|fellowships?|prizes?|bursar(?:y|ies))\b[^.;]{0,60}\b(?:awarded|offered|made|given|granted|available|presented)\b(?:(?![$€£]|\d)[^.;]){0,30}?\b(?P<often>annually|yearly|each year|every year|per year)\b')
+RECENT_VALUE = _re(r'\b(?:recently|lately|in recent years|in the past|in previous years|has (?:recently )?been about)\b')
+SAYS_RECENT = _re(r'\brecent|\blately\b|\bpast\b|\bprevious|\bsubject to change\b|\babout\b')
+PER_TIME = _re(r'\b(?:per|a|each|every)\s+(?P<unit>month|year|annum|semester|term|session|week)\b|\b(?P<adverb>monthly|annually|yearly)\b|\bp\.?\s?a\b')
+FIGURE = re.compile(r'(?P<currency>CAD|AUD|EUR|USD|€|£)?\s?\$?\s?(?P<number>\d[\d,]*(?:\.\d{2})?)(?=(?P<after>[^.;\d]{0,40}))')
 MAXIMUM_AFTER = _re(r'^\s*(?:\(\s*)?(?:maximum|max\b|or less)')
 SAYS_MAXIMUM = _re(r'\bup to\b|\bmax|\bor less\b|\bat most\b|\bjusqu')
 
@@ -59,6 +65,14 @@ ADMISSION = _re(r'\badmissions?\b|\badmitted\b')
 AWARD = _re(r'\bscholarships?\b|\bawards?\b|\bfellowships?\b|\bfunding\b|\bbursar(?:y|ies)\b|\bstipends?\b|\bbourses?\b')
 YEARS = re.compile(r'\b(20\d{2})(?:\s?[-–/]\s?(\d{2,4}))?\b')
 CYCLE_HEADING = _re(r'\bappl|\bround|\bdates?\b|\bdeadline|\bintake|\bcycle|\bacademic year|\bcompetition|\bentry')
+
+# "Application Dates: Winter" is when to apply, not when study starts.
+WHEN_TO_APPLY = _re(r'^\W*application (?:dates?|period|season|window)s?\s*[:|]')
+
+# --- levels
+BOTH_MASTERS = _re(r"\bmaster\W?s?\b[^.;]{0,40}?\b(?:research(?:[- ](?:stream|based))?\W{0,3}(?:or|and|/)\W{0,3}(?:professional|course(?:work|[- ]based)|taught)"
+                   r"|(?:professional|course(?:work|[- ]based)|taught)\W{0,3}(?:or|and|/)\W{0,3}research)"
+                   r"|\b(?:(?:professional|course(?:work|[- ]based)|taught) (?:or|and) research|research (?:or|and) (?:professional|course(?:work|[- ]based)|taught))[- \w]{0,12} master")
 
 # --- eligibility
 PREFERENCE = _re(r'\bprefer\w*|\bpriority\b|\bdesirable\b|\bideally\b|\ban asset\b|\badvantage\w*|\bencouraged\b|\bfavou?r(?:ed|ably)\b')
@@ -104,7 +118,7 @@ def _any(pattern: re.Pattern, texts: Iterable[str]) -> bool:
 def semantic_problems(record: Opportunity, facts: MaterialFacts, snapshots: Mapping[str, SourceSnapshot]) -> list[str]:
     cited = {r.snapshot_id for f in facts.facts for r in f.readings}
     pages = [snapshots[name] for name in sorted(cited) if name in snapshots]
-    found = [*_funding(record, facts, pages), *_deadlines(record, facts, snapshots), *_eligibility(record, facts)]
+    found = [*_funding(record, facts, pages), *_deadlines(record, facts, snapshots), *_eligibility(record, facts), *_levels(record, facts)]
     return list(dict.fromkeys(found))
 
 
@@ -140,6 +154,14 @@ def _funding(record, facts, pages) -> list[str]:
                 for number in re.finditer(r'\d[\d, ]*(?:\.\d{1,2})?', sentence):
                     if amount_in_text(part.amount, number.group().strip(' ,')) and MAXIMUM_AFTER.match(sentence[number.end():]):
                         held.append(f'{name}.amount: the source says this figure is a maximum; the description must say so')
+        period = part.period or ''
+        if period and any(m['often'].casefold() in period.casefold() and not PER_TIME.search(s[:m.start()] + ' ' + s[m.end():])
+                          for s in carrying for m in AWARDED_EVERY.finditer(s)):
+            held.append(f'{name}.period: the source says how often awards are made, not that the money is paid every year; use null')
+        if part.amount is not None and any(RECENT_VALUE.search(s) for s in priced):
+            held.append(f'{name}.amount: the source gives this only as a recent value; use null and say so in the description')
+        if part.amount is None:
+            held.extend(_bare_figures(name, f'{shown}', described))
         held.extend(_guarantee(f'{name}.description', shown, _quotes(fact('description'), fact('conditions'))))
     held.extend(_guarantee('record.summary', record.summary, _quotes(*facts.facts)))
 
@@ -150,6 +172,22 @@ def _funding(record, facts, pages) -> list[str]:
             if CONDITIONAL_LOAN.search(sentence) or REPAYMENT.search(sentence):
                 held.append(f'the record leaves out that the money may have to be repaid: "{sentence[:240]}"; add it to the conditions of the benefit')
                 break
+    return held
+
+
+def _bare_figures(name: str, shown: str, described: list[str]) -> list[str]:
+    """A figure given only in words must keep the currency and the period its source prints with it."""
+
+    held = []
+    for sentence in (AWARDED_EVERY.sub('', s) if AWARDED_EVERY.search(s) else s for s in described):
+        for figure in FIGURE.finditer(sentence):
+            number = figure['number'].rstrip(',')
+            if len(number) < 3 or not re.search(rf'(?<!\d){re.escape(number)}(?!\d)', shown):
+                continue
+            if figure['currency'] and figure['currency'] not in shown:
+                held.append(f"{name}.description: the source gives {number} in {figure['currency']}; keep the currency")
+            if PER_TIME.search(figure['after']) and not PER_TIME.search(shown):
+                held.append(f'{name}.description: the source says what period {number} covers; keep it')
     return held
 
 
@@ -203,6 +241,9 @@ def _deadlines(record, facts, snapshots) -> list[str]:
         deadline, stage_fact = facts.find(f'{name}.deadline'), facts.find(f'{name}.stage')
         if stage_fact and stage_fact.value not in (None, 'nomination') and re.search(r'\bnominat', entry.label, re.I):
             held.append(f'{name}.stage: the label names a nomination, so the stage must be "nomination"')
+        intake = facts.find(f'{name}.intake')
+        if entry.intake and intake and intake.readings and all(WHEN_TO_APPLY.search(q) for q in _quotes(intake)):
+            held.append(f'{name}.intake: the source gives this as when to apply, not when study starts; mark the intake not stated')
         if deadline is None or deadline.state is not FactState.STATED or not deadline.value:
             continue
         stage = stage_fact.value if stage_fact and stage_fact.state is FactState.STATED else None
@@ -238,6 +279,30 @@ def _deadlines(record, facts, snapshots) -> list[str]:
     return held
 
 
+def _only_preference(claim: str, source: str) -> bool:
+    """Whether every part of the claim rests on a preference.
+
+    One line often holds both: "Be a resident of Canada; preference will be given
+    to those born in Nova Scotia." The first half is a requirement.
+    """
+
+    if not PREFERENCE.search(source) or MANDATORY.search(source):
+        return False
+    parts = [p for p in re.split(r';\s', source) if p.strip()]
+    return all(PREFERENCE.search(_closest(piece, parts)) for piece in re.split(r';\s', claim) if piece.strip())
+
+
+def _levels(record, facts) -> list[str]:
+    """A cited line that opens the award to both kinds of master's degree needs both in the record."""
+
+    shown = {p.degree_level.value for p in record.programmes}
+    if shown & {'taught_master', 'research_master'} and not {'taught_master', 'research_master'} <= shown:
+        for fact in facts.facts:
+            if fact.kind.value in ('programme', 'eligibility_restriction') and _any(BOTH_MASTERS, _quotes(fact)):
+                return ["programmes: the source names both research and professional or coursework master's degrees; record both levels"]
+    return []
+
+
 def _eligibility(record, facts) -> list[str]:
     held: list[str] = []
     everything = _words(' '.join([record.summary, *(r.requirement for r in record.eligibility_rules)]))
@@ -248,7 +313,7 @@ def _eligibility(record, facts) -> list[str]:
             continue
         claim, whole = rule.requirement, ' '.join(quotes)
         source = _closest(claim, [s for quote in quotes for s in sentences(quote)])
-        if rule.blocking and PREFERENCE.search(source) and not MANDATORY.search(source):
+        if rule.blocking and _only_preference(claim, source):
             held.append(f'{name}: the source states a preference, not a requirement; set blocking to false and keep the wording of the preference')
         if not rule.blocking and MANDATORY.search(source) and not PREFERENCE.search(source) and not MANDATORY.search(claim) and not PERMISSION.search(claim):
             held.append(f'{name}: the source states this as mandatory, but the record shows it as optional')

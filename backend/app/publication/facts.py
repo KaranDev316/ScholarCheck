@@ -286,6 +286,21 @@ def required_fact_keys(record: Opportunity) -> tuple[str, ...]:
     return tuple(keys)
 
 
+
+def not_applicable(subject: str, kind: str, stated: set[str]) -> bool:
+    """A field that only describes another field which is itself not stated.
+
+    The currency, year and period of an amount mean nothing without the amount,
+    and a stage says what a deadline is for. Nothing is shown to students for
+    them, so "not stated" there is not a claim that needs its own answer. The
+    amount and the deadline themselves are always asked about.
+    """
+
+    if subject.startswith('component:') and kind in ('currency', 'rate_year', 'period'):
+        return f'{subject}.amount' not in stated
+    return subject.startswith('round:') and kind == 'stage' and f'{subject}.deadline' not in stated
+
+
 __all__ = [
     "COMPONENT_FACT_KINDS",
     "DeadlineStage",

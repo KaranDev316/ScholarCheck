@@ -22,6 +22,7 @@ from pydantic import BaseModel, ConfigDict
 
 from app.publication.contracts import SourceSnapshot
 from app.publication.draft import numbered_lines, source_view
+from app.publication.facts import not_applicable
 
 NO_DIFFERENCE = {'', 'none', 'null', 'no', 'n/a', 'no difference', 'none.', 'no difference.'}
 
@@ -114,6 +115,7 @@ def build_checklist(candidate: dict, snapshots: list[SourceSnapshot], settled: d
 
     record, facts = candidate['opportunity'], candidate['facts']['facts']
     claims, claim_keys, silences, silence_keys = [], {}, [], {}
+    stated = {f"{f['subject']}.{f['kind']}" for f in facts if f['state'] == 'stated'}
     for fact in facts:
         key = f"{fact['subject']}.{fact['kind']}"
         if fact['state'] == 'stated':
@@ -124,7 +126,7 @@ def build_checklist(candidate: dict, snapshots: list[SourceSnapshot], settled: d
                 claim_keys[identifier] = (fact, reading)
                 claims.append({'claim_id': identifier, 'claim': _statement(fact, record),
                                'quoted_lines': reading['excerpt']})
-        elif fact['state'] == 'unspecified':
+        elif fact['state'] == 'unspecified' and not not_applicable(fact['subject'], fact['kind'], stated):
             identifier = f's{len(silences)}'
             silence_keys[identifier] = fact
             silences.append({'question_id': identifier, 'field': key, 'extractor_reason': fact['reason']})

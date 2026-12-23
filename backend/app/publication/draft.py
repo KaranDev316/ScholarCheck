@@ -19,7 +19,7 @@ import re
 from decimal import Decimal, InvalidOperation
 from typing import Literal
 
-from pydantic import BaseModel, ConfigDict, Field
+from pydantic import BaseModel, ConfigDict, Field, model_validator
 
 from app.domain.enums import (
     DegreeLevel, EligibilityRuleKind, FundingComponentKind, FundingStatus,
@@ -55,6 +55,14 @@ class Stated(_Draft):
     first_line: int | None
     last_line: int | None
     not_stated_reason: str | None
+
+    @model_validator(mode='before')
+    @classmethod
+    def bare_text(cls, data):
+        """A reply sometimes gives the words without their lines; ``tidy`` then looks for them on the page."""
+        if data is None or isinstance(data, str):
+            return {'value': data, 'first_line': None, 'last_line': None, 'not_stated_reason': None}
+        return data
 
 
 class DraftProgramme(_Draft):

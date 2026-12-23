@@ -5,7 +5,7 @@ import pytest
 
 from app.publication.checklist import build_checklist, settled_claims
 from app.publication.contracts import SourceSnapshot
-from app.publication.draft import Draft, DraftPatch, apply_patch, compile_draft, numbered_lines
+from app.publication.draft import Draft, DraftPatch, DraftRefused, apply_patch, compile_draft, numbered_lines
 from app.publication.self_check import mechanical
 from app.publication.tidy import tidy
 from tests.test_model_pass import draft, silent, stated
@@ -67,6 +67,22 @@ def test_full_coverage_is_withdrawn_when_the_source_does_not_say_full():
     part = {**funding(1, 'Tuition support.', kind='tuition', relationship='tuition_reduction'), 'coverage': stated('full tuition', 1)}
     done, defects = settle(['The award helps with tuition fees.'], funding=[part])
     assert done.funding[0].coverage.value is None and defects == []
+
+
+def test_words_given_without_lines_are_found_on_the_page_or_refused():
+    lines = ['Student Deadline', 'Applications close 5 February 2027.']
+    entry = {**round_(2, 'x', '5 February 2027'), 'label': 'Student Deadline'}
+    done, defects = settle(lines, rounds=[entry])
+    assert done.rounds[0].label.first_line == 1 and defects == []
+    with pytest.raises(DraftRefused, match='without the source lines'):
+        settle(lines, summary='A generous award.')
+
+
+def test_only_fields_that_mean_something_alone_are_asked_about():
+    from app.publication.facts import not_applicable
+    assert not_applicable('component:a', 'currency', set()) and not not_applicable('component:a', 'currency', {'component:a.amount'})
+    assert not_applicable('round:r', 'stage', set()) and not not_applicable('round:r', 'stage', {'round:r.deadline'})
+    assert not any(not_applicable(s, k, set()) for s, k in (('component:a', 'amount'), ('round:r', 'deadline'), ('component:a', 'conditions')))
 
 
 def test_the_kind_of_money_is_cited_where_it_is_said_or_not_claimed():

@@ -14,7 +14,7 @@ import re
 from typing import TYPE_CHECKING
 
 from app.publication.semantics import (
-    BODY_GETS, MANDATORY, PREFERENCE, SAYS_ESTIMATE, TO_BODY, TO_STUDENT, marked_estimate, sentences,
+    AWARDED_EVERY, BODY_GETS, MANDATORY, PER_TIME, WHEN_TO_APPLY, PREFERENCE, SAYS_ESTIMATE, TO_BODY, TO_STUDENT, marked_estimate, sentences,
 )
 from app.publication.values import amount_in_text, number, value_in_text
 
@@ -61,6 +61,26 @@ def _point(field: Stated, line: int, value: str | None = None) -> None:
 def _withdraw(field: Stated, reason: str) -> None:
     field.value = field.first_line = field.last_line = None
     field.not_stated_reason = reason
+
+
+def _locate(page: _Page, field: Stated, siblings: list[Stated]) -> None:
+    """Words given without lines: the one line that prints them, or the lines the rest of the item cites.
+
+    The checker still reads the words against whatever lines are found here.
+    """
+
+    if not field.value or field.first_line is not None:
+        return
+    wanted = ' '.join(field.value.casefold().split())
+    exact = [i for i, (_, text) in enumerate(page.lines) if wanted in ' '.join(text.casefold().split())]
+    if len(exact) == 1:
+        _point(field, exact[0])
+        return
+    cited = [f for f in siblings if f is not field and f.value and f.first_line is not None]
+    if cited:
+        first, last = min(f.first_line for f in cited), max(f.last_line if f.last_line is not None else f.first_line for f in cited)
+        if last - first < 40 and 0 <= first <= last < len(page.lines) and page.same_page(first, last):
+            field.first_line, field.last_line, field.not_stated_reason = first, last, None
 
 
 def _relocate(page: _Page, kind: str, field: Stated) -> None:
@@ -127,6 +147,9 @@ def _money(page: _Page, item: DraftFunding) -> None:
 
 
 def _funding(page: _Page, item: DraftFunding) -> None:
+    fields = [item.description, item.conditions, item.amount, item.currency, item.period, item.rate_year, item.coverage, item.funding_relationship]
+    for field in fields:
+        _locate(page, field, fields)
     quote = page.text(item.description.first_line, item.description.last_line)
     if not item.funding_relationship.value and quote and 'loan' not in quote.casefold():
         for relation in (('tuition_reduction',) if item.kind.value == 'tuition' else ('grant',)):
@@ -151,6 +174,11 @@ def _funding(page: _Page, item: DraftFunding) -> None:
                  or not value_in_text('coverage', item.coverage.value, lines))
         if wrong:
             _withdraw(item.coverage, 'The source does not say that this cost is covered in full.')
+    if item.period.value:
+        said = sentences(page.text(item.period.first_line, item.period.last_line))
+        if any(m['often'].casefold() in item.period.value.casefold() and not PER_TIME.search(f'{s[:m.start()]} {s[m.end():]}')
+               for s in said for m in AWARDED_EVERY.finditer(s)):
+            _withdraw(item.period, 'The source says how often awards are made, not how often one is paid.')
     if not item.amount.value:
         if item.rate_year.value:
             _withdraw(item.rate_year, 'No single amount is stated.')
@@ -185,6 +213,11 @@ def tidy(draft: Draft, lines) -> Draft:
     for item in draft.funding:
         _funding(page, item)
     for entry in draft.rounds:
+        fields = [entry.label, entry.intake, entry.application_route, entry.deadline, entry.stage]
+        for field in fields:
+            _locate(page, field, fields)
+        if entry.intake.value and WHEN_TO_APPLY.search(page.text(entry.intake.first_line, entry.intake.last_line)):
+            _withdraw(entry.intake, 'The source gives this as when to apply, not when study starts.')
         for kind in ('deadline', 'intake', 'application_route'):
             _relocate(page, kind, getattr(entry, kind))
         value, at = entry.deadline.value, entry.deadline.first_line
