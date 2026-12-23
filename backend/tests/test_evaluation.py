@@ -1,0 +1,116 @@
+"""The benchmark harness classifies runs by the stage they reach, without model calls."""
+import copy
+
+import pytest
+
+from app.evaluation import harness
+
+CASES = {case['id']: case for case in harness.load_cases()}
+
+
+def supported_checker(payload):
+    """A checker that supports every stated reading, with consistent applicability."""
+    candidate = payload['candidate']
+    record = candidate['opportunity']
+    facts = candidate['facts']['facts']
+    years = {f['subject']: f['value'] for f in facts if f['kind'] == 'rate_year' and f['state'] == 'stated'}
+    routes = {f"round:{r['id']}": r.get('route') for r in record.get('rounds', [])}
+    verdicts = []
+    for fact in facts:
+        if fact['state'] != 'stated':
+            continue
+        subject = fact['subject']
+        rounds = [subject.split(':', 1)[1]] if subject.startswith('round:') else []
+        for reading in fact['readings']:
+            verdicts.append({
+                'fact': f"{subject}.{fact['kind']}", 'snapshot_id': reading['snapshot_id'],
+                'evidence_id': reading['evidence_id'], 'excerpt': reading['excerpt'], 'result': 'supported',
+                'applies_to': {'scholarship': record['scheme_name'], 'rounds': rounds,
+                               'rate_year': years.get(subject), 'application_route': routes.get(subject),
+                               'note': 'test'}})
+    return verdicts
+
+
+def reference_extractor(case_id):
+    reference = harness.reference_proposal(CASES[case_id])
+    return lambda payload: copy.deepcopy(reference)
+
+
+def test_every_publish_case_has_a_reference_that_passes_mechanically():
+    for case in CASES.values():
+        if case['expected'] != 'publish':
+            continue
+        reference = harness.reference_proposal(case)
+        assert reference is not None, case['id']
+        assert harness.mechanical(reference, harness.case_snapshots(case))['ok'], case['id']
+
+
+def test_a_correct_extraction_with_full_support_is_counted_as_an_unassisted_publish(tmp_path):
+    result = harness.run_case(CASES['udem-exemption-doctoral'], reference_extractor('udem-exemption-doctoral'),
+                              supported_checker, tmp_path / 'run')
+    assert result['stage'] == 'decided'
+    assert result['decision'] == 'publish'
+    assert result['correct']
+    assert result['mechanical']['ok']
+    assert result['score']['recall'] == 1.0
+
+
+def test_an_extraction_that_breaks_the_schema_stops_at_proposal_schema(tmp_path):
+    result = harness.run_case(CASES['cgrs-d'], lambda payload: {'opportunity': {}}, supported_checker,
+                              tmp_path / 'run')
+    assert result['stage'] == 'proposal_schema'
+    assert not result['correct']
+    assert result['error'].startswith('ValidationError')
+    assert result['mechanical']['stage'] == 'proposal_schema'
+
+
+def test_a_quote_that_does_not_state_its_value_stops_at_candidate(tmp_path):
+    broken = harness.reference_proposal(CASES['usyd-rtp-stipend'])
+    for fact in broken['facts']:
+        if fact['kind'] == 'amount' and fact['readings']:
+            fact['readings'][0]['value'] = '99999'
+    result = harness.run_case(CASES['usyd-rtp-stipend'], lambda payload: copy.deepcopy(broken),
+                              supported_checker, tmp_path / 'run')
+    assert result['stage'] == 'candidate'
+    assert 'ExtractionRefused' in result['error']
+    assert result['score']['recall'] < 1.0
+    assert 'amount=44293' in result['score']['missing']
+
+
+def test_a_failing_checker_call_is_its_own_stage(tmp_path):
+    def broken_checker(payload):
+        raise TimeoutError('provider timed out')
+    result = harness.run_case(CASES['cgrs-d'], reference_extractor('cgrs-d'), broken_checker, tmp_path / 'run')
+    assert result['stage'] == 'checker_call'
+    assert result['mechanical']['ok']
+
+
+def test_an_unsupported_verdict_is_a_decided_hold(tmp_path):
+    def doubting_checker(payload):
+        verdicts = supported_checker(payload)
+        verdicts[0] = {**verdicts[0], 'result': 'unclear', 'reason': 'test', 'applies_to': None}
+        return verdicts
+    result = harness.run_case(CASES['cgrs-d'], reference_extractor('cgrs-d'), doubting_checker, tmp_path / 'run')
+    assert result['stage'] == 'decided'
+    assert result['decision'] == 'hold'
+    assert not result['correct']
+
+
+def test_summary_separates_publish_rate_from_holds():
+    rows = [
+        {'case': 'a', 'expected': 'publish', 'stage': 'decided', 'decision': 'publish', 'correct': True,
+         'error': None, 'reasons': [], 'mechanical': {'ok': True}, 'score': {'recall': 1.0}, 'tokens': 100},
+        {'case': 'a', 'expected': 'publish', 'stage': 'candidate', 'decision': None, 'correct': False,
+         'error': 'ExtractionRefused: x', 'reasons': [], 'mechanical': {'ok': False}, 'score': {'recall': 0.5}, 'tokens': None},
+        {'case': 'b', 'expected': 'hold', 'stage': 'decided', 'decision': 'hold', 'correct': True,
+         'error': None, 'reasons': ['r'], 'mechanical': None, 'score': None, 'tokens': 300},
+    ]
+    summary = harness.summarise(rows)
+    assert summary['unassisted_publish_rate'] == 0.5
+    assert summary['correct_hold_rate'] == 1.0
+    assert summary['mechanical_pass_rate'] == 0.5
+    assert summary['mean_value_recall'] == 0.75
+    assert summary['mean_tokens'] == 200
+    assert summary['funnel']['candidate'] == 1
+    assert summary['top_failures'] == [('ExtractionRefused: x', 1)]
+    assert '| unassisted publish rate | 0.5 |' in harness.markdown(summary, 't')
