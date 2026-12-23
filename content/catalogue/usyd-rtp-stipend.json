@@ -1,0 +1,2270 @@
+{
+ "record": {
+  "id": "usyd-rtp-stipend",
+  "links": {
+   "portal_url": "https://www.sydney.edu.au/scholarships/australian-government-research-training-program/rtp-international.html",
+   "summary_url": "https://www.sydney.edu.au/scholarships/australian-government-research-training-program/rtp-international.html",
+   "requirements_url": "https://www.sydney.edu.au/scholarships/australian-government-research-training-program/rtp-international.html"
+  },
+  "funder": "The University of Sydney",
+  "rounds": [
+   {
+    "id": "rp1-2-2027",
+    "label": "Research Period 1 and 2, 2027",
+    "route": "Submit the scholarship application form by the deadlines.",
+    "intake": "Research Period 1 and 2, 2027"
+   },
+   {
+    "id": "rp3-4-2027",
+    "label": "Research Period 3 and 4, 2027",
+    "route": "Submit the scholarship application form by the deadlines.",
+    "intake": "Research Period 3 and 4, 2027"
+   },
+   {
+    "id": "rp1-2-2028",
+    "label": "Research Period 1 and 2, 2028",
+    "route": "Submit the scholarship application form by the deadlines.",
+    "intake": "Research Period 1 and 2, 2028"
+   },
+   {
+    "id": "rp3-4-2028",
+    "label": "Research Period 3 and 4, 2028 (estimated date)",
+    "route": "Submit the scholarship application form by the deadlines.",
+    "intake": "Research Period 3 and 4, 2028*"
+   }
+  ],
+  "summary": "The Research Training Program (RTP) Stipend Scholarship for international students is for commencing or enrolled international higher degree by research students and is competitively awarded. It provides a $44,293 p.a. stipend at the 2027 rate, plus a relocation and thesis allowance. Holders are automatically awarded the RTP Fee Offset, which provides 100% tuition fees for up to 14 research periods and Overseas Student Health Cover (OSHC).",
+  "evidence": [
+   {
+    "id": "ev-1",
+    "url": "https://www.sydney.edu.au/scholarships/australian-government-research-training-program/rtp-international.html",
+    "passage": "RTP Stipend Scholarship | International students Commencing or enrolled in a higher degree by research Competitively awarded | $44,293 p.a. stipend (2027 rate) Relocation and thesis allowance | RTP Stipend (international) (pdf, 180kb)\nRTP Fee Offset | International students Commencing or enrolled in a higher degree by research Those awarded with a RTP Stipend Scholarship will automatically be awarded this scholarship | 100% tuition fees for up to 14 research periods. Overseas Student Health Cover (OSHC) | RTP Fee Offset (pdf, 209kb)",
+    "retrieved_at": "2026-12-23T04:21:38Z"
+   },
+   {
+    "id": "ev-2",
+    "url": "https://www.sydney.edu.au/scholarships/australian-government-research-training-program/rtp-international.html",
+    "passage": "intending to enrol or currently enrolled in a PhD,",
+    "retrieved_at": "2026-12-23T04:21:38Z"
+   },
+   {
+    "id": "ev-3",
+    "url": "https://www.sydney.edu.au/scholarships/australian-government-research-training-program/rtp-international.html",
+    "passage": "RTP Stipend Scholarship | International students Commencing or enrolled in a higher degree by research Competitively awarded | $44,293 p.a. stipend (2027 rate) Relocation and thesis allowance | RTP Stipend (international) (pdf, 180kb)",
+    "retrieved_at": "2026-12-23T04:21:38Z"
+   },
+   {
+    "id": "ev-4",
+    "url": "https://www.sydney.edu.au/scholarships/australian-government-research-training-program/rtp-international.html",
+    "passage": "RTP Fee Offset | International students Commencing or enrolled in a higher degree by research Those awarded with a RTP Stipend Scholarship will automatically be awarded this scholarship | 100% tuition fees for up to 14 research periods. Overseas Student Health Cover (OSHC) | RTP Fee Offset (pdf, 209kb)",
+    "retrieved_at": "2026-12-23T04:21:38Z"
+   },
+   {
+    "id": "ev-5",
+    "url": "https://www.sydney.edu.au/scholarships/australian-government-research-training-program/rtp-international.html",
+    "passage": "Research Period 1 and 2, 2027 | 11 September 2026 | 10 November 2026 | 17 December 2026",
+    "retrieved_at": "2026-12-23T04:21:38Z"
+   },
+   {
+    "id": "ev-6",
+    "url": "https://www.sydney.edu.au/scholarships/australian-government-research-training-program/rtp-international.html",
+    "passage": "Submit the scholarship application form by the deadlines.",
+    "retrieved_at": "2026-12-23T04:21:38Z"
+   },
+   {
+    "id": "ev-7",
+    "url": "https://www.sydney.edu.au/scholarships/australian-government-research-training-program/rtp-international.html",
+    "passage": "Scholarship Commencing research period | Submission deadline | Outcomes Issued from | Outcomes Finalised*",
+    "retrieved_at": "2026-12-23T04:21:38Z"
+   },
+   {
+    "id": "ev-8",
+    "url": "https://www.sydney.edu.au/scholarships/australian-government-research-training-program/rtp-international.html",
+    "passage": "Research Period 3 and 4, 2027 | 18 December 2026 | 26 February 2027 | Off-Shore Applicants: 18 May 2027 ^ On-Shore Applicants : 30 June 2027",
+    "retrieved_at": "2026-12-23T04:21:38Z"
+   },
+   {
+    "id": "ev-9",
+    "url": "https://www.sydney.edu.au/scholarships/australian-government-research-training-program/rtp-international.html",
+    "passage": "Research Period 1 and 2, 2028 | 10 September 2027 | 16 November 2027 | 20 December 2027",
+    "retrieved_at": "2026-12-23T04:21:38Z"
+   },
+   {
+    "id": "ev-10",
+    "url": "https://www.sydney.edu.au/scholarships/australian-government-research-training-program/rtp-international.html",
+    "passage": "Research Period 3 and 4, 2028* | Mid-December 2027 | Mid-Feb 2028 | Mid-March 2028\n* Estimate",
+    "retrieved_at": "2026-12-23T04:21:38Z"
+   },
+   {
+    "id": "ev-11",
+    "url": "https://www.sydney.edu.au/scholarships/australian-government-research-training-program/rtp-international.html",
+    "passage": "Research Period 3 and 4, 2028* | Mid-December 2027 | Mid-Feb 2028 | Mid-March 2028",
+    "retrieved_at": "2026-12-23T04:21:38Z"
+   },
+   {
+    "id": "ev-12",
+    "url": "https://www.sydney.edu.au/scholarships/australian-government-research-training-program.html",
+    "passage": "You must have an outstanding record of academic achievement and previous research experience.",
+    "retrieved_at": "2026-12-23T04:21:41Z"
+   },
+   {
+    "id": "ev-13",
+    "url": "https://www.sydney.edu.au/scholarships/australian-government-research-training-program/rtp-international.html",
+    "passage": "Preference may be given to applicants who:\nintending to enrol or currently enrolled in a PhD,",
+    "retrieved_at": "2026-12-23T04:21:38Z"
+   },
+   {
+    "id": "ev-14",
+    "url": "https://www.sydney.edu.au/scholarships/australian-government-research-training-program/rtp-international.html",
+    "passage": "Preference may be given to applicants who:\nintending to enrol or currently enrolled in a PhD,\nhave not previously received an Australian Government or University Scholarship to complete an HDR course at the same level,",
+    "retrieved_at": "2026-12-23T04:21:38Z"
+   },
+   {
+    "id": "ev-15",
+    "url": "https://www.sydney.edu.au/scholarships/australian-government-research-training-program/rtp-international.html",
+    "passage": "Preference may be given to applicants who:\nintending to enrol or currently enrolled in a PhD,\nhave not previously received an Australian Government or University Scholarship to complete an HDR course at the same level,\nhave not previously completed an HDR course at the same level of study.",
+    "retrieved_at": "2026-12-23T04:21:38Z"
+   }
+  ],
+  "programmes": [
+   {
+    "id": "doctoral",
+    "name": "Doctoral study",
+    "country": "AU",
+    "institution": "The University of Sydney",
+    "degree_level": "doctoral",
+    "duration_years": null,
+    "research_component": true
+   },
+   {
+    "id": "research-masters",
+    "name": "Research master's study",
+    "country": "AU",
+    "institution": "The University of Sydney",
+    "degree_level": "research_master",
+    "duration_years": null,
+    "research_component": true
+   }
+  ],
+  "scheme_name": "Research Training Program (RTP) Stipend Scholarship – international students",
+  "destinations": [
+   "AU"
+  ],
+  "eligibility_rules": [
+   {
+    "id": "international-students",
+    "kind": "nationality",
+    "blocking": true,
+    "requirement": "Must be an international student.",
+    "evidence_refs": [
+     "ev-3"
+    ]
+   },
+   {
+    "id": "hdr-enrolment",
+    "kind": "degree_level",
+    "blocking": true,
+    "requirement": "Must be a commencing or enrolled higher degree by research student.",
+    "evidence_refs": [
+     "ev-3"
+    ]
+   },
+   {
+    "id": "academic-record",
+    "kind": "grade",
+    "blocking": true,
+    "requirement": "Must have an outstanding record of academic achievement.",
+    "evidence_refs": [
+     "ev-12"
+    ]
+   },
+   {
+    "id": "research-experience",
+    "kind": "other",
+    "blocking": true,
+    "requirement": "Must have previous research experience.",
+    "evidence_refs": [
+     "ev-12"
+    ]
+   },
+   {
+    "id": "phd-preference",
+    "kind": "degree_level",
+    "blocking": false,
+    "requirement": "Preference may be given to applicants intending to enrol or currently enrolled in a PhD.",
+    "evidence_refs": [
+     "ev-13"
+    ]
+   },
+   {
+    "id": "no-prior-scholarship-preference",
+    "kind": "other",
+    "blocking": false,
+    "requirement": "Preference may be given to applicants who have not previously received an Australian Government or University Scholarship to complete an HDR course at the same level.",
+    "evidence_refs": [
+     "ev-14"
+    ]
+   },
+   {
+    "id": "no-completed-hdr-preference",
+    "kind": "degree_status",
+    "blocking": false,
+    "requirement": "Preference may be given to applicants who have not previously completed an HDR course at the same level of study.",
+    "evidence_refs": [
+     "ev-15"
+    ]
+   }
+  ],
+  "last_retrieved_at": "2026-12-23T04:21:41Z",
+  "funding_components": [
+   {
+    "id": "stipend",
+    "kind": "living_support",
+    "amount": "44293",
+    "period": "p.a.",
+    "status": "specified",
+    "currency": null,
+    "conditions": [],
+    "description": "Stipend of $44,293 p.a. at the 2027 rate.",
+    "relationship": "grant",
+    "evidence_refs": [
+     "ev-3"
+    ]
+   },
+   {
+    "id": "relocation-allowance",
+    "kind": "travel",
+    "amount": null,
+    "period": null,
+    "status": "unspecified",
+    "currency": null,
+    "conditions": [],
+    "description": "Relocation allowance.",
+    "relationship": "grant",
+    "evidence_refs": [
+     "ev-3"
+    ]
+   },
+   {
+    "id": "thesis-allowance",
+    "kind": "other",
+    "amount": null,
+    "period": null,
+    "status": "unspecified",
+    "currency": null,
+    "conditions": [],
+    "description": "Thesis allowance.",
+    "relationship": "grant",
+    "evidence_refs": [
+     "ev-3"
+    ]
+   },
+   {
+    "id": "fee-offset-tuition",
+    "kind": "tuition",
+    "amount": null,
+    "period": null,
+    "status": "specified",
+    "currency": null,
+    "conditions": [
+     "Automatically awarded to those awarded a RTP Stipend Scholarship.",
+     "Covers up to 14 research periods."
+    ],
+    "description": "100% tuition fees for up to 14 research periods.",
+    "relationship": "tuition_reduction",
+    "evidence_refs": [
+     "ev-4"
+    ]
+   },
+   {
+    "id": "oshc",
+    "kind": "insurance",
+    "amount": null,
+    "period": null,
+    "status": "unspecified",
+    "currency": null,
+    "conditions": [
+     "Automatically awarded to those awarded a RTP Stipend Scholarship."
+    ],
+    "description": "Overseas Student Health Cover (OSHC).",
+    "relationship": "grant",
+    "evidence_refs": [
+     "ev-4"
+    ]
+   }
+  ]
+ },
+ "report": {
+  "facts": {
+   "facts": [
+    {
+     "kind": "summary",
+     "state": "stated",
+     "value": "The Research Training Program (RTP) Stipend Scholarship for international students is for commencing or enrolled international higher degree by research students and is competitively awarded. It provides a $44,293 p.a. stipend at the 2027 rate, plus a relocation and thesis allowance. Holders are automatically awarded the RTP Fee Offset, which provides 100% tuition fees for up to 14 research periods and Overseas Student Health Cover (OSHC).",
+     "reason": null,
+     "subject": "record",
+     "readings": [
+      {
+       "value": "The Research Training Program (RTP) Stipend Scholarship for international students is for commencing or enrolled international higher degree by research students and is competitively awarded. It provides a $44,293 p.a. stipend at the 2027 rate, plus a relocation and thesis allowance. Holders are automatically awarded the RTP Fee Offset, which provides 100% tuition fees for up to 14 research periods and Overseas Student Health Cover (OSHC).",
+       "excerpt": "RTP Stipend Scholarship | International students Commencing or enrolled in a higher degree by research Competitively awarded | $44,293 p.a. stipend (2027 rate) Relocation and thesis allowance | RTP Stipend (international) (pdf, 180kb)\nRTP Fee Offset | International students Commencing or enrolled in a higher degree by research Those awarded with a RTP Stipend Scholarship will automatically be awarded this scholarship | 100% tuition fees for up to 14 research periods. Overseas Student Health Cover (OSHC) | RTP Fee Offset (pdf, 209kb)",
+       "evidence_id": "ev-1",
+       "snapshot_id": "www-sydney-edu-au-rtp-international-html-ce111642"
+      }
+     ]
+    },
+    {
+     "kind": "programme",
+     "state": "stated",
+     "value": "{\"name\":\"Doctoral study\",\"degree_level\":\"doctoral\",\"institution\":\"The University of Sydney\",\"country\":\"AU\",\"duration_years\":null,\"research_component\":true}",
+     "reason": null,
+     "subject": "programme:doctoral",
+     "readings": [
+      {
+       "value": "{\"name\":\"Doctoral study\",\"degree_level\":\"doctoral\",\"institution\":\"The University of Sydney\",\"country\":\"AU\",\"duration_years\":null,\"research_component\":true}",
+       "excerpt": "intending to enrol or currently enrolled in a PhD,",
+       "evidence_id": "ev-2",
+       "snapshot_id": "www-sydney-edu-au-rtp-international-html-ce111642"
+      }
+     ]
+    },
+    {
+     "kind": "programme",
+     "state": "stated",
+     "value": "{\"name\":\"Research master's study\",\"degree_level\":\"research_master\",\"institution\":\"The University of Sydney\",\"country\":\"AU\",\"duration_years\":null,\"research_component\":true}",
+     "reason": null,
+     "subject": "programme:research-masters",
+     "readings": [
+      {
+       "value": "{\"name\":\"Research master's study\",\"degree_level\":\"research_master\",\"institution\":\"The University of Sydney\",\"country\":\"AU\",\"duration_years\":null,\"research_component\":true}",
+       "excerpt": "RTP Stipend Scholarship | International students Commencing or enrolled in a higher degree by research Competitively awarded | $44,293 p.a. stipend (2027 rate) Relocation and thesis allowance | RTP Stipend (international) (pdf, 180kb)",
+       "evidence_id": "ev-3",
+       "snapshot_id": "www-sydney-edu-au-rtp-international-html-ce111642"
+      }
+     ]
+    },
+    {
+     "kind": "description",
+     "state": "stated",
+     "value": "Stipend of $44,293 p.a. at the 2027 rate.",
+     "reason": null,
+     "subject": "component:stipend",
+     "readings": [
+      {
+       "value": "Stipend of $44,293 p.a. at the 2027 rate.",
+       "excerpt": "RTP Stipend Scholarship | International students Commencing or enrolled in a higher degree by research Competitively awarded | $44,293 p.a. stipend (2027 rate) Relocation and thesis allowance | RTP Stipend (international) (pdf, 180kb)",
+       "evidence_id": "ev-3",
+       "snapshot_id": "www-sydney-edu-au-rtp-international-html-ce111642"
+      }
+     ]
+    },
+    {
+     "kind": "conditions",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No duration, renewal, payment or loss conditions are stated for the stipend.",
+     "subject": "component:stipend",
+     "readings": []
+    },
+    {
+     "kind": "period",
+     "state": "stated",
+     "value": "p.a.",
+     "reason": null,
+     "subject": "component:stipend",
+     "readings": [
+      {
+       "value": "p.a.",
+       "excerpt": "RTP Stipend Scholarship | International students Commencing or enrolled in a higher degree by research Competitively awarded | $44,293 p.a. stipend (2027 rate) Relocation and thesis allowance | RTP Stipend (international) (pdf, 180kb)",
+       "evidence_id": "ev-3",
+       "snapshot_id": "www-sydney-edu-au-rtp-international-html-ce111642"
+      }
+     ]
+    },
+    {
+     "kind": "coverage",
+     "state": "stated",
+     "value": "living costs",
+     "reason": null,
+     "subject": "component:stipend",
+     "readings": [
+      {
+       "value": "living costs",
+       "excerpt": "RTP Stipend Scholarship | International students Commencing or enrolled in a higher degree by research Competitively awarded | $44,293 p.a. stipend (2027 rate) Relocation and thesis allowance | RTP Stipend (international) (pdf, 180kb)",
+       "evidence_id": "ev-3",
+       "snapshot_id": "www-sydney-edu-au-rtp-international-html-ce111642"
+      }
+     ]
+    },
+    {
+     "kind": "amount",
+     "state": "stated",
+     "value": "44293",
+     "reason": null,
+     "subject": "component:stipend",
+     "readings": [
+      {
+       "value": "44293",
+       "excerpt": "RTP Stipend Scholarship | International students Commencing or enrolled in a higher degree by research Competitively awarded | $44,293 p.a. stipend (2027 rate) Relocation and thesis allowance | RTP Stipend (international) (pdf, 180kb)",
+       "evidence_id": "ev-3",
+       "snapshot_id": "www-sydney-edu-au-rtp-international-html-ce111642"
+      }
+     ]
+    },
+    {
+     "kind": "currency",
+     "state": "unspecified",
+     "value": null,
+     "reason": "The source prints a bare '$' and does not name the currency.",
+     "subject": "component:stipend",
+     "readings": []
+    },
+    {
+     "kind": "funding_relationship",
+     "state": "stated",
+     "value": "grant",
+     "reason": null,
+     "subject": "component:stipend",
+     "readings": [
+      {
+       "value": "grant",
+       "excerpt": "RTP Stipend Scholarship | International students Commencing or enrolled in a higher degree by research Competitively awarded | $44,293 p.a. stipend (2027 rate) Relocation and thesis allowance | RTP Stipend (international) (pdf, 180kb)",
+       "evidence_id": "ev-3",
+       "snapshot_id": "www-sydney-edu-au-rtp-international-html-ce111642"
+      }
+     ]
+    },
+    {
+     "kind": "rate_year",
+     "state": "stated",
+     "value": "2027",
+     "reason": null,
+     "subject": "component:stipend",
+     "readings": [
+      {
+       "value": "2027",
+       "excerpt": "RTP Stipend Scholarship | International students Commencing or enrolled in a higher degree by research Competitively awarded | $44,293 p.a. stipend (2027 rate) Relocation and thesis allowance | RTP Stipend (international) (pdf, 180kb)",
+       "evidence_id": "ev-3",
+       "snapshot_id": "www-sydney-edu-au-rtp-international-html-ce111642"
+      }
+     ]
+    },
+    {
+     "kind": "description",
+     "state": "stated",
+     "value": "Relocation allowance.",
+     "reason": null,
+     "subject": "component:relocation-allowance",
+     "readings": [
+      {
+       "value": "Relocation allowance.",
+       "excerpt": "RTP Stipend Scholarship | International students Commencing or enrolled in a higher degree by research Competitively awarded | $44,293 p.a. stipend (2027 rate) Relocation and thesis allowance | RTP Stipend (international) (pdf, 180kb)",
+       "evidence_id": "ev-3",
+       "snapshot_id": "www-sydney-edu-au-rtp-international-html-ce111642"
+      }
+     ]
+    },
+    {
+     "kind": "conditions",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No conditions for the relocation allowance are stated.",
+     "subject": "component:relocation-allowance",
+     "readings": []
+    },
+    {
+     "kind": "period",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No payment period is stated for the relocation allowance.",
+     "subject": "component:relocation-allowance",
+     "readings": []
+    },
+    {
+     "kind": "coverage",
+     "state": "unspecified",
+     "value": null,
+     "reason": "Relocation is not one of the specified coverage categories.",
+     "subject": "component:relocation-allowance",
+     "readings": []
+    },
+    {
+     "kind": "amount",
+     "state": "unspecified",
+     "value": null,
+     "reason": "The source does not state an amount for the relocation allowance.",
+     "subject": "component:relocation-allowance",
+     "readings": []
+    },
+    {
+     "kind": "currency",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No currency is stated for the relocation allowance.",
+     "subject": "component:relocation-allowance",
+     "readings": []
+    },
+    {
+     "kind": "funding_relationship",
+     "state": "stated",
+     "value": "grant",
+     "reason": null,
+     "subject": "component:relocation-allowance",
+     "readings": [
+      {
+       "value": "grant",
+       "excerpt": "RTP Stipend Scholarship | International students Commencing or enrolled in a higher degree by research Competitively awarded | $44,293 p.a. stipend (2027 rate) Relocation and thesis allowance | RTP Stipend (international) (pdf, 180kb)",
+       "evidence_id": "ev-3",
+       "snapshot_id": "www-sydney-edu-au-rtp-international-html-ce111642"
+      }
+     ]
+    },
+    {
+     "kind": "rate_year",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No amount is stated, so no rate year applies.",
+     "subject": "component:relocation-allowance",
+     "readings": []
+    },
+    {
+     "kind": "description",
+     "state": "stated",
+     "value": "Thesis allowance.",
+     "reason": null,
+     "subject": "component:thesis-allowance",
+     "readings": [
+      {
+       "value": "Thesis allowance.",
+       "excerpt": "RTP Stipend Scholarship | International students Commencing or enrolled in a higher degree by research Competitively awarded | $44,293 p.a. stipend (2027 rate) Relocation and thesis allowance | RTP Stipend (international) (pdf, 180kb)",
+       "evidence_id": "ev-3",
+       "snapshot_id": "www-sydney-edu-au-rtp-international-html-ce111642"
+      }
+     ]
+    },
+    {
+     "kind": "conditions",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No conditions for the thesis allowance are stated.",
+     "subject": "component:thesis-allowance",
+     "readings": []
+    },
+    {
+     "kind": "period",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No payment period is stated for the thesis allowance.",
+     "subject": "component:thesis-allowance",
+     "readings": []
+    },
+    {
+     "kind": "coverage",
+     "state": "unspecified",
+     "value": null,
+     "reason": "The thesis allowance is not one of the specified coverage categories.",
+     "subject": "component:thesis-allowance",
+     "readings": []
+    },
+    {
+     "kind": "amount",
+     "state": "unspecified",
+     "value": null,
+     "reason": "The source does not state an amount for the thesis allowance.",
+     "subject": "component:thesis-allowance",
+     "readings": []
+    },
+    {
+     "kind": "currency",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No currency is stated for the thesis allowance.",
+     "subject": "component:thesis-allowance",
+     "readings": []
+    },
+    {
+     "kind": "funding_relationship",
+     "state": "stated",
+     "value": "grant",
+     "reason": null,
+     "subject": "component:thesis-allowance",
+     "readings": [
+      {
+       "value": "grant",
+       "excerpt": "RTP Stipend Scholarship | International students Commencing or enrolled in a higher degree by research Competitively awarded | $44,293 p.a. stipend (2027 rate) Relocation and thesis allowance | RTP Stipend (international) (pdf, 180kb)",
+       "evidence_id": "ev-3",
+       "snapshot_id": "www-sydney-edu-au-rtp-international-html-ce111642"
+      }
+     ]
+    },
+    {
+     "kind": "rate_year",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No amount is stated, so no rate year applies.",
+     "subject": "component:thesis-allowance",
+     "readings": []
+    },
+    {
+     "kind": "description",
+     "state": "stated",
+     "value": "100% tuition fees for up to 14 research periods.",
+     "reason": null,
+     "subject": "component:fee-offset-tuition",
+     "readings": [
+      {
+       "value": "100% tuition fees for up to 14 research periods.",
+       "excerpt": "RTP Fee Offset | International students Commencing or enrolled in a higher degree by research Those awarded with a RTP Stipend Scholarship will automatically be awarded this scholarship | 100% tuition fees for up to 14 research periods. Overseas Student Health Cover (OSHC) | RTP Fee Offset (pdf, 209kb)",
+       "evidence_id": "ev-4",
+       "snapshot_id": "www-sydney-edu-au-rtp-international-html-ce111642"
+      }
+     ]
+    },
+    {
+     "kind": "conditions",
+     "state": "stated",
+     "value": "Automatically awarded to those awarded a RTP Stipend Scholarship.\nCovers up to 14 research periods.",
+     "reason": null,
+     "subject": "component:fee-offset-tuition",
+     "readings": [
+      {
+       "value": "Automatically awarded to those awarded a RTP Stipend Scholarship.\nCovers up to 14 research periods.",
+       "excerpt": "RTP Fee Offset | International students Commencing or enrolled in a higher degree by research Those awarded with a RTP Stipend Scholarship will automatically be awarded this scholarship | 100% tuition fees for up to 14 research periods. Overseas Student Health Cover (OSHC) | RTP Fee Offset (pdf, 209kb)",
+       "evidence_id": "ev-4",
+       "snapshot_id": "www-sydney-edu-au-rtp-international-html-ce111642"
+      }
+     ]
+    },
+    {
+     "kind": "period",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No payment period is stated; the source gives a limit of up to 14 research periods.",
+     "subject": "component:fee-offset-tuition",
+     "readings": []
+    },
+    {
+     "kind": "coverage",
+     "state": "stated",
+     "value": "full tuition",
+     "reason": null,
+     "subject": "component:fee-offset-tuition",
+     "readings": [
+      {
+       "value": "full tuition",
+       "excerpt": "RTP Fee Offset | International students Commencing or enrolled in a higher degree by research Those awarded with a RTP Stipend Scholarship will automatically be awarded this scholarship | 100% tuition fees for up to 14 research periods. Overseas Student Health Cover (OSHC) | RTP Fee Offset (pdf, 209kb)",
+       "evidence_id": "ev-4",
+       "snapshot_id": "www-sydney-edu-au-rtp-international-html-ce111642"
+      }
+     ]
+    },
+    {
+     "kind": "amount",
+     "state": "unspecified",
+     "value": null,
+     "reason": "The source expresses tuition as 100% and a limit of up to 14 research periods, not a sum of money.",
+     "subject": "component:fee-offset-tuition",
+     "readings": []
+    },
+    {
+     "kind": "currency",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No currency is stated because tuition is covered as a percentage.",
+     "subject": "component:fee-offset-tuition",
+     "readings": []
+    },
+    {
+     "kind": "funding_relationship",
+     "state": "stated",
+     "value": "tuition_reduction",
+     "reason": null,
+     "subject": "component:fee-offset-tuition",
+     "readings": [
+      {
+       "value": "tuition_reduction",
+       "excerpt": "RTP Fee Offset | International students Commencing or enrolled in a higher degree by research Those awarded with a RTP Stipend Scholarship will automatically be awarded this scholarship | 100% tuition fees for up to 14 research periods. Overseas Student Health Cover (OSHC) | RTP Fee Offset (pdf, 209kb)",
+       "evidence_id": "ev-4",
+       "snapshot_id": "www-sydney-edu-au-rtp-international-html-ce111642"
+      }
+     ]
+    },
+    {
+     "kind": "rate_year",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No amount is stated, so no rate year applies.",
+     "subject": "component:fee-offset-tuition",
+     "readings": []
+    },
+    {
+     "kind": "description",
+     "state": "stated",
+     "value": "Overseas Student Health Cover (OSHC).",
+     "reason": null,
+     "subject": "component:oshc",
+     "readings": [
+      {
+       "value": "Overseas Student Health Cover (OSHC).",
+       "excerpt": "RTP Fee Offset | International students Commencing or enrolled in a higher degree by research Those awarded with a RTP Stipend Scholarship will automatically be awarded this scholarship | 100% tuition fees for up to 14 research periods. Overseas Student Health Cover (OSHC) | RTP Fee Offset (pdf, 209kb)",
+       "evidence_id": "ev-4",
+       "snapshot_id": "www-sydney-edu-au-rtp-international-html-ce111642"
+      }
+     ]
+    },
+    {
+     "kind": "conditions",
+     "state": "stated",
+     "value": "Automatically awarded to those awarded a RTP Stipend Scholarship.",
+     "reason": null,
+     "subject": "component:oshc",
+     "readings": [
+      {
+       "value": "Automatically awarded to those awarded a RTP Stipend Scholarship.",
+       "excerpt": "RTP Fee Offset | International students Commencing or enrolled in a higher degree by research Those awarded with a RTP Stipend Scholarship will automatically be awarded this scholarship | 100% tuition fees for up to 14 research periods. Overseas Student Health Cover (OSHC) | RTP Fee Offset (pdf, 209kb)",
+       "evidence_id": "ev-4",
+       "snapshot_id": "www-sydney-edu-au-rtp-international-html-ce111642"
+      }
+     ]
+    },
+    {
+     "kind": "period",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No period of OSHC cover is stated.",
+     "subject": "component:oshc",
+     "readings": []
+    },
+    {
+     "kind": "coverage",
+     "state": "unspecified",
+     "value": null,
+     "reason": "OSHC is health insurance and is not one of the specified coverage categories.",
+     "subject": "component:oshc",
+     "readings": []
+    },
+    {
+     "kind": "amount",
+     "state": "unspecified",
+     "value": null,
+     "reason": "The source does not state an amount or extent for the OSHC.",
+     "subject": "component:oshc",
+     "readings": []
+    },
+    {
+     "kind": "currency",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No currency is stated for the OSHC.",
+     "subject": "component:oshc",
+     "readings": []
+    },
+    {
+     "kind": "funding_relationship",
+     "state": "stated",
+     "value": "grant",
+     "reason": null,
+     "subject": "component:oshc",
+     "readings": [
+      {
+       "value": "grant",
+       "excerpt": "RTP Fee Offset | International students Commencing or enrolled in a higher degree by research Those awarded with a RTP Stipend Scholarship will automatically be awarded this scholarship | 100% tuition fees for up to 14 research periods. Overseas Student Health Cover (OSHC) | RTP Fee Offset (pdf, 209kb)",
+       "evidence_id": "ev-4",
+       "snapshot_id": "www-sydney-edu-au-rtp-international-html-ce111642"
+      }
+     ]
+    },
+    {
+     "kind": "rate_year",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No amount is stated, so no rate year applies.",
+     "subject": "component:oshc",
+     "readings": []
+    },
+    {
+     "kind": "label",
+     "state": "stated",
+     "value": "Research Period 1 and 2, 2027",
+     "reason": null,
+     "subject": "round:rp1-2-2027",
+     "readings": [
+      {
+       "value": "Research Period 1 and 2, 2027",
+       "excerpt": "Research Period 1 and 2, 2027 | 11 September 2026 | 10 November 2026 | 17 December 2026",
+       "evidence_id": "ev-5",
+       "snapshot_id": "www-sydney-edu-au-rtp-international-html-ce111642"
+      }
+     ]
+    },
+    {
+     "kind": "intake",
+     "state": "stated",
+     "value": "Research Period 1 and 2, 2027",
+     "reason": null,
+     "subject": "round:rp1-2-2027",
+     "readings": [
+      {
+       "value": "Research Period 1 and 2, 2027",
+       "excerpt": "Research Period 1 and 2, 2027 | 11 September 2026 | 10 November 2026 | 17 December 2026",
+       "evidence_id": "ev-5",
+       "snapshot_id": "www-sydney-edu-au-rtp-international-html-ce111642"
+      }
+     ]
+    },
+    {
+     "kind": "application_route",
+     "state": "stated",
+     "value": "Submit the scholarship application form by the deadlines.",
+     "reason": null,
+     "subject": "round:rp1-2-2027",
+     "readings": [
+      {
+       "value": "Submit the scholarship application form by the deadlines.",
+       "excerpt": "Submit the scholarship application form by the deadlines.",
+       "evidence_id": "ev-6",
+       "snapshot_id": "www-sydney-edu-au-rtp-international-html-ce111642"
+      }
+     ]
+    },
+    {
+     "kind": "deadline",
+     "state": "stated",
+     "value": "11 September 2026",
+     "reason": null,
+     "subject": "round:rp1-2-2027",
+     "readings": [
+      {
+       "value": "11 September 2026",
+       "excerpt": "Research Period 1 and 2, 2027 | 11 September 2026 | 10 November 2026 | 17 December 2026",
+       "evidence_id": "ev-5",
+       "snapshot_id": "www-sydney-edu-au-rtp-international-html-ce111642"
+      }
+     ]
+    },
+    {
+     "kind": "stage",
+     "state": "stated",
+     "value": "scholarship",
+     "reason": null,
+     "subject": "round:rp1-2-2027",
+     "readings": [
+      {
+       "value": "scholarship",
+       "excerpt": "Scholarship Commencing research period | Submission deadline | Outcomes Issued from | Outcomes Finalised*",
+       "evidence_id": "ev-7",
+       "snapshot_id": "www-sydney-edu-au-rtp-international-html-ce111642"
+      }
+     ]
+    },
+    {
+     "kind": "label",
+     "state": "stated",
+     "value": "Research Period 3 and 4, 2027",
+     "reason": null,
+     "subject": "round:rp3-4-2027",
+     "readings": [
+      {
+       "value": "Research Period 3 and 4, 2027",
+       "excerpt": "Research Period 3 and 4, 2027 | 18 December 2026 | 26 February 2027 | Off-Shore Applicants: 18 May 2027 ^ On-Shore Applicants : 30 June 2027",
+       "evidence_id": "ev-8",
+       "snapshot_id": "www-sydney-edu-au-rtp-international-html-ce111642"
+      }
+     ]
+    },
+    {
+     "kind": "intake",
+     "state": "stated",
+     "value": "Research Period 3 and 4, 2027",
+     "reason": null,
+     "subject": "round:rp3-4-2027",
+     "readings": [
+      {
+       "value": "Research Period 3 and 4, 2027",
+       "excerpt": "Research Period 3 and 4, 2027 | 18 December 2026 | 26 February 2027 | Off-Shore Applicants: 18 May 2027 ^ On-Shore Applicants : 30 June 2027",
+       "evidence_id": "ev-8",
+       "snapshot_id": "www-sydney-edu-au-rtp-international-html-ce111642"
+      }
+     ]
+    },
+    {
+     "kind": "application_route",
+     "state": "stated",
+     "value": "Submit the scholarship application form by the deadlines.",
+     "reason": null,
+     "subject": "round:rp3-4-2027",
+     "readings": [
+      {
+       "value": "Submit the scholarship application form by the deadlines.",
+       "excerpt": "Submit the scholarship application form by the deadlines.",
+       "evidence_id": "ev-6",
+       "snapshot_id": "www-sydney-edu-au-rtp-international-html-ce111642"
+      }
+     ]
+    },
+    {
+     "kind": "deadline",
+     "state": "stated",
+     "value": "18 December 2026",
+     "reason": null,
+     "subject": "round:rp3-4-2027",
+     "readings": [
+      {
+       "value": "18 December 2026",
+       "excerpt": "Research Period 3 and 4, 2027 | 18 December 2026 | 26 February 2027 | Off-Shore Applicants: 18 May 2027 ^ On-Shore Applicants : 30 June 2027",
+       "evidence_id": "ev-8",
+       "snapshot_id": "www-sydney-edu-au-rtp-international-html-ce111642"
+      }
+     ]
+    },
+    {
+     "kind": "stage",
+     "state": "stated",
+     "value": "scholarship",
+     "reason": null,
+     "subject": "round:rp3-4-2027",
+     "readings": [
+      {
+       "value": "scholarship",
+       "excerpt": "Scholarship Commencing research period | Submission deadline | Outcomes Issued from | Outcomes Finalised*",
+       "evidence_id": "ev-7",
+       "snapshot_id": "www-sydney-edu-au-rtp-international-html-ce111642"
+      }
+     ]
+    },
+    {
+     "kind": "label",
+     "state": "stated",
+     "value": "Research Period 1 and 2, 2028",
+     "reason": null,
+     "subject": "round:rp1-2-2028",
+     "readings": [
+      {
+       "value": "Research Period 1 and 2, 2028",
+       "excerpt": "Research Period 1 and 2, 2028 | 10 September 2027 | 16 November 2027 | 20 December 2027",
+       "evidence_id": "ev-9",
+       "snapshot_id": "www-sydney-edu-au-rtp-international-html-ce111642"
+      }
+     ]
+    },
+    {
+     "kind": "intake",
+     "state": "stated",
+     "value": "Research Period 1 and 2, 2028",
+     "reason": null,
+     "subject": "round:rp1-2-2028",
+     "readings": [
+      {
+       "value": "Research Period 1 and 2, 2028",
+       "excerpt": "Research Period 1 and 2, 2028 | 10 September 2027 | 16 November 2027 | 20 December 2027",
+       "evidence_id": "ev-9",
+       "snapshot_id": "www-sydney-edu-au-rtp-international-html-ce111642"
+      }
+     ]
+    },
+    {
+     "kind": "application_route",
+     "state": "stated",
+     "value": "Submit the scholarship application form by the deadlines.",
+     "reason": null,
+     "subject": "round:rp1-2-2028",
+     "readings": [
+      {
+       "value": "Submit the scholarship application form by the deadlines.",
+       "excerpt": "Submit the scholarship application form by the deadlines.",
+       "evidence_id": "ev-6",
+       "snapshot_id": "www-sydney-edu-au-rtp-international-html-ce111642"
+      }
+     ]
+    },
+    {
+     "kind": "deadline",
+     "state": "stated",
+     "value": "10 September 2027",
+     "reason": null,
+     "subject": "round:rp1-2-2028",
+     "readings": [
+      {
+       "value": "10 September 2027",
+       "excerpt": "Research Period 1 and 2, 2028 | 10 September 2027 | 16 November 2027 | 20 December 2027",
+       "evidence_id": "ev-9",
+       "snapshot_id": "www-sydney-edu-au-rtp-international-html-ce111642"
+      }
+     ]
+    },
+    {
+     "kind": "stage",
+     "state": "stated",
+     "value": "scholarship",
+     "reason": null,
+     "subject": "round:rp1-2-2028",
+     "readings": [
+      {
+       "value": "scholarship",
+       "excerpt": "Scholarship Commencing research period | Submission deadline | Outcomes Issued from | Outcomes Finalised*",
+       "evidence_id": "ev-7",
+       "snapshot_id": "www-sydney-edu-au-rtp-international-html-ce111642"
+      }
+     ]
+    },
+    {
+     "kind": "label",
+     "state": "stated",
+     "value": "Research Period 3 and 4, 2028 (estimated date)",
+     "reason": null,
+     "subject": "round:rp3-4-2028",
+     "readings": [
+      {
+       "value": "Research Period 3 and 4, 2028 (estimated date)",
+       "excerpt": "Research Period 3 and 4, 2028* | Mid-December 2027 | Mid-Feb 2028 | Mid-March 2028\n* Estimate",
+       "evidence_id": "ev-10",
+       "snapshot_id": "www-sydney-edu-au-rtp-international-html-ce111642"
+      }
+     ]
+    },
+    {
+     "kind": "intake",
+     "state": "stated",
+     "value": "Research Period 3 and 4, 2028*",
+     "reason": null,
+     "subject": "round:rp3-4-2028",
+     "readings": [
+      {
+       "value": "Research Period 3 and 4, 2028*",
+       "excerpt": "Research Period 3 and 4, 2028* | Mid-December 2027 | Mid-Feb 2028 | Mid-March 2028",
+       "evidence_id": "ev-11",
+       "snapshot_id": "www-sydney-edu-au-rtp-international-html-ce111642"
+      }
+     ]
+    },
+    {
+     "kind": "application_route",
+     "state": "stated",
+     "value": "Submit the scholarship application form by the deadlines.",
+     "reason": null,
+     "subject": "round:rp3-4-2028",
+     "readings": [
+      {
+       "value": "Submit the scholarship application form by the deadlines.",
+       "excerpt": "Submit the scholarship application form by the deadlines.",
+       "evidence_id": "ev-6",
+       "snapshot_id": "www-sydney-edu-au-rtp-international-html-ce111642"
+      }
+     ]
+    },
+    {
+     "kind": "deadline",
+     "state": "stated",
+     "value": "Mid-December 2027",
+     "reason": null,
+     "subject": "round:rp3-4-2028",
+     "readings": [
+      {
+       "value": "Mid-December 2027",
+       "excerpt": "Research Period 3 and 4, 2028* | Mid-December 2027 | Mid-Feb 2028 | Mid-March 2028\n* Estimate",
+       "evidence_id": "ev-10",
+       "snapshot_id": "www-sydney-edu-au-rtp-international-html-ce111642"
+      }
+     ]
+    },
+    {
+     "kind": "stage",
+     "state": "stated",
+     "value": "scholarship",
+     "reason": null,
+     "subject": "round:rp3-4-2028",
+     "readings": [
+      {
+       "value": "scholarship",
+       "excerpt": "Scholarship Commencing research period | Submission deadline | Outcomes Issued from | Outcomes Finalised*",
+       "evidence_id": "ev-7",
+       "snapshot_id": "www-sydney-edu-au-rtp-international-html-ce111642"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Must be an international student.",
+     "reason": null,
+     "subject": "rule:international-students",
+     "readings": [
+      {
+       "value": "Must be an international student.",
+       "excerpt": "RTP Stipend Scholarship | International students Commencing or enrolled in a higher degree by research Competitively awarded | $44,293 p.a. stipend (2027 rate) Relocation and thesis allowance | RTP Stipend (international) (pdf, 180kb)",
+       "evidence_id": "ev-3",
+       "snapshot_id": "www-sydney-edu-au-rtp-international-html-ce111642"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Must be a commencing or enrolled higher degree by research student.",
+     "reason": null,
+     "subject": "rule:hdr-enrolment",
+     "readings": [
+      {
+       "value": "Must be a commencing or enrolled higher degree by research student.",
+       "excerpt": "RTP Stipend Scholarship | International students Commencing or enrolled in a higher degree by research Competitively awarded | $44,293 p.a. stipend (2027 rate) Relocation and thesis allowance | RTP Stipend (international) (pdf, 180kb)",
+       "evidence_id": "ev-3",
+       "snapshot_id": "www-sydney-edu-au-rtp-international-html-ce111642"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Must have an outstanding record of academic achievement.",
+     "reason": null,
+     "subject": "rule:academic-record",
+     "readings": [
+      {
+       "value": "Must have an outstanding record of academic achievement.",
+       "excerpt": "You must have an outstanding record of academic achievement and previous research experience.",
+       "evidence_id": "ev-12",
+       "snapshot_id": "www-sydney-edu-au-australian-government-research-training-program-html-af4a71ec"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Must have previous research experience.",
+     "reason": null,
+     "subject": "rule:research-experience",
+     "readings": [
+      {
+       "value": "Must have previous research experience.",
+       "excerpt": "You must have an outstanding record of academic achievement and previous research experience.",
+       "evidence_id": "ev-12",
+       "snapshot_id": "www-sydney-edu-au-australian-government-research-training-program-html-af4a71ec"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Preference may be given to applicants intending to enrol or currently enrolled in a PhD.",
+     "reason": null,
+     "subject": "rule:phd-preference",
+     "readings": [
+      {
+       "value": "Preference may be given to applicants intending to enrol or currently enrolled in a PhD.",
+       "excerpt": "Preference may be given to applicants who:\nintending to enrol or currently enrolled in a PhD,",
+       "evidence_id": "ev-13",
+       "snapshot_id": "www-sydney-edu-au-rtp-international-html-ce111642"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Preference may be given to applicants who have not previously received an Australian Government or University Scholarship to complete an HDR course at the same level.",
+     "reason": null,
+     "subject": "rule:no-prior-scholarship-preference",
+     "readings": [
+      {
+       "value": "Preference may be given to applicants who have not previously received an Australian Government or University Scholarship to complete an HDR course at the same level.",
+       "excerpt": "Preference may be given to applicants who:\nintending to enrol or currently enrolled in a PhD,\nhave not previously received an Australian Government or University Scholarship to complete an HDR course at the same level,",
+       "evidence_id": "ev-14",
+       "snapshot_id": "www-sydney-edu-au-rtp-international-html-ce111642"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Preference may be given to applicants who have not previously completed an HDR course at the same level of study.",
+     "reason": null,
+     "subject": "rule:no-completed-hdr-preference",
+     "readings": [
+      {
+       "value": "Preference may be given to applicants who have not previously completed an HDR course at the same level of study.",
+       "excerpt": "Preference may be given to applicants who:\nintending to enrol or currently enrolled in a PhD,\nhave not previously received an Australian Government or University Scholarship to complete an HDR course at the same level,\nhave not previously completed an HDR course at the same level of study.",
+       "evidence_id": "ev-15",
+       "snapshot_id": "www-sydney-edu-au-rtp-international-html-ce111642"
+      }
+     ]
+    }
+   ]
+  },
+  "checks": [
+   {
+    "fact": "record.summary",
+    "claim": "summary for record",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "RTP Stipend Scholarship | International students Commencing or enrolled in a higher degree by research Competitively awarded | $44,293 p.a. stipend (2027 rate) Relocation and thesis allowance | RTP Stipend (international) (pdf, 180kb)\nRTP Fee Offset | International students Commencing or enrolled in a higher degree by research Those awarded with a RTP Stipend Scholarship will automatically be awarded this scholarship | 100% tuition fees for up to 14 research periods. Overseas Student Health Cover (OSHC) | RTP Fee Offset (pdf, 209kb)",
+    "applies_to": {
+     "note": "The international RTP Stipend Scholarship is for commencing or enrolled higher degree by research students, is competitively awarded, provides a $44,293 p.a. stipend at the 2027 rate and a relocation and thesis allowance. Those awarded the RTP Stipend Scholarship are automatically awarded the RTP Fee Offset, which covers 100% tuition fees for up to 14 research periods and provides Overseas Student",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Research Training Program (RTP) Stipend Scholarship – international students",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-1",
+    "snapshot_id": "www-sydney-edu-au-rtp-international-html-ce111642"
+   },
+   {
+    "fact": "programme:doctoral.programme",
+    "claim": "programme for programme:doctoral",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "intending to enrol or currently enrolled in a PhD,",
+    "applies_to": {
+     "note": "Preference may be given to applicants who intend to enrol or are currently enrolled in a PhD; the broader award context is higher degree by research study.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Research Training Program (RTP) Stipend Scholarship – international students",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-2",
+    "snapshot_id": "www-sydney-edu-au-rtp-international-html-ce111642"
+   },
+   {
+    "fact": "programme:research-masters.programme",
+    "claim": "programme for programme:research-masters",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "RTP Stipend Scholarship | International students Commencing or enrolled in a higher degree by research Competitively awarded | $44,293 p.a. stipend (2027 rate) Relocation and thesis allowance | RTP Stipend (international) (pdf, 180kb)",
+    "applies_to": {
+     "note": "The international RTP Stipend Scholarship is for commencing or enrolled higher degree by research students; that category includes research master's study.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Research Training Program (RTP) Stipend Scholarship – international students",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-3",
+    "snapshot_id": "www-sydney-edu-au-rtp-international-html-ce111642"
+   },
+   {
+    "fact": "component:stipend.description",
+    "claim": "description for component:stipend",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "RTP Stipend Scholarship | International students Commencing or enrolled in a higher degree by research Competitively awarded | $44,293 p.a. stipend (2027 rate) Relocation and thesis allowance | RTP Stipend (international) (pdf, 180kb)",
+    "applies_to": {
+     "note": "The award provides a $44,293 p.a. stipend at the 2027 rate.",
+     "rounds": [],
+     "rate_year": "2027",
+     "scholarship": "Research Training Program (RTP) Stipend Scholarship – international students",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-3",
+    "snapshot_id": "www-sydney-edu-au-rtp-international-html-ce111642"
+   },
+   {
+    "fact": "component:stipend.period",
+    "claim": "period for component:stipend",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "RTP Stipend Scholarship | International students Commencing or enrolled in a higher degree by research Competitively awarded | $44,293 p.a. stipend (2027 rate) Relocation and thesis allowance | RTP Stipend (international) (pdf, 180kb)",
+    "applies_to": {
+     "note": "The stipend figure is stated as $44,293 p.a.",
+     "rounds": [],
+     "rate_year": "2027",
+     "scholarship": "Research Training Program (RTP) Stipend Scholarship – international students",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-3",
+    "snapshot_id": "www-sydney-edu-au-rtp-international-html-ce111642"
+   },
+   {
+    "fact": "component:stipend.coverage",
+    "claim": "coverage for component:stipend",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "RTP Stipend Scholarship | International students Commencing or enrolled in a higher degree by research Competitively awarded | $44,293 p.a. stipend (2027 rate) Relocation and thesis allowance | RTP Stipend (international) (pdf, 180kb)",
+    "applies_to": {
+     "note": "The stipend is a living-support payment to research students.",
+     "rounds": [],
+     "rate_year": "2027",
+     "scholarship": "Research Training Program (RTP) Stipend Scholarship – international students",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-3",
+    "snapshot_id": "www-sydney-edu-au-rtp-international-html-ce111642"
+   },
+   {
+    "fact": "component:stipend.amount",
+    "claim": "amount for component:stipend",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "RTP Stipend Scholarship | International students Commencing or enrolled in a higher degree by research Competitively awarded | $44,293 p.a. stipend (2027 rate) Relocation and thesis allowance | RTP Stipend (international) (pdf, 180kb)",
+    "applies_to": {
+     "note": "The stipend amount shown is $44,293.",
+     "rounds": [],
+     "rate_year": "2027",
+     "scholarship": "Research Training Program (RTP) Stipend Scholarship – international students",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-3",
+    "snapshot_id": "www-sydney-edu-au-rtp-international-html-ce111642"
+   },
+   {
+    "fact": "component:stipend.funding_relationship",
+    "claim": "funding relationship for component:stipend",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "RTP Stipend Scholarship | International students Commencing or enrolled in a higher degree by research Competitively awarded | $44,293 p.a. stipend (2027 rate) Relocation and thesis allowance | RTP Stipend (international) (pdf, 180kb)",
+    "applies_to": {
+     "note": "The stipend is a non-repayable scholarship payment.",
+     "rounds": [],
+     "rate_year": "2027",
+     "scholarship": "Research Training Program (RTP) Stipend Scholarship – international students",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-3",
+    "snapshot_id": "www-sydney-edu-au-rtp-international-html-ce111642"
+   },
+   {
+    "fact": "component:stipend.rate_year",
+    "claim": "rate year for component:stipend",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "RTP Stipend Scholarship | International students Commencing or enrolled in a higher degree by research Competitively awarded | $44,293 p.a. stipend (2027 rate) Relocation and thesis allowance | RTP Stipend (international) (pdf, 180kb)",
+    "applies_to": {
+     "note": "The $44,293 p.a. stipend figure is identified as the 2027 rate.",
+     "rounds": [],
+     "rate_year": "2027",
+     "scholarship": "Research Training Program (RTP) Stipend Scholarship – international students",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-3",
+    "snapshot_id": "www-sydney-edu-au-rtp-international-html-ce111642"
+   },
+   {
+    "fact": "component:relocation-allowance.description",
+    "claim": "description for component:relocation-allowance",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "RTP Stipend Scholarship | International students Commencing or enrolled in a higher degree by research Competitively awarded | $44,293 p.a. stipend (2027 rate) Relocation and thesis allowance | RTP Stipend (international) (pdf, 180kb)",
+    "applies_to": {
+     "note": "The RTP Stipend Scholarship includes a relocation allowance.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Research Training Program (RTP) Stipend Scholarship – international students",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-3",
+    "snapshot_id": "www-sydney-edu-au-rtp-international-html-ce111642"
+   },
+   {
+    "fact": "component:relocation-allowance.funding_relationship",
+    "claim": "funding relationship for component:relocation-allowance",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "RTP Stipend Scholarship | International students Commencing or enrolled in a higher degree by research Competitively awarded | $44,293 p.a. stipend (2027 rate) Relocation and thesis allowance | RTP Stipend (international) (pdf, 180kb)",
+    "applies_to": {
+     "note": "The relocation allowance is a non-repayable allowance.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Research Training Program (RTP) Stipend Scholarship – international students",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-3",
+    "snapshot_id": "www-sydney-edu-au-rtp-international-html-ce111642"
+   },
+   {
+    "fact": "component:thesis-allowance.description",
+    "claim": "description for component:thesis-allowance",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "RTP Stipend Scholarship | International students Commencing or enrolled in a higher degree by research Competitively awarded | $44,293 p.a. stipend (2027 rate) Relocation and thesis allowance | RTP Stipend (international) (pdf, 180kb)",
+    "applies_to": {
+     "note": "The RTP Stipend Scholarship includes a thesis allowance.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Research Training Program (RTP) Stipend Scholarship – international students",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-3",
+    "snapshot_id": "www-sydney-edu-au-rtp-international-html-ce111642"
+   },
+   {
+    "fact": "component:thesis-allowance.funding_relationship",
+    "claim": "funding relationship for component:thesis-allowance",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "RTP Stipend Scholarship | International students Commencing or enrolled in a higher degree by research Competitively awarded | $44,293 p.a. stipend (2027 rate) Relocation and thesis allowance | RTP Stipend (international) (pdf, 180kb)",
+    "applies_to": {
+     "note": "The thesis allowance is a non-repayable allowance.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Research Training Program (RTP) Stipend Scholarship – international students",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-3",
+    "snapshot_id": "www-sydney-edu-au-rtp-international-html-ce111642"
+   },
+   {
+    "fact": "component:fee-offset-tuition.description",
+    "claim": "description for component:fee-offset-tuition",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "RTP Fee Offset | International students Commencing or enrolled in a higher degree by research Those awarded with a RTP Stipend Scholarship will automatically be awarded this scholarship | 100% tuition fees for up to 14 research periods. Overseas Student Health Cover (OSHC) | RTP Fee Offset (pdf, 209kb)",
+    "applies_to": {
+     "note": "The RTP Fee Offset provides 100% tuition fees for up to 14 research periods.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Research Training Program (RTP) Stipend Scholarship – international students",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-4",
+    "snapshot_id": "www-sydney-edu-au-rtp-international-html-ce111642"
+   },
+   {
+    "fact": "component:fee-offset-tuition.conditions",
+    "claim": "conditions for component:fee-offset-tuition",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "RTP Fee Offset | International students Commencing or enrolled in a higher degree by research Those awarded with a RTP Stipend Scholarship will automatically be awarded this scholarship | 100% tuition fees for up to 14 research periods. Overseas Student Health Cover (OSHC) | RTP Fee Offset (pdf, 209kb)",
+    "applies_to": {
+     "note": "The RTP Fee Offset is automatically awarded to those awarded an RTP Stipend Scholarship, and the tuition benefit covers up to 14 research periods.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Research Training Program (RTP) Stipend Scholarship – international students",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-4",
+    "snapshot_id": "www-sydney-edu-au-rtp-international-html-ce111642"
+   },
+   {
+    "fact": "component:fee-offset-tuition.coverage",
+    "claim": "coverage for component:fee-offset-tuition",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "RTP Fee Offset | International students Commencing or enrolled in a higher degree by research Those awarded with a RTP Stipend Scholarship will automatically be awarded this scholarship | 100% tuition fees for up to 14 research periods. Overseas Student Health Cover (OSHC) | RTP Fee Offset (pdf, 209kb)",
+    "applies_to": {
+     "note": "The RTP Fee Offset covers 100% of tuition fees for up to 14 research periods.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Research Training Program (RTP) Stipend Scholarship – international students",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-4",
+    "snapshot_id": "www-sydney-edu-au-rtp-international-html-ce111642"
+   },
+   {
+    "fact": "component:fee-offset-tuition.funding_relationship",
+    "claim": "funding relationship for component:fee-offset-tuition",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "RTP Fee Offset | International students Commencing or enrolled in a higher degree by research Those awarded with a RTP Stipend Scholarship will automatically be awarded this scholarship | 100% tuition fees for up to 14 research periods. Overseas Student Health Cover (OSHC) | RTP Fee Offset (pdf, 209kb)",
+    "applies_to": {
+     "note": "The RTP Fee Offset reduces tuition fees by 100% for up to 14 research periods.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Research Training Program (RTP) Stipend Scholarship – international students",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-4",
+    "snapshot_id": "www-sydney-edu-au-rtp-international-html-ce111642"
+   },
+   {
+    "fact": "component:oshc.description",
+    "claim": "description for component:oshc",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "RTP Fee Offset | International students Commencing or enrolled in a higher degree by research Those awarded with a RTP Stipend Scholarship will automatically be awarded this scholarship | 100% tuition fees for up to 14 research periods. Overseas Student Health Cover (OSHC) | RTP Fee Offset (pdf, 209kb)",
+    "applies_to": {
+     "note": "The RTP Fee Offset includes Overseas Student Health Cover (OSHC).",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Research Training Program (RTP) Stipend Scholarship – international students",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-4",
+    "snapshot_id": "www-sydney-edu-au-rtp-international-html-ce111642"
+   },
+   {
+    "fact": "component:oshc.conditions",
+    "claim": "conditions for component:oshc",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "RTP Fee Offset | International students Commencing or enrolled in a higher degree by research Those awarded with a RTP Stipend Scholarship will automatically be awarded this scholarship | 100% tuition fees for up to 14 research periods. Overseas Student Health Cover (OSHC) | RTP Fee Offset (pdf, 209kb)",
+    "applies_to": {
+     "note": "Those awarded an RTP Stipend Scholarship are automatically awarded the RTP Fee Offset, whose listed benefits include OSHC.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Research Training Program (RTP) Stipend Scholarship – international students",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-4",
+    "snapshot_id": "www-sydney-edu-au-rtp-international-html-ce111642"
+   },
+   {
+    "fact": "component:oshc.funding_relationship",
+    "claim": "funding relationship for component:oshc",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "RTP Fee Offset | International students Commencing or enrolled in a higher degree by research Those awarded with a RTP Stipend Scholarship will automatically be awarded this scholarship | 100% tuition fees for up to 14 research periods. Overseas Student Health Cover (OSHC) | RTP Fee Offset (pdf, 209kb)",
+    "applies_to": {
+     "note": "OSHC is provided as a non-repayable benefit under the automatically awarded RTP Fee Offset.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Research Training Program (RTP) Stipend Scholarship – international students",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-4",
+    "snapshot_id": "www-sydney-edu-au-rtp-international-html-ce111642"
+   },
+   {
+    "fact": "round:rp1-2-2027.label",
+    "claim": "label for round:rp1-2-2027",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Research Period 1 and 2, 2027 | 11 September 2026 | 10 November 2026 | 17 December 2026",
+    "applies_to": {
+     "note": "The timeline row is for Research Period 1 and 2, 2027.",
+     "rounds": [
+      "rp1-2-2027"
+     ],
+     "rate_year": null,
+     "scholarship": "Research Training Program (RTP) Stipend Scholarship – international students",
+     "degree_level": null,
+     "application_route": "Submit the scholarship application form by the deadlines.",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-5",
+    "snapshot_id": "www-sydney-edu-au-rtp-international-html-ce111642"
+   },
+   {
+    "fact": "round:rp1-2-2027.intake",
+    "claim": "intake for round:rp1-2-2027",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Research Period 1 and 2, 2027 | 11 September 2026 | 10 November 2026 | 17 December 2026",
+    "applies_to": {
+     "note": "The timeline lists Research Period 1 and 2, 2027 as the commencing research period.",
+     "rounds": [
+      "rp1-2-2027"
+     ],
+     "rate_year": null,
+     "scholarship": "Research Training Program (RTP) Stipend Scholarship – international students",
+     "degree_level": null,
+     "application_route": "Submit the scholarship application form by the deadlines.",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-5",
+    "snapshot_id": "www-sydney-edu-au-rtp-international-html-ce111642"
+   },
+   {
+    "fact": "round:rp1-2-2027.application_route",
+    "claim": "application route for round:rp1-2-2027",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Submit the scholarship application form by the deadlines.",
+    "applies_to": {
+     "note": "Applicants must submit the scholarship application form by the deadlines.",
+     "rounds": [
+      "rp1-2-2027"
+     ],
+     "rate_year": null,
+     "scholarship": "Research Training Program (RTP) Stipend Scholarship – international students",
+     "degree_level": null,
+     "application_route": "Submit the scholarship application form by the deadlines.",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-6",
+    "snapshot_id": "www-sydney-edu-au-rtp-international-html-ce111642"
+   },
+   {
+    "fact": "round:rp1-2-2027.deadline",
+    "claim": "deadline for round:rp1-2-2027",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Research Period 1 and 2, 2027 | 11 September 2026 | 10 November 2026 | 17 December 2026",
+    "applies_to": {
+     "note": "For Research Period 1 and 2, 2027, the submission deadline is 11 September 2026.",
+     "rounds": [
+      "rp1-2-2027"
+     ],
+     "rate_year": null,
+     "scholarship": "Research Training Program (RTP) Stipend Scholarship – international students",
+     "degree_level": null,
+     "application_route": "Submit the scholarship application form by the deadlines.",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-5",
+    "snapshot_id": "www-sydney-edu-au-rtp-international-html-ce111642"
+   },
+   {
+    "fact": "round:rp1-2-2027.stage",
+    "claim": "stage for round:rp1-2-2027",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Scholarship Commencing research period | Submission deadline | Outcomes Issued from | Outcomes Finalised*",
+    "applies_to": {
+     "note": "The timeline gives the submission deadline for the scholarship commencing in Research Period 1 and 2, 2027.",
+     "rounds": [
+      "rp1-2-2027"
+     ],
+     "rate_year": null,
+     "scholarship": "Research Training Program (RTP) Stipend Scholarship – international students",
+     "degree_level": null,
+     "application_route": "Submit the scholarship application form by the deadlines.",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-7",
+    "snapshot_id": "www-sydney-edu-au-rtp-international-html-ce111642"
+   },
+   {
+    "fact": "round:rp3-4-2027.label",
+    "claim": "label for round:rp3-4-2027",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Research Period 3 and 4, 2027 | 18 December 2026 | 26 February 2027 | Off-Shore Applicants: 18 May 2027 ^ On-Shore Applicants : 30 June 2027",
+    "applies_to": {
+     "note": "The timeline row is for Research Period 3 and 4, 2027.",
+     "rounds": [
+      "rp3-4-2027"
+     ],
+     "rate_year": null,
+     "scholarship": "Research Training Program (RTP) Stipend Scholarship – international students",
+     "degree_level": null,
+     "application_route": "Submit the scholarship application form by the deadlines.",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-8",
+    "snapshot_id": "www-sydney-edu-au-rtp-international-html-ce111642"
+   },
+   {
+    "fact": "round:rp3-4-2027.intake",
+    "claim": "intake for round:rp3-4-2027",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Research Period 3 and 4, 2027 | 18 December 2026 | 26 February 2027 | Off-Shore Applicants: 18 May 2027 ^ On-Shore Applicants : 30 June 2027",
+    "applies_to": {
+     "note": "The timeline lists Research Period 3 and 4, 2027 as the commencing research period.",
+     "rounds": [
+      "rp3-4-2027"
+     ],
+     "rate_year": null,
+     "scholarship": "Research Training Program (RTP) Stipend Scholarship – international students",
+     "degree_level": null,
+     "application_route": "Submit the scholarship application form by the deadlines.",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-8",
+    "snapshot_id": "www-sydney-edu-au-rtp-international-html-ce111642"
+   },
+   {
+    "fact": "round:rp3-4-2027.application_route",
+    "claim": "application route for round:rp3-4-2027",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Submit the scholarship application form by the deadlines.",
+    "applies_to": {
+     "note": "Applicants must submit the scholarship application form by the deadlines.",
+     "rounds": [
+      "rp3-4-2027"
+     ],
+     "rate_year": null,
+     "scholarship": "Research Training Program (RTP) Stipend Scholarship – international students",
+     "degree_level": null,
+     "application_route": "Submit the scholarship application form by the deadlines.",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-6",
+    "snapshot_id": "www-sydney-edu-au-rtp-international-html-ce111642"
+   },
+   {
+    "fact": "round:rp3-4-2027.deadline",
+    "claim": "deadline for round:rp3-4-2027",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Research Period 3 and 4, 2027 | 18 December 2026 | 26 February 2027 | Off-Shore Applicants: 18 May 2027 ^ On-Shore Applicants : 30 June 2027",
+    "applies_to": {
+     "note": "For Research Period 3 and 4, 2027, the submission deadline is 18 December 2026.",
+     "rounds": [
+      "rp3-4-2027"
+     ],
+     "rate_year": null,
+     "scholarship": "Research Training Program (RTP) Stipend Scholarship – international students",
+     "degree_level": null,
+     "application_route": "Submit the scholarship application form by the deadlines.",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-8",
+    "snapshot_id": "www-sydney-edu-au-rtp-international-html-ce111642"
+   },
+   {
+    "fact": "round:rp3-4-2027.stage",
+    "claim": "stage for round:rp3-4-2027",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Scholarship Commencing research period | Submission deadline | Outcomes Issued from | Outcomes Finalised*",
+    "applies_to": {
+     "note": "The timeline gives the submission deadline for the scholarship commencing in Research Period 3 and 4, 2027.",
+     "rounds": [
+      "rp3-4-2027"
+     ],
+     "rate_year": null,
+     "scholarship": "Research Training Program (RTP) Stipend Scholarship – international students",
+     "degree_level": null,
+     "application_route": "Submit the scholarship application form by the deadlines.",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-7",
+    "snapshot_id": "www-sydney-edu-au-rtp-international-html-ce111642"
+   },
+   {
+    "fact": "round:rp1-2-2028.label",
+    "claim": "label for round:rp1-2-2028",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Research Period 1 and 2, 2028 | 10 September 2027 | 16 November 2027 | 20 December 2027",
+    "applies_to": {
+     "note": "The timeline row is for Research Period 1 and 2, 2028.",
+     "rounds": [
+      "rp1-2-2028"
+     ],
+     "rate_year": null,
+     "scholarship": "Research Training Program (RTP) Stipend Scholarship – international students",
+     "degree_level": null,
+     "application_route": "Submit the scholarship application form by the deadlines.",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-9",
+    "snapshot_id": "www-sydney-edu-au-rtp-international-html-ce111642"
+   },
+   {
+    "fact": "round:rp1-2-2028.intake",
+    "claim": "intake for round:rp1-2-2028",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Research Period 1 and 2, 2028 | 10 September 2027 | 16 November 2027 | 20 December 2027",
+    "applies_to": {
+     "note": "The timeline lists Research Period 1 and 2, 2028 as the commencing research period.",
+     "rounds": [
+      "rp1-2-2028"
+     ],
+     "rate_year": null,
+     "scholarship": "Research Training Program (RTP) Stipend Scholarship – international students",
+     "degree_level": null,
+     "application_route": "Submit the scholarship application form by the deadlines.",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-9",
+    "snapshot_id": "www-sydney-edu-au-rtp-international-html-ce111642"
+   },
+   {
+    "fact": "round:rp1-2-2028.application_route",
+    "claim": "application route for round:rp1-2-2028",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Submit the scholarship application form by the deadlines.",
+    "applies_to": {
+     "note": "Applicants must submit the scholarship application form by the deadlines.",
+     "rounds": [
+      "rp1-2-2028"
+     ],
+     "rate_year": null,
+     "scholarship": "Research Training Program (RTP) Stipend Scholarship – international students",
+     "degree_level": null,
+     "application_route": "Submit the scholarship application form by the deadlines.",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-6",
+    "snapshot_id": "www-sydney-edu-au-rtp-international-html-ce111642"
+   },
+   {
+    "fact": "round:rp1-2-2028.deadline",
+    "claim": "deadline for round:rp1-2-2028",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Research Period 1 and 2, 2028 | 10 September 2027 | 16 November 2027 | 20 December 2027",
+    "applies_to": {
+     "note": "For Research Period 1 and 2, 2028, the submission deadline is 10 September 2027.",
+     "rounds": [
+      "rp1-2-2028"
+     ],
+     "rate_year": null,
+     "scholarship": "Research Training Program (RTP) Stipend Scholarship – international students",
+     "degree_level": null,
+     "application_route": "Submit the scholarship application form by the deadlines.",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-9",
+    "snapshot_id": "www-sydney-edu-au-rtp-international-html-ce111642"
+   },
+   {
+    "fact": "round:rp1-2-2028.stage",
+    "claim": "stage for round:rp1-2-2028",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Scholarship Commencing research period | Submission deadline | Outcomes Issued from | Outcomes Finalised*",
+    "applies_to": {
+     "note": "The timeline gives the submission deadline for the scholarship commencing in Research Period 1 and 2, 2028.",
+     "rounds": [
+      "rp1-2-2028"
+     ],
+     "rate_year": null,
+     "scholarship": "Research Training Program (RTP) Stipend Scholarship – international students",
+     "degree_level": null,
+     "application_route": "Submit the scholarship application form by the deadlines.",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-7",
+    "snapshot_id": "www-sydney-edu-au-rtp-international-html-ce111642"
+   },
+   {
+    "fact": "round:rp3-4-2028.label",
+    "claim": "label for round:rp3-4-2028",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Research Period 3 and 4, 2028* | Mid-December 2027 | Mid-Feb 2028 | Mid-March 2028\n* Estimate",
+    "applies_to": {
+     "note": "The timeline row is Research Period 3 and 4, 2028, with an asterisk marking the row as an estimate.",
+     "rounds": [
+      "rp3-4-2028"
+     ],
+     "rate_year": null,
+     "scholarship": "Research Training Program (RTP) Stipend Scholarship – international students",
+     "degree_level": null,
+     "application_route": "Submit the scholarship application form by the deadlines.",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-10",
+    "snapshot_id": "www-sydney-edu-au-rtp-international-html-ce111642"
+   },
+   {
+    "fact": "round:rp3-4-2028.intake",
+    "claim": "intake for round:rp3-4-2028",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Research Period 3 and 4, 2028* | Mid-December 2027 | Mid-Feb 2028 | Mid-March 2028",
+    "applies_to": {
+     "note": "The timeline lists Research Period 3 and 4, 2028 with an asterisk, and the note says the row is an estimate.",
+     "rounds": [
+      "rp3-4-2028"
+     ],
+     "rate_year": null,
+     "scholarship": "Research Training Program (RTP) Stipend Scholarship – international students",
+     "degree_level": null,
+     "application_route": "Submit the scholarship application form by the deadlines.",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-11",
+    "snapshot_id": "www-sydney-edu-au-rtp-international-html-ce111642"
+   },
+   {
+    "fact": "round:rp3-4-2028.application_route",
+    "claim": "application route for round:rp3-4-2028",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Submit the scholarship application form by the deadlines.",
+    "applies_to": {
+     "note": "Applicants must submit the scholarship application form by the deadlines.",
+     "rounds": [
+      "rp3-4-2028"
+     ],
+     "rate_year": null,
+     "scholarship": "Research Training Program (RTP) Stipend Scholarship – international students",
+     "degree_level": null,
+     "application_route": "Submit the scholarship application form by the deadlines.",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-6",
+    "snapshot_id": "www-sydney-edu-au-rtp-international-html-ce111642"
+   },
+   {
+    "fact": "round:rp3-4-2028.deadline",
+    "claim": "deadline for round:rp3-4-2028",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Research Period 3 and 4, 2028* | Mid-December 2027 | Mid-Feb 2028 | Mid-March 2028\n* Estimate",
+    "applies_to": {
+     "note": "For the estimated Research Period 3 and 4, 2028 row, the submission deadline is shown as Mid-December 2027; the asterisk marks the row as an estimate.",
+     "rounds": [
+      "rp3-4-2028"
+     ],
+     "rate_year": null,
+     "scholarship": "Research Training Program (RTP) Stipend Scholarship – international students",
+     "degree_level": null,
+     "application_route": "Submit the scholarship application form by the deadlines.",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-10",
+    "snapshot_id": "www-sydney-edu-au-rtp-international-html-ce111642"
+   },
+   {
+    "fact": "round:rp3-4-2028.stage",
+    "claim": "stage for round:rp3-4-2028",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Scholarship Commencing research period | Submission deadline | Outcomes Issued from | Outcomes Finalised*",
+    "applies_to": {
+     "note": "The timeline gives the estimated submission deadline for the scholarship commencing in Research Period 3 and 4, 2028.",
+     "rounds": [
+      "rp3-4-2028"
+     ],
+     "rate_year": null,
+     "scholarship": "Research Training Program (RTP) Stipend Scholarship – international students",
+     "degree_level": null,
+     "application_route": "Submit the scholarship application form by the deadlines.",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-7",
+    "snapshot_id": "www-sydney-edu-au-rtp-international-html-ce111642"
+   },
+   {
+    "fact": "rule:international-students.eligibility_restriction",
+    "claim": "eligibility restriction for rule:international-students",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "RTP Stipend Scholarship | International students Commencing or enrolled in a higher degree by research Competitively awarded | $44,293 p.a. stipend (2027 rate) Relocation and thesis allowance | RTP Stipend (international) (pdf, 180kb)",
+    "applies_to": {
+     "note": "The RTP Stipend Scholarship is for international students.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Research Training Program (RTP) Stipend Scholarship – international students",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-3",
+    "snapshot_id": "www-sydney-edu-au-rtp-international-html-ce111642"
+   },
+   {
+    "fact": "rule:hdr-enrolment.eligibility_restriction",
+    "claim": "eligibility restriction for rule:hdr-enrolment",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "RTP Stipend Scholarship | International students Commencing or enrolled in a higher degree by research Competitively awarded | $44,293 p.a. stipend (2027 rate) Relocation and thesis allowance | RTP Stipend (international) (pdf, 180kb)",
+    "applies_to": {
+     "note": "Applicants must be commencing or enrolled in a higher degree by research.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Research Training Program (RTP) Stipend Scholarship – international students",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-3",
+    "snapshot_id": "www-sydney-edu-au-rtp-international-html-ce111642"
+   },
+   {
+    "fact": "rule:academic-record.eligibility_restriction",
+    "claim": "eligibility restriction for rule:academic-record",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "You must have an outstanding record of academic achievement and previous research experience.",
+    "applies_to": {
+     "note": "Applicants must have an outstanding record of academic achievement.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Research Training Program (RTP) Stipend Scholarship – international students",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-12",
+    "snapshot_id": "www-sydney-edu-au-australian-government-research-training-program-html-af4a71ec"
+   },
+   {
+    "fact": "rule:research-experience.eligibility_restriction",
+    "claim": "eligibility restriction for rule:research-experience",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "You must have an outstanding record of academic achievement and previous research experience.",
+    "applies_to": {
+     "note": "Applicants must have previous research experience.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Research Training Program (RTP) Stipend Scholarship – international students",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-12",
+    "snapshot_id": "www-sydney-edu-au-australian-government-research-training-program-html-af4a71ec"
+   },
+   {
+    "fact": "rule:phd-preference.eligibility_restriction",
+    "claim": "eligibility restriction for rule:phd-preference",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Preference may be given to applicants who:\nintending to enrol or currently enrolled in a PhD,",
+    "applies_to": {
+     "note": "Preference may be given to applicants intending to enrol or currently enrolled in a PhD.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Research Training Program (RTP) Stipend Scholarship – international students",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-13",
+    "snapshot_id": "www-sydney-edu-au-rtp-international-html-ce111642"
+   },
+   {
+    "fact": "rule:no-prior-scholarship-preference.eligibility_restriction",
+    "claim": "eligibility restriction for rule:no-prior-scholarship-preference",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Preference may be given to applicants who:\nintending to enrol or currently enrolled in a PhD,\nhave not previously received an Australian Government or University Scholarship to complete an HDR course at the same level,",
+    "applies_to": {
+     "note": "Preference may be given to applicants who have not previously received an Australian Government or University Scholarship to complete an HDR course at the same level.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Research Training Program (RTP) Stipend Scholarship – international students",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-14",
+    "snapshot_id": "www-sydney-edu-au-rtp-international-html-ce111642"
+   },
+   {
+    "fact": "rule:no-completed-hdr-preference.eligibility_restriction",
+    "claim": "eligibility restriction for rule:no-completed-hdr-preference",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Preference may be given to applicants who:\nintending to enrol or currently enrolled in a PhD,\nhave not previously received an Australian Government or University Scholarship to complete an HDR course at the same level,\nhave not previously completed an HDR course at the same level of study.",
+    "applies_to": {
+     "note": "Preference may be given to applicants who have not previously completed an HDR course at the same level of study.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Research Training Program (RTP) Stipend Scholarship – international students",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-15",
+    "snapshot_id": "www-sydney-edu-au-rtp-international-html-ce111642"
+   }
+  ],
+  "omissions": [
+   {
+    "fact": "component:stipend.conditions",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:stipend.currency",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:relocation-allowance.conditions",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:relocation-allowance.period",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:relocation-allowance.coverage",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:relocation-allowance.amount",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:relocation-allowance.currency",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:relocation-allowance.rate_year",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:thesis-allowance.conditions",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:thesis-allowance.period",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:thesis-allowance.coverage",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:thesis-allowance.amount",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:thesis-allowance.currency",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:thesis-allowance.rate_year",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:fee-offset-tuition.period",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:fee-offset-tuition.amount",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:fee-offset-tuition.currency",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:fee-offset-tuition.rate_year",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:oshc.period",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:oshc.coverage",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:oshc.amount",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:oshc.currency",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:oshc.rate_year",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   }
+  ],
+  "checked_at": "2026-12-23T10:11:29.642015Z",
+  "facts_hash": "0017a76d8159bd00a4630ace917040e99347e0a4592adb288dbed1a26de7ff26",
+  "content_hash": "77975c70ec2342683e93b37b46b5a387aef5b45b262392fbc68a38722f7b372c",
+  "opportunity_id": "usyd-rtp-stipend",
+  "policy_version": "s01.publication.6",
+  "snapshot_hashes": {
+   "www-sydney-edu-au-rtp-international-html-ce111642": "e0e61ce8ebfc34738c4dfba5d3f44e321da8fa3433880843d6eec3f196ba5acf",
+   "www-sydney-edu-au-australian-government-research-training-program-html-af4a71ec": "3013efd4cf44b0e7670fa51e4eaac9efbc83e5050f37a50724fad2c6035ca220"
+  }
+ },
+ "snapshots": [
+  {
+   "id": "www-sydney-edu-au-australian-government-research-training-program-html-af4a71ec",
+   "url": "https://www.sydney.edu.au/scholarships/australian-government-research-training-program.html",
+   "body": "Research Training Program (RTP) and equivalent University Scholarships\nScholarships for students pursuing higher degree by research\nSee documents\nBe sure to read the related documents before starting your application.\nBefore you apply\nPreliminary requirements\nHigher degree\nYou must be a commencing or enrolled domestic or international higher degree by research student.\nPrevious experience\nYou must have an outstanding record of academic achievement and previous research experience.\nHow to apply\nTo be considered for a RTP scholarship and equivalent University scholarships, you must:\nCommencing students\nApply for admission and submit all required documentation for admission to a higher degree by research through Sydney Courses by the deadlines outlined in the 'Application and award timeline' table – these differ for domestic students and international students.\nSubmit the scholarship application form by the deadlines.\nCurrently enrolled students\nBe currently enrolled in a higher degree by research.\nSubmit the scholarship application form by the deadlines.\nSubmit RTP form\nRelated documents\nPlease read these documents thoroughly before you start your scholarship application.\nHDR scholarship selection process (pdf, 221KB)\nResearch experience evidence template (doc, 104KB)\nResearch experience information and appendix guide (doc, 66KB)\nFrequently asked questions (FAQs)\nStay informed\nKey dates, event invites and more - we’ll keep you in the loop.\nSubscribe\nContact us",
+   "response_status": 200,
+   "retrieved_at": "2026-12-23T04:21:41Z",
+   "parser_version": "html-text/3"
+  },
+  {
+   "id": "www-sydney-edu-au-rtp-international-html-ce111642",
+   "url": "https://www.sydney.edu.au/scholarships/australian-government-research-training-program/rtp-international.html",
+   "body": "Australian Government Research Training Program (RTP)\nScholarships for international students pursuing higher degree by research\nThe Research Training Program (RTP) scholarships and equivalent university scholarships provide financial support to international postgraduate research students.\nScholarships\nScholarship | Eligibility and award process | Benefits | Terms and Conditions\nRTP Stipend Scholarship | International students Commencing or enrolled in a higher degree by research Competitively awarded | $44,293 p.a. stipend (2027 rate) Relocation and thesis allowance | RTP Stipend (international) (pdf, 180kb)\nRTP Fee Offset | International students Commencing or enrolled in a higher degree by research Those awarded with a RTP Stipend Scholarship will automatically be awarded this scholarship | 100% tuition fees for up to 14 research periods. Overseas Student Health Cover (OSHC) | RTP Fee Offset (pdf, 209kb)\nUniversity of Sydney International Stipend Scholarship (USYDIS) | International students Commencing or enrolled in a higher degree by research Competitively awarded | $44,293 p.a. stipend (2027 rate) Relocation and thesis allowance | USYDIS (pdf, 209kb)\nUniversity of Sydney Tuition Fee Scholarship | International students Commencing or enrolled in a higher degree by research Those awarded with a USYDIS will automatically be awarded this scholarship | 100% tuition fees for up to 14 research periods. | International Tuition Fee Scholarship (pdf, 246kb)\nPreference\nPreference may be given to applicants who:\nintending to enrol or currently enrolled in a PhD,\nhave not previously received an Australian Government or University Scholarship to complete an HDR course at the same level,\nhave not previously completed an HDR course at the same level of study.\nHow to apply\nTo be considered for a RTP scholarship and equivalent University scholarships, you must:\nCommencing students\nApply for admission and submit all required documentation for admission to a higher degree by research through Sydney Courses by the deadlines outlined in the 'Application and award timeline' table – these differ for domestic students and international students.\nSubmit the scholarship application form by the deadlines.\nCurrently enrolled students\nBe currently enrolled in a higher degree by research.\nSubmit the scholarship application form by the deadlines.\nSubmit RTP form\nApplication and award timeline\nScholarship Commencing research period | Submission deadline | Outcomes Issued from | Outcomes Finalised*\nResearch Period 1 and 2, 2027 | 11 September 2026 | 10 November 2026 | 17 December 2026\nResearch Period 3 and 4, 2027 | 18 December 2026 | 26 February 2027 | Off-Shore Applicants: 18 May 2027 ^ On-Shore Applicants : 30 June 2027\nResearch Period 1 and 2, 2028 | 10 September 2027 | 16 November 2027 | 20 December 2027\nResearch Period 3 and 4, 2028* | Mid-December 2027 | Mid-Feb 2028 | Mid-March 2028\n* Estimate\n^ Applicants completing a degree in Australia\nRelated documents\nPlease read these documents thoroughly before you start your scholarship application.\nHDR scholarship selection process (pdf, 221KB)\nResearch experience evidence template (doc, 104KB)\nResearch experience information and appendix guide (doc, 66KB)\nFrequently asked questions (FAQs)\nStay informed\nKey dates, event invites and more - we’ll keep you in the loop.\nSubscribe Contact us",
+   "response_status": 200,
+   "retrieved_at": "2026-12-23T04:21:38Z",
+   "parser_version": "html-text/3"
+  }
+ ]
+}

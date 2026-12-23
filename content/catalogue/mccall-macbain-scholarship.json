@@ -1,0 +1,2611 @@
+{
+ "record": {
+  "id": "mccall-macbain-scholarship",
+  "links": {
+   "portal_url": "https://mccallmacbainscholars.org/apply/",
+   "summary_url": "https://mccallmacbainscholars.org/apply/",
+   "requirements_url": "https://mccallmacbainscholars.org/apply/"
+  },
+  "funder": "McCall MacBain Foundation and McGill University",
+  "rounds": [
+   {
+    "id": "canada-us-2027",
+    "label": "Canada and United States",
+    "route": "The McCall MacBain Scholarship application is available online",
+    "intake": "2027 Admission"
+   },
+   {
+    "id": "international-2027",
+    "label": "International",
+    "route": "The McCall MacBain Scholarship application is available online",
+    "intake": "2027 Admission"
+   },
+   {
+    "id": "finalist-mcgill-program",
+    "label": "Finalists: McGill program application",
+    "route": "You’ll need to apply separately to compatible programs at McGill University.",
+    "intake": "2027 Admission"
+   }
+  ],
+  "summary": "The McCall MacBain Scholarship is for applicants for the 2027 cohort who meet one of the stated first-bachelor's-degree criteria and the minimum degree and language requirements for McGill master's program admission. It covers tuition and fees for an eligible master's program or a second-entry professional undergraduate program at McGill University, and provides a living stipend of $2,300 CAD per month during academic terms, a one-time relocation grant, and options for summer funding. It also covers second-entry professional undergraduate programs outside the master's levels recorded here.",
+  "evidence": [
+   {
+    "id": "ev-1",
+    "url": "https://mccallmacbainscholars.org/faq/",
+    "passage": "The McCall MacBain Scholarship covers tuition and fees for an eligible master’s program or a second-entry professional undergraduate program at McGill, a living stipend of $2,300 CAD per month during academic terms, a one-time relocation grant, and options for summer funding. Scholars also participate in a leadership development program, connect with mentors and advisors, and attend a breadth of workshops and talks.\nWhich graduate programs are covered under this scholarship?\nThe McCall MacBain Scholarship covers over 150 different master’s programs and 3 second-entry professional undergraduate programs at McGill’s downtown and Macdonald campuses. The program must be pursued full-time and consist of 45 credits or more. See this overview of eligible programs.\nMcCall MacBain Scholarship applicants must apply separately and be admitted to their desired graduate program(s) at McGill. Visit the McGill Graduate Admissions website to review program requirements.\nEligibility\nWho is eligible to apply?\nTo be eligible to apply in 2026 for our 2027 cohort, you must meet ONE of the following criteria:\nYou are a current student on track to earn your first bachelor’s degree by August 2027\nYou earned your first bachelor’s degree in the last five years (January 2021 or later)\nYou earned your first bachelor’s degree more than five years ago, and were 30 years or younger on January 1st, 2026\nYou will need to meet the minimum degree and language requirements for McGill master’s program admission. Contact McGill Graduate Admissions if you have questions about the university’s minimum requirements for admission.",
+    "retrieved_at": "2026-12-23T04:21:44Z"
+   },
+   {
+    "id": "ev-2",
+    "url": "https://mccallmacbainscholars.org/faq/",
+    "passage": "The McCall MacBain Scholarship covers over 150 different master’s programs and 3 second-entry professional undergraduate programs at McGill’s downtown and Macdonald campuses. The program must be pursued full-time and consist of 45 credits or more. See this overview of eligible programs.",
+    "retrieved_at": "2026-12-23T04:21:44Z"
+   },
+   {
+    "id": "ev-3",
+    "url": "https://mccallmacbainscholars.org/faq/",
+    "passage": "The McCall MacBain Scholarship covers tuition and fees for an eligible master’s program or a second-entry professional undergraduate program at McGill, a living stipend of $2,300 CAD per month during academic terms, a one-time relocation grant, and options for summer funding. Scholars also participate in a leadership development program, connect with mentors and advisors, and attend a breadth of workshops and talks.",
+    "retrieved_at": "2026-12-23T04:21:44Z"
+   },
+   {
+    "id": "ev-4",
+    "url": "https://mccallmacbainscholars.org/faq/",
+    "passage": "No, McCall MacBain Scholarship offers cannot be deferred.\nIf I am selected as a McCall MacBain Scholar, may I study part-time?\nNo, McCall MacBain Scholarship offers are conditional upon full-time enrolment in an eligible program at McGill University. It is not possible to accept the scholarship for part-time enrolment.\nWhat are the expectations of McCall MacBain Scholars after they arrive on campus?\nMcCall MacBain Scholars are expected to maintain satisfactory academic standing, engage in meaningful service, and participate fully in the scholarship program. Scholars renew their scholarships annually.",
+    "retrieved_at": "2026-12-23T04:21:44Z"
+   },
+   {
+    "id": "ev-5",
+    "url": "https://mccallmacbainscholars.org/faq/",
+    "passage": "It depends. Scholars receive a living stipend of $2,300 per month during academic terms. While some scholars remain enrolled full-time during the summer, others pursue full-time work, a combination of paid work and research, entrepreneurial pursuits, or other meaningful activities. Scholars not enrolled full-time may apply for up to $5,000 to partially fund meaningful research or impact work.",
+    "retrieved_at": "2026-12-23T04:21:44Z"
+   },
+   {
+    "id": "ev-6",
+    "url": "https://mccallmacbainscholars.org/apply/",
+    "passage": "Canada and United States",
+    "retrieved_at": "2026-12-23T04:21:41Z"
+   },
+   {
+    "id": "ev-7",
+    "url": "https://mccallmacbainscholars.org/apply/",
+    "passage": "Application Deadlines for 2027 Admission",
+    "retrieved_at": "2026-12-23T04:21:41Z"
+   },
+   {
+    "id": "ev-8",
+    "url": "https://mccallmacbainscholars.org/apply/",
+    "passage": "Make sure to apply early! The McCall MacBain Scholarship application is available online from June to August / September 2026 for Summer / Fall 2027 admission. It is separate from McGill admissions, and two reference forms are required.",
+    "retrieved_at": "2026-12-23T04:21:41Z"
+   },
+   {
+    "id": "ev-9",
+    "url": "https://mccallmacbainscholars.org/apply/",
+    "passage": "September 23, 2026",
+    "retrieved_at": "2026-12-23T04:21:41Z"
+   },
+   {
+    "id": "ev-10",
+    "url": "https://mccallmacbainscholars.org/apply/",
+    "passage": "Application Deadlines for 2027 Admission\nCanada and United States\nStudents and graduates of universities in Canada and the United States, as well as Canadians abroad, had the following deadline:\nSeptember 23, 2026",
+    "retrieved_at": "2026-12-23T04:21:41Z"
+   },
+   {
+    "id": "ev-11",
+    "url": "https://mccallmacbainscholars.org/apply/",
+    "passage": "International",
+    "retrieved_at": "2026-12-23T04:21:41Z"
+   },
+   {
+    "id": "ev-12",
+    "url": "https://mccallmacbainscholars.org/apply/",
+    "passage": "August 19, 2026",
+    "retrieved_at": "2026-12-23T04:21:41Z"
+   },
+   {
+    "id": "ev-13",
+    "url": "https://mccallmacbainscholars.org/apply/",
+    "passage": "Application Deadlines for 2027 Admission\nCanada and United States\nStudents and graduates of universities in Canada and the United States, as well as Canadians abroad, had the following deadline:\nSeptember 23, 2026\n4:00 PM Eastern Time\nInternational\nStudents and graduates of universities located in other countries had the following deadline:\nAugust 19, 2026",
+    "retrieved_at": "2026-12-23T04:21:41Z"
+   },
+   {
+    "id": "ev-14",
+    "url": "https://mccallmacbainscholars.org/apply/",
+    "passage": "You’ll need to apply separately to compatible programs at McGill University. McGill admissions generally open in September for the following Fall semester. Apply by the program deadline. If you are a scholarship finalist, you'll need to apply to McGill in December even if the program deadline is later.",
+    "retrieved_at": "2026-12-23T04:21:41Z"
+   },
+   {
+    "id": "ev-15",
+    "url": "https://mccallmacbainscholars.org/apply/",
+    "passage": "Apply for McGill Programs\nYou’ll need to apply separately to compatible programs at McGill University. McGill admissions generally open in September for the following Fall semester. Apply by the program deadline. If you are a scholarship finalist, you'll need to apply to McGill in December even if the program deadline is later.",
+    "retrieved_at": "2026-12-23T04:21:41Z"
+   },
+   {
+    "id": "ev-16",
+    "url": "https://mccallmacbainscholars.org/apply/",
+    "passage": "To be eligible to apply for our 2027 cohort, applicants needed to meet ONE of the following criteria:\nYou are a current student on track to earn your first bachelor’s degree by August 2027\nYou earned your first bachelor’s degree in the last five years (January 2021 or later)\nYou earned your first bachelor’s degree more than five years ago, and were 30 years or younger on January 1st, 2026",
+    "retrieved_at": "2026-12-23T04:21:41Z"
+   },
+   {
+    "id": "ev-17",
+    "url": "https://mccallmacbainscholars.org/apply/",
+    "passage": "You will also need to meet the minimum degree and language requirements for McGill master’s program admission.",
+    "retrieved_at": "2026-12-23T04:21:41Z"
+   },
+   {
+    "id": "ev-18",
+    "url": "https://mccallmacbainscholars.org/faq/",
+    "passage": "Applicants will need to meet the academic requirements of their desired McGill programs, including GPA.",
+    "retrieved_at": "2026-12-23T04:21:44Z"
+   },
+   {
+    "id": "ev-19",
+    "url": "https://mccallmacbainscholars.org/faq/",
+    "passage": "You will need to apply separately and be admitted to at least one eligible program at McGill University. You should review your desired programs’ admission requirements, including but not limited to GPA, well in advance.",
+    "retrieved_at": "2026-12-23T04:21:44Z"
+   },
+   {
+    "id": "ev-20",
+    "url": "https://mccallmacbainscholars.org/faq/",
+    "passage": "This scholarship is for students who intend to start an eligible graduate program in the following year.",
+    "retrieved_at": "2026-12-23T04:21:44Z"
+   },
+   {
+    "id": "ev-21",
+    "url": "https://mccallmacbainscholars.org/faq/",
+    "passage": "You may apply if you are currently enrolled in a graduate program, but intend to start a new eligible graduate program in the following year.",
+    "retrieved_at": "2026-12-23T04:21:44Z"
+   },
+   {
+    "id": "ev-22",
+    "url": "https://mccallmacbainscholars.org/faq/",
+    "passage": "Yes, you can apply for the McCall MacBain Scholarships in 2026 if you have been admitted to an eligible McGill program and deferred enrolment to Summer / Fall 2027.",
+    "retrieved_at": "2026-12-23T04:21:44Z"
+   },
+   {
+    "id": "ev-23",
+    "url": "https://mccallmacbainscholars.org/faq/",
+    "passage": "As of the 2022-2023 cycle, applicants may not apply more than twice to the McCall MacBain Scholarships at McGill. Applications submitted in 2020 or 2021 are exempt from this rule.",
+    "retrieved_at": "2026-12-23T04:21:44Z"
+   },
+   {
+    "id": "ev-24",
+    "url": "https://mccallmacbainscholars.org/faq/",
+    "passage": "Candidates who accepted a Regional Award in a previous year;\nCandidates who accepted an invitation to attend final interviews in a previous year.\nThese candidates may not re-apply in future years. Other candidates, including those who declined a Regional Award in a previous year, may re-apply once more.",
+    "retrieved_at": "2026-12-23T04:21:44Z"
+   },
+   {
+    "id": "ev-25",
+    "url": "https://mccallmacbainscholars.org/faq/",
+    "passage": "Candidates who accepted an invitation to attend final interviews in a previous year.\nThese candidates may not re-apply in future years. Other candidates, including those who declined a Regional Award in a previous year, may re-apply once more.",
+    "retrieved_at": "2026-12-23T04:21:44Z"
+   },
+   {
+    "id": "ev-26",
+    "url": "https://mccallmacbainscholars.org/faq/",
+    "passage": "For Canadian applicants, current students and recent graduates (those who graduated in 2024, 2025, or 2026) must be endorsed by their university. In most cases, Canadian applicants do not need to contact their university to request the endorsement. Institution-specific instructions may be provided at the start of the McCall MacBain Scholarship application or on the institution’s website.",
+    "retrieved_at": "2026-12-23T04:21:44Z"
+   },
+   {
+    "id": "ev-27",
+    "url": "https://mccallmacbainscholars.org/faq/",
+    "passage": "Canadian applicants who graduated in 2023 or earlier apply directly without endorsement.",
+    "retrieved_at": "2026-12-23T04:21:44Z"
+   },
+   {
+    "id": "ev-28",
+    "url": "https://mccallmacbainscholars.org/faq/",
+    "passage": "International applicants must seek endorsement if they are current students or recent graduates.",
+    "retrieved_at": "2026-12-23T04:21:44Z"
+   },
+   {
+    "id": "ev-29",
+    "url": "https://mccallmacbainscholars.org/faq/",
+    "passage": "International applicants who graduated in 2023 or earlier from a Canadian university or a participating university abroad apply directly without endorsement. However, international applicants who did not attend a Canadian or participating university abroad must seek endorsement from their university, regardless of the year of graduation.",
+    "retrieved_at": "2026-12-23T04:21:44Z"
+   },
+   {
+    "id": "ev-30",
+    "url": "https://mccallmacbainscholars.org/faq/",
+    "passage": "No. If a university endorsement is required in your situation, your application will not be considered without it.",
+    "retrieved_at": "2026-12-23T04:21:44Z"
+   },
+   {
+    "id": "ev-31",
+    "url": "https://mccallmacbainscholars.org/faq/",
+    "passage": "Qualifying Year studies are not covered by this scholarship. However, you can apply around the start of your Qualifying Year. If selected as a McCall MacBain Scholar, you would join the cohort as you enter your intended master’s program.",
+    "retrieved_at": "2026-12-23T04:21:44Z"
+   },
+   {
+    "id": "ev-32",
+    "url": "https://mccallmacbainscholars.org/faq/",
+    "passage": "Eligible psychology-related programs include:\nMA, Counselling Psychology\nMA, School/Applied Child Psychology\nMScA, Couple and Family Therapy\nMSc, Psychiatry (Mental Health)\nMSc, Psychology: Experimental Track\nMSc, Neuroscience",
+    "retrieved_at": "2026-12-23T04:21:44Z"
+   }
+  ],
+  "programmes": [
+   {
+    "id": "taught-master",
+    "name": "Taught master's study",
+    "country": "CA",
+    "institution": "McGill University",
+    "degree_level": "taught_master",
+    "duration_years": null,
+    "research_component": null
+   },
+   {
+    "id": "research-master",
+    "name": "Research master's study",
+    "country": "CA",
+    "institution": "McGill University",
+    "degree_level": "research_master",
+    "duration_years": null,
+    "research_component": null
+   }
+  ],
+  "scheme_name": "McCall MacBain Scholarships at McGill",
+  "destinations": [
+   "CA"
+  ],
+  "eligibility_rules": [
+   {
+    "id": "first-bachelor-criteria",
+    "kind": "degree_status",
+    "blocking": true,
+    "requirement": "Applicants for the 2027 cohort must meet ONE of these criteria: be a current student on track to earn a first bachelor's degree by August 2027; have earned a first bachelor's degree in the last five years (January 2021 or later); or have earned a first bachelor's degree more than five years ago and have been 30 years or younger on January 1st, 2026.",
+    "evidence_refs": [
+     "ev-16"
+    ]
+   },
+   {
+    "id": "mcgill-minimum-admission",
+    "kind": "other",
+    "blocking": true,
+    "requirement": "Must also meet the minimum degree and language requirements for McGill master's program admission.",
+    "evidence_refs": [
+     "ev-17"
+    ]
+   },
+   {
+    "id": "mcgill-program-academic-requirements",
+    "kind": "grade",
+    "blocking": true,
+    "requirement": "Must meet the academic requirements of the desired McGill program, including GPA.",
+    "evidence_refs": [
+     "ev-18"
+    ]
+   },
+   {
+    "id": "separate-mcgill-admission",
+    "kind": "other",
+    "blocking": true,
+    "requirement": "Must apply separately and be admitted to at least one eligible program at McGill University.",
+    "evidence_refs": [
+     "ev-19"
+    ]
+   },
+   {
+    "id": "minimum-45-credits",
+    "kind": "other",
+    "blocking": true,
+    "requirement": "The eligible program must consist of 45 credits or more.",
+    "evidence_refs": [
+     "ev-2"
+    ]
+   },
+   {
+    "id": "full-time-program",
+    "kind": "enrolment_status",
+    "blocking": true,
+    "requirement": "The eligible program must be pursued full-time.",
+    "evidence_refs": [
+     "ev-2"
+    ]
+   },
+   {
+    "id": "next-year-start",
+    "kind": "other",
+    "blocking": true,
+    "requirement": "Applicants must intend to start an eligible graduate program in the following year.",
+    "evidence_refs": [
+     "ev-20"
+    ]
+   },
+   {
+    "id": "current-graduate-students",
+    "kind": "enrolment_status",
+    "blocking": true,
+    "requirement": "Applicants currently enrolled in a graduate program may apply only if they intend to start a new eligible graduate program in the following year.",
+    "evidence_refs": [
+     "ev-21"
+    ]
+   },
+   {
+    "id": "deferred-mcgill-admission",
+    "kind": "enrolment_status",
+    "blocking": false,
+    "requirement": "Applicants with deferred admission to McGill may apply in 2026 if they have been admitted to an eligible McGill program and deferred enrolment to Summer / Fall 2027.",
+    "evidence_refs": [
+     "ev-22"
+    ]
+   },
+   {
+    "id": "maximum-two-applications",
+    "kind": "other",
+    "blocking": true,
+    "requirement": "Applicants may not apply more than twice to the McCall MacBain Scholarships at McGill; applications submitted in 2020 or 2021 are exempt from this rule.",
+    "evidence_refs": [
+     "ev-23"
+    ]
+   },
+   {
+    "id": "regional-award-reapply-exclusion",
+    "kind": "other",
+    "blocking": true,
+    "requirement": "Candidates who accepted a Regional Award in a previous year may not re-apply.",
+    "evidence_refs": [
+     "ev-24"
+    ]
+   },
+   {
+    "id": "final-interview-reapply-exclusion",
+    "kind": "other",
+    "blocking": true,
+    "requirement": "Candidates who accepted an invitation to attend final interviews in a previous year may not re-apply.",
+    "evidence_refs": [
+     "ev-25"
+    ]
+   },
+   {
+    "id": "canadian-endorsement-current-recent",
+    "kind": "other",
+    "blocking": true,
+    "requirement": "Canadian applicants who are current students or recent graduates (those who graduated in 2024, 2025, or 2026) must be endorsed by their university.",
+    "evidence_refs": [
+     "ev-26"
+    ]
+   },
+   {
+    "id": "canadian-no-endorsement-older",
+    "kind": "other",
+    "blocking": false,
+    "requirement": "Canadian applicants who graduated in 2023 or earlier apply directly without endorsement.",
+    "evidence_refs": [
+     "ev-27"
+    ]
+   },
+   {
+    "id": "international-endorsement-current-recent",
+    "kind": "other",
+    "blocking": true,
+    "requirement": "International applicants must seek endorsement if they are current students or recent graduates.",
+    "evidence_refs": [
+     "ev-28"
+    ]
+   },
+   {
+    "id": "international-no-endorsement-older-participating",
+    "kind": "other",
+    "blocking": false,
+    "requirement": "International applicants who graduated in 2023 or earlier from a Canadian university or a participating university abroad apply directly without endorsement.",
+    "evidence_refs": [
+     "ev-29"
+    ]
+   },
+   {
+    "id": "international-other-university-endorsement",
+    "kind": "other",
+    "blocking": true,
+    "requirement": "International applicants who did not attend a Canadian university or a participating university abroad must seek endorsement from their university, regardless of the year of graduation.",
+    "evidence_refs": [
+     "ev-29"
+    ]
+   },
+   {
+    "id": "required-endorsement-mandatory",
+    "kind": "other",
+    "blocking": true,
+    "requirement": "If a university endorsement is required in the applicant's situation, the application will not be considered without it.",
+    "evidence_refs": [
+     "ev-30"
+    ]
+   },
+   {
+    "id": "qualifying-year-not-covered",
+    "kind": "other",
+    "blocking": true,
+    "requirement": "Qualifying Year studies are not covered by this scholarship; applicants may apply around the start of Qualifying Year and, if selected, join the cohort on entering their intended master's program.",
+    "evidence_refs": [
+     "ev-31"
+    ]
+   },
+   {
+    "id": "eligible-psychology-programs",
+    "kind": "other",
+    "blocking": false,
+    "requirement": "Eligible psychology-related programs include: MA, Counselling Psychology; MA, School/Applied Child Psychology; MScA, Couple and Family Therapy; MSc, Psychiatry (Mental Health); MSc, Psychology: Experimental Track; MSc, Neuroscience.",
+    "evidence_refs": [
+     "ev-32"
+    ]
+   }
+  ],
+  "last_retrieved_at": "2026-12-23T04:21:44Z",
+  "funding_components": [
+   {
+    "id": "tuition-fees",
+    "kind": "tuition",
+    "amount": null,
+    "period": null,
+    "status": "specified",
+    "currency": null,
+    "conditions": [
+     "Offers cannot be deferred.",
+     "Offers are conditional upon full-time enrolment in an eligible program at McGill University; it is not possible to accept the scholarship for part-time enrolment.",
+     "Scholars are expected to maintain satisfactory academic standing, engage in meaningful service, and participate fully in the scholarship program.",
+     "Scholars renew their scholarships annually."
+    ],
+    "description": "Tuition and fees for an eligible master's program or a second-entry professional undergraduate program at McGill University.",
+    "relationship": "tuition_reduction",
+    "evidence_refs": [
+     "ev-3",
+     "ev-4"
+    ]
+   },
+   {
+    "id": "living-stipend",
+    "kind": "living_support",
+    "amount": "2300",
+    "period": "per month",
+    "status": "specified",
+    "currency": "CAD",
+    "conditions": [
+     "Paid during academic terms."
+    ],
+    "description": "Living stipend of $2,300 CAD per month during academic terms.",
+    "relationship": "grant",
+    "evidence_refs": [
+     "ev-3"
+    ]
+   },
+   {
+    "id": "relocation-grant",
+    "kind": "travel",
+    "amount": null,
+    "period": "one-time",
+    "status": "unspecified",
+    "currency": null,
+    "conditions": [
+     "One-time."
+    ],
+    "description": "A one-time relocation grant.",
+    "relationship": "grant",
+    "evidence_refs": [
+     "ev-3"
+    ]
+   },
+   {
+    "id": "summer-funding",
+    "kind": "other",
+    "amount": null,
+    "period": null,
+    "status": "partial",
+    "currency": null,
+    "conditions": [
+     "Available to scholars not enrolled full-time.",
+     "The award is up to $5,000 and partially funds meaningful research or impact work."
+    ],
+    "description": "Scholars not enrolled full-time may apply for up to $5,000 to partially fund meaningful research or impact work.",
+    "relationship": "grant",
+    "evidence_refs": [
+     "ev-5"
+    ]
+   }
+  ]
+ },
+ "report": {
+  "facts": {
+   "facts": [
+    {
+     "kind": "summary",
+     "state": "stated",
+     "value": "The McCall MacBain Scholarship is for applicants for the 2027 cohort who meet one of the stated first-bachelor's-degree criteria and the minimum degree and language requirements for McGill master's program admission. It covers tuition and fees for an eligible master's program or a second-entry professional undergraduate program at McGill University, and provides a living stipend of $2,300 CAD per month during academic terms, a one-time relocation grant, and options for summer funding. It also covers second-entry professional undergraduate programs outside the master's levels recorded here.",
+     "reason": null,
+     "subject": "record",
+     "readings": [
+      {
+       "value": "The McCall MacBain Scholarship is for applicants for the 2027 cohort who meet one of the stated first-bachelor's-degree criteria and the minimum degree and language requirements for McGill master's program admission. It covers tuition and fees for an eligible master's program or a second-entry professional undergraduate program at McGill University, and provides a living stipend of $2,300 CAD per month during academic terms, a one-time relocation grant, and options for summer funding. It also covers second-entry professional undergraduate programs outside the master's levels recorded here.",
+       "excerpt": "The McCall MacBain Scholarship covers tuition and fees for an eligible master’s program or a second-entry professional undergraduate program at McGill, a living stipend of $2,300 CAD per month during academic terms, a one-time relocation grant, and options for summer funding. Scholars also participate in a leadership development program, connect with mentors and advisors, and attend a breadth of workshops and talks.\nWhich graduate programs are covered under this scholarship?\nThe McCall MacBain Scholarship covers over 150 different master’s programs and 3 second-entry professional undergraduate programs at McGill’s downtown and Macdonald campuses. The program must be pursued full-time and consist of 45 credits or more. See this overview of eligible programs.\nMcCall MacBain Scholarship applicants must apply separately and be admitted to their desired graduate program(s) at McGill. Visit the McGill Graduate Admissions website to review program requirements.\nEligibility\nWho is eligible to apply?\nTo be eligible to apply in 2026 for our 2027 cohort, you must meet ONE of the following criteria:\nYou are a current student on track to earn your first bachelor’s degree by August 2027\nYou earned your first bachelor’s degree in the last five years (January 2021 or later)\nYou earned your first bachelor’s degree more than five years ago, and were 30 years or younger on January 1st, 2026\nYou will need to meet the minimum degree and language requirements for McGill master’s program admission. Contact McGill Graduate Admissions if you have questions about the university’s minimum requirements for admission.",
+       "evidence_id": "ev-1",
+       "snapshot_id": "mccallmacbainscholars-org-faq-dadd5c82"
+      }
+     ]
+    },
+    {
+     "kind": "programme",
+     "state": "stated",
+     "value": "{\"name\":\"Taught master's study\",\"degree_level\":\"taught_master\",\"institution\":\"McGill University\",\"country\":\"CA\",\"duration_years\":null,\"research_component\":null}",
+     "reason": null,
+     "subject": "programme:taught-master",
+     "readings": [
+      {
+       "value": "{\"name\":\"Taught master's study\",\"degree_level\":\"taught_master\",\"institution\":\"McGill University\",\"country\":\"CA\",\"duration_years\":null,\"research_component\":null}",
+       "excerpt": "The McCall MacBain Scholarship covers over 150 different master’s programs and 3 second-entry professional undergraduate programs at McGill’s downtown and Macdonald campuses. The program must be pursued full-time and consist of 45 credits or more. See this overview of eligible programs.",
+       "evidence_id": "ev-2",
+       "snapshot_id": "mccallmacbainscholars-org-faq-dadd5c82"
+      }
+     ]
+    },
+    {
+     "kind": "programme",
+     "state": "stated",
+     "value": "{\"name\":\"Research master's study\",\"degree_level\":\"research_master\",\"institution\":\"McGill University\",\"country\":\"CA\",\"duration_years\":null,\"research_component\":null}",
+     "reason": null,
+     "subject": "programme:research-master",
+     "readings": [
+      {
+       "value": "{\"name\":\"Research master's study\",\"degree_level\":\"research_master\",\"institution\":\"McGill University\",\"country\":\"CA\",\"duration_years\":null,\"research_component\":null}",
+       "excerpt": "The McCall MacBain Scholarship covers over 150 different master’s programs and 3 second-entry professional undergraduate programs at McGill’s downtown and Macdonald campuses. The program must be pursued full-time and consist of 45 credits or more. See this overview of eligible programs.",
+       "evidence_id": "ev-2",
+       "snapshot_id": "mccallmacbainscholars-org-faq-dadd5c82"
+      }
+     ]
+    },
+    {
+     "kind": "description",
+     "state": "stated",
+     "value": "Tuition and fees for an eligible master's program or a second-entry professional undergraduate program at McGill University.",
+     "reason": null,
+     "subject": "component:tuition-fees",
+     "readings": [
+      {
+       "value": "Tuition and fees for an eligible master's program or a second-entry professional undergraduate program at McGill University.",
+       "excerpt": "The McCall MacBain Scholarship covers tuition and fees for an eligible master’s program or a second-entry professional undergraduate program at McGill, a living stipend of $2,300 CAD per month during academic terms, a one-time relocation grant, and options for summer funding. Scholars also participate in a leadership development program, connect with mentors and advisors, and attend a breadth of workshops and talks.",
+       "evidence_id": "ev-3",
+       "snapshot_id": "mccallmacbainscholars-org-faq-dadd5c82"
+      }
+     ]
+    },
+    {
+     "kind": "conditions",
+     "state": "stated",
+     "value": "Offers cannot be deferred.\nOffers are conditional upon full-time enrolment in an eligible program at McGill University; it is not possible to accept the scholarship for part-time enrolment.\nScholars are expected to maintain satisfactory academic standing, engage in meaningful service, and participate fully in the scholarship program.\nScholars renew their scholarships annually.",
+     "reason": null,
+     "subject": "component:tuition-fees",
+     "readings": [
+      {
+       "value": "Offers cannot be deferred.\nOffers are conditional upon full-time enrolment in an eligible program at McGill University; it is not possible to accept the scholarship for part-time enrolment.\nScholars are expected to maintain satisfactory academic standing, engage in meaningful service, and participate fully in the scholarship program.\nScholars renew their scholarships annually.",
+       "excerpt": "No, McCall MacBain Scholarship offers cannot be deferred.\nIf I am selected as a McCall MacBain Scholar, may I study part-time?\nNo, McCall MacBain Scholarship offers are conditional upon full-time enrolment in an eligible program at McGill University. It is not possible to accept the scholarship for part-time enrolment.\nWhat are the expectations of McCall MacBain Scholars after they arrive on campus?\nMcCall MacBain Scholars are expected to maintain satisfactory academic standing, engage in meaningful service, and participate fully in the scholarship program. Scholars renew their scholarships annually.",
+       "evidence_id": "ev-4",
+       "snapshot_id": "mccallmacbainscholars-org-faq-dadd5c82"
+      }
+     ]
+    },
+    {
+     "kind": "period",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No tuition amount or payment period is stated.",
+     "subject": "component:tuition-fees",
+     "readings": []
+    },
+    {
+     "kind": "coverage",
+     "state": "unspecified",
+     "value": null,
+     "reason": "The lines do not state that the full, whole or 100% tuition fee is covered.",
+     "subject": "component:tuition-fees",
+     "readings": []
+    },
+    {
+     "kind": "amount",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No tuition amount is stated.",
+     "subject": "component:tuition-fees",
+     "readings": []
+    },
+    {
+     "kind": "currency",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No tuition figure is printed, so no currency is given for it.",
+     "subject": "component:tuition-fees",
+     "readings": []
+    },
+    {
+     "kind": "funding_relationship",
+     "state": "stated",
+     "value": "tuition_reduction",
+     "reason": null,
+     "subject": "component:tuition-fees",
+     "readings": [
+      {
+       "value": "tuition_reduction",
+       "excerpt": "The McCall MacBain Scholarship covers tuition and fees for an eligible master’s program or a second-entry professional undergraduate program at McGill, a living stipend of $2,300 CAD per month during academic terms, a one-time relocation grant, and options for summer funding. Scholars also participate in a leadership development program, connect with mentors and advisors, and attend a breadth of workshops and talks.",
+       "evidence_id": "ev-3",
+       "snapshot_id": "mccallmacbainscholars-org-faq-dadd5c82"
+      }
+     ]
+    },
+    {
+     "kind": "rate_year",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No tuition rate year is stated.",
+     "subject": "component:tuition-fees",
+     "readings": []
+    },
+    {
+     "kind": "description",
+     "state": "stated",
+     "value": "Living stipend of $2,300 CAD per month during academic terms.",
+     "reason": null,
+     "subject": "component:living-stipend",
+     "readings": [
+      {
+       "value": "Living stipend of $2,300 CAD per month during academic terms.",
+       "excerpt": "The McCall MacBain Scholarship covers tuition and fees for an eligible master’s program or a second-entry professional undergraduate program at McGill, a living stipend of $2,300 CAD per month during academic terms, a one-time relocation grant, and options for summer funding. Scholars also participate in a leadership development program, connect with mentors and advisors, and attend a breadth of workshops and talks.",
+       "evidence_id": "ev-3",
+       "snapshot_id": "mccallmacbainscholars-org-faq-dadd5c82"
+      }
+     ]
+    },
+    {
+     "kind": "conditions",
+     "state": "stated",
+     "value": "Paid during academic terms.",
+     "reason": null,
+     "subject": "component:living-stipend",
+     "readings": [
+      {
+       "value": "Paid during academic terms.",
+       "excerpt": "The McCall MacBain Scholarship covers tuition and fees for an eligible master’s program or a second-entry professional undergraduate program at McGill, a living stipend of $2,300 CAD per month during academic terms, a one-time relocation grant, and options for summer funding. Scholars also participate in a leadership development program, connect with mentors and advisors, and attend a breadth of workshops and talks.",
+       "evidence_id": "ev-3",
+       "snapshot_id": "mccallmacbainscholars-org-faq-dadd5c82"
+      }
+     ]
+    },
+    {
+     "kind": "period",
+     "state": "stated",
+     "value": "per month",
+     "reason": null,
+     "subject": "component:living-stipend",
+     "readings": [
+      {
+       "value": "per month",
+       "excerpt": "The McCall MacBain Scholarship covers tuition and fees for an eligible master’s program or a second-entry professional undergraduate program at McGill, a living stipend of $2,300 CAD per month during academic terms, a one-time relocation grant, and options for summer funding. Scholars also participate in a leadership development program, connect with mentors and advisors, and attend a breadth of workshops and talks.",
+       "evidence_id": "ev-3",
+       "snapshot_id": "mccallmacbainscholars-org-faq-dadd5c82"
+      }
+     ]
+    },
+    {
+     "kind": "coverage",
+     "state": "stated",
+     "value": "living costs",
+     "reason": null,
+     "subject": "component:living-stipend",
+     "readings": [
+      {
+       "value": "living costs",
+       "excerpt": "The McCall MacBain Scholarship covers tuition and fees for an eligible master’s program or a second-entry professional undergraduate program at McGill, a living stipend of $2,300 CAD per month during academic terms, a one-time relocation grant, and options for summer funding. Scholars also participate in a leadership development program, connect with mentors and advisors, and attend a breadth of workshops and talks.",
+       "evidence_id": "ev-3",
+       "snapshot_id": "mccallmacbainscholars-org-faq-dadd5c82"
+      }
+     ]
+    },
+    {
+     "kind": "amount",
+     "state": "stated",
+     "value": "2300",
+     "reason": null,
+     "subject": "component:living-stipend",
+     "readings": [
+      {
+       "value": "2300",
+       "excerpt": "The McCall MacBain Scholarship covers tuition and fees for an eligible master’s program or a second-entry professional undergraduate program at McGill, a living stipend of $2,300 CAD per month during academic terms, a one-time relocation grant, and options for summer funding. Scholars also participate in a leadership development program, connect with mentors and advisors, and attend a breadth of workshops and talks.",
+       "evidence_id": "ev-3",
+       "snapshot_id": "mccallmacbainscholars-org-faq-dadd5c82"
+      }
+     ]
+    },
+    {
+     "kind": "currency",
+     "state": "stated",
+     "value": "CAD",
+     "reason": null,
+     "subject": "component:living-stipend",
+     "readings": [
+      {
+       "value": "CAD",
+       "excerpt": "The McCall MacBain Scholarship covers tuition and fees for an eligible master’s program or a second-entry professional undergraduate program at McGill, a living stipend of $2,300 CAD per month during academic terms, a one-time relocation grant, and options for summer funding. Scholars also participate in a leadership development program, connect with mentors and advisors, and attend a breadth of workshops and talks.",
+       "evidence_id": "ev-3",
+       "snapshot_id": "mccallmacbainscholars-org-faq-dadd5c82"
+      }
+     ]
+    },
+    {
+     "kind": "funding_relationship",
+     "state": "stated",
+     "value": "grant",
+     "reason": null,
+     "subject": "component:living-stipend",
+     "readings": [
+      {
+       "value": "grant",
+       "excerpt": "The McCall MacBain Scholarship covers tuition and fees for an eligible master’s program or a second-entry professional undergraduate program at McGill, a living stipend of $2,300 CAD per month during academic terms, a one-time relocation grant, and options for summer funding. Scholars also participate in a leadership development program, connect with mentors and advisors, and attend a breadth of workshops and talks.",
+       "evidence_id": "ev-3",
+       "snapshot_id": "mccallmacbainscholars-org-faq-dadd5c82"
+      }
+     ]
+    },
+    {
+     "kind": "rate_year",
+     "state": "unspecified",
+     "value": null,
+     "reason": "The amount's line does not state a four-digit rate year.",
+     "subject": "component:living-stipend",
+     "readings": []
+    },
+    {
+     "kind": "description",
+     "state": "stated",
+     "value": "A one-time relocation grant.",
+     "reason": null,
+     "subject": "component:relocation-grant",
+     "readings": [
+      {
+       "value": "A one-time relocation grant.",
+       "excerpt": "The McCall MacBain Scholarship covers tuition and fees for an eligible master’s program or a second-entry professional undergraduate program at McGill, a living stipend of $2,300 CAD per month during academic terms, a one-time relocation grant, and options for summer funding. Scholars also participate in a leadership development program, connect with mentors and advisors, and attend a breadth of workshops and talks.",
+       "evidence_id": "ev-3",
+       "snapshot_id": "mccallmacbainscholars-org-faq-dadd5c82"
+      }
+     ]
+    },
+    {
+     "kind": "conditions",
+     "state": "stated",
+     "value": "One-time.",
+     "reason": null,
+     "subject": "component:relocation-grant",
+     "readings": [
+      {
+       "value": "One-time.",
+       "excerpt": "The McCall MacBain Scholarship covers tuition and fees for an eligible master’s program or a second-entry professional undergraduate program at McGill, a living stipend of $2,300 CAD per month during academic terms, a one-time relocation grant, and options for summer funding. Scholars also participate in a leadership development program, connect with mentors and advisors, and attend a breadth of workshops and talks.",
+       "evidence_id": "ev-3",
+       "snapshot_id": "mccallmacbainscholars-org-faq-dadd5c82"
+      }
+     ]
+    },
+    {
+     "kind": "period",
+     "state": "stated",
+     "value": "one-time",
+     "reason": null,
+     "subject": "component:relocation-grant",
+     "readings": [
+      {
+       "value": "one-time",
+       "excerpt": "The McCall MacBain Scholarship covers tuition and fees for an eligible master’s program or a second-entry professional undergraduate program at McGill, a living stipend of $2,300 CAD per month during academic terms, a one-time relocation grant, and options for summer funding. Scholars also participate in a leadership development program, connect with mentors and advisors, and attend a breadth of workshops and talks.",
+       "evidence_id": "ev-3",
+       "snapshot_id": "mccallmacbainscholars-org-faq-dadd5c82"
+      }
+     ]
+    },
+    {
+     "kind": "coverage",
+     "state": "unspecified",
+     "value": null,
+     "reason": "The lines do not state that flights are covered.",
+     "subject": "component:relocation-grant",
+     "readings": []
+    },
+    {
+     "kind": "amount",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No relocation grant amount is stated.",
+     "subject": "component:relocation-grant",
+     "readings": []
+    },
+    {
+     "kind": "currency",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No relocation grant figure is printed, so no currency is given.",
+     "subject": "component:relocation-grant",
+     "readings": []
+    },
+    {
+     "kind": "funding_relationship",
+     "state": "stated",
+     "value": "grant",
+     "reason": null,
+     "subject": "component:relocation-grant",
+     "readings": [
+      {
+       "value": "grant",
+       "excerpt": "The McCall MacBain Scholarship covers tuition and fees for an eligible master’s program or a second-entry professional undergraduate program at McGill, a living stipend of $2,300 CAD per month during academic terms, a one-time relocation grant, and options for summer funding. Scholars also participate in a leadership development program, connect with mentors and advisors, and attend a breadth of workshops and talks.",
+       "evidence_id": "ev-3",
+       "snapshot_id": "mccallmacbainscholars-org-faq-dadd5c82"
+      }
+     ]
+    },
+    {
+     "kind": "rate_year",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No rate year is stated for the relocation grant.",
+     "subject": "component:relocation-grant",
+     "readings": []
+    },
+    {
+     "kind": "description",
+     "state": "stated",
+     "value": "Scholars not enrolled full-time may apply for up to $5,000 to partially fund meaningful research or impact work.",
+     "reason": null,
+     "subject": "component:summer-funding",
+     "readings": [
+      {
+       "value": "Scholars not enrolled full-time may apply for up to $5,000 to partially fund meaningful research or impact work.",
+       "excerpt": "It depends. Scholars receive a living stipend of $2,300 per month during academic terms. While some scholars remain enrolled full-time during the summer, others pursue full-time work, a combination of paid work and research, entrepreneurial pursuits, or other meaningful activities. Scholars not enrolled full-time may apply for up to $5,000 to partially fund meaningful research or impact work.",
+       "evidence_id": "ev-5",
+       "snapshot_id": "mccallmacbainscholars-org-faq-dadd5c82"
+      }
+     ]
+    },
+    {
+     "kind": "conditions",
+     "state": "stated",
+     "value": "Available to scholars not enrolled full-time.\nThe award is up to $5,000 and partially funds meaningful research or impact work.",
+     "reason": null,
+     "subject": "component:summer-funding",
+     "readings": [
+      {
+       "value": "Available to scholars not enrolled full-time.\nThe award is up to $5,000 and partially funds meaningful research or impact work.",
+       "excerpt": "It depends. Scholars receive a living stipend of $2,300 per month during academic terms. While some scholars remain enrolled full-time during the summer, others pursue full-time work, a combination of paid work and research, entrepreneurial pursuits, or other meaningful activities. Scholars not enrolled full-time may apply for up to $5,000 to partially fund meaningful research or impact work.",
+       "evidence_id": "ev-5",
+       "snapshot_id": "mccallmacbainscholars-org-faq-dadd5c82"
+      }
+     ]
+    },
+    {
+     "kind": "period",
+     "state": "unspecified",
+     "value": null,
+     "reason": "The amount's line does not state a payment period; the description identifies it as summer funding.",
+     "subject": "component:summer-funding",
+     "readings": []
+    },
+    {
+     "kind": "coverage",
+     "state": "unspecified",
+     "value": null,
+     "reason": "This is not a tuition, living-cost or flights coverage item as defined.",
+     "subject": "component:summer-funding",
+     "readings": []
+    },
+    {
+     "kind": "amount",
+     "state": "unspecified",
+     "value": null,
+     "reason": "The source states 'up to $5,000', a qualified figure that is not recorded as an exact amount.",
+     "subject": "component:summer-funding",
+     "readings": []
+    },
+    {
+     "kind": "currency",
+     "state": "unspecified",
+     "value": null,
+     "reason": "The $5,000 line does not name a currency.",
+     "subject": "component:summer-funding",
+     "readings": []
+    },
+    {
+     "kind": "funding_relationship",
+     "state": "stated",
+     "value": "grant",
+     "reason": null,
+     "subject": "component:summer-funding",
+     "readings": [
+      {
+       "value": "grant",
+       "excerpt": "It depends. Scholars receive a living stipend of $2,300 per month during academic terms. While some scholars remain enrolled full-time during the summer, others pursue full-time work, a combination of paid work and research, entrepreneurial pursuits, or other meaningful activities. Scholars not enrolled full-time may apply for up to $5,000 to partially fund meaningful research or impact work.",
+       "evidence_id": "ev-5",
+       "snapshot_id": "mccallmacbainscholars-org-faq-dadd5c82"
+      }
+     ]
+    },
+    {
+     "kind": "rate_year",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No rate year is stated for the summer funding.",
+     "subject": "component:summer-funding",
+     "readings": []
+    },
+    {
+     "kind": "label",
+     "state": "stated",
+     "value": "Canada and United States",
+     "reason": null,
+     "subject": "round:canada-us-2027",
+     "readings": [
+      {
+       "value": "Canada and United States",
+       "excerpt": "Canada and United States",
+       "evidence_id": "ev-6",
+       "snapshot_id": "mccallmacbainscholars-org-apply-2fd3878c"
+      }
+     ]
+    },
+    {
+     "kind": "intake",
+     "state": "stated",
+     "value": "2027 Admission",
+     "reason": null,
+     "subject": "round:canada-us-2027",
+     "readings": [
+      {
+       "value": "2027 Admission",
+       "excerpt": "Application Deadlines for 2027 Admission",
+       "evidence_id": "ev-7",
+       "snapshot_id": "mccallmacbainscholars-org-apply-2fd3878c"
+      }
+     ]
+    },
+    {
+     "kind": "application_route",
+     "state": "stated",
+     "value": "The McCall MacBain Scholarship application is available online",
+     "reason": null,
+     "subject": "round:canada-us-2027",
+     "readings": [
+      {
+       "value": "The McCall MacBain Scholarship application is available online",
+       "excerpt": "Make sure to apply early! The McCall MacBain Scholarship application is available online from June to August / September 2026 for Summer / Fall 2027 admission. It is separate from McGill admissions, and two reference forms are required.",
+       "evidence_id": "ev-8",
+       "snapshot_id": "mccallmacbainscholars-org-apply-2fd3878c"
+      }
+     ]
+    },
+    {
+     "kind": "deadline",
+     "state": "stated",
+     "value": "September 23, 2026",
+     "reason": null,
+     "subject": "round:canada-us-2027",
+     "readings": [
+      {
+       "value": "September 23, 2026",
+       "excerpt": "September 23, 2026",
+       "evidence_id": "ev-9",
+       "snapshot_id": "mccallmacbainscholars-org-apply-2fd3878c"
+      }
+     ]
+    },
+    {
+     "kind": "stage",
+     "state": "stated",
+     "value": "scholarship",
+     "reason": null,
+     "subject": "round:canada-us-2027",
+     "readings": [
+      {
+       "value": "scholarship",
+       "excerpt": "Application Deadlines for 2027 Admission\nCanada and United States\nStudents and graduates of universities in Canada and the United States, as well as Canadians abroad, had the following deadline:\nSeptember 23, 2026",
+       "evidence_id": "ev-10",
+       "snapshot_id": "mccallmacbainscholars-org-apply-2fd3878c"
+      }
+     ]
+    },
+    {
+     "kind": "label",
+     "state": "stated",
+     "value": "International",
+     "reason": null,
+     "subject": "round:international-2027",
+     "readings": [
+      {
+       "value": "International",
+       "excerpt": "International",
+       "evidence_id": "ev-11",
+       "snapshot_id": "mccallmacbainscholars-org-apply-2fd3878c"
+      }
+     ]
+    },
+    {
+     "kind": "intake",
+     "state": "stated",
+     "value": "2027 Admission",
+     "reason": null,
+     "subject": "round:international-2027",
+     "readings": [
+      {
+       "value": "2027 Admission",
+       "excerpt": "Application Deadlines for 2027 Admission",
+       "evidence_id": "ev-7",
+       "snapshot_id": "mccallmacbainscholars-org-apply-2fd3878c"
+      }
+     ]
+    },
+    {
+     "kind": "application_route",
+     "state": "stated",
+     "value": "The McCall MacBain Scholarship application is available online",
+     "reason": null,
+     "subject": "round:international-2027",
+     "readings": [
+      {
+       "value": "The McCall MacBain Scholarship application is available online",
+       "excerpt": "Make sure to apply early! The McCall MacBain Scholarship application is available online from June to August / September 2026 for Summer / Fall 2027 admission. It is separate from McGill admissions, and two reference forms are required.",
+       "evidence_id": "ev-8",
+       "snapshot_id": "mccallmacbainscholars-org-apply-2fd3878c"
+      }
+     ]
+    },
+    {
+     "kind": "deadline",
+     "state": "stated",
+     "value": "August 19, 2026",
+     "reason": null,
+     "subject": "round:international-2027",
+     "readings": [
+      {
+       "value": "August 19, 2026",
+       "excerpt": "August 19, 2026",
+       "evidence_id": "ev-12",
+       "snapshot_id": "mccallmacbainscholars-org-apply-2fd3878c"
+      }
+     ]
+    },
+    {
+     "kind": "stage",
+     "state": "stated",
+     "value": "scholarship",
+     "reason": null,
+     "subject": "round:international-2027",
+     "readings": [
+      {
+       "value": "scholarship",
+       "excerpt": "Application Deadlines for 2027 Admission\nCanada and United States\nStudents and graduates of universities in Canada and the United States, as well as Canadians abroad, had the following deadline:\nSeptember 23, 2026\n4:00 PM Eastern Time\nInternational\nStudents and graduates of universities located in other countries had the following deadline:\nAugust 19, 2026",
+       "evidence_id": "ev-13",
+       "snapshot_id": "mccallmacbainscholars-org-apply-2fd3878c"
+      }
+     ]
+    },
+    {
+     "kind": "label",
+     "state": "stated",
+     "value": "Finalists: McGill program application",
+     "reason": null,
+     "subject": "round:finalist-mcgill-program",
+     "readings": [
+      {
+       "value": "Finalists: McGill program application",
+       "excerpt": "You’ll need to apply separately to compatible programs at McGill University. McGill admissions generally open in September for the following Fall semester. Apply by the program deadline. If you are a scholarship finalist, you'll need to apply to McGill in December even if the program deadline is later.",
+       "evidence_id": "ev-14",
+       "snapshot_id": "mccallmacbainscholars-org-apply-2fd3878c"
+      }
+     ]
+    },
+    {
+     "kind": "intake",
+     "state": "stated",
+     "value": "2027 Admission",
+     "reason": null,
+     "subject": "round:finalist-mcgill-program",
+     "readings": [
+      {
+       "value": "2027 Admission",
+       "excerpt": "Application Deadlines for 2027 Admission",
+       "evidence_id": "ev-7",
+       "snapshot_id": "mccallmacbainscholars-org-apply-2fd3878c"
+      }
+     ]
+    },
+    {
+     "kind": "application_route",
+     "state": "stated",
+     "value": "You’ll need to apply separately to compatible programs at McGill University.",
+     "reason": null,
+     "subject": "round:finalist-mcgill-program",
+     "readings": [
+      {
+       "value": "You’ll need to apply separately to compatible programs at McGill University.",
+       "excerpt": "You’ll need to apply separately to compatible programs at McGill University. McGill admissions generally open in September for the following Fall semester. Apply by the program deadline. If you are a scholarship finalist, you'll need to apply to McGill in December even if the program deadline is later.",
+       "evidence_id": "ev-14",
+       "snapshot_id": "mccallmacbainscholars-org-apply-2fd3878c"
+      }
+     ]
+    },
+    {
+     "kind": "deadline",
+     "state": "stated",
+     "value": "December",
+     "reason": null,
+     "subject": "round:finalist-mcgill-program",
+     "readings": [
+      {
+       "value": "December",
+       "excerpt": "You’ll need to apply separately to compatible programs at McGill University. McGill admissions generally open in September for the following Fall semester. Apply by the program deadline. If you are a scholarship finalist, you'll need to apply to McGill in December even if the program deadline is later.",
+       "evidence_id": "ev-14",
+       "snapshot_id": "mccallmacbainscholars-org-apply-2fd3878c"
+      }
+     ]
+    },
+    {
+     "kind": "stage",
+     "state": "stated",
+     "value": "admission",
+     "reason": null,
+     "subject": "round:finalist-mcgill-program",
+     "readings": [
+      {
+       "value": "admission",
+       "excerpt": "Apply for McGill Programs\nYou’ll need to apply separately to compatible programs at McGill University. McGill admissions generally open in September for the following Fall semester. Apply by the program deadline. If you are a scholarship finalist, you'll need to apply to McGill in December even if the program deadline is later.",
+       "evidence_id": "ev-15",
+       "snapshot_id": "mccallmacbainscholars-org-apply-2fd3878c"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Applicants for the 2027 cohort must meet ONE of these criteria: be a current student on track to earn a first bachelor's degree by August 2027; have earned a first bachelor's degree in the last five years (January 2021 or later); or have earned a first bachelor's degree more than five years ago and have been 30 years or younger on January 1st, 2026.",
+     "reason": null,
+     "subject": "rule:first-bachelor-criteria",
+     "readings": [
+      {
+       "value": "Applicants for the 2027 cohort must meet ONE of these criteria: be a current student on track to earn a first bachelor's degree by August 2027; have earned a first bachelor's degree in the last five years (January 2021 or later); or have earned a first bachelor's degree more than five years ago and have been 30 years or younger on January 1st, 2026.",
+       "excerpt": "To be eligible to apply for our 2027 cohort, applicants needed to meet ONE of the following criteria:\nYou are a current student on track to earn your first bachelor’s degree by August 2027\nYou earned your first bachelor’s degree in the last five years (January 2021 or later)\nYou earned your first bachelor’s degree more than five years ago, and were 30 years or younger on January 1st, 2026",
+       "evidence_id": "ev-16",
+       "snapshot_id": "mccallmacbainscholars-org-apply-2fd3878c"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Must also meet the minimum degree and language requirements for McGill master's program admission.",
+     "reason": null,
+     "subject": "rule:mcgill-minimum-admission",
+     "readings": [
+      {
+       "value": "Must also meet the minimum degree and language requirements for McGill master's program admission.",
+       "excerpt": "You will also need to meet the minimum degree and language requirements for McGill master’s program admission.",
+       "evidence_id": "ev-17",
+       "snapshot_id": "mccallmacbainscholars-org-apply-2fd3878c"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Must meet the academic requirements of the desired McGill program, including GPA.",
+     "reason": null,
+     "subject": "rule:mcgill-program-academic-requirements",
+     "readings": [
+      {
+       "value": "Must meet the academic requirements of the desired McGill program, including GPA.",
+       "excerpt": "Applicants will need to meet the academic requirements of their desired McGill programs, including GPA.",
+       "evidence_id": "ev-18",
+       "snapshot_id": "mccallmacbainscholars-org-faq-dadd5c82"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Must apply separately and be admitted to at least one eligible program at McGill University.",
+     "reason": null,
+     "subject": "rule:separate-mcgill-admission",
+     "readings": [
+      {
+       "value": "Must apply separately and be admitted to at least one eligible program at McGill University.",
+       "excerpt": "You will need to apply separately and be admitted to at least one eligible program at McGill University. You should review your desired programs’ admission requirements, including but not limited to GPA, well in advance.",
+       "evidence_id": "ev-19",
+       "snapshot_id": "mccallmacbainscholars-org-faq-dadd5c82"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "The eligible program must consist of 45 credits or more.",
+     "reason": null,
+     "subject": "rule:minimum-45-credits",
+     "readings": [
+      {
+       "value": "The eligible program must consist of 45 credits or more.",
+       "excerpt": "The McCall MacBain Scholarship covers over 150 different master’s programs and 3 second-entry professional undergraduate programs at McGill’s downtown and Macdonald campuses. The program must be pursued full-time and consist of 45 credits or more. See this overview of eligible programs.",
+       "evidence_id": "ev-2",
+       "snapshot_id": "mccallmacbainscholars-org-faq-dadd5c82"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "The eligible program must be pursued full-time.",
+     "reason": null,
+     "subject": "rule:full-time-program",
+     "readings": [
+      {
+       "value": "The eligible program must be pursued full-time.",
+       "excerpt": "The McCall MacBain Scholarship covers over 150 different master’s programs and 3 second-entry professional undergraduate programs at McGill’s downtown and Macdonald campuses. The program must be pursued full-time and consist of 45 credits or more. See this overview of eligible programs.",
+       "evidence_id": "ev-2",
+       "snapshot_id": "mccallmacbainscholars-org-faq-dadd5c82"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Applicants must intend to start an eligible graduate program in the following year.",
+     "reason": null,
+     "subject": "rule:next-year-start",
+     "readings": [
+      {
+       "value": "Applicants must intend to start an eligible graduate program in the following year.",
+       "excerpt": "This scholarship is for students who intend to start an eligible graduate program in the following year.",
+       "evidence_id": "ev-20",
+       "snapshot_id": "mccallmacbainscholars-org-faq-dadd5c82"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Applicants currently enrolled in a graduate program may apply only if they intend to start a new eligible graduate program in the following year.",
+     "reason": null,
+     "subject": "rule:current-graduate-students",
+     "readings": [
+      {
+       "value": "Applicants currently enrolled in a graduate program may apply only if they intend to start a new eligible graduate program in the following year.",
+       "excerpt": "You may apply if you are currently enrolled in a graduate program, but intend to start a new eligible graduate program in the following year.",
+       "evidence_id": "ev-21",
+       "snapshot_id": "mccallmacbainscholars-org-faq-dadd5c82"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Applicants with deferred admission to McGill may apply in 2026 if they have been admitted to an eligible McGill program and deferred enrolment to Summer / Fall 2027.",
+     "reason": null,
+     "subject": "rule:deferred-mcgill-admission",
+     "readings": [
+      {
+       "value": "Applicants with deferred admission to McGill may apply in 2026 if they have been admitted to an eligible McGill program and deferred enrolment to Summer / Fall 2027.",
+       "excerpt": "Yes, you can apply for the McCall MacBain Scholarships in 2026 if you have been admitted to an eligible McGill program and deferred enrolment to Summer / Fall 2027.",
+       "evidence_id": "ev-22",
+       "snapshot_id": "mccallmacbainscholars-org-faq-dadd5c82"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Applicants may not apply more than twice to the McCall MacBain Scholarships at McGill; applications submitted in 2020 or 2021 are exempt from this rule.",
+     "reason": null,
+     "subject": "rule:maximum-two-applications",
+     "readings": [
+      {
+       "value": "Applicants may not apply more than twice to the McCall MacBain Scholarships at McGill; applications submitted in 2020 or 2021 are exempt from this rule.",
+       "excerpt": "As of the 2022-2023 cycle, applicants may not apply more than twice to the McCall MacBain Scholarships at McGill. Applications submitted in 2020 or 2021 are exempt from this rule.",
+       "evidence_id": "ev-23",
+       "snapshot_id": "mccallmacbainscholars-org-faq-dadd5c82"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Candidates who accepted a Regional Award in a previous year may not re-apply.",
+     "reason": null,
+     "subject": "rule:regional-award-reapply-exclusion",
+     "readings": [
+      {
+       "value": "Candidates who accepted a Regional Award in a previous year may not re-apply.",
+       "excerpt": "Candidates who accepted a Regional Award in a previous year;\nCandidates who accepted an invitation to attend final interviews in a previous year.\nThese candidates may not re-apply in future years. Other candidates, including those who declined a Regional Award in a previous year, may re-apply once more.",
+       "evidence_id": "ev-24",
+       "snapshot_id": "mccallmacbainscholars-org-faq-dadd5c82"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Candidates who accepted an invitation to attend final interviews in a previous year may not re-apply.",
+     "reason": null,
+     "subject": "rule:final-interview-reapply-exclusion",
+     "readings": [
+      {
+       "value": "Candidates who accepted an invitation to attend final interviews in a previous year may not re-apply.",
+       "excerpt": "Candidates who accepted an invitation to attend final interviews in a previous year.\nThese candidates may not re-apply in future years. Other candidates, including those who declined a Regional Award in a previous year, may re-apply once more.",
+       "evidence_id": "ev-25",
+       "snapshot_id": "mccallmacbainscholars-org-faq-dadd5c82"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Canadian applicants who are current students or recent graduates (those who graduated in 2024, 2025, or 2026) must be endorsed by their university.",
+     "reason": null,
+     "subject": "rule:canadian-endorsement-current-recent",
+     "readings": [
+      {
+       "value": "Canadian applicants who are current students or recent graduates (those who graduated in 2024, 2025, or 2026) must be endorsed by their university.",
+       "excerpt": "For Canadian applicants, current students and recent graduates (those who graduated in 2024, 2025, or 2026) must be endorsed by their university. In most cases, Canadian applicants do not need to contact their university to request the endorsement. Institution-specific instructions may be provided at the start of the McCall MacBain Scholarship application or on the institution’s website.",
+       "evidence_id": "ev-26",
+       "snapshot_id": "mccallmacbainscholars-org-faq-dadd5c82"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Canadian applicants who graduated in 2023 or earlier apply directly without endorsement.",
+     "reason": null,
+     "subject": "rule:canadian-no-endorsement-older",
+     "readings": [
+      {
+       "value": "Canadian applicants who graduated in 2023 or earlier apply directly without endorsement.",
+       "excerpt": "Canadian applicants who graduated in 2023 or earlier apply directly without endorsement.",
+       "evidence_id": "ev-27",
+       "snapshot_id": "mccallmacbainscholars-org-faq-dadd5c82"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "International applicants must seek endorsement if they are current students or recent graduates.",
+     "reason": null,
+     "subject": "rule:international-endorsement-current-recent",
+     "readings": [
+      {
+       "value": "International applicants must seek endorsement if they are current students or recent graduates.",
+       "excerpt": "International applicants must seek endorsement if they are current students or recent graduates.",
+       "evidence_id": "ev-28",
+       "snapshot_id": "mccallmacbainscholars-org-faq-dadd5c82"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "International applicants who graduated in 2023 or earlier from a Canadian university or a participating university abroad apply directly without endorsement.",
+     "reason": null,
+     "subject": "rule:international-no-endorsement-older-participating",
+     "readings": [
+      {
+       "value": "International applicants who graduated in 2023 or earlier from a Canadian university or a participating university abroad apply directly without endorsement.",
+       "excerpt": "International applicants who graduated in 2023 or earlier from a Canadian university or a participating university abroad apply directly without endorsement. However, international applicants who did not attend a Canadian or participating university abroad must seek endorsement from their university, regardless of the year of graduation.",
+       "evidence_id": "ev-29",
+       "snapshot_id": "mccallmacbainscholars-org-faq-dadd5c82"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "International applicants who did not attend a Canadian university or a participating university abroad must seek endorsement from their university, regardless of the year of graduation.",
+     "reason": null,
+     "subject": "rule:international-other-university-endorsement",
+     "readings": [
+      {
+       "value": "International applicants who did not attend a Canadian university or a participating university abroad must seek endorsement from their university, regardless of the year of graduation.",
+       "excerpt": "International applicants who graduated in 2023 or earlier from a Canadian university or a participating university abroad apply directly without endorsement. However, international applicants who did not attend a Canadian or participating university abroad must seek endorsement from their university, regardless of the year of graduation.",
+       "evidence_id": "ev-29",
+       "snapshot_id": "mccallmacbainscholars-org-faq-dadd5c82"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "If a university endorsement is required in the applicant's situation, the application will not be considered without it.",
+     "reason": null,
+     "subject": "rule:required-endorsement-mandatory",
+     "readings": [
+      {
+       "value": "If a university endorsement is required in the applicant's situation, the application will not be considered without it.",
+       "excerpt": "No. If a university endorsement is required in your situation, your application will not be considered without it.",
+       "evidence_id": "ev-30",
+       "snapshot_id": "mccallmacbainscholars-org-faq-dadd5c82"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Qualifying Year studies are not covered by this scholarship; applicants may apply around the start of Qualifying Year and, if selected, join the cohort on entering their intended master's program.",
+     "reason": null,
+     "subject": "rule:qualifying-year-not-covered",
+     "readings": [
+      {
+       "value": "Qualifying Year studies are not covered by this scholarship; applicants may apply around the start of Qualifying Year and, if selected, join the cohort on entering their intended master's program.",
+       "excerpt": "Qualifying Year studies are not covered by this scholarship. However, you can apply around the start of your Qualifying Year. If selected as a McCall MacBain Scholar, you would join the cohort as you enter your intended master’s program.",
+       "evidence_id": "ev-31",
+       "snapshot_id": "mccallmacbainscholars-org-faq-dadd5c82"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Eligible psychology-related programs include: MA, Counselling Psychology; MA, School/Applied Child Psychology; MScA, Couple and Family Therapy; MSc, Psychiatry (Mental Health); MSc, Psychology: Experimental Track; MSc, Neuroscience.",
+     "reason": null,
+     "subject": "rule:eligible-psychology-programs",
+     "readings": [
+      {
+       "value": "Eligible psychology-related programs include: MA, Counselling Psychology; MA, School/Applied Child Psychology; MScA, Couple and Family Therapy; MSc, Psychiatry (Mental Health); MSc, Psychology: Experimental Track; MSc, Neuroscience.",
+       "excerpt": "Eligible psychology-related programs include:\nMA, Counselling Psychology\nMA, School/Applied Child Psychology\nMScA, Couple and Family Therapy\nMSc, Psychiatry (Mental Health)\nMSc, Psychology: Experimental Track\nMSc, Neuroscience",
+       "evidence_id": "ev-32",
+       "snapshot_id": "mccallmacbainscholars-org-faq-dadd5c82"
+      }
+     ]
+    }
+   ]
+  },
+  "checks": [
+   {
+    "fact": "record.summary",
+    "claim": "summary for record",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "The McCall MacBain Scholarship covers tuition and fees for an eligible master’s program or a second-entry professional undergraduate program at McGill, a living stipend of $2,300 CAD per month during academic terms, a one-time relocation grant, and options for summer funding. Scholars also participate in a leadership development program, connect with mentors and advisors, and attend a breadth of workshops and talks.\nWhich graduate programs are covered under this scholarship?\nThe McCall MacBain Scholarship covers over 150 different master’s programs and 3 second-entry professional undergraduate programs at McGill’s downtown and Macdonald campuses. The program must be pursued full-time and consist of 45 credits or more. See this overview of eligible programs.\nMcCall MacBain Scholarship applicants must apply separately and be admitted to their desired graduate program(s) at McGill. Visit the McGill Graduate Admissions website to review program requirements.\nEligibility\nWho is eligible to apply?\nTo be eligible to apply in 2026 for our 2027 cohort, you must meet ONE of the following criteria:\nYou are a current student on track to earn your first bachelor’s degree by August 2027\nYou earned your first bachelor’s degree in the last five years (January 2021 or later)\nYou earned your first bachelor’s degree more than five years ago, and were 30 years or younger on January 1st, 2026\nYou will need to meet the minimum degree and language requirements for McGill master’s program admission. Contact McGill Graduate Admissions if you have questions about the university’s minimum requirements for admission.",
+    "applies_to": {
+     "note": "The source states that applicants for the 2027 cohort must meet one of the listed first-bachelor's-degree criteria and McGill master's admission degree and language requirements. It also states that the scholarship covers tuition and fees for eligible master's or second-entry professional undergraduate programs at McGill, provides a $2,300 CAD monthly living stipend during academic terms, a one-ti",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "McCall MacBain Scholarships at McGill",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-1",
+    "snapshot_id": "mccallmacbainscholars-org-faq-dadd5c82"
+   },
+   {
+    "fact": "programme:taught-master.programme",
+    "claim": "programme for programme:taught-master",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "The McCall MacBain Scholarship covers over 150 different master’s programs and 3 second-entry professional undergraduate programs at McGill’s downtown and Macdonald campuses. The program must be pursued full-time and consist of 45 credits or more. See this overview of eligible programs.",
+    "applies_to": {
+     "note": "The source states that the scholarship covers over 150 different master's programs at McGill, pursued full-time and consisting of 45 credits or more.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "McCall MacBain Scholarships at McGill",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-2",
+    "snapshot_id": "mccallmacbainscholars-org-faq-dadd5c82"
+   },
+   {
+    "fact": "programme:research-master.programme",
+    "claim": "programme for programme:research-master",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "The McCall MacBain Scholarship covers over 150 different master’s programs and 3 second-entry professional undergraduate programs at McGill’s downtown and Macdonald campuses. The program must be pursued full-time and consist of 45 credits or more. See this overview of eligible programs.",
+    "applies_to": {
+     "note": "The source states that the scholarship covers over 150 different master's programs at McGill, pursued full-time and consisting of 45 credits or more.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "McCall MacBain Scholarships at McGill",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-2",
+    "snapshot_id": "mccallmacbainscholars-org-faq-dadd5c82"
+   },
+   {
+    "fact": "component:tuition-fees.description",
+    "claim": "description for component:tuition-fees",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "The McCall MacBain Scholarship covers tuition and fees for an eligible master’s program or a second-entry professional undergraduate program at McGill, a living stipend of $2,300 CAD per month during academic terms, a one-time relocation grant, and options for summer funding. Scholars also participate in a leadership development program, connect with mentors and advisors, and attend a breadth of workshops and talks.",
+    "applies_to": {
+     "note": "The scholarship covers tuition and fees for an eligible master's program or a second-entry professional undergraduate program at McGill.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "McCall MacBain Scholarships at McGill",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-3",
+    "snapshot_id": "mccallmacbainscholars-org-faq-dadd5c82"
+   },
+   {
+    "fact": "component:tuition-fees.conditions",
+    "claim": "conditions for component:tuition-fees",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "No, McCall MacBain Scholarship offers cannot be deferred.\nIf I am selected as a McCall MacBain Scholar, may I study part-time?\nNo, McCall MacBain Scholarship offers are conditional upon full-time enrolment in an eligible program at McGill University. It is not possible to accept the scholarship for part-time enrolment.\nWhat are the expectations of McCall MacBain Scholars after they arrive on campus?\nMcCall MacBain Scholars are expected to maintain satisfactory academic standing, engage in meaningful service, and participate fully in the scholarship program. Scholars renew their scholarships annually.",
+    "applies_to": {
+     "note": "The source states that offers cannot be deferred, are conditional on full-time enrolment in an eligible McGill program, and cannot be accepted for part-time enrolment. Scholars are expected to maintain satisfactory academic standing, engage in meaningful service and participate fully in the program, and they renew their scholarships annually.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "McCall MacBain Scholarships at McGill",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-4",
+    "snapshot_id": "mccallmacbainscholars-org-faq-dadd5c82"
+   },
+   {
+    "fact": "component:tuition-fees.funding_relationship",
+    "claim": "funding relationship for component:tuition-fees",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "The McCall MacBain Scholarship covers tuition and fees for an eligible master’s program or a second-entry professional undergraduate program at McGill, a living stipend of $2,300 CAD per month during academic terms, a one-time relocation grant, and options for summer funding. Scholars also participate in a leadership development program, connect with mentors and advisors, and attend a breadth of workshops and talks.",
+    "applies_to": {
+     "note": "The scholarship covers tuition and fees for eligible programs at McGill, which corresponds to tuition being paid or offset.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "McCall MacBain Scholarships at McGill",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-3",
+    "snapshot_id": "mccallmacbainscholars-org-faq-dadd5c82"
+   },
+   {
+    "fact": "component:living-stipend.description",
+    "claim": "description for component:living-stipend",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "The McCall MacBain Scholarship covers tuition and fees for an eligible master’s program or a second-entry professional undergraduate program at McGill, a living stipend of $2,300 CAD per month during academic terms, a one-time relocation grant, and options for summer funding. Scholars also participate in a leadership development program, connect with mentors and advisors, and attend a breadth of workshops and talks.",
+    "applies_to": {
+     "note": "The scholarship includes a living stipend of $2,300 CAD per month during academic terms.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "McCall MacBain Scholarships at McGill",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-3",
+    "snapshot_id": "mccallmacbainscholars-org-faq-dadd5c82"
+   },
+   {
+    "fact": "component:living-stipend.conditions",
+    "claim": "conditions for component:living-stipend",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "The McCall MacBain Scholarship covers tuition and fees for an eligible master’s program or a second-entry professional undergraduate program at McGill, a living stipend of $2,300 CAD per month during academic terms, a one-time relocation grant, and options for summer funding. Scholars also participate in a leadership development program, connect with mentors and advisors, and attend a breadth of workshops and talks.",
+    "applies_to": {
+     "note": "The living stipend is provided during academic terms.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "McCall MacBain Scholarships at McGill",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-3",
+    "snapshot_id": "mccallmacbainscholars-org-faq-dadd5c82"
+   },
+   {
+    "fact": "component:living-stipend.period",
+    "claim": "period for component:living-stipend",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "The McCall MacBain Scholarship covers tuition and fees for an eligible master’s program or a second-entry professional undergraduate program at McGill, a living stipend of $2,300 CAD per month during academic terms, a one-time relocation grant, and options for summer funding. Scholars also participate in a leadership development program, connect with mentors and advisors, and attend a breadth of workshops and talks.",
+    "applies_to": {
+     "note": "The living stipend is $2,300 CAD per month during academic terms.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "McCall MacBain Scholarships at McGill",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-3",
+    "snapshot_id": "mccallmacbainscholars-org-faq-dadd5c82"
+   },
+   {
+    "fact": "component:living-stipend.coverage",
+    "claim": "coverage for component:living-stipend",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "The McCall MacBain Scholarship covers tuition and fees for an eligible master’s program or a second-entry professional undergraduate program at McGill, a living stipend of $2,300 CAD per month during academic terms, a one-time relocation grant, and options for summer funding. Scholars also participate in a leadership development program, connect with mentors and advisors, and attend a breadth of workshops and talks.",
+    "applies_to": {
+     "note": "The scholarship provides a living stipend, which is living-cost support.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "McCall MacBain Scholarships at McGill",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-3",
+    "snapshot_id": "mccallmacbainscholars-org-faq-dadd5c82"
+   },
+   {
+    "fact": "component:living-stipend.amount",
+    "claim": "amount for component:living-stipend",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "The McCall MacBain Scholarship covers tuition and fees for an eligible master’s program or a second-entry professional undergraduate program at McGill, a living stipend of $2,300 CAD per month during academic terms, a one-time relocation grant, and options for summer funding. Scholars also participate in a leadership development program, connect with mentors and advisors, and attend a breadth of workshops and talks.",
+    "applies_to": {
+     "note": "The living stipend is $2,300 CAD per month during academic terms.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "McCall MacBain Scholarships at McGill",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-3",
+    "snapshot_id": "mccallmacbainscholars-org-faq-dadd5c82"
+   },
+   {
+    "fact": "component:living-stipend.currency",
+    "claim": "currency for component:living-stipend",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "The McCall MacBain Scholarship covers tuition and fees for an eligible master’s program or a second-entry professional undergraduate program at McGill, a living stipend of $2,300 CAD per month during academic terms, a one-time relocation grant, and options for summer funding. Scholars also participate in a leadership development program, connect with mentors and advisors, and attend a breadth of workshops and talks.",
+    "applies_to": {
+     "note": "The living stipend is denominated in CAD.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "McCall MacBain Scholarships at McGill",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-3",
+    "snapshot_id": "mccallmacbainscholars-org-faq-dadd5c82"
+   },
+   {
+    "fact": "component:living-stipend.funding_relationship",
+    "claim": "funding relationship for component:living-stipend",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "The McCall MacBain Scholarship covers tuition and fees for an eligible master’s program or a second-entry professional undergraduate program at McGill, a living stipend of $2,300 CAD per month during academic terms, a one-time relocation grant, and options for summer funding. Scholars also participate in a leadership development program, connect with mentors and advisors, and attend a breadth of workshops and talks.",
+    "applies_to": {
+     "note": "The living stipend is non-repayable support provided under the scholarship.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "McCall MacBain Scholarships at McGill",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-3",
+    "snapshot_id": "mccallmacbainscholars-org-faq-dadd5c82"
+   },
+   {
+    "fact": "component:relocation-grant.description",
+    "claim": "description for component:relocation-grant",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "The McCall MacBain Scholarship covers tuition and fees for an eligible master’s program or a second-entry professional undergraduate program at McGill, a living stipend of $2,300 CAD per month during academic terms, a one-time relocation grant, and options for summer funding. Scholars also participate in a leadership development program, connect with mentors and advisors, and attend a breadth of workshops and talks.",
+    "applies_to": {
+     "note": "The scholarship includes a one-time relocation grant.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "McCall MacBain Scholarships at McGill",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-3",
+    "snapshot_id": "mccallmacbainscholars-org-faq-dadd5c82"
+   },
+   {
+    "fact": "component:relocation-grant.conditions",
+    "claim": "conditions for component:relocation-grant",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "The McCall MacBain Scholarship covers tuition and fees for an eligible master’s program or a second-entry professional undergraduate program at McGill, a living stipend of $2,300 CAD per month during academic terms, a one-time relocation grant, and options for summer funding. Scholars also participate in a leadership development program, connect with mentors and advisors, and attend a breadth of workshops and talks.",
+    "applies_to": {
+     "note": "The relocation grant is one-time.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "McCall MacBain Scholarships at McGill",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-3",
+    "snapshot_id": "mccallmacbainscholars-org-faq-dadd5c82"
+   },
+   {
+    "fact": "component:relocation-grant.period",
+    "claim": "period for component:relocation-grant",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "The McCall MacBain Scholarship covers tuition and fees for an eligible master’s program or a second-entry professional undergraduate program at McGill, a living stipend of $2,300 CAD per month during academic terms, a one-time relocation grant, and options for summer funding. Scholars also participate in a leadership development program, connect with mentors and advisors, and attend a breadth of workshops and talks.",
+    "applies_to": {
+     "note": "The relocation grant is described as one-time.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "McCall MacBain Scholarships at McGill",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-3",
+    "snapshot_id": "mccallmacbainscholars-org-faq-dadd5c82"
+   },
+   {
+    "fact": "component:relocation-grant.funding_relationship",
+    "claim": "funding relationship for component:relocation-grant",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "The McCall MacBain Scholarship covers tuition and fees for an eligible master’s program or a second-entry professional undergraduate program at McGill, a living stipend of $2,300 CAD per month during academic terms, a one-time relocation grant, and options for summer funding. Scholars also participate in a leadership development program, connect with mentors and advisors, and attend a breadth of workshops and talks.",
+    "applies_to": {
+     "note": "The source calls the relocation benefit a grant.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "McCall MacBain Scholarships at McGill",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-3",
+    "snapshot_id": "mccallmacbainscholars-org-faq-dadd5c82"
+   },
+   {
+    "fact": "component:summer-funding.description",
+    "claim": "description for component:summer-funding",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "It depends. Scholars receive a living stipend of $2,300 per month during academic terms. While some scholars remain enrolled full-time during the summer, others pursue full-time work, a combination of paid work and research, entrepreneurial pursuits, or other meaningful activities. Scholars not enrolled full-time may apply for up to $5,000 to partially fund meaningful research or impact work.",
+    "applies_to": {
+     "note": "Scholars not enrolled full-time may apply for up to $5,000 to partially fund meaningful research or impact work.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "McCall MacBain Scholarships at McGill",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-5",
+    "snapshot_id": "mccallmacbainscholars-org-faq-dadd5c82"
+   },
+   {
+    "fact": "component:summer-funding.conditions",
+    "claim": "conditions for component:summer-funding",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "It depends. Scholars receive a living stipend of $2,300 per month during academic terms. While some scholars remain enrolled full-time during the summer, others pursue full-time work, a combination of paid work and research, entrepreneurial pursuits, or other meaningful activities. Scholars not enrolled full-time may apply for up to $5,000 to partially fund meaningful research or impact work.",
+    "applies_to": {
+     "note": "Scholars not enrolled full-time may apply for up to $5,000, which partially funds meaningful research or impact work.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "McCall MacBain Scholarships at McGill",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-5",
+    "snapshot_id": "mccallmacbainscholars-org-faq-dadd5c82"
+   },
+   {
+    "fact": "component:summer-funding.funding_relationship",
+    "claim": "funding relationship for component:summer-funding",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "It depends. Scholars receive a living stipend of $2,300 per month during academic terms. While some scholars remain enrolled full-time during the summer, others pursue full-time work, a combination of paid work and research, entrepreneurial pursuits, or other meaningful activities. Scholars not enrolled full-time may apply for up to $5,000 to partially fund meaningful research or impact work.",
+    "applies_to": {
+     "note": "The summer funding is up to $5,000 to partially fund meaningful research or impact work, without a repayment requirement stated.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "McCall MacBain Scholarships at McGill",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-5",
+    "snapshot_id": "mccallmacbainscholars-org-faq-dadd5c82"
+   },
+   {
+    "fact": "round:canada-us-2027.label",
+    "claim": "label for round:canada-us-2027",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Canada and United States",
+    "applies_to": {
+     "note": "The source labels the Canada and United States application-deadline round.",
+     "rounds": [
+      "canada-us-2027"
+     ],
+     "rate_year": null,
+     "scholarship": "McCall MacBain Scholarships at McGill",
+     "degree_level": null,
+     "application_route": "The McCall MacBain Scholarship application is available online",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-6",
+    "snapshot_id": "mccallmacbainscholars-org-apply-2fd3878c"
+   },
+   {
+    "fact": "round:canada-us-2027.intake",
+    "claim": "intake for round:canada-us-2027",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Application Deadlines for 2027 Admission",
+    "applies_to": {
+     "note": "The application-deadline heading refers to 2027 Admission.",
+     "rounds": [
+      "canada-us-2027"
+     ],
+     "rate_year": null,
+     "scholarship": "McCall MacBain Scholarships at McGill",
+     "degree_level": null,
+     "application_route": "The McCall MacBain Scholarship application is available online",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-7",
+    "snapshot_id": "mccallmacbainscholars-org-apply-2fd3878c"
+   },
+   {
+    "fact": "round:canada-us-2027.application_route",
+    "claim": "application route for round:canada-us-2027",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Make sure to apply early! The McCall MacBain Scholarship application is available online from June to August / September 2026 for Summer / Fall 2027 admission. It is separate from McGill admissions, and two reference forms are required.",
+    "applies_to": {
+     "note": "The source states that the McCall MacBain Scholarship application is available online, separate from McGill admissions, with an application window from June to August/September 2026 for Summer/Fall 2027 admission.",
+     "rounds": [
+      "canada-us-2027"
+     ],
+     "rate_year": null,
+     "scholarship": "McCall MacBain Scholarships at McGill",
+     "degree_level": null,
+     "application_route": "The McCall MacBain Scholarship application is available online",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-8",
+    "snapshot_id": "mccallmacbainscholars-org-apply-2fd3878c"
+   },
+   {
+    "fact": "round:canada-us-2027.deadline",
+    "claim": "deadline for round:canada-us-2027",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "September 23, 2026",
+    "applies_to": {
+     "note": "The Canada and United States deadline was September 23, 2026, at 4:00 PM Eastern Time.",
+     "rounds": [
+      "canada-us-2027"
+     ],
+     "rate_year": null,
+     "scholarship": "McCall MacBain Scholarships at McGill",
+     "degree_level": null,
+     "application_route": "The McCall MacBain Scholarship application is available online",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-9",
+    "snapshot_id": "mccallmacbainscholars-org-apply-2fd3878c"
+   },
+   {
+    "fact": "round:canada-us-2027.stage",
+    "claim": "stage for round:canada-us-2027",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Application Deadlines for 2027 Admission\nCanada and United States\nStudents and graduates of universities in Canada and the United States, as well as Canadians abroad, had the following deadline:\nSeptember 23, 2026",
+    "applies_to": {
+     "note": "The September 23, 2026 deadline is listed under the scholarship's application deadlines for 2027 admission.",
+     "rounds": [
+      "canada-us-2027"
+     ],
+     "rate_year": null,
+     "scholarship": "McCall MacBain Scholarships at McGill",
+     "degree_level": null,
+     "application_route": "The McCall MacBain Scholarship application is available online",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-10",
+    "snapshot_id": "mccallmacbainscholars-org-apply-2fd3878c"
+   },
+   {
+    "fact": "round:international-2027.label",
+    "claim": "label for round:international-2027",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "International",
+    "applies_to": {
+     "note": "The source has an application-deadline round labelled International.",
+     "rounds": [
+      "international-2027"
+     ],
+     "rate_year": null,
+     "scholarship": "McCall MacBain Scholarships at McGill",
+     "degree_level": null,
+     "application_route": "The McCall MacBain Scholarship application is available online",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-11",
+    "snapshot_id": "mccallmacbainscholars-org-apply-2fd3878c"
+   },
+   {
+    "fact": "round:international-2027.intake",
+    "claim": "intake for round:international-2027",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Application Deadlines for 2027 Admission",
+    "applies_to": {
+     "note": "The application-deadline heading refers to 2027 Admission.",
+     "rounds": [
+      "international-2027"
+     ],
+     "rate_year": null,
+     "scholarship": "McCall MacBain Scholarships at McGill",
+     "degree_level": null,
+     "application_route": "The McCall MacBain Scholarship application is available online",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-7",
+    "snapshot_id": "mccallmacbainscholars-org-apply-2fd3878c"
+   },
+   {
+    "fact": "round:international-2027.application_route",
+    "claim": "application route for round:international-2027",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Make sure to apply early! The McCall MacBain Scholarship application is available online from June to August / September 2026 for Summer / Fall 2027 admission. It is separate from McGill admissions, and two reference forms are required.",
+    "applies_to": {
+     "note": "The source states that the McCall MacBain Scholarship application is available online, separate from McGill admissions, with an application window from June to August/September 2026 for Summer/Fall 2027 admission.",
+     "rounds": [
+      "international-2027"
+     ],
+     "rate_year": null,
+     "scholarship": "McCall MacBain Scholarships at McGill",
+     "degree_level": null,
+     "application_route": "The McCall MacBain Scholarship application is available online",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-8",
+    "snapshot_id": "mccallmacbainscholars-org-apply-2fd3878c"
+   },
+   {
+    "fact": "round:international-2027.deadline",
+    "claim": "deadline for round:international-2027",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "August 19, 2026",
+    "applies_to": {
+     "note": "The International deadline was August 19, 2026, at 4:00 PM Eastern Time.",
+     "rounds": [
+      "international-2027"
+     ],
+     "rate_year": null,
+     "scholarship": "McCall MacBain Scholarships at McGill",
+     "degree_level": null,
+     "application_route": "The McCall MacBain Scholarship application is available online",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-12",
+    "snapshot_id": "mccallmacbainscholars-org-apply-2fd3878c"
+   },
+   {
+    "fact": "round:international-2027.stage",
+    "claim": "stage for round:international-2027",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Application Deadlines for 2027 Admission\nCanada and United States\nStudents and graduates of universities in Canada and the United States, as well as Canadians abroad, had the following deadline:\nSeptember 23, 2026\n4:00 PM Eastern Time\nInternational\nStudents and graduates of universities located in other countries had the following deadline:\nAugust 19, 2026",
+    "applies_to": {
+     "note": "The August 19, 2026 deadline is listed under the scholarship's application deadlines for 2027 admission.",
+     "rounds": [
+      "international-2027"
+     ],
+     "rate_year": null,
+     "scholarship": "McCall MacBain Scholarships at McGill",
+     "degree_level": null,
+     "application_route": "The McCall MacBain Scholarship application is available online",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-13",
+    "snapshot_id": "mccallmacbainscholars-org-apply-2fd3878c"
+   },
+   {
+    "fact": "round:finalist-mcgill-program.label",
+    "claim": "label for round:finalist-mcgill-program",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "You’ll need to apply separately to compatible programs at McGill University. McGill admissions generally open in September for the following Fall semester. Apply by the program deadline. If you are a scholarship finalist, you'll need to apply to McGill in December even if the program deadline is later.",
+    "applies_to": {
+     "note": "The source describes a separate McGill program application stage; applicants must apply separately to compatible McGill programs, and finalists must apply in December even if the program deadline is later.",
+     "rounds": [
+      "finalist-mcgill-program"
+     ],
+     "rate_year": null,
+     "scholarship": "McCall MacBain Scholarships at McGill",
+     "degree_level": null,
+     "application_route": "You’ll need to apply separately to compatible programs at McGill University.",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-14",
+    "snapshot_id": "mccallmacbainscholars-org-apply-2fd3878c"
+   },
+   {
+    "fact": "round:finalist-mcgill-program.intake",
+    "claim": "intake for round:finalist-mcgill-program",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Application Deadlines for 2027 Admission",
+    "applies_to": {
+     "note": "The application-deadline heading refers to 2027 Admission, and the timeline concerns Summer/Fall 2027 admission.",
+     "rounds": [
+      "finalist-mcgill-program"
+     ],
+     "rate_year": null,
+     "scholarship": "McCall MacBain Scholarships at McGill",
+     "degree_level": null,
+     "application_route": "You’ll need to apply separately to compatible programs at McGill University.",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-7",
+    "snapshot_id": "mccallmacbainscholars-org-apply-2fd3878c"
+   },
+   {
+    "fact": "round:finalist-mcgill-program.application_route",
+    "claim": "application route for round:finalist-mcgill-program",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "You’ll need to apply separately to compatible programs at McGill University. McGill admissions generally open in September for the following Fall semester. Apply by the program deadline. If you are a scholarship finalist, you'll need to apply to McGill in December even if the program deadline is later.",
+    "applies_to": {
+     "note": "Applicants must apply separately to compatible programs at McGill University.",
+     "rounds": [
+      "finalist-mcgill-program"
+     ],
+     "rate_year": null,
+     "scholarship": "McCall MacBain Scholarships at McGill",
+     "degree_level": null,
+     "application_route": "You’ll need to apply separately to compatible programs at McGill University.",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-14",
+    "snapshot_id": "mccallmacbainscholars-org-apply-2fd3878c"
+   },
+   {
+    "fact": "round:finalist-mcgill-program.deadline",
+    "claim": "deadline for round:finalist-mcgill-program",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "You’ll need to apply separately to compatible programs at McGill University. McGill admissions generally open in September for the following Fall semester. Apply by the program deadline. If you are a scholarship finalist, you'll need to apply to McGill in December even if the program deadline is later.",
+    "applies_to": {
+     "note": "A scholarship finalist must apply to McGill in December even if the program deadline is later; the claim is under the finalist McGill-application round.",
+     "rounds": [
+      "finalist-mcgill-program"
+     ],
+     "rate_year": null,
+     "scholarship": "McCall MacBain Scholarships at McGill",
+     "degree_level": null,
+     "application_route": "You’ll need to apply separately to compatible programs at McGill University.",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-14",
+    "snapshot_id": "mccallmacbainscholars-org-apply-2fd3878c"
+   },
+   {
+    "fact": "round:finalist-mcgill-program.stage",
+    "claim": "stage for round:finalist-mcgill-program",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Apply for McGill Programs\nYou’ll need to apply separately to compatible programs at McGill University. McGill admissions generally open in September for the following Fall semester. Apply by the program deadline. If you are a scholarship finalist, you'll need to apply to McGill in December even if the program deadline is later.",
+    "applies_to": {
+     "note": "The source describes applying separately to McGill programs after the scholarship application, which is an admission stage.",
+     "rounds": [
+      "finalist-mcgill-program"
+     ],
+     "rate_year": null,
+     "scholarship": "McCall MacBain Scholarships at McGill",
+     "degree_level": null,
+     "application_route": "You’ll need to apply separately to compatible programs at McGill University.",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-15",
+    "snapshot_id": "mccallmacbainscholars-org-apply-2fd3878c"
+   },
+   {
+    "fact": "rule:first-bachelor-criteria.eligibility_restriction",
+    "claim": "eligibility restriction for rule:first-bachelor-criteria",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "To be eligible to apply for our 2027 cohort, applicants needed to meet ONE of the following criteria:\nYou are a current student on track to earn your first bachelor’s degree by August 2027\nYou earned your first bachelor’s degree in the last five years (January 2021 or later)\nYou earned your first bachelor’s degree more than five years ago, and were 30 years or younger on January 1st, 2026",
+    "applies_to": {
+     "note": "For the 2027 cohort, applicants must meet one of three criteria: current student on track to earn a first bachelor's degree by August 2027; first bachelor's earned in the last five years (January 2021 or later); or first bachelor's earned more than five years ago while aged 30 or younger on January 1, 2026.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "McCall MacBain Scholarships at McGill",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-16",
+    "snapshot_id": "mccallmacbainscholars-org-apply-2fd3878c"
+   },
+   {
+    "fact": "rule:mcgill-minimum-admission.eligibility_restriction",
+    "claim": "eligibility restriction for rule:mcgill-minimum-admission",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "You will also need to meet the minimum degree and language requirements for McGill master’s program admission.",
+    "applies_to": {
+     "note": "Applicants also need to meet the minimum degree and language requirements for McGill master's program admission.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "McCall MacBain Scholarships at McGill",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-17",
+    "snapshot_id": "mccallmacbainscholars-org-apply-2fd3878c"
+   },
+   {
+    "fact": "rule:mcgill-program-academic-requirements.eligibility_restriction",
+    "claim": "eligibility restriction for rule:mcgill-program-academic-requirements",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Applicants will need to meet the academic requirements of their desired McGill programs, including GPA.",
+    "applies_to": {
+     "note": "Applicants need to meet the academic requirements of their desired McGill programs, including GPA.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "McCall MacBain Scholarships at McGill",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-18",
+    "snapshot_id": "mccallmacbainscholars-org-faq-dadd5c82"
+   },
+   {
+    "fact": "rule:separate-mcgill-admission.eligibility_restriction",
+    "claim": "eligibility restriction for rule:separate-mcgill-admission",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "You will need to apply separately and be admitted to at least one eligible program at McGill University. You should review your desired programs’ admission requirements, including but not limited to GPA, well in advance.",
+    "applies_to": {
+     "note": "Applicants need to apply separately and be admitted to at least one eligible program at McGill University.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "McCall MacBain Scholarships at McGill",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-19",
+    "snapshot_id": "mccallmacbainscholars-org-faq-dadd5c82"
+   },
+   {
+    "fact": "rule:minimum-45-credits.eligibility_restriction",
+    "claim": "eligibility restriction for rule:minimum-45-credits",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "The McCall MacBain Scholarship covers over 150 different master’s programs and 3 second-entry professional undergraduate programs at McGill’s downtown and Macdonald campuses. The program must be pursued full-time and consist of 45 credits or more. See this overview of eligible programs.",
+    "applies_to": {
+     "note": "The eligible program must consist of 45 credits or more.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "McCall MacBain Scholarships at McGill",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-2",
+    "snapshot_id": "mccallmacbainscholars-org-faq-dadd5c82"
+   },
+   {
+    "fact": "rule:full-time-program.eligibility_restriction",
+    "claim": "eligibility restriction for rule:full-time-program",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "The McCall MacBain Scholarship covers over 150 different master’s programs and 3 second-entry professional undergraduate programs at McGill’s downtown and Macdonald campuses. The program must be pursued full-time and consist of 45 credits or more. See this overview of eligible programs.",
+    "applies_to": {
+     "note": "The eligible program must be pursued full-time.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "McCall MacBain Scholarships at McGill",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-2",
+    "snapshot_id": "mccallmacbainscholars-org-faq-dadd5c82"
+   },
+   {
+    "fact": "rule:next-year-start.eligibility_restriction",
+    "claim": "eligibility restriction for rule:next-year-start",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "This scholarship is for students who intend to start an eligible graduate program in the following year.",
+    "applies_to": {
+     "note": "The scholarship is for students who intend to start an eligible graduate program in the following year.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "McCall MacBain Scholarships at McGill",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-20",
+    "snapshot_id": "mccallmacbainscholars-org-faq-dadd5c82"
+   },
+   {
+    "fact": "rule:current-graduate-students.eligibility_restriction",
+    "claim": "eligibility restriction for rule:current-graduate-students",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "You may apply if you are currently enrolled in a graduate program, but intend to start a new eligible graduate program in the following year.",
+    "applies_to": {
+     "note": "A person currently enrolled in a graduate program may apply if they intend to start a new eligible graduate program in the following year.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "McCall MacBain Scholarships at McGill",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-21",
+    "snapshot_id": "mccallmacbainscholars-org-faq-dadd5c82"
+   },
+   {
+    "fact": "rule:deferred-mcgill-admission.eligibility_restriction",
+    "claim": "eligibility restriction for rule:deferred-mcgill-admission",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Yes, you can apply for the McCall MacBain Scholarships in 2026 if you have been admitted to an eligible McGill program and deferred enrolment to Summer / Fall 2027.",
+    "applies_to": {
+     "note": "A person may apply in 2026 if they have been admitted to an eligible McGill program and deferred enrolment to Summer/Fall 2027.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "McCall MacBain Scholarships at McGill",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-22",
+    "snapshot_id": "mccallmacbainscholars-org-faq-dadd5c82"
+   },
+   {
+    "fact": "rule:maximum-two-applications.eligibility_restriction",
+    "claim": "eligibility restriction for rule:maximum-two-applications",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "As of the 2022-2023 cycle, applicants may not apply more than twice to the McCall MacBain Scholarships at McGill. Applications submitted in 2020 or 2021 are exempt from this rule.",
+    "applies_to": {
+     "note": "As of the 2022-2023 cycle, applicants may not apply more than twice; applications from 2020 or 2021 are exempt.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "McCall MacBain Scholarships at McGill",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-23",
+    "snapshot_id": "mccallmacbainscholars-org-faq-dadd5c82"
+   },
+   {
+    "fact": "rule:regional-award-reapply-exclusion.eligibility_restriction",
+    "claim": "eligibility restriction for rule:regional-award-reapply-exclusion",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Candidates who accepted a Regional Award in a previous year;\nCandidates who accepted an invitation to attend final interviews in a previous year.\nThese candidates may not re-apply in future years. Other candidates, including those who declined a Regional Award in a previous year, may re-apply once more.",
+    "applies_to": {
+     "note": "Candidates who accepted a Regional Award in a previous year may not re-apply in future years.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "McCall MacBain Scholarships at McGill",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-24",
+    "snapshot_id": "mccallmacbainscholars-org-faq-dadd5c82"
+   },
+   {
+    "fact": "rule:final-interview-reapply-exclusion.eligibility_restriction",
+    "claim": "eligibility restriction for rule:final-interview-reapply-exclusion",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Candidates who accepted an invitation to attend final interviews in a previous year.\nThese candidates may not re-apply in future years. Other candidates, including those who declined a Regional Award in a previous year, may re-apply once more.",
+    "applies_to": {
+     "note": "Candidates who accepted an invitation to attend final interviews in a previous year may not re-apply in future years.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "McCall MacBain Scholarships at McGill",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-25",
+    "snapshot_id": "mccallmacbainscholars-org-faq-dadd5c82"
+   },
+   {
+    "fact": "rule:canadian-endorsement-current-recent.eligibility_restriction",
+    "claim": "eligibility restriction for rule:canadian-endorsement-current-recent",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "For Canadian applicants, current students and recent graduates (those who graduated in 2024, 2025, or 2026) must be endorsed by their university. In most cases, Canadian applicants do not need to contact their university to request the endorsement. Institution-specific instructions may be provided at the start of the McCall MacBain Scholarship application or on the institution’s website.",
+    "applies_to": {
+     "note": "For Canadian applicants, current students and recent graduates who graduated in 2024, 2025 or 2026 must be endorsed by their university.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "McCall MacBain Scholarships at McGill",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-26",
+    "snapshot_id": "mccallmacbainscholars-org-faq-dadd5c82"
+   },
+   {
+    "fact": "rule:canadian-no-endorsement-older.eligibility_restriction",
+    "claim": "eligibility restriction for rule:canadian-no-endorsement-older",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Canadian applicants who graduated in 2023 or earlier apply directly without endorsement.",
+    "applies_to": {
+     "note": "Canadian applicants who graduated in 2023 or earlier apply directly without endorsement.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "McCall MacBain Scholarships at McGill",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-27",
+    "snapshot_id": "mccallmacbainscholars-org-faq-dadd5c82"
+   },
+   {
+    "fact": "rule:international-endorsement-current-recent.eligibility_restriction",
+    "claim": "eligibility restriction for rule:international-endorsement-current-recent",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "International applicants must seek endorsement if they are current students or recent graduates.",
+    "applies_to": {
+     "note": "International applicants must seek endorsement if they are current students or recent graduates.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "McCall MacBain Scholarships at McGill",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-28",
+    "snapshot_id": "mccallmacbainscholars-org-faq-dadd5c82"
+   },
+   {
+    "fact": "rule:international-no-endorsement-older-participating.eligibility_restriction",
+    "claim": "eligibility restriction for rule:international-no-endorsement-older-participating",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "International applicants who graduated in 2023 or earlier from a Canadian university or a participating university abroad apply directly without endorsement. However, international applicants who did not attend a Canadian or participating university abroad must seek endorsement from their university, regardless of the year of graduation.",
+    "applies_to": {
+     "note": "International applicants who graduated in 2023 or earlier from a Canadian university or a participating university abroad apply directly without endorsement.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "McCall MacBain Scholarships at McGill",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-29",
+    "snapshot_id": "mccallmacbainscholars-org-faq-dadd5c82"
+   },
+   {
+    "fact": "rule:international-other-university-endorsement.eligibility_restriction",
+    "claim": "eligibility restriction for rule:international-other-university-endorsement",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "International applicants who graduated in 2023 or earlier from a Canadian university or a participating university abroad apply directly without endorsement. However, international applicants who did not attend a Canadian or participating university abroad must seek endorsement from their university, regardless of the year of graduation.",
+    "applies_to": {
+     "note": "International applicants who did not attend a Canadian or participating university abroad must seek endorsement from their university regardless of their graduation year.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "McCall MacBain Scholarships at McGill",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-29",
+    "snapshot_id": "mccallmacbainscholars-org-faq-dadd5c82"
+   },
+   {
+    "fact": "rule:required-endorsement-mandatory.eligibility_restriction",
+    "claim": "eligibility restriction for rule:required-endorsement-mandatory",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "No. If a university endorsement is required in your situation, your application will not be considered without it.",
+    "applies_to": {
+     "note": "If an endorsement is required in the applicant's situation, the application will not be considered without it.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "McCall MacBain Scholarships at McGill",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-30",
+    "snapshot_id": "mccallmacbainscholars-org-faq-dadd5c82"
+   },
+   {
+    "fact": "rule:qualifying-year-not-covered.eligibility_restriction",
+    "claim": "eligibility restriction for rule:qualifying-year-not-covered",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Qualifying Year studies are not covered by this scholarship. However, you can apply around the start of your Qualifying Year. If selected as a McCall MacBain Scholar, you would join the cohort as you enter your intended master’s program.",
+    "applies_to": {
+     "note": "Qualifying Year studies are not covered by the scholarship, but an applicant may apply around the start of the Qualifying Year and, if selected, joins the cohort upon entering the intended master's program.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "McCall MacBain Scholarships at McGill",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-31",
+    "snapshot_id": "mccallmacbainscholars-org-faq-dadd5c82"
+   },
+   {
+    "fact": "rule:eligible-psychology-programs.eligibility_restriction",
+    "claim": "eligibility restriction for rule:eligible-psychology-programs",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Eligible psychology-related programs include:\nMA, Counselling Psychology\nMA, School/Applied Child Psychology\nMScA, Couple and Family Therapy\nMSc, Psychiatry (Mental Health)\nMSc, Psychology: Experimental Track\nMSc, Neuroscience",
+    "applies_to": {
+     "note": "The source lists these eligible psychology-related programs: MA Counselling Psychology; MA School/Applied Child Psychology; MScA Couple and Family Therapy; MSc Psychiatry (Mental Health); MSc Psychology: Experimental Track; and MSc Neuroscience.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "McCall MacBain Scholarships at McGill",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-32",
+    "snapshot_id": "mccallmacbainscholars-org-faq-dadd5c82"
+   }
+  ],
+  "omissions": [
+   {
+    "fact": "component:tuition-fees.period",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:tuition-fees.coverage",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:tuition-fees.amount",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:tuition-fees.currency",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:tuition-fees.rate_year",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:living-stipend.rate_year",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:relocation-grant.coverage",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:relocation-grant.amount",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:relocation-grant.currency",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:relocation-grant.rate_year",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:summer-funding.period",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:summer-funding.coverage",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:summer-funding.amount",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:summer-funding.currency",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:summer-funding.rate_year",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   }
+  ],
+  "checked_at": "2026-12-23T04:51:58.833139Z",
+  "facts_hash": "69e378c97a5d677c4ff07144fe83cfd6156685a216faf294e0859cbc1477a27c",
+  "content_hash": "6c20cc736849ba1a9c64fad9704353e1f36cf24019eef7fb9f1604ae06cd73ce",
+  "opportunity_id": "mccall-macbain-scholarship",
+  "policy_version": "s01.publication.6",
+  "snapshot_hashes": {
+   "mccallmacbainscholars-org-faq-dadd5c82": "511a2f7925218125357009157343538399e38ec241d5d98ba98c024196431859",
+   "mccallmacbainscholars-org-apply-2fd3878c": "071fe54754c9996a2f81f5bb3973ff5846ad7c5ad7e538adfd14b68f146dd6e3"
+  }
+ },
+ "snapshots": [
+  {
+   "id": "mccallmacbainscholars-org-apply-2fd3878c",
+   "url": "https://mccallmacbainscholars.org/apply/",
+   "body": "Apply for the McCall MacBain Scholarships\nWe Want to Meet You!​\nApplications for Summer/Fall 2027 are closed.\nEach year up to 30 full scholarships and 100 entrance awards will be offered to the top candidates.\nRegister for an information session to find out more.\nWe’re looking for:\nExceptional character\nDo you value excellence, hard work, service, and lifelong learning? Do you strive to act with integrity, honesty, and empathy? Do you have the tenacity to pursue long-term goals? Are you willing to take meaningful risks?\nCommunity engagement\nDo you value working for and with others to address challenges facing a community? Do you pursue a breadth and depth of interests, through your activities outside the classroom?\nLeadership potential\nDo you have experience working with and leading others towards a common goal? Are you ready to take on tough leadership roles to advance meaningful change? Are you driven to help others and to develop the potential of those you lead?\nEntrepreneurial spirit\nAre you able to identify unmet needs and motivate others in developing creative solutions to address those needs? Do you believe in forging new paths and not being held back by fear of failure?\nAcademic strength and intellectual curiosity\nDo you have a deep interest in and curiosity about people, ideas, and the world around you? Are you interested in working with people who have different perspectives? Is there a good fit between your proposed graduate program, your qualifications, and your future plans?\nEligibility Criteria\nTo be eligible to apply for our 2027 cohort, applicants needed to meet ONE of the following criteria:\nYou are a current student on track to earn your first bachelor’s degree by August 2027\nYou earned your first bachelor’s degree in the last five years (January 2021 or later)\nYou earned your first bachelor’s degree more than five years ago, and were 30 years or younger on January 1st, 2026\nYou will also need to meet the minimum degree and language requirements for McGill master’s program admission.\n\"The application and interview process was very enlightening and thought-provoking.\"\nApplication Deadlines for 2027 Admission\nCanada and United States\nStudents and graduates of universities in Canada and the United States, as well as Canadians abroad, had the following deadline:\nSeptember 23, 2026\n4:00 PM Eastern Time\nInternational\nStudents and graduates of universities located in other countries had the following deadline:\nAugust 19, 2026\n4:00 PM Eastern Time\nCheck Your Deadline\nLoading...\nApplication Timeline\nJune - September 2026\nApply for McCall MacBain Scholars\nMake sure to apply early! The McCall MacBain Scholarship application is available online from June to August / September 2026 for Summer / Fall 2027 admission. It is separate from McGill admissions, and two reference forms are required.\nApplication Overview\nOctober - December 2026\nApply for McGill Programs\nYou’ll need to apply separately to compatible programs at McGill University. McGill admissions generally open in September for the following Fall semester. Apply by the program deadline. If you are a scholarship finalist, you'll need to apply to McGill in December even if the program deadline is later.\nEligible McGill Programs\nOctober - December 2026\nAttend Regional Interviews (invitation only)\nAfter an assessment of the written application, more than 250 Canadian and international semi-finalists will be invited to regional interviews. Your interviewers will be leaders who reflect varied disciplines and life experiences.\nInterview Dates\nMarch 2027\nAttend Final Interviews (invitation only)\nApproximately 85 finalists will be invited to final interviews in Montreal. Travel costs are covered for your participation in these interviews. Finalists are eligible to receive either the full scholarship or a finalist award.\nMeet Finalists\nSeptember 2027\nArrive on Campus\nUp to 30 McCall MacBain Scholars (20 Canadians, 10 international students) will begin their studies at McGill University in September 2027.\nMeet Scholars\nAPPLY NOW\nFind Out More\nINFORMATION\nSESSIONS\nFREQUENTLY\nASKED QUESTIONS\nREGIONAL\nINTERVIEWS\nOutreach Partners\nWe are grateful for the participation of numerous universities in supporting students and recent graduates to apply for the McCall MacBain Scholarships.\nWe collaborate with about 90 universities in 30 countries to promote our international awards. These universities are invited to nominate a larger number of candidates for those awards.\nAustralia\nUniversity of Melbourne\nChina\nDuke Kunshan University\nFudan University\nNankai University\nNYU Shanghai\nPeking University\nTsinghua University\nWuhan University\nHong Kong S.A.R.\nChinese University of Hong Kong\nUniversity of Hong Kong\nIndonesia\nUniversitas Indonesia\nSingapore\nNanyang Technological University\nNational University of Singapore\nSouth Korea\nEwha Womans University\nKorea University\nSeoul National University\nYonsei University\nTaiwan, China\nNational Taiwan University\nNational Tsing Hua University\nCzechia\nCharles University\nFrance\nCentraleSupélec\nÉcole Polytechnique\nHEC Paris\nSciences Po Paris\nSorbonne Université\nUniversité de Bordeaux\nUniversité de Strasbourg\nUniversité Paris-Saclay\nGermany\nFreie Universität Berlin\nHumboldt-Universität zu Berlin\nUniversität Heidelberg\nUniversität Tübingen\nItaly\nSapienza Università di Roma\nUniversità degli Studi di Palermo\nSpain\nUniversitat de Barcelona\nUnited Kingdom\nUniversity College London\nUniversity of Cambridge\nUniversity of Edinburgh\nUniversity of Manchester\nUniversity of Oxford\nBrazil\nUniversidade Federal de Minas Gerais\nUniversidade de São Paulo\nCaribbean\nUniversity of the West Indies\nColombia\nUniversidad de los Andes\nUniversidad Nacional de Colombia\nMexico\nTecnológico de Monterrey\nUniversidad Nacional Autónoma de México\nPeru\nPontificia Universidad Católica del Perú\nUniversidad de Lima\nEgypt\nAlexandria University\nAmerican University in Cairo\nIsrael\nHebrew University of Jerusalem\nTel Aviv University\nLebanon\nAmerican University of Beirut\nLebanese American University\nTürkiye\nBoğaziçi Universitesi\nKoç Universitesi\nUnited Arab Emirates\nNYU Abu Dhabi\nIndia\nAnna University\nAshoka University\nIndian Institute of Technology Delhi\nIndian Institute of Technology Madras\nSt. Stephen’s College, Delhi\nUniversity of Delhi\nVellore Institute of Technology\nPakistan\nIBA Karachi\nLahore University of Management Sciences\nNational University of Science and Technology\nQuaid-i-Azam University\nUniversity of Karachi\nGhana\nAshesi University\nKwame Nkrumah University of Science and Technology\nUniversity of Ghana\nKenya\nUniversity of Nairobi\nNigeria\nUniversity of Ibadan\nUniversity of Lagos\nUniversity of Nigeria, Nsukka\nRwanda\nUniversity of Rwanda\nSenegal\nUniversité Cheikh Anta Diop\nSouth Africa\nUniversity of Cape Town\nUniversity of Johannesburg\nUniversity of the Witwatersrand\nIn the United States, each fellowship advising office may endorse several candidates for our international awards and any number of Canadian candidates.",
+   "response_status": 200,
+   "retrieved_at": "2026-12-23T04:21:41Z",
+   "parser_version": "html-text/3"
+  },
+  {
+   "id": "mccallmacbainscholars-org-faq-dadd5c82",
+   "url": "https://mccallmacbainscholars.org/faq/",
+   "body": "Frequently Asked Questions (FAQ)\nScholarship Overview\nWhat does the scholarship cover?\nThe McCall MacBain Scholarship covers tuition and fees for an eligible master’s program or a second-entry professional undergraduate program at McGill, a living stipend of $2,300 CAD per month during academic terms, a one-time relocation grant, and options for summer funding. Scholars also participate in a leadership development program, connect with mentors and advisors, and attend a breadth of workshops and talks.\nWhich graduate programs are covered under this scholarship?\nThe McCall MacBain Scholarship covers over 150 different master’s programs and 3 second-entry professional undergraduate programs at McGill’s downtown and Macdonald campuses. The program must be pursued full-time and consist of 45 credits or more. See this overview of eligible programs.\nMcCall MacBain Scholarship applicants must apply separately and be admitted to their desired graduate program(s) at McGill. Visit the McGill Graduate Admissions website to review program requirements.\nEligibility\nWho is eligible to apply?\nTo be eligible to apply in 2026 for our 2027 cohort, you must meet ONE of the following criteria:\nYou are a current student on track to earn your first bachelor’s degree by August 2027\nYou earned your first bachelor’s degree in the last five years (January 2021 or later)\nYou earned your first bachelor’s degree more than five years ago, and were 30 years or younger on January 1st, 2026\nYou will need to meet the minimum degree and language requirements for McGill master’s program admission. Contact McGill Graduate Admissions if you have questions about the university’s minimum requirements for admission.\nIs there an age requirement?\nIn general, no. Current students and recent graduates of any age are welcome to apply.\nTo be eligible to apply in 2026 for our 2027 cohort, you must meet ONE of the following criteria:\nYou are a current student on track to earn your first bachelor’s degree by August 2027\nYou earned your first bachelor’s degree in the last five years (January 2021 or later)\nYou earned your first bachelor’s degree more than five years ago, and were 30 years or younger on January 1st, 2026\nI earned my first bachelor’s degree more than five years ago, and I will turn 31 this year. Am I still eligible to apply this year?\nYes, you are eligible to apply.\nI started a bachelor’s degree more than five years ago, but never completed it. I am now on track to complete a bachelor’s degree for the first time and I am over 30. Am I still eligible?\nYes. For eligibility, what matters is the date you earned or will earn a bachelor’s degree for the first time.\nIs there a grade requirement?\nApplicants will need to meet the academic requirements of their desired McGill programs, including GPA.\nYou will need to apply separately and be admitted to at least one eligible program at McGill University. You should review your desired programs’ admission requirements, including but not limited to GPA, well in advance.\nKeep in mind that one of the five selection criteria for the scholarships is “academic strength and intellectual curiosity”. We will look for evidence of this throughout your application, including transcripts.\nThe measure of academic strength is not limited to a narrow focus on GPA. While GPA is important, we are interested in the fit with your proposed McGill programs, as well as the breadth and difficulty of the courses taken alongside your other commitments. Of course, we recognize that some programs offer more opportunity for breadth than others.\nCan I apply if I am a part-time student?\nYes. However, if you receive this scholarship, you will need to enrol full-time in an eligible program at McGill.\nCan I apply if I am currently enrolled in a graduate program?\nYou may apply if you are currently enrolled in a graduate program, but intend to start a new eligible graduate program in the following year.\nThis scholarship is for students who intend to start an eligible graduate program in the following year.\nCan I apply for the scholarship if I already have a graduate degree?\nYes, as long as you plan to apply for an eligible McGill graduate program that starts the following year. Like all applicants, you will be asked to show in your application how the proposed program will help lay the foundation for your long-term goals and aspirations.\nCan I apply for the scholarship before I have applied for an eligible program at McGill University?\nAbsolutely. Most people will apply for the scholarship before they apply to a compatible program at McGill. You should apply by the program’s deadline. If you are selected as a McCall MacBain Scholarship finalist, you will need to apply to McGill programs in December at the latest, even if the program deadlines are later.\nCan I apply for the scholarship if I have deferred admission to McGill University?\nYes, you can apply for the McCall MacBain Scholarships in 2026 if you have been admitted to an eligible McGill program and deferred enrolment to Summer / Fall 2027.\nCan I re-apply if I applied for the scholarship last year?\nIn most cases, yes, assuming you still meet the eligibility criteria and you update and resubmit your application.\nAs of the 2022-2023 cycle, applicants may not apply more than twice to the McCall MacBain Scholarships at McGill. Applications submitted in 2020 or 2021 are exempt from this rule.\nApplicants who apply only once may not re-apply in the following situations:\nCandidates who accepted a Regional Award in a previous year;\nCandidates who accepted an invitation to attend final interviews in a previous year.\nThese candidates may not re-apply in future years. Other candidates, including those who declined a Regional Award in a previous year, may re-apply once more.\nApplication Process\nWhen should I apply for the McCall MacBain Scholarship?\nThe McCall MacBain Scholarship deadline is 12-15 months before the start of your program at McGill. Most people will therefore apply for the scholarship before they apply to a graduate program at McGill.\nAfter you apply for the McCall MacBain Scholarship, you will need to apply to your intended McGill programs by their stated deadlines. If you are selected as a finalist for McCall MacBain Scholarships, you will need to apply to McGill in December even if the program’s deadline is later in the academic year.\nHow can I apply for the McCall MacBain Scholarship?\nPlease attend an information session. Applications will open in June 2026 for our 2027 cohort.\nWhat is the university endorsement or nomination process?\nThe endorsement process is different for Canadian applicants (Canadian citizens, Canadian permanent residents, or those with accepted refugee status in Canada) and for international applicants (all other applicants).\nFor Canadian applicants, current students and recent graduates (those who graduated in 2024, 2025, or 2026) must be endorsed by their university. In most cases, Canadian applicants do not need to contact their university to request the endorsement. Institution-specific instructions may be provided at the start of the McCall MacBain Scholarship application or on the institution’s website.\nCanadian applicants who graduated in 2023 or earlier apply directly without endorsement.\nInternational applicants must seek endorsement if they are current students or recent graduates.\nInternational applicants who graduated in 2023 or earlier from a Canadian university or a participating university abroad apply directly without endorsement. However, international applicants who did not attend a Canadian or participating university abroad must seek endorsement from their university, regardless of the year of graduation.\nInternational applicants from Canadian universities or participating universities abroad do not need to contact their university to request the endorsement unless instructed, either at the start of the McCall MacBain Scholarship application or on the institution’s own website or other communication channels.\nWho is my university representative?\nThe university representative is typically a senior member of the administration (President, Vice-Chancellor, Rector, or Provost). At universities in the United States, a fellowship advisor may submit the endorsement.\nCan I choose to be endorsed or apply directly?\nNo. If a university endorsement is required in your situation, your application will not be considered without it.\nIs there a fee to apply for this scholarship?\nYou will need to apply separately to compatible programs at McGill University. Visit the McGill Graduate Applicants website or the relevant professional program website (BCL/JD, DMD, MDCM) to learn how to apply. The McGill program application fee is not covered by this scholarship.\nWhen should I apply to McGill University?\nIn most cases, you can start applying to your intended McGill programs in mid-September. Application opening dates and deadlines vary by program, so it is important to verify your program-specific deadlines and submit your applications on time.\nVisit the McGill Graduate Applicants website for more information on the university admissions process, including application deadlines.\nReference Forms\nWhat are the reference form requirements?\nAs part of your scholarship application, you will need to ask two people to submit reference forms. These reference forms must be completed by your reference writers before the application deadline:\nOne academic reference from someone who knows your academic work\nOne community reference from someone who knows your community involvement\nPlease ask people who know you well. A good reference provides concrete examples to help us better understand you, how you meet the selection criteria, current areas of improvement, and how your proposed studies might benefit your continued growth.\nHow are references submitted?\nOnce you have started your application, you can request references immediately. There is no need to wait until you have completed your application. Through the online application, you will be able to provide contact details for your reference writers. Once you have added their information and clicked “Send to Recommender,” your reference writers will receive an email from [email protected]. The email contains a unique link to access the reference form in our online system.​​​\nIt is your responsibility to ensure that your reference completes the online form by the application deadline; otherwise, your application will be considered incomplete. If you submit your application early, you may check the status of your references on the Status Page.\nReferences may not be submitted via email, mail, or any other means. References are only received via the online form.\nWhen are references due?\nThe online reference forms must be submitted by your reference writers by the application deadline.\nWhom can I ask to submit an academic reference?\nThe academic reference form may be completed by someone who knows your academic work. It is most often completed by a professor.\nPlease ask someone who knows you well. A good reference provides concrete examples to help us better understand you, how you meet the selection criteria, current areas of improvement, and how your proposed studies might benefit your continued growth.\nWhom can I ask to submit a community reference?\nYou can ask someone who knows your community involvement to fill out the community reference form. Examples include, but are not limited to, a representative of an organization where you have volunteered, an employer, a university staff member who knows your campus involvement, a community mentor, or a sports coach.\nPlease ask someone who knows you well. A good reference provides concrete examples to help us better understand you, how you meet the selection criteria, current areas of improvement, and how your proposed studies might benefit your continued growth.\nI am applying for a management program. Do I need an academic reference?\nYou can submit a professional reference instead of an academic reference. In the application, you can direct the academic reference request to someone who can attest to your professional qualifications.\nNote: For the Master of Management in Analytics (MMA), you will need to submit an academic reference.\nCan I ask the same people to provide references for the McCall MacBain Scholarship and for my McGill program application?\nYes, you are welcome to ask the same people to provide references for the McCall MacBain Scholarship and for your McGill program application.\nCan I ask a family member, fellow student, or friend to submit a reference form?\nPlease do not ask family members, fellow students, or friends to submit the reference form.\nMy reference writer has not received the reference request email. What do I do?\nPlease ensure you entered the email correctly, and ask your reference writer to check their junk mail folder.\nTo change an active request, click on the request and press the Exclude button. You can then send a new request.\nTranscripts and Test Scores\nI will apply to a McGill program that requires a standardized test (e.g. DAT, GMAT, GRE, LSAT, MCAT). Do I need my standardized test score to apply?\nIt is not necessary to submit standardized test scores as part of the McCall MacBain Scholarship application. If you already have a strong test score, you may include it to help demonstrate your academic qualifications.\nYou may need to submit your score to McGill University at a later date as part of your program application. Ensure you know your intended program’s admission requirements, and contact the relevant McGill program for specific questions.\nDo I need to provide English proof of proficiency?\nPlease read McGill’s English language proficiency requirements.\nIf it is required in your situation, you will need to provide it to McGill University when you apply for programs of interest. The test score is not required when you submit your scholarship application, given the early scholarship application deadline.\nDo I need to send an official transcript?\nYou will need to upload an unofficial transcript as part of your online scholarship application. Unofficial transcripts are ones that are for student use, and they are typically available on your university’s student portal.\nWhat if my transcript is not in English or French?\nTranscripts in languages other than English or French must be accompanied by a translation. Submit both the transcript and its translation as one PDF. You can use free online tools to merge files.\nAfter Applying\nAfter I apply, when will I be notified about regional interviews?\nShortlisted candidates will be notified approximately two weeks prior to the date of interviews for their region. See the regional interview dates.\nMay I defer my McCall MacBain Scholarship offer?\nNo, McCall MacBain Scholarship offers cannot be deferred.\nIf I am selected as a McCall MacBain Scholar, may I study part-time?\nNo, McCall MacBain Scholarship offers are conditional upon full-time enrolment in an eligible program at McGill University. It is not possible to accept the scholarship for part-time enrolment.\nWhat are the expectations of McCall MacBain Scholars after they arrive on campus?\nMcCall MacBain Scholars are expected to maintain satisfactory academic standing, engage in meaningful service, and participate fully in the scholarship program. Scholars renew their scholarships annually.\nDo McCall MacBain Scholars receive summer funding?\nIt depends. Scholars receive a living stipend of $2,300 per month during academic terms. While some scholars remain enrolled full-time during the summer, others pursue full-time work, a combination of paid work and research, entrepreneurial pursuits, or other meaningful activities. Scholars not enrolled full-time may apply for up to $5,000 to partially fund meaningful research or impact work.\nWhat is the McCall MacBain Finalist Award?\nCandidates who participate in final interviews, but are not selected as McCall MacBain Scholars, are eligible to receive a one-time Finalist Award. The Finalist Award for Canadian applicants is $10,000, and the Finalist Award for international applicants is $20,000 (reflecting the higher cost of tuition). The Finalist Award for international applicants is renewable for up to two years.\nThe Finalist Award may be used for full-time enrolment in an eligible master’s or second-entry professional undergraduate program offered by McGill University on its downtown, MacDonald, or Outaouais campuses. For the 2026 application period, recipients will need to enrol for Summer / Fall 2027.\nWhat is the McCall MacBain Regional Award?\nCandidates who distinguish themselves at regional interviews, but are not invited to final interviews, are eligible to receive a one-time Regional Award. The Regional Award for Canadian applicants is $5,000, and the Regional Award for international applicants is $10,000 (reflecting the higher cost of tuition).\nThe Regional Award may be used for full-time enrolment in an eligible master’s or second-entry professional undergraduate program offered by any public university in Canada. For the 2026 application period, recipients will need to enrol for Summer / Fall 2027.\nCan I apply only for the Regional Award?\nNo. You should apply for the McCall MacBain Scholarships if you are interested in eligible programs at McGill University.\nEligible Programs\nIs my Qualifying Year an eligible program?\nQualifying Year studies are not covered by this scholarship. However, you can apply around the start of your Qualifying Year. If selected as a McCall MacBain Scholar, you would join the cohort as you enter your intended master’s program.\nIs Clinical Psychology an eligible program?\nEligible psychology-related programs include:\nMA, Counselling Psychology\nMA, School/Applied Child Psychology\nMScA, Couple and Family Therapy\nMSc, Psychiatry (Mental Health)\nMSc, Psychology: Experimental Track\nMSc, Neuroscience\nMcGill University does not offer a master’s program in Clinical Psychology. Students interested in the PhD in Clinical Psychology are encouraged to consult the department’s guide to funding.\nWhat are the McCall MacBain Scholarships?\nThe McCall MacBain Scholarships enable students to pursue a fully funded master’s or professional degree at McGill University, while connecting with mentors and participating in an intensive leadership development program.\nWhat does the scholarship cover?\nThe McCall MacBain Scholarship covers tuition and fees for an eligible master’s program or a second-entry professional undergraduate program at McGill as well as a living stipend of $2,000 CAD per month during academic terms. Scholars also participate in an intensive leadership development program, connect with mentors and advisors, and participate in a breadth of workshops and talks.\nWhich graduate programs are covered under this scholarship?\nThe McCall MacBain Scholarship covers over 150 different master’s programs and 3 second-entry professional undergraduate programs at McGill’s downtown and Macdonald campuses. The program must be pursued full-time and consist of 45 credits or more. See this overview of eligible programs.\nFor questions about a specific program, please email [email protected].\nMcCall MacBain Scholarship applicants must apply separately and be admitted to their desired graduate program(s) at McGill. Please visit the McGill Graduate Admissions website to review program requirements.\nWho is eligible to apply?\nFor 2023 admission: Applicants must meet the minimum degree and language requirements for McGill master’s program admission. You must have a bachelor’s degree or its recognized equivalent, or be on track to complete it by August 2023.\nIs there an age requirement?\nNo.\nIs there a grade requirement?\nApplicants must meet the GPA (and other) requirements of their desired program at McGill.\nYou must apply separately and be admitted to an eligible graduate program at McGill University. You should review your desired program’s admission requirements, including but not limited to GPA, well in advance.\nKeep in mind that one of the five selection criteria for the scholarships is “academic strength and intellectual curiosity”. We will look for evidence of this throughout your application, including transcripts.\nThe measure of academic strength is not limited to a narrow focus on GPA. While GPA is important, we are interested in the fit with your proposed graduate program, as well as the breadth and difficulty of the courses taken alongside your other commitments. Of course, we recognize that some programs offer more opportunity for breadth than others.\nCan I apply if I am a part-time student?\nYes, but you must apply for a full-time eligible graduate program at McGill. Award recipients must pursue their studies full-time.\nCan I apply if I am currently enrolled in a graduate program?\nYou may apply if you are currently enrolled in a graduate program, but you intend to start a new eligible graduate program in the following year.\nThis scholarship is for students who intend to start an eligible graduate program in the following year.\nCan I apply for the scholarship if I already have a graduate degree?\nYes. You will have to be applying to McGill for an eligible graduate program that starts the following year. Like all applicants, you will be asked to show in your application how the proposed program will help lay the foundation for your long-term goals and aspirations.\nCan I apply for the scholarship before I have applied for my eligible graduate program at McGill?\nAbsolutely. Most people will apply for the scholarship before they apply to a graduate program at McGill. It will be necessary to apply by the program’s deadline, or in December 2022 at the latest if you are selected for final interviews.\nCan I re-apply if I applied last year?\nIn most cases, yes, assuming you still meet the eligibility criteria and you update and resubmit your application.\nThere are two exceptions:\nCandidates who accepted a Regional Award in a previous year;\nCandidates who accepted an invitation to attend final interviews in a previous year.\nThese candidates may not re-apply in future years. Other candidates, including those who declined a Regional Award in a previous year, may re-apply.\nShould I apply for the McCall MacBain Scholarship in addition to programs such as the Rhodes or the Canada Graduate Scholarship?\nYes! You should consider all of the opportunities available to you.\nHow can I apply for the McCall MacBain Scholarship?\nPlease attend an information session and start your 2023 application here.\nIs there a nomination process?\nCurrent students and recent graduates (those who graduated in 2021 or 2022) must be endorsed by their university.\nCanadian universities, American universities, and the partner universities listed on our Campus Contacts page are invited to endorse multiple candidates for this scholarship. The timing and process of the endorsement depends on the university. Please start your application early to see personalized information about the endorsement process for your school. The application will open on June 1st for September 2023 admission.\nYou may be required to seek an endorsement from a fellowship advisor or a senior member of the university administration. If so, you will need to enter a university contact and submit an online endorsement request when applying. Guidance will be available in the online application.\nAlumni who graduated in 2020 or earlier do not require a university endorsement.\nWho is my university representative?\nThe university representative is typically a senior member of the administration (President, Provost, Vice-Provost). At American universities, a fellowship advisor may submit the endorsement. Please email [email protected] if you have questions regarding the representative at a specific university.\nCan I choose to be endorsed or apply directly?\nNo. Current students and recent graduates (those who graduated in 2021 or 2022) must be endorsed by their university.\nAlumni who graduated in 2020 or earlier do not require a university endorsement.\nIf I am selected as a McCall MacBain Scholar, may I accept additional funding from other sources?\nYes, McCall MacBain Scholars may accept up to $10,000 per year in additional merit-based funding. There is no limit to additional funding McCall MacBain Scholars may accept based on financial need.\nIs Clinical Psychology an eligible program?\nEligible psychology-related programs include:\nMSc, Psychology\nMA, Counselling Psychology\nMA, School/Applied Child Psychology\nMScA, Couple and Family Therapy\nMSc, Psychiatry (Mental Health)\nMSc, Integrated Program in Neuroscience\nMcGill University does not offer a master’s program in Clinical Psychology. Students interested in the PhD in Clinical Psychology are encouraged to consult the department’s guide to funding.\nMore questions?\nSign up for an information session to speak with a McCall MacBain Scholars representative or email us at [email protected].",
+   "response_status": 200,
+   "retrieved_at": "2026-12-23T04:21:44Z",
+   "parser_version": "html-text/3"
+  }
+ ]
+}

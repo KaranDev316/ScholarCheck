@@ -170,18 +170,56 @@ unseen result. gpt-5.4-mini also objected to 13 fields of the undamaged CGRS D r
 published records have faults: UdeM's page states Canadian dollars, and the UdeM and Sydney awards are
 not limited to the doctoral study recorded.
 
-## New extraction protocol: not yet measured
+## New protocol with DeepSeek Flash (23 December 2026)
 
-The model now writes each value once and code compiles the proposal, and policy
-`s01.publication.4` needs every "not stated" field confirmed. Eight development candidates were run
-once: none was published. The run exposed four defects, since fixed (French decimals, percentages
-given as amounts, over-long routes, a refused repair discarding the first decision). The rerun could
-not start because the model account ran out of credit. There is therefore no "after" figure, and the
-`unseen` cohort in `content/candidates.json` has not been extracted.
+The model writes each value once, code compiles the proposal, and a separate check must support every
+field. `deepseek-flash` does both passes at high effort. The model, the protocol and the rules all
+changed together, so no single change can be credited with the difference.
 
-## DeepSeek (23 December 2026)
+**Checker test:** 17 of 17 damaged records caught, 2 objections to the undamaged ones. It is weaker
+than gpt-5.4 at noticing that a record is incomplete.
 
-`deepseek-v4-pro` is now the configured extractor and checker. It has **not** been measured yet.
-Before it may process the queue it must be run through `checker_probe`, as every checker above was.
-DeepSeek promises valid JSON but does not enforce our schema, so replies are validated locally and
-asked for again, at most three times, when they are blank, malformed or skip a question.
+### Unseen candidates: the fair test
+
+29 candidates never used during development, with the code frozen at `7c44d6b`. "Accurate" means a
+person or assistant read the whole record against its page, not that the gate passed it.
+
+| Result | Count |
+|---|---|
+| Site refused automated visits | 3 of 29 |
+| Published | 16 of 26 fetched |
+| Published and accurate | 13 of 26 |
+| **Published but wrong** | **3 of 26** (all KAAD) |
+| Published on the first try | 4 of 26 (3 accurate) |
+| Held | 10 of 26 |
+
+The three errors: two conditional loans recorded as plain loans, and second-stage deadlines shown as
+application deadlines. The checker had approved all three, so its approval is not proof of accuracy.
+
+After fixing the causes, nine of the ten holds published; the tenth site began refusing visits. One of
+the nine was wrong at first (money paid to a department shown as a student benefit) and was corrected.
+These results came **after** the fixes and are not unseen results.
+
+### Original benchmark, rerun
+
+Same 4 cases, 3 runs each, code `6789f5a` plus the later prompt fixes. These pages were used during
+development. The harness does not use the checker's objections to repair a record; the queue does.
+
+| Measure | GPT-4.1, baseline | GPT-4.1, targeted | DeepSeek Flash, new protocol |
+|---|---|---|---|
+| Publish decision, first try | 0 of 9 | 0 of 9 | 3 of 9 |
+| Publish decision, after one retry | not available | 2 of 9 | 6 of 9 |
+| Published and accurate | 0 of 9 | 0 of 9 | 4 of 9 |
+| Correct hold (RMIT) | 1 of 3 | 1 of 3 | 3 of 3 |
+
+The two published records not counted as accurate (Sydney runs 2 and 3) omit that one 2028 deadline is
+an estimate. The instruction has since been fixed; the benchmark was not run again. The three holds:
+Sydney 1 (the same estimate), Montréal 2 (a stage called "not stated"), CGRS D 3 (a condition dropped
+from a supplement).
+
+### Why the original nine failed
+
+Mostly bookkeeping: mismatched ids, unused evidence entries, reworded periods. Code now does that
+work. The rest were wrong claims the old checker approved, such as a preference stated as a
+requirement and stated deadlines called "not stated"; the new checker must compare each claim and
+answer every "not stated".

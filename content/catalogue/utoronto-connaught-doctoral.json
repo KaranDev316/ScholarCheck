@@ -1,0 +1,1386 @@
+{
+ "record": {
+  "id": "utoronto-connaught-doctoral",
+  "links": {
+   "portal_url": "https://www.sgs.utoronto.ca/awards/connaught-doctoral-scholarships/",
+   "summary_url": "https://www.sgs.utoronto.ca/awards/connaught-doctoral-scholarships/",
+   "requirements_url": "https://www.sgs.utoronto.ca/awards/connaught-doctoral-scholarships/"
+  },
+  "funder": "University of Toronto",
+  "rounds": [
+   {
+    "id": "winter-nomination",
+    "label": "Nominations are made by graduate units in the Winter session",
+    "route": "Applicants interested in being considered for the Connaught Doctoral Scholarships are encouraged to contact their prospective graduate unit when applying for admission to the University of Toronto.",
+    "intake": "Winter"
+   }
+  ],
+  "summary": "The Connaught Doctoral Scholarships are a cost-sharing initiative that give top doctoral students a top-up scholarship paid in addition to their program's normal funding package. The top-up is $10,000, bringing the combined total to no less than $50,000 annually, effective Fall 2025. Commencing with the 2027-28 cohort, the program includes new incoming domestic doctoral students in addition to new incoming international doctoral students.",
+  "evidence": [
+   {
+    "id": "ev-1",
+    "url": "https://www.sgs.utoronto.ca/awards/connaught-doctoral-scholarships/",
+    "passage": "The Connaught Doctoral Scholarships is a cost-sharing initiative designed to assist graduate units in recruiting and supporting top doctoral students by providing a top-up scholarship to each recipient, which will be paid in addition to the program’s normal funding package provided by the graduate unit.\nValue & Duration\nThe scholarship is provided as a $10,000 top-up, in addition to the program’s normal funding package (base amount + tuition and fees), to a combined total of no less than $50,000 annually, effective of Fall 2025;\nNew: Commencing with the 2027-28 cohort for doctoral students:\nThe program is being expanded to include new incoming domestic doctoral students, in addition to new incoming international doctoral students.",
+    "retrieved_at": "2026-12-23T04:21:39Z"
+   },
+   {
+    "id": "ev-2",
+    "url": "https://www.sgs.utoronto.ca/awards/connaught-doctoral-scholarships/",
+    "passage": "Level of Study: Doctoral",
+    "retrieved_at": "2026-12-23T04:21:39Z"
+   },
+   {
+    "id": "ev-3",
+    "url": "https://www.sgs.utoronto.ca/awards/connaught-doctoral-scholarships/",
+    "passage": "Value & Duration: $10,000 top-up (renewable for a total of 4-5 years*)",
+    "retrieved_at": "2026-12-23T04:21:39Z"
+   },
+   {
+    "id": "ev-4",
+    "url": "https://www.sgs.utoronto.ca/awards/connaught-doctoral-scholarships/",
+    "passage": "The Graduate Awards Office at the School of Graduate Studies (SGS) will distribute the top-up portion of the Connaught Doctoral Scholarships in two equal instalments, each of $5,000.\nOnce registered for the fall session, recipients can expect their first instalment within the first few weeks of September.\nThe second instalment will be issued within the first few weeks of the winter session and automatically applied to tuition and/or any outstanding balance on the student’s invoice. Any remaining funds will be refunded to the student.",
+    "retrieved_at": "2026-12-23T04:21:39Z"
+   },
+   {
+    "id": "ev-5",
+    "url": "https://www.sgs.utoronto.ca/awards/connaught-doctoral-scholarships/",
+    "passage": "The scholarship is provided as a $10,000 top-up, in addition to the program’s normal funding package (base amount + tuition and fees), to a combined total of no less than $50,000 annually, effective of Fall 2025;",
+    "retrieved_at": "2026-12-23T04:21:39Z"
+   },
+   {
+    "id": "ev-6",
+    "url": "https://www.sgs.utoronto.ca/awards/connaught-doctoral-scholarships/",
+    "passage": "Connaught Doctoral Scholarships offers made before May 1, 2027 receive a guarantee of residence accommodation for the 2027-28 academic year at Graduate House on St. George Campus. These residence spots are given in addition to any Graduate House allocations graduate units normally receive; and",
+    "retrieved_at": "2026-12-23T04:21:39Z"
+   },
+   {
+    "id": "ev-7",
+    "url": "https://www.sgs.utoronto.ca/awards/connaught-doctoral-scholarships/",
+    "passage": "The cost of UHIP (University Health Insurance Plan) coverage is in addition to the cost of tuition and incidental fees and should be factored into the program’s funding for international Connaught Doctoral Scholars;",
+    "retrieved_at": "2026-12-23T04:21:39Z"
+   },
+   {
+    "id": "ev-8",
+    "url": "https://www.sgs.utoronto.ca/awards/connaught-doctoral-scholarships/",
+    "passage": "Nominations are made by graduate units in the Winter session based on admission applications that are completed and submitted by or before the graduate units’ admission application deadline. Admission application deadlines are set by U of T’s individual graduate units and can be viewed on the graduate units’ websites.",
+    "retrieved_at": "2026-12-23T04:21:39Z"
+   },
+   {
+    "id": "ev-9",
+    "url": "https://www.sgs.utoronto.ca/awards/connaught-doctoral-scholarships/",
+    "passage": "Application Dates: Winter",
+    "retrieved_at": "2026-12-23T04:21:39Z"
+   },
+   {
+    "id": "ev-10",
+    "url": "https://www.sgs.utoronto.ca/awards/connaught-doctoral-scholarships/",
+    "passage": "Applicants interested in being considered for the Connaught Doctoral Scholarships are encouraged to contact their prospective graduate unit when applying for admission to the University of Toronto. ​",
+    "retrieved_at": "2026-12-23T04:21:39Z"
+   },
+   {
+    "id": "ev-11",
+    "url": "https://www.sgs.utoronto.ca/awards/connaught-doctoral-scholarships/",
+    "passage": "Be new incoming doctoral students;",
+    "retrieved_at": "2026-12-23T04:21:39Z"
+   },
+   {
+    "id": "ev-12",
+    "url": "https://www.sgs.utoronto.ca/awards/connaught-doctoral-scholarships/",
+    "passage": "Not be currently registered in a degree program at the University of Toronto at the undergraduate or graduate level;",
+    "retrieved_at": "2026-12-23T04:21:39Z"
+   },
+   {
+    "id": "ev-13",
+    "url": "https://www.sgs.utoronto.ca/awards/connaught-doctoral-scholarships/",
+    "passage": "Have been or will be offered admission to a full-time doctoral program+ with a funding commitment beginning September of the upcoming academic year​; and",
+    "retrieved_at": "2026-12-23T04:21:39Z"
+   },
+   {
+    "id": "ev-14",
+    "url": "https://www.sgs.utoronto.ca/awards/connaught-doctoral-scholarships/",
+    "passage": "Have achieved an A- average in each of the last two years of full-time study.​",
+    "retrieved_at": "2026-12-23T04:21:39Z"
+   },
+   {
+    "id": "ev-15",
+    "url": "https://www.sgs.utoronto.ca/awards/connaught-doctoral-scholarships/",
+    "passage": "* Successful international nominees who transition to permanent residency during their Connaught Scholarships funding will continue to be eligible for the balance of their renewable scholarship.",
+    "retrieved_at": "2026-12-23T04:21:39Z"
+   },
+   {
+    "id": "ev-16",
+    "url": "https://www.sgs.utoronto.ca/awards/connaught-doctoral-scholarships/",
+    "passage": "+ Units who do not admit successful applicants directly to the doctoral program (or doctoral direct entry) and require the applicants to first register as master’s students and then subsequently transfer to the doctoral (without obtaining the master’s degree), may submit a request for these candidates to be considered eligible for this competition. If granted, the students must transfer to the graduate units’ doctoral program within the program’s standard reclassification time period (max. 24 months).",
+    "retrieved_at": "2026-12-23T04:21:39Z"
+   },
+   {
+    "id": "ev-17",
+    "url": "https://www.sgs.utoronto.ca/awards/connaught-doctoral-scholarships/",
+    "passage": "Required Legal Status: Domestic / International",
+    "retrieved_at": "2026-12-23T04:21:39Z"
+   },
+   {
+    "id": "ev-18",
+    "url": "https://www.sgs.utoronto.ca/awards/connaught-doctoral-scholarships/",
+    "passage": "*Recipients in units who do not admit successful applicants directly to the doctoral program (or doctoral direct entry) and require them to first register as master’s students and then subsequently transfer to the doctoral (without obtaining the master’s degree) must do so within the program’s standard reclassification time period (max. 24 months ). Such master’s students with international status will be charged the equivalent of the program’s domestic rate tuition prior to reclassifying, after which time the student will be registered as a doctoral student and receive the normal doctoral funding package for international students. If a program transfer / reclassification does not occur within the program’s standard reclassification time period, the terms and conditions listed below will apply and the appropriate master’s tuition will be assessed for the program. The Connaught does not support the attainment of a master’s degree.",
+    "retrieved_at": "2026-12-23T04:21:39Z"
+   },
+   {
+    "id": "ev-19",
+    "url": "https://www.sgs.utoronto.ca/awards/connaught-doctoral-scholarships/",
+    "passage": "Register and remain registered as a full-time graduate student at the University of Toronto (U of T). Repayment of the award in part or full will be required if the student is in full-time attendance fewer than 14 weeks in any session; and",
+    "retrieved_at": "2026-12-23T04:21:39Z"
+   },
+   {
+    "id": "ev-20",
+    "url": "https://www.sgs.utoronto.ca/awards/connaught-doctoral-scholarships/",
+    "passage": "Maintain an A- average, and be making satisfactory progress toward the completion of their degree (as determined by their graduate unit).",
+    "retrieved_at": "2026-12-23T04:21:39Z"
+   }
+  ],
+  "programmes": [
+   {
+    "id": "doctoral-study",
+    "name": "Doctoral study",
+    "country": "CA",
+    "institution": "University of Toronto",
+    "degree_level": "doctoral",
+    "duration_years": null,
+    "research_component": null
+   }
+  ],
+  "scheme_name": "Connaught Doctoral Scholarships",
+  "destinations": [
+   "CA"
+  ],
+  "eligibility_rules": [
+   {
+    "id": "new-incoming-doctoral",
+    "kind": "enrolment_status",
+    "blocking": true,
+    "requirement": "Must be a new incoming doctoral student.",
+    "evidence_refs": [
+     "ev-11"
+    ]
+   },
+   {
+    "id": "not-currently-registered",
+    "kind": "enrolment_status",
+    "blocking": true,
+    "requirement": "Must not be currently registered in a degree program at the University of Toronto at the undergraduate or graduate level.",
+    "evidence_refs": [
+     "ev-12"
+    ]
+   },
+   {
+    "id": "admission-offer-full-time-doctoral",
+    "kind": "degree_level",
+    "blocking": true,
+    "requirement": "Must have been or will be offered admission to a full-time doctoral program with a funding commitment beginning September of the upcoming academic year.",
+    "evidence_refs": [
+     "ev-13"
+    ]
+   },
+   {
+    "id": "a-minus-average",
+    "kind": "grade",
+    "blocking": true,
+    "requirement": "Must have achieved an A- average in each of the last two years of full-time study.",
+    "evidence_refs": [
+     "ev-14"
+    ]
+   },
+   {
+    "id": "pr-transition-continues",
+    "kind": "residence",
+    "blocking": false,
+    "requirement": "International nominees who transition to permanent residency during their Connaught Scholarships funding continue to be eligible for the balance of their renewable scholarship.",
+    "evidence_refs": [
+     "ev-15"
+    ]
+   },
+   {
+    "id": "master-s-transfer-units",
+    "kind": "other",
+    "blocking": false,
+    "requirement": "In graduate units that do not admit applicants directly to the doctoral program (requiring them to first register as master's students and then transfer to the doctoral program without obtaining the master's degree), candidates may be considered only if the unit submits a request; if granted, the student must transfer to the doctoral program within the program's standard reclassification time period (maximum 24 months).",
+    "evidence_refs": [
+     "ev-16"
+    ]
+   },
+   {
+    "id": "domestic-international",
+    "kind": "nationality",
+    "blocking": false,
+    "requirement": "Open to both domestic and international students (Required Legal Status: Domestic / International).",
+    "evidence_refs": [
+     "ev-17"
+    ]
+   },
+   {
+    "id": "no-masters-support",
+    "kind": "degree_level",
+    "blocking": true,
+    "requirement": "The Connaught does not support the attainment of a master's degree.",
+    "evidence_refs": [
+     "ev-18"
+    ]
+   },
+   {
+    "id": "remain-registered-full-time",
+    "kind": "enrolment_status",
+    "blocking": true,
+    "requirement": "Award holders must register and remain registered as a full-time graduate student at the University of Toronto; repayment of the award in part or full is required if the student is in full-time attendance fewer than 14 weeks in any session.",
+    "evidence_refs": [
+     "ev-19"
+    ]
+   },
+   {
+    "id": "maintain-a-minus-progress",
+    "kind": "grade",
+    "blocking": true,
+    "requirement": "Award holders must maintain an A- average and be making satisfactory progress toward the completion of their degree, as determined by their graduate unit.",
+    "evidence_refs": [
+     "ev-20"
+    ]
+   }
+  ],
+  "last_retrieved_at": "2026-12-23T04:21:39Z",
+  "funding_components": [
+   {
+    "id": "top-up-scholarship",
+    "kind": "living_support",
+    "amount": "10000",
+    "period": null,
+    "status": "specified",
+    "currency": null,
+    "conditions": [
+     "The Graduate Awards Office at the School of Graduate Studies distributes the top-up portion in two equal instalments, each of $5,000.",
+     "Once registered for the fall session, recipients can expect their first instalment within the first few weeks of September.",
+     "The second instalment is issued within the first few weeks of the winter session and automatically applied to tuition and/or any outstanding balance on the student's invoice; any remaining funds are refunded to the student."
+    ],
+    "description": "A $10,000 top-up scholarship, renewable for a total of 4-5 years.",
+    "relationship": "grant",
+    "evidence_refs": [
+     "ev-3",
+     "ev-4",
+     "ev-5"
+    ]
+   },
+   {
+    "id": "residence-guarantee",
+    "kind": "accommodation",
+    "amount": null,
+    "period": null,
+    "status": "unspecified",
+    "currency": null,
+    "conditions": [
+     "Applies to Connaught Doctoral Scholarships offers made before May 1, 2027.",
+     "The residence spots are given in addition to any Graduate House allocations graduate units normally receive."
+    ],
+    "description": "A guarantee of residence accommodation for the 2027-28 academic year at Graduate House on St. George Campus, for Connaught Doctoral Scholarships offers made before May 1, 2027; these residence spots are given in addition to any Graduate House allocations graduate units normally receive.",
+    "relationship": "not_stated",
+    "evidence_refs": [
+     "ev-6"
+    ]
+   },
+   {
+    "id": "uhip-coverage",
+    "kind": "insurance",
+    "amount": null,
+    "period": null,
+    "status": "unspecified",
+    "currency": null,
+    "conditions": [],
+    "description": "The cost of UHIP (University Health Insurance Plan) coverage is in addition to the cost of tuition and incidental fees and should be factored into the program's funding for international Connaught Doctoral Scholars.",
+    "relationship": "not_stated",
+    "evidence_refs": [
+     "ev-7"
+    ]
+   }
+  ]
+ },
+ "report": {
+  "facts": {
+   "facts": [
+    {
+     "kind": "summary",
+     "state": "stated",
+     "value": "The Connaught Doctoral Scholarships are a cost-sharing initiative that give top doctoral students a top-up scholarship paid in addition to their program's normal funding package. The top-up is $10,000, bringing the combined total to no less than $50,000 annually, effective Fall 2025. Commencing with the 2027-28 cohort, the program includes new incoming domestic doctoral students in addition to new incoming international doctoral students.",
+     "reason": null,
+     "subject": "record",
+     "readings": [
+      {
+       "value": "The Connaught Doctoral Scholarships are a cost-sharing initiative that give top doctoral students a top-up scholarship paid in addition to their program's normal funding package. The top-up is $10,000, bringing the combined total to no less than $50,000 annually, effective Fall 2025. Commencing with the 2027-28 cohort, the program includes new incoming domestic doctoral students in addition to new incoming international doctoral students.",
+       "excerpt": "The Connaught Doctoral Scholarships is a cost-sharing initiative designed to assist graduate units in recruiting and supporting top doctoral students by providing a top-up scholarship to each recipient, which will be paid in addition to the program’s normal funding package provided by the graduate unit.\nValue & Duration\nThe scholarship is provided as a $10,000 top-up, in addition to the program’s normal funding package (base amount + tuition and fees), to a combined total of no less than $50,000 annually, effective of Fall 2025;\nNew: Commencing with the 2027-28 cohort for doctoral students:\nThe program is being expanded to include new incoming domestic doctoral students, in addition to new incoming international doctoral students.",
+       "evidence_id": "ev-1",
+       "snapshot_id": "www-sgs-utoronto-ca-awards-connaught-doctoral-scholarships-b5780477"
+      }
+     ]
+    },
+    {
+     "kind": "programme",
+     "state": "stated",
+     "value": "{\"name\":\"Doctoral study\",\"degree_level\":\"doctoral\",\"institution\":\"University of Toronto\",\"country\":\"CA\",\"duration_years\":null,\"research_component\":null}",
+     "reason": null,
+     "subject": "programme:doctoral-study",
+     "readings": [
+      {
+       "value": "{\"name\":\"Doctoral study\",\"degree_level\":\"doctoral\",\"institution\":\"University of Toronto\",\"country\":\"CA\",\"duration_years\":null,\"research_component\":null}",
+       "excerpt": "Level of Study: Doctoral",
+       "evidence_id": "ev-2",
+       "snapshot_id": "www-sgs-utoronto-ca-awards-connaught-doctoral-scholarships-b5780477"
+      }
+     ]
+    },
+    {
+     "kind": "description",
+     "state": "stated",
+     "value": "A $10,000 top-up scholarship, renewable for a total of 4-5 years.",
+     "reason": null,
+     "subject": "component:top-up-scholarship",
+     "readings": [
+      {
+       "value": "A $10,000 top-up scholarship, renewable for a total of 4-5 years.",
+       "excerpt": "Value & Duration: $10,000 top-up (renewable for a total of 4-5 years*)",
+       "evidence_id": "ev-3",
+       "snapshot_id": "www-sgs-utoronto-ca-awards-connaught-doctoral-scholarships-b5780477"
+      }
+     ]
+    },
+    {
+     "kind": "conditions",
+     "state": "stated",
+     "value": "The Graduate Awards Office at the School of Graduate Studies distributes the top-up portion in two equal instalments, each of $5,000.\nOnce registered for the fall session, recipients can expect their first instalment within the first few weeks of September.\nThe second instalment is issued within the first few weeks of the winter session and automatically applied to tuition and/or any outstanding balance on the student's invoice; any remaining funds are refunded to the student.",
+     "reason": null,
+     "subject": "component:top-up-scholarship",
+     "readings": [
+      {
+       "value": "The Graduate Awards Office at the School of Graduate Studies distributes the top-up portion in two equal instalments, each of $5,000.\nOnce registered for the fall session, recipients can expect their first instalment within the first few weeks of September.\nThe second instalment is issued within the first few weeks of the winter session and automatically applied to tuition and/or any outstanding balance on the student's invoice; any remaining funds are refunded to the student.",
+       "excerpt": "The Graduate Awards Office at the School of Graduate Studies (SGS) will distribute the top-up portion of the Connaught Doctoral Scholarships in two equal instalments, each of $5,000.\nOnce registered for the fall session, recipients can expect their first instalment within the first few weeks of September.\nThe second instalment will be issued within the first few weeks of the winter session and automatically applied to tuition and/or any outstanding balance on the student’s invoice. Any remaining funds will be refunded to the student.",
+       "evidence_id": "ev-4",
+       "snapshot_id": "www-sgs-utoronto-ca-awards-connaught-doctoral-scholarships-b5780477"
+      }
+     ]
+    },
+    {
+     "kind": "period",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No period is printed with the $10,000 top-up on its line; the 'annually' on line 11 refers to the combined total of no less than $50,000, though the award is renewable on an annual basis.",
+     "subject": "component:top-up-scholarship",
+     "readings": []
+    },
+    {
+     "kind": "coverage",
+     "state": "unspecified",
+     "value": null,
+     "reason": "The lines do not describe the top-up as a stipend, living allowance or living costs.",
+     "subject": "component:top-up-scholarship",
+     "readings": []
+    },
+    {
+     "kind": "amount",
+     "state": "stated",
+     "value": "10000",
+     "reason": null,
+     "subject": "component:top-up-scholarship",
+     "readings": [
+      {
+       "value": "10000",
+       "excerpt": "The scholarship is provided as a $10,000 top-up, in addition to the program’s normal funding package (base amount + tuition and fees), to a combined total of no less than $50,000 annually, effective of Fall 2025;",
+       "evidence_id": "ev-5",
+       "snapshot_id": "www-sgs-utoronto-ca-awards-connaught-doctoral-scholarships-b5780477"
+      }
+     ]
+    },
+    {
+     "kind": "currency",
+     "state": "unspecified",
+     "value": null,
+     "reason": "The page prints only a bare '$' sign and never names the currency (no ISO code or 'Canadian dollars').",
+     "subject": "component:top-up-scholarship",
+     "readings": []
+    },
+    {
+     "kind": "funding_relationship",
+     "state": "stated",
+     "value": "grant",
+     "reason": null,
+     "subject": "component:top-up-scholarship",
+     "readings": [
+      {
+       "value": "grant",
+       "excerpt": "The scholarship is provided as a $10,000 top-up, in addition to the program’s normal funding package (base amount + tuition and fees), to a combined total of no less than $50,000 annually, effective of Fall 2025;",
+       "evidence_id": "ev-5",
+       "snapshot_id": "www-sgs-utoronto-ca-awards-connaught-doctoral-scholarships-b5780477"
+      }
+     ]
+    },
+    {
+     "kind": "rate_year",
+     "state": "stated",
+     "value": "2025",
+     "reason": null,
+     "subject": "component:top-up-scholarship",
+     "readings": [
+      {
+       "value": "2025",
+       "excerpt": "The scholarship is provided as a $10,000 top-up, in addition to the program’s normal funding package (base amount + tuition and fees), to a combined total of no less than $50,000 annually, effective of Fall 2025;",
+       "evidence_id": "ev-5",
+       "snapshot_id": "www-sgs-utoronto-ca-awards-connaught-doctoral-scholarships-b5780477"
+      }
+     ]
+    },
+    {
+     "kind": "description",
+     "state": "stated",
+     "value": "A guarantee of residence accommodation for the 2027-28 academic year at Graduate House on St. George Campus, for Connaught Doctoral Scholarships offers made before May 1, 2027; these residence spots are given in addition to any Graduate House allocations graduate units normally receive.",
+     "reason": null,
+     "subject": "component:residence-guarantee",
+     "readings": [
+      {
+       "value": "A guarantee of residence accommodation for the 2027-28 academic year at Graduate House on St. George Campus, for Connaught Doctoral Scholarships offers made before May 1, 2027; these residence spots are given in addition to any Graduate House allocations graduate units normally receive.",
+       "excerpt": "Connaught Doctoral Scholarships offers made before May 1, 2027 receive a guarantee of residence accommodation for the 2027-28 academic year at Graduate House on St. George Campus. These residence spots are given in addition to any Graduate House allocations graduate units normally receive; and",
+       "evidence_id": "ev-6",
+       "snapshot_id": "www-sgs-utoronto-ca-awards-connaught-doctoral-scholarships-b5780477"
+      }
+     ]
+    },
+    {
+     "kind": "conditions",
+     "state": "stated",
+     "value": "Applies to Connaught Doctoral Scholarships offers made before May 1, 2027.\nThe residence spots are given in addition to any Graduate House allocations graduate units normally receive.",
+     "reason": null,
+     "subject": "component:residence-guarantee",
+     "readings": [
+      {
+       "value": "Applies to Connaught Doctoral Scholarships offers made before May 1, 2027.\nThe residence spots are given in addition to any Graduate House allocations graduate units normally receive.",
+       "excerpt": "Connaught Doctoral Scholarships offers made before May 1, 2027 receive a guarantee of residence accommodation for the 2027-28 academic year at Graduate House on St. George Campus. These residence spots are given in addition to any Graduate House allocations graduate units normally receive; and",
+       "evidence_id": "ev-6",
+       "snapshot_id": "www-sgs-utoronto-ca-awards-connaught-doctoral-scholarships-b5780477"
+      }
+     ]
+    },
+    {
+     "kind": "period",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No payment period is stated for the residence guarantee.",
+     "subject": "component:residence-guarantee",
+     "readings": []
+    },
+    {
+     "kind": "coverage",
+     "state": "unspecified",
+     "value": null,
+     "reason": "The lines do not state that any rent or accommodation cost is covered.",
+     "subject": "component:residence-guarantee",
+     "readings": []
+    },
+    {
+     "kind": "amount",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No value or cost is stated; the benefit is a guarantee of a residence place.",
+     "subject": "component:residence-guarantee",
+     "readings": []
+    },
+    {
+     "kind": "currency",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No money figure is given for this benefit.",
+     "subject": "component:residence-guarantee",
+     "readings": []
+    },
+    {
+     "kind": "funding_relationship",
+     "state": "unspecified",
+     "value": null,
+     "reason": "Line 17 states only a guarantee of a residence place for the 2027-28 academic year and does not state any monetary award, payment, waiver or other funding relationship.",
+     "subject": "component:residence-guarantee",
+     "readings": []
+    },
+    {
+     "kind": "rate_year",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No rate year applies as no amount is stated; the guarantee is for the 2027-28 academic year.",
+     "subject": "component:residence-guarantee",
+     "readings": []
+    },
+    {
+     "kind": "description",
+     "state": "stated",
+     "value": "The cost of UHIP (University Health Insurance Plan) coverage is in addition to the cost of tuition and incidental fees and should be factored into the program's funding for international Connaught Doctoral Scholars.",
+     "reason": null,
+     "subject": "component:uhip-coverage",
+     "readings": [
+      {
+       "value": "The cost of UHIP (University Health Insurance Plan) coverage is in addition to the cost of tuition and incidental fees and should be factored into the program's funding for international Connaught Doctoral Scholars.",
+       "excerpt": "The cost of UHIP (University Health Insurance Plan) coverage is in addition to the cost of tuition and incidental fees and should be factored into the program’s funding for international Connaught Doctoral Scholars;",
+       "evidence_id": "ev-7",
+       "snapshot_id": "www-sgs-utoronto-ca-awards-connaught-doctoral-scholarships-b5780477"
+      }
+     ]
+    },
+    {
+     "kind": "conditions",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No conditions, amount or payment terms are stated for UHIP coverage.",
+     "subject": "component:uhip-coverage",
+     "readings": []
+    },
+    {
+     "kind": "period",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No period is stated for UHIP coverage.",
+     "subject": "component:uhip-coverage",
+     "readings": []
+    },
+    {
+     "kind": "coverage",
+     "state": "unspecified",
+     "value": null,
+     "reason": "The line does not say the award covers UHIP; it says the cost should be factored into the program's funding.",
+     "subject": "component:uhip-coverage",
+     "readings": []
+    },
+    {
+     "kind": "amount",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No cost or amount is stated for UHIP coverage.",
+     "subject": "component:uhip-coverage",
+     "readings": []
+    },
+    {
+     "kind": "currency",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No money figure is given for this benefit.",
+     "subject": "component:uhip-coverage",
+     "readings": []
+    },
+    {
+     "kind": "funding_relationship",
+     "state": "unspecified",
+     "value": null,
+     "reason": "Line 16 states only that the cost of UHIP coverage is in addition to tuition and incidental fees and should be factored into the program's funding for international Connaught Doctoral Scholars; it does not state that the award pays, covers or reimburses this cost, nor call it a scholarship, allowance or other benefit.",
+     "subject": "component:uhip-coverage",
+     "readings": []
+    },
+    {
+     "kind": "rate_year",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No amount is stated, so no rate year applies.",
+     "subject": "component:uhip-coverage",
+     "readings": []
+    },
+    {
+     "kind": "label",
+     "state": "stated",
+     "value": "Nominations are made by graduate units in the Winter session",
+     "reason": null,
+     "subject": "round:winter-nomination",
+     "readings": [
+      {
+       "value": "Nominations are made by graduate units in the Winter session",
+       "excerpt": "Nominations are made by graduate units in the Winter session based on admission applications that are completed and submitted by or before the graduate units’ admission application deadline. Admission application deadlines are set by U of T’s individual graduate units and can be viewed on the graduate units’ websites.",
+       "evidence_id": "ev-8",
+       "snapshot_id": "www-sgs-utoronto-ca-awards-connaught-doctoral-scholarships-b5780477"
+      }
+     ]
+    },
+    {
+     "kind": "intake",
+     "state": "stated",
+     "value": "Winter",
+     "reason": null,
+     "subject": "round:winter-nomination",
+     "readings": [
+      {
+       "value": "Winter",
+       "excerpt": "Application Dates: Winter",
+       "evidence_id": "ev-9",
+       "snapshot_id": "www-sgs-utoronto-ca-awards-connaught-doctoral-scholarships-b5780477"
+      }
+     ]
+    },
+    {
+     "kind": "application_route",
+     "state": "stated",
+     "value": "Applicants interested in being considered for the Connaught Doctoral Scholarships are encouraged to contact their prospective graduate unit when applying for admission to the University of Toronto.",
+     "reason": null,
+     "subject": "round:winter-nomination",
+     "readings": [
+      {
+       "value": "Applicants interested in being considered for the Connaught Doctoral Scholarships are encouraged to contact their prospective graduate unit when applying for admission to the University of Toronto.",
+       "excerpt": "Applicants interested in being considered for the Connaught Doctoral Scholarships are encouraged to contact their prospective graduate unit when applying for admission to the University of Toronto. ​",
+       "evidence_id": "ev-10",
+       "snapshot_id": "www-sgs-utoronto-ca-awards-connaught-doctoral-scholarships-b5780477"
+      }
+     ]
+    },
+    {
+     "kind": "deadline",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No deadline date is printed; admission application deadlines are set by each U of T graduate unit and can be viewed on the units' websites (line 28).",
+     "subject": "round:winter-nomination",
+     "readings": []
+    },
+    {
+     "kind": "stage",
+     "state": "stated",
+     "value": "admission",
+     "reason": null,
+     "subject": "round:winter-nomination",
+     "readings": [
+      {
+       "value": "admission",
+       "excerpt": "Nominations are made by graduate units in the Winter session based on admission applications that are completed and submitted by or before the graduate units’ admission application deadline. Admission application deadlines are set by U of T’s individual graduate units and can be viewed on the graduate units’ websites.",
+       "evidence_id": "ev-8",
+       "snapshot_id": "www-sgs-utoronto-ca-awards-connaught-doctoral-scholarships-b5780477"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Must be a new incoming doctoral student.",
+     "reason": null,
+     "subject": "rule:new-incoming-doctoral",
+     "readings": [
+      {
+       "value": "Must be a new incoming doctoral student.",
+       "excerpt": "Be new incoming doctoral students;",
+       "evidence_id": "ev-11",
+       "snapshot_id": "www-sgs-utoronto-ca-awards-connaught-doctoral-scholarships-b5780477"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Must not be currently registered in a degree program at the University of Toronto at the undergraduate or graduate level.",
+     "reason": null,
+     "subject": "rule:not-currently-registered",
+     "readings": [
+      {
+       "value": "Must not be currently registered in a degree program at the University of Toronto at the undergraduate or graduate level.",
+       "excerpt": "Not be currently registered in a degree program at the University of Toronto at the undergraduate or graduate level;",
+       "evidence_id": "ev-12",
+       "snapshot_id": "www-sgs-utoronto-ca-awards-connaught-doctoral-scholarships-b5780477"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Must have been or will be offered admission to a full-time doctoral program with a funding commitment beginning September of the upcoming academic year.",
+     "reason": null,
+     "subject": "rule:admission-offer-full-time-doctoral",
+     "readings": [
+      {
+       "value": "Must have been or will be offered admission to a full-time doctoral program with a funding commitment beginning September of the upcoming academic year.",
+       "excerpt": "Have been or will be offered admission to a full-time doctoral program+ with a funding commitment beginning September of the upcoming academic year​; and",
+       "evidence_id": "ev-13",
+       "snapshot_id": "www-sgs-utoronto-ca-awards-connaught-doctoral-scholarships-b5780477"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Must have achieved an A- average in each of the last two years of full-time study.",
+     "reason": null,
+     "subject": "rule:a-minus-average",
+     "readings": [
+      {
+       "value": "Must have achieved an A- average in each of the last two years of full-time study.",
+       "excerpt": "Have achieved an A- average in each of the last two years of full-time study.​",
+       "evidence_id": "ev-14",
+       "snapshot_id": "www-sgs-utoronto-ca-awards-connaught-doctoral-scholarships-b5780477"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "International nominees who transition to permanent residency during their Connaught Scholarships funding continue to be eligible for the balance of their renewable scholarship.",
+     "reason": null,
+     "subject": "rule:pr-transition-continues",
+     "readings": [
+      {
+       "value": "International nominees who transition to permanent residency during their Connaught Scholarships funding continue to be eligible for the balance of their renewable scholarship.",
+       "excerpt": "* Successful international nominees who transition to permanent residency during their Connaught Scholarships funding will continue to be eligible for the balance of their renewable scholarship.",
+       "evidence_id": "ev-15",
+       "snapshot_id": "www-sgs-utoronto-ca-awards-connaught-doctoral-scholarships-b5780477"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "In graduate units that do not admit applicants directly to the doctoral program (requiring them to first register as master's students and then transfer to the doctoral program without obtaining the master's degree), candidates may be considered only if the unit submits a request; if granted, the student must transfer to the doctoral program within the program's standard reclassification time period (maximum 24 months).",
+     "reason": null,
+     "subject": "rule:master-s-transfer-units",
+     "readings": [
+      {
+       "value": "In graduate units that do not admit applicants directly to the doctoral program (requiring them to first register as master's students and then transfer to the doctoral program without obtaining the master's degree), candidates may be considered only if the unit submits a request; if granted, the student must transfer to the doctoral program within the program's standard reclassification time period (maximum 24 months).",
+       "excerpt": "+ Units who do not admit successful applicants directly to the doctoral program (or doctoral direct entry) and require the applicants to first register as master’s students and then subsequently transfer to the doctoral (without obtaining the master’s degree), may submit a request for these candidates to be considered eligible for this competition. If granted, the students must transfer to the graduate units’ doctoral program within the program’s standard reclassification time period (max. 24 months).",
+       "evidence_id": "ev-16",
+       "snapshot_id": "www-sgs-utoronto-ca-awards-connaught-doctoral-scholarships-b5780477"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Open to both domestic and international students (Required Legal Status: Domestic / International).",
+     "reason": null,
+     "subject": "rule:domestic-international",
+     "readings": [
+      {
+       "value": "Open to both domestic and international students (Required Legal Status: Domestic / International).",
+       "excerpt": "Required Legal Status: Domestic / International",
+       "evidence_id": "ev-17",
+       "snapshot_id": "www-sgs-utoronto-ca-awards-connaught-doctoral-scholarships-b5780477"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "The Connaught does not support the attainment of a master's degree.",
+     "reason": null,
+     "subject": "rule:no-masters-support",
+     "readings": [
+      {
+       "value": "The Connaught does not support the attainment of a master's degree.",
+       "excerpt": "*Recipients in units who do not admit successful applicants directly to the doctoral program (or doctoral direct entry) and require them to first register as master’s students and then subsequently transfer to the doctoral (without obtaining the master’s degree) must do so within the program’s standard reclassification time period (max. 24 months ). Such master’s students with international status will be charged the equivalent of the program’s domestic rate tuition prior to reclassifying, after which time the student will be registered as a doctoral student and receive the normal doctoral funding package for international students. If a program transfer / reclassification does not occur within the program’s standard reclassification time period, the terms and conditions listed below will apply and the appropriate master’s tuition will be assessed for the program. The Connaught does not support the attainment of a master’s degree.",
+       "evidence_id": "ev-18",
+       "snapshot_id": "www-sgs-utoronto-ca-awards-connaught-doctoral-scholarships-b5780477"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Award holders must register and remain registered as a full-time graduate student at the University of Toronto; repayment of the award in part or full is required if the student is in full-time attendance fewer than 14 weeks in any session.",
+     "reason": null,
+     "subject": "rule:remain-registered-full-time",
+     "readings": [
+      {
+       "value": "Award holders must register and remain registered as a full-time graduate student at the University of Toronto; repayment of the award in part or full is required if the student is in full-time attendance fewer than 14 weeks in any session.",
+       "excerpt": "Register and remain registered as a full-time graduate student at the University of Toronto (U of T). Repayment of the award in part or full will be required if the student is in full-time attendance fewer than 14 weeks in any session; and",
+       "evidence_id": "ev-19",
+       "snapshot_id": "www-sgs-utoronto-ca-awards-connaught-doctoral-scholarships-b5780477"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Award holders must maintain an A- average and be making satisfactory progress toward the completion of their degree, as determined by their graduate unit.",
+     "reason": null,
+     "subject": "rule:maintain-a-minus-progress",
+     "readings": [
+      {
+       "value": "Award holders must maintain an A- average and be making satisfactory progress toward the completion of their degree, as determined by their graduate unit.",
+       "excerpt": "Maintain an A- average, and be making satisfactory progress toward the completion of their degree (as determined by their graduate unit).",
+       "evidence_id": "ev-20",
+       "snapshot_id": "www-sgs-utoronto-ca-awards-connaught-doctoral-scholarships-b5780477"
+      }
+     ]
+    }
+   ]
+  },
+  "checks": [
+   {
+    "fact": "record.summary",
+    "claim": "summary for record",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "The Connaught Doctoral Scholarships is a cost-sharing initiative designed to assist graduate units in recruiting and supporting top doctoral students by providing a top-up scholarship to each recipient, which will be paid in addition to the program’s normal funding package provided by the graduate unit.\nValue & Duration\nThe scholarship is provided as a $10,000 top-up, in addition to the program’s normal funding package (base amount + tuition and fees), to a combined total of no less than $50,000 annually, effective of Fall 2025;\nNew: Commencing with the 2027-28 cohort for doctoral students:\nThe program is being expanded to include new incoming domestic doctoral students, in addition to new incoming international doctoral students.",
+    "applies_to": {
+     "note": "The source describes a cost-sharing initiative that helps graduate units recruit and support top doctoral students by providing a top-up scholarship in addition to the program's normal funding package. The top-up is $10,000, and the combined total is no less than $50,000 annually, effective Fall 2025. Commencing with the 2027-28 cohort, the program is expanded to include new incoming domestic doct",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Connaught Doctoral Scholarships",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-1",
+    "snapshot_id": "www-sgs-utoronto-ca-awards-connaught-doctoral-scholarships-b5780477"
+   },
+   {
+    "fact": "programme:doctoral-study.programme",
+    "claim": "programme for programme:doctoral-study",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Level of Study: Doctoral",
+    "applies_to": {
+     "note": "The award page states that the level of study is Doctoral, and it is a University of Toronto award in Canada.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Connaught Doctoral Scholarships",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-2",
+    "snapshot_id": "www-sgs-utoronto-ca-awards-connaught-doctoral-scholarships-b5780477"
+   },
+   {
+    "fact": "component:top-up-scholarship.description",
+    "claim": "description for component:top-up-scholarship",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Value & Duration: $10,000 top-up (renewable for a total of 4-5 years*)",
+    "applies_to": {
+     "note": "The value and duration are a $10,000 top-up, renewable for a total of 4-5 years, with the fifth year available for programs that have a five-year funding commitment.",
+     "rounds": [],
+     "rate_year": "2025",
+     "scholarship": "Connaught Doctoral Scholarships",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-3",
+    "snapshot_id": "www-sgs-utoronto-ca-awards-connaught-doctoral-scholarships-b5780477"
+   },
+   {
+    "fact": "component:top-up-scholarship.conditions",
+    "claim": "conditions for component:top-up-scholarship",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "The Graduate Awards Office at the School of Graduate Studies (SGS) will distribute the top-up portion of the Connaught Doctoral Scholarships in two equal instalments, each of $5,000.\nOnce registered for the fall session, recipients can expect their first instalment within the first few weeks of September.\nThe second instalment will be issued within the first few weeks of the winter session and automatically applied to tuition and/or any outstanding balance on the student’s invoice. Any remaining funds will be refunded to the student.",
+    "applies_to": {
+     "note": "The Graduate Awards Office at the School of Graduate Studies distributes the top-up in two equal $5,000 instalments. After registration for the fall session, recipients can expect the first within the first few weeks of September. The second is issued within the first few weeks of the winter session and automatically applied to tuition and/or any outstanding invoice balance, with any remainder ref",
+     "rounds": [],
+     "rate_year": "2025",
+     "scholarship": "Connaught Doctoral Scholarships",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-4",
+    "snapshot_id": "www-sgs-utoronto-ca-awards-connaught-doctoral-scholarships-b5780477"
+   },
+   {
+    "fact": "component:top-up-scholarship.amount",
+    "claim": "amount for component:top-up-scholarship",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "The scholarship is provided as a $10,000 top-up, in addition to the program’s normal funding package (base amount + tuition and fees), to a combined total of no less than $50,000 annually, effective of Fall 2025;",
+    "applies_to": {
+     "note": "The scholarship is provided as a $10,000 top-up.",
+     "rounds": [],
+     "rate_year": "2025",
+     "scholarship": "Connaught Doctoral Scholarships",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-5",
+    "snapshot_id": "www-sgs-utoronto-ca-awards-connaught-doctoral-scholarships-b5780477"
+   },
+   {
+    "fact": "component:top-up-scholarship.funding_relationship",
+    "claim": "funding relationship for component:top-up-scholarship",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "The scholarship is provided as a $10,000 top-up, in addition to the program’s normal funding package (base amount + tuition and fees), to a combined total of no less than $50,000 annually, effective of Fall 2025;",
+    "applies_to": {
+     "note": "The source calls the benefit a scholarship provided as a top-up, in addition to the program's normal funding package.",
+     "rounds": [],
+     "rate_year": "2025",
+     "scholarship": "Connaught Doctoral Scholarships",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-5",
+    "snapshot_id": "www-sgs-utoronto-ca-awards-connaught-doctoral-scholarships-b5780477"
+   },
+   {
+    "fact": "component:top-up-scholarship.rate_year",
+    "claim": "rate year for component:top-up-scholarship",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "The scholarship is provided as a $10,000 top-up, in addition to the program’s normal funding package (base amount + tuition and fees), to a combined total of no less than $50,000 annually, effective of Fall 2025;",
+    "applies_to": {
+     "note": "The scholarship's $10,000 top-up and the combined total of no less than $50,000 annually are stated as effective Fall 2025.",
+     "rounds": [],
+     "rate_year": "2025",
+     "scholarship": "Connaught Doctoral Scholarships",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-5",
+    "snapshot_id": "www-sgs-utoronto-ca-awards-connaught-doctoral-scholarships-b5780477"
+   },
+   {
+    "fact": "component:residence-guarantee.description",
+    "claim": "description for component:residence-guarantee",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Connaught Doctoral Scholarships offers made before May 1, 2027 receive a guarantee of residence accommodation for the 2027-28 academic year at Graduate House on St. George Campus. These residence spots are given in addition to any Graduate House allocations graduate units normally receive; and",
+    "applies_to": {
+     "note": "Connaught Doctoral Scholarships offers made before May 1, 2027 receive a guarantee of residence accommodation for the 2027-28 academic year at Graduate House on the St. George Campus. These spots are in addition to any Graduate House allocations graduate units normally receive.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Connaught Doctoral Scholarships",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-6",
+    "snapshot_id": "www-sgs-utoronto-ca-awards-connaught-doctoral-scholarships-b5780477"
+   },
+   {
+    "fact": "component:residence-guarantee.conditions",
+    "claim": "conditions for component:residence-guarantee",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Connaught Doctoral Scholarships offers made before May 1, 2027 receive a guarantee of residence accommodation for the 2027-28 academic year at Graduate House on St. George Campus. These residence spots are given in addition to any Graduate House allocations graduate units normally receive; and",
+    "applies_to": {
+     "note": "The residence guarantee applies to offers made before May 1, 2027, and the residence spots are additional to the Graduate House allocations graduate units normally receive.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Connaught Doctoral Scholarships",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-6",
+    "snapshot_id": "www-sgs-utoronto-ca-awards-connaught-doctoral-scholarships-b5780477"
+   },
+   {
+    "fact": "component:uhip-coverage.description",
+    "claim": "description for component:uhip-coverage",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "The cost of UHIP (University Health Insurance Plan) coverage is in addition to the cost of tuition and incidental fees and should be factored into the program’s funding for international Connaught Doctoral Scholars;",
+    "applies_to": {
+     "note": "The source says the cost of UHIP coverage is in addition to tuition and incidental fees and should be factored into the program's funding for international Connaught Doctoral Scholars.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Connaught Doctoral Scholarships",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-7",
+    "snapshot_id": "www-sgs-utoronto-ca-awards-connaught-doctoral-scholarships-b5780477"
+   },
+   {
+    "fact": "round:winter-nomination.label",
+    "claim": "label for round:winter-nomination",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Nominations are made by graduate units in the Winter session based on admission applications that are completed and submitted by or before the graduate units’ admission application deadline. Admission application deadlines are set by U of T’s individual graduate units and can be viewed on the graduate units’ websites.",
+    "applies_to": {
+     "note": "The source states that graduate units make nominations in the Winter session based on admission applications submitted by their admission application deadlines.",
+     "rounds": [
+      "winter-nomination"
+     ],
+     "rate_year": null,
+     "scholarship": "Connaught Doctoral Scholarships",
+     "degree_level": null,
+     "application_route": "Applicants interested in being considered for the Connaught Doctoral Scholarships are encouraged to contact their prospective graduate unit when applying for admission to the University of Toronto.",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-8",
+    "snapshot_id": "www-sgs-utoronto-ca-awards-connaught-doctoral-scholarships-b5780477"
+   },
+   {
+    "fact": "round:winter-nomination.intake",
+    "claim": "intake for round:winter-nomination",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Application Dates: Winter",
+    "applies_to": {
+     "note": "The award page lists Application Dates: Winter.",
+     "rounds": [
+      "winter-nomination"
+     ],
+     "rate_year": null,
+     "scholarship": "Connaught Doctoral Scholarships",
+     "degree_level": null,
+     "application_route": "Applicants interested in being considered for the Connaught Doctoral Scholarships are encouraged to contact their prospective graduate unit when applying for admission to the University of Toronto.",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-9",
+    "snapshot_id": "www-sgs-utoronto-ca-awards-connaught-doctoral-scholarships-b5780477"
+   },
+   {
+    "fact": "round:winter-nomination.application_route",
+    "claim": "application route for round:winter-nomination",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Applicants interested in being considered for the Connaught Doctoral Scholarships are encouraged to contact their prospective graduate unit when applying for admission to the University of Toronto. ​",
+    "applies_to": {
+     "note": "Applicants interested in being considered are encouraged to contact their prospective graduate unit when applying for admission to the University of Toronto.",
+     "rounds": [
+      "winter-nomination"
+     ],
+     "rate_year": null,
+     "scholarship": "Connaught Doctoral Scholarships",
+     "degree_level": null,
+     "application_route": "Applicants interested in being considered for the Connaught Doctoral Scholarships are encouraged to contact their prospective graduate unit when applying for admission to the University of Toronto.",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-10",
+    "snapshot_id": "www-sgs-utoronto-ca-awards-connaught-doctoral-scholarships-b5780477"
+   },
+   {
+    "fact": "round:winter-nomination.stage",
+    "claim": "stage for round:winter-nomination",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Nominations are made by graduate units in the Winter session based on admission applications that are completed and submitted by or before the graduate units’ admission application deadline. Admission application deadlines are set by U of T’s individual graduate units and can be viewed on the graduate units’ websites.",
+    "applies_to": {
+     "note": "Nominations are based on admission applications completed and submitted by the graduate unit's admission application deadline; admission deadlines are set by individual graduate units.",
+     "rounds": [
+      "winter-nomination"
+     ],
+     "rate_year": null,
+     "scholarship": "Connaught Doctoral Scholarships",
+     "degree_level": null,
+     "application_route": "Applicants interested in being considered for the Connaught Doctoral Scholarships are encouraged to contact their prospective graduate unit when applying for admission to the University of Toronto.",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-8",
+    "snapshot_id": "www-sgs-utoronto-ca-awards-connaught-doctoral-scholarships-b5780477"
+   },
+   {
+    "fact": "rule:new-incoming-doctoral.eligibility_restriction",
+    "claim": "eligibility restriction for rule:new-incoming-doctoral",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Be new incoming doctoral students;",
+    "applies_to": {
+     "note": "Nominees must be new incoming doctoral students.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Connaught Doctoral Scholarships",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-11",
+    "snapshot_id": "www-sgs-utoronto-ca-awards-connaught-doctoral-scholarships-b5780477"
+   },
+   {
+    "fact": "rule:not-currently-registered.eligibility_restriction",
+    "claim": "eligibility restriction for rule:not-currently-registered",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Not be currently registered in a degree program at the University of Toronto at the undergraduate or graduate level;",
+    "applies_to": {
+     "note": "Nominees must not be currently registered in a degree program at the University of Toronto at the undergraduate or graduate level.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Connaught Doctoral Scholarships",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-12",
+    "snapshot_id": "www-sgs-utoronto-ca-awards-connaught-doctoral-scholarships-b5780477"
+   },
+   {
+    "fact": "rule:admission-offer-full-time-doctoral.eligibility_restriction",
+    "claim": "eligibility restriction for rule:admission-offer-full-time-doctoral",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Have been or will be offered admission to a full-time doctoral program+ with a funding commitment beginning September of the upcoming academic year​; and",
+    "applies_to": {
+     "note": "Nominees must have been or will be offered admission to a full-time doctoral program with a funding commitment beginning September of the upcoming academic year.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Connaught Doctoral Scholarships",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-13",
+    "snapshot_id": "www-sgs-utoronto-ca-awards-connaught-doctoral-scholarships-b5780477"
+   },
+   {
+    "fact": "rule:a-minus-average.eligibility_restriction",
+    "claim": "eligibility restriction for rule:a-minus-average",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Have achieved an A- average in each of the last two years of full-time study.​",
+    "applies_to": {
+     "note": "Nominees must have achieved an A- average in each of the last two years of full-time study.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Connaught Doctoral Scholarships",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-14",
+    "snapshot_id": "www-sgs-utoronto-ca-awards-connaught-doctoral-scholarships-b5780477"
+   },
+   {
+    "fact": "rule:pr-transition-continues.eligibility_restriction",
+    "claim": "eligibility restriction for rule:pr-transition-continues",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "* Successful international nominees who transition to permanent residency during their Connaught Scholarships funding will continue to be eligible for the balance of their renewable scholarship.",
+    "applies_to": {
+     "note": "Successful international nominees who transition to permanent residency during their Connaught Scholarships funding will continue to be eligible for the balance of their renewable scholarship.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Connaught Doctoral Scholarships",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-15",
+    "snapshot_id": "www-sgs-utoronto-ca-awards-connaught-doctoral-scholarships-b5780477"
+   },
+   {
+    "fact": "rule:master-s-transfer-units.eligibility_restriction",
+    "claim": "eligibility restriction for rule:master-s-transfer-units",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "+ Units who do not admit successful applicants directly to the doctoral program (or doctoral direct entry) and require the applicants to first register as master’s students and then subsequently transfer to the doctoral (without obtaining the master’s degree), may submit a request for these candidates to be considered eligible for this competition. If granted, the students must transfer to the graduate units’ doctoral program within the program’s standard reclassification time period (max. 24 months).",
+    "applies_to": {
+     "note": "Units that do not admit successful applicants directly to the doctoral program may request that such candidates be considered eligible. If granted, the students must transfer to the doctoral program within the program's standard reclassification period, a maximum of 24 months.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Connaught Doctoral Scholarships",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-16",
+    "snapshot_id": "www-sgs-utoronto-ca-awards-connaught-doctoral-scholarships-b5780477"
+   },
+   {
+    "fact": "rule:domestic-international.eligibility_restriction",
+    "claim": "eligibility restriction for rule:domestic-international",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Required Legal Status: Domestic / International",
+    "applies_to": {
+     "note": "The award's required legal status is Domestic / International.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Connaught Doctoral Scholarships",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-17",
+    "snapshot_id": "www-sgs-utoronto-ca-awards-connaught-doctoral-scholarships-b5780477"
+   },
+   {
+    "fact": "rule:no-masters-support.eligibility_restriction",
+    "claim": "eligibility restriction for rule:no-masters-support",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "*Recipients in units who do not admit successful applicants directly to the doctoral program (or doctoral direct entry) and require them to first register as master’s students and then subsequently transfer to the doctoral (without obtaining the master’s degree) must do so within the program’s standard reclassification time period (max. 24 months ). Such master’s students with international status will be charged the equivalent of the program’s domestic rate tuition prior to reclassifying, after which time the student will be registered as a doctoral student and receive the normal doctoral funding package for international students. If a program transfer / reclassification does not occur within the program’s standard reclassification time period, the terms and conditions listed below will apply and the appropriate master’s tuition will be assessed for the program. The Connaught does not support the attainment of a master’s degree.",
+    "applies_to": {
+     "note": "The source states that the Connaught does not support the attainment of a master's degree.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Connaught Doctoral Scholarships",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-18",
+    "snapshot_id": "www-sgs-utoronto-ca-awards-connaught-doctoral-scholarships-b5780477"
+   },
+   {
+    "fact": "rule:remain-registered-full-time.eligibility_restriction",
+    "claim": "eligibility restriction for rule:remain-registered-full-time",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Register and remain registered as a full-time graduate student at the University of Toronto (U of T). Repayment of the award in part or full will be required if the student is in full-time attendance fewer than 14 weeks in any session; and",
+    "applies_to": {
+     "note": "Award holders must register and remain registered as full-time graduate students at the University of Toronto. Repayment of the award in part or full is required if the student is in full-time attendance for fewer than 14 weeks in any session.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Connaught Doctoral Scholarships",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-19",
+    "snapshot_id": "www-sgs-utoronto-ca-awards-connaught-doctoral-scholarships-b5780477"
+   },
+   {
+    "fact": "rule:maintain-a-minus-progress.eligibility_restriction",
+    "claim": "eligibility restriction for rule:maintain-a-minus-progress",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Maintain an A- average, and be making satisfactory progress toward the completion of their degree (as determined by their graduate unit).",
+    "applies_to": {
+     "note": "Award holders must maintain an A- average and be making satisfactory progress toward degree completion, as determined by their graduate unit.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Connaught Doctoral Scholarships",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-20",
+    "snapshot_id": "www-sgs-utoronto-ca-awards-connaught-doctoral-scholarships-b5780477"
+   }
+  ],
+  "omissions": [
+   {
+    "fact": "component:top-up-scholarship.period",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:top-up-scholarship.coverage",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:top-up-scholarship.currency",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:residence-guarantee.period",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:residence-guarantee.coverage",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:residence-guarantee.amount",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:residence-guarantee.currency",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:residence-guarantee.funding_relationship",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:residence-guarantee.rate_year",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:uhip-coverage.conditions",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:uhip-coverage.period",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:uhip-coverage.coverage",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:uhip-coverage.amount",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:uhip-coverage.currency",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:uhip-coverage.funding_relationship",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:uhip-coverage.rate_year",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "round:winter-nomination.deadline",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   }
+  ],
+  "checked_at": "2026-12-23T05:17:42.601795Z",
+  "facts_hash": "a2b913c37fda47f99d2c36378625e85085493f1f5c5c84c3b0349747a616cf21",
+  "content_hash": "e3991d67aec79b309da80f6c79dc1f3c02b476a62e8b0b022c0374fae1abb836",
+  "opportunity_id": "utoronto-connaught-doctoral",
+  "policy_version": "s01.publication.6",
+  "snapshot_hashes": {
+   "www-sgs-utoronto-ca-awards-connaught-doctoral-scholarships-b5780477": "ef4f22a3287ac19d70ae31ad29539c58bd9b759af6c22fbe6e0dda39e52df8d0"
+  }
+ },
+ "snapshots": [
+  {
+   "id": "www-sgs-utoronto-ca-awards-connaught-doctoral-scholarships-b5780477",
+   "url": "https://www.sgs.utoronto.ca/awards/connaught-doctoral-scholarships/",
+   "body": "Connaught Doctoral Scholarships\nAward Overview\nAward Category: Admission Awards, Doctoral Awards, International Awards\nApplication Dates: Winter\nValue & Duration: $10,000 top-up (renewable for a total of 4-5 years*)\nLevel of Study: Doctoral\nRequired Legal Status: Domestic / International\nResults: Early March of each year to graduate units\nPurpose\nThe Connaught Doctoral Scholarships is a cost-sharing initiative designed to assist graduate units in recruiting and supporting top doctoral students by providing a top-up scholarship to each recipient, which will be paid in addition to the program’s normal funding package provided by the graduate unit.\nValue & Duration\nThe scholarship is provided as a $10,000 top-up, in addition to the program’s normal funding package (base amount + tuition and fees), to a combined total of no less than $50,000 annually, effective of Fall 2025;\nNew: Commencing with the 2027-28 cohort for doctoral students:\nThe program is being expanded to include new incoming domestic doctoral students, in addition to new incoming international doctoral students.\nFor the 2027-28 and 2028-29 incoming cohorts, as a pilot, the program will include a $10,000 contribution to the graduate unit, which may allocate the funds as appropriate, to help offset the graduate unit’s funding commitment for the first two years of the award. This two-year contribution is designed to temporarily offset some base funding package costs, with the hope that by their third year, students will have been successful in obtaining external award support (e.g., CGRS-D) for their studies.\nThe graduate unit is responsible for providing recipients with the program’s normal level of funding, which may consist of various internal and external funding sources, including awards, such as a CGRS-D, OGS, University of Toronto Fellowship (UTF), on-campus employment (e.g., teaching assistantships), and/or research assistantships;\nThe cost of UHIP (University Health Insurance Plan) coverage is in addition to the cost of tuition and incidental fees and should be factored into the program’s funding for international Connaught Doctoral Scholars;\nConnaught Doctoral Scholarships offers made before May 1, 2027 receive a guarantee of residence accommodation for the 2027-28 academic year at Graduate House on St. George Campus. These residence spots are given in addition to any Graduate House allocations graduate units normally receive; and\nThe Connaught is renewable on an annual basis in accordance with the program’s normal period of funding (e.g., for a total of 4-5 years*, up to a maximum of 5 years) provided the student remains eligible, in good academic standing, and meets the terms and conditions of the award. *A 5th year is available for programs that have a 5-year funding commitment.\nEligibility\nNominees must:\nBe new incoming doctoral students;\nNot be currently registered in a degree program at the University of Toronto at the undergraduate or graduate level;\nHave been or will be offered admission to a full-time doctoral program+ with a funding commitment beginning September of the upcoming academic year​; and\nHave achieved an A- average in each of the last two years of full-time study.​\n* Successful international nominees who transition to permanent residency during their Connaught Scholarships funding will continue to be eligible for the balance of their renewable scholarship.\n+ Units who do not admit successful applicants directly to the doctoral program (or doctoral direct entry) and require the applicants to first register as master’s students and then subsequently transfer to the doctoral (without obtaining the master’s degree), may submit a request for these candidates to be considered eligible for this competition. If granted, the students must transfer to the graduate units’ doctoral program within the program’s standard reclassification time period (max. 24 months).\nApplication Process\nNominations are made by graduate units in the Winter session based on admission applications that are completed and submitted by or before the graduate units’ admission application deadline. Admission application deadlines are set by U of T’s individual graduate units and can be viewed on the graduate units’ websites.\nApplicants interested in being considered for the Connaught Doctoral Scholarships are encouraged to contact their prospective graduate unit when applying for admission to the University of Toronto. ​\nAward Holder Information\nTerms and Conditions:\nWhen accepting the award, recipients must:\nNot be currently registered in a degree program at the University of Toronto at the undergraduate or graduate level; and\nHave accepted or in process of accepting the admission offer from the nominating unit to pursue a full-time doctoral program* with a funding commitment at the University of Toronto.\n*Recipients in units who do not admit successful applicants directly to the doctoral program (or doctoral direct entry) and require them to first register as master’s students and then subsequently transfer to the doctoral (without obtaining the master’s degree) must do so within the program’s standard reclassification time period (max. 24 months ). Such master’s students with international status will be charged the equivalent of the program’s domestic rate tuition prior to reclassifying, after which time the student will be registered as a doctoral student and receive the normal doctoral funding package for international students. If a program transfer / reclassification does not occur within the program’s standard reclassification time period, the terms and conditions listed below will apply and the appropriate master’s tuition will be assessed for the program. The Connaught does not support the attainment of a master’s degree.\nAfter accepting the award and throughout the duration of the Connaught, failure to meet any of the below terms and conditions will result in: 1) forfeiture of the award and any future instalments; and 2) cancellation of the scholarship and ineligibility for renewal the following academic year.\nEach Award Holder must:\nRecipients transitioning to permanent residency will continue to be eligible for the balance of their renewable scholarship;\nRegister and remain registered as a full-time graduate student at the University of Toronto (U of T). Repayment of the award in part or full will be required if the student is in full-time attendance fewer than 14 weeks in any session; and\nMaintain an A- average, and be making satisfactory progress toward the completion of their degree (as determined by their graduate unit).\nAcceptance or Decline of Award:\nAward payments must be initiated by completing an SGS Award Payment Activation form (PAF) through the SGS Forms Tool. For detailed instructions, please review the SGS Award Payment Activation Instructions.\nTo decline an award, respond to the award offer email stating your intent to decline and the reason for the decline.\nDeferment of Start Date:\nBefore activating the payment of award, the start date may be deferred due to medical, parental, study permit/visa delay, or relevant work experience reasons and with graduate unit approval and documentation. The award value and duration will not be affected by the deferment. An award can be deferred for a period of up to 3 sessions (12 months) starting from September of the awarding year.\nFor example, a Connaught Doctoral Scholarships received for the program year 2027-28 with a September 2027 start date, could be deferred to September 2028.\nPayment:\nThe Graduate Awards Office at the School of Graduate Studies (SGS) will distribute the top-up portion of the Connaught Doctoral Scholarships in two equal instalments, each of $5,000.\nOnce registered for the fall session, recipients can expect their first instalment within the first few weeks of September.\nThe second instalment will be issued within the first few weeks of the winter session and automatically applied to tuition and/or any outstanding balance on the student’s invoice. Any remaining funds will be refunded to the student.\nAward payments are processed through ACORN. The method of distribution (direct deposit or a mailed cheque) depends on the information students enter into their ACORN accounts.\nUpon registration (and arriving in Canada for international students), we strongly recommend that students set up direct deposit by logging into ACORN and adding their Canadian banking information. Direct deposit will ensure that payment(s) are issued quickly. Cheques issued to international addresses are not mailed and instead are held by the University Registrar’s Office. The How to Activate & Maintain Your Award section of SGS’ website contains more details on this process.\nRecipients may submit a request to register without payment (fee deferral) which can be done through ACORN or by submitting a Request to Register without Payment Form to the graduate unit before the submission deadline.\nPlease note that Research/Teaching Assistantship payments are processed through HRIS (U of T’s Human Resources Information System) and cannot be viewed through ACORN.\nGraduate units will distribute the program’s normal level of funding according to their normal practice as outlined in the student’s funding letter; questions about the funding package or registration process should be directed to the student’s Graduate Administrator or Registrar.\nInterruption of Award:\nAn award may be interrupted after it has been activated and held for a minimum one session, if the award holder is taking a leave of absence and the following conditions are met:\nLeave of absences must be approved by the graduate unit before notifying the GAO\na copy of the completed SGS Leave of Absence form must be provided to the GAO including any supporting documentation\nthe end date of the award will be extended by the duration of the leave\nInterruption requests will be considered only for the reasons outlined below for a period of up to 3 sessions (12 months):\nParental or family-related responsibilities: An interruption can be requested should the award holder be required to take a leave of absence due to parental leave or family care responsibilities including child care and primary-care giver responsibilities. Documentation required\nMedical: An interruption can be requested if an award holder is experiencing medical issues and must take a leave of absence. Documentation required, e.g., note from a doctor or health care professional\nRelevant Work Experience: An interruption can be requested to gain relevant work experience through full-time employment or internship. Documentation required, e.g., letter from employer\nNote: Should a deferment or interruption need to be extended, it may be approved one session at a time with the graduate unit’s approval of the extension.\nReinstatement of award:\nOne month prior to returning from a leave of absence, it is the award holder’s responsibility to inform the GAO in order to re-instate any remaining terms. If award holders do not inform the GAO of their return, they may experience a delay in receiving the instalment for their first session upon their return.\nContacts & Resources\nApplicants should contact their proposed graduate unit regarding internal nomination processes.\nU of T Administrative inquiries about this competition are to be sent to:\nDebbie Chau, Graduate Awards Officer\nGraduate Awards Office\nSchool of Graduate Studies\nSGS Help Center",
+   "response_status": 200,
+   "retrieved_at": "2026-12-23T04:21:39Z",
+   "parser_version": "html-text/3"
+  }
+ ]
+}

@@ -1,0 +1,1922 @@
+{
+ "record": {
+  "id": "cgsd-doctoral",
+  "links": {
+   "portal_url": "https://nserc-crsng.canada.ca/en/funding-opportunity/canada-graduate-research-scholarship-doctoral-program",
+   "summary_url": "https://nserc-crsng.canada.ca/en/funding-opportunity/canada-graduate-research-scholarship-doctoral-program",
+   "requirements_url": "https://nserc-crsng.canada.ca/en/funding-opportunity/canada-graduate-research-scholarship-doctoral-program"
+  },
+  "funder": "Government of Canada – NSERC, CIHR and SSHRC",
+  "rounds": [
+   {
+    "id": "through-institution",
+    "label": "Institution deadline",
+    "route": "Through a Canadian institution",
+    "intake": null
+   },
+   {
+    "id": "direct-to-agency",
+    "label": "Agency deadline",
+    "route": "Directly to the agency",
+    "intake": null
+   }
+  ],
+  "summary": "The Canada Graduate Research Scholarship – Doctoral is for doctoral study and provides $40,000 per year for 36 months. Applications go through a Canadian institution or directly to the agency.",
+  "evidence": [
+   {
+    "id": "ev-1",
+    "url": "https://nserc-crsng.canada.ca/en/funding-opportunity/canada-graduate-research-scholarship-doctoral-program",
+    "passage": "Canada Graduate Research Scholarship – Doctoral program\nOverview\nOverview\nValue | $40,000 per year\nDuration | 36 months\nApplication deadline | Through a Canadian institution: Contact your institution (often significantly earlier than the agency’s deadline) Directly to the agency: October 17",
+    "retrieved_at": "2026-12-23T04:09:04Z"
+   },
+   {
+    "id": "ev-2",
+    "url": "https://nserc-crsng.canada.ca/en/funding-opportunity/canada-graduate-research-scholarship-doctoral-program",
+    "passage": "An eligible doctoral program must be predominantly research-oriented, leading to the completion of a thesis, major research project, dissertation, scholarly publication, performance, recital and/or exhibit that is merit-reviewed by a panel of experts at the institution as a requirement for completing the program.",
+    "retrieved_at": "2026-12-23T04:09:04Z"
+   },
+   {
+    "id": "ev-3",
+    "url": "https://nserc-crsng.canada.ca/en/funding-opportunity/canada-graduate-research-scholarship-doctoral-program",
+    "passage": "Value | $40,000 per year\nDuration | 36 months",
+    "retrieved_at": "2026-12-23T04:09:04Z"
+   },
+   {
+    "id": "ev-4",
+    "url": "https://nserc-crsng.canada.ca/en/funding-opportunity/canada-graduate-research-scholarship-doctoral-program",
+    "passage": "Duration | 36 months",
+    "retrieved_at": "2026-12-23T04:09:04Z"
+   },
+   {
+    "id": "ev-5",
+    "url": "https://nserc-crsng.canada.ca/en/funding-opportunity/canada-graduate-research-scholarship-doctoral-program",
+    "passage": "Value | $40,000 per year",
+    "retrieved_at": "2026-12-23T04:09:04Z"
+   },
+   {
+    "id": "ev-6",
+    "url": "https://nserc-crsng.canada.ca/en/funding-opportunity/canada-graduate-research-scholarship-doctoral-program",
+    "passage": "The Canada Graduate Research Scholarship – Doctoral (CGRS D) is a scholarship in the Canada Research Training Awards Suite (CRTAS) administered by the Canadian Institutes of Health Research (CIHR), the Natural Sciences and Engineering Research Council of Canada (NSERC) and the Social Sciences and Humanities Research Council (SSHRC). The CRTAS includes the following programs: the Canada Graduate Research Scholarship – Master’s (CGRS M), the CGRS D and the Canada Postdoctoral Research Award (CPRA). The CRTAS recognizes and empowers the next generation of highly qualified innovators, knowledge workers and creative thinkers. It supports outstanding graduate students and postdoctoral researchers in developing their research skills and provides the funding and flexibility needed to support their contributions to building world-class research capacity and to Canada’s prosperity and competitiveness.",
+    "retrieved_at": "2026-12-23T04:09:04Z"
+   },
+   {
+    "id": "ev-7",
+    "url": "https://nserc-crsng.canada.ca/en/funding-opportunity/canada-graduate-research-scholarship-doctoral-program",
+    "passage": "The Indigenous Scholars Awards and Supplements Pilot Initiative provides financial support to meritorious Indigenous students (First Nations, Inuit and Métis) whose nations or communities are located in Canada and who have applied to the CGRS D program through NSERC or SSHRC. To the limit of available funding, Indigenous students who are successful in the CGRS D competition will be offered the Indigenous Scholars Supplement valued at $5,000 for one year. Additional CGRS D awards and supplements may be offered to select meritorious applicants who have not been offered an award in this competition.",
+    "retrieved_at": "2026-12-23T04:09:04Z"
+   },
+   {
+    "id": "ev-8",
+    "url": "https://nserc-crsng.canada.ca/en/funding-opportunity/canada-graduate-research-scholarship-doctoral-program",
+    "passage": "The Indigenous Scholars Awards and Supplements Pilot Initiative provides financial support to meritorious Indigenous students (First Nations, Inuit and Métis) whose nations or communities are located in Canada and who have applied to the CGRS D program through NSERC or SSHRC. To the limit of available funding, Indigenous students who are successful in the CGRS D competition will be offered the Indigenous Scholars Supplement valued at $5,000 for one year. Additional CGRS D awards and supplements may be offered to select meritorious applicants who have not been offered an award in this competition.\nThe Tri-Agency Policy on Indigenous Citizenship and Membership Affirmation and the associated directive apply to these awards and supplements; successful applicants must provide documentation as outlined in the Policy and Directive.",
+    "retrieved_at": "2026-12-23T04:09:04Z"
+   },
+   {
+    "id": "ev-9",
+    "url": "https://nserc-crsng.canada.ca/en/funding-opportunity/canada-graduate-research-scholarship-doctoral-program",
+    "passage": "Institution deadline",
+    "retrieved_at": "2026-12-23T04:09:04Z"
+   },
+   {
+    "id": "ev-10",
+    "url": "https://nserc-crsng.canada.ca/en/funding-opportunity/canada-graduate-research-scholarship-doctoral-program",
+    "passage": "Application deadline | Through a Canadian institution: Contact your institution (often significantly earlier than the agency’s deadline) Directly to the agency: October 17",
+    "retrieved_at": "2026-12-23T04:09:04Z"
+   },
+   {
+    "id": "ev-11",
+    "url": "https://nserc-crsng.canada.ca/en/funding-opportunity/canada-graduate-research-scholarship-doctoral-program",
+    "passage": "Institution deadline\nIf you are applying through an institution, you must submit your application by the deadline set by the institution, which may be well in advance of the agency deadline.\nFor more information about institutional deadlines, contact your faculty of graduate studies (or its equivalent).",
+    "retrieved_at": "2026-12-23T04:09:04Z"
+   },
+   {
+    "id": "ev-12",
+    "url": "https://nserc-crsng.canada.ca/en/funding-opportunity/canada-graduate-research-scholarship-doctoral-program",
+    "passage": "Agency deadline",
+    "retrieved_at": "2026-12-23T04:09:04Z"
+   },
+   {
+    "id": "ev-13",
+    "url": "https://nserc-crsng.canada.ca/en/funding-opportunity/canada-graduate-research-scholarship-doctoral-program",
+    "passage": "If you are eligible to apply directly to one of the agencies, you must submit your application using the appropriate agency application portal before 8:00 pm (ET) on October 17. If the deadline falls on a weekend, applications can be submitted the following business day before 8:00 pm (ET).",
+    "retrieved_at": "2026-12-23T04:09:04Z"
+   },
+   {
+    "id": "ev-14",
+    "url": "https://nserc-crsng.canada.ca/en/funding-opportunity/canada-graduate-research-scholarship-doctoral-program",
+    "passage": "Applications must be complete and meet all the eligibility criteria to be considered.",
+    "retrieved_at": "2026-12-23T04:09:04Z"
+   },
+   {
+    "id": "ev-15",
+    "url": "https://nserc-crsng.canada.ca/en/funding-opportunity/canada-graduate-research-scholarship-doctoral-program",
+    "passage": "To be eligible to apply to the CGRS D program, you must have completed no more than 36 months of full-time equivalent study in the doctoral program, the PhD portion of the joint professional undergraduate/PhD program or the joint program for which you are requesting funding by December 31 of the calendar year of your application.",
+    "retrieved_at": "2026-12-23T04:09:04Z"
+   },
+   {
+    "id": "ev-16",
+    "url": "https://nserc-crsng.canada.ca/en/funding-opportunity/canada-graduate-research-scholarship-doctoral-program",
+    "passage": "all months of full-time study, including summer months, count toward the degree for which you are requesting funding",
+    "retrieved_at": "2026-12-23T04:09:04Z"
+   },
+   {
+    "id": "ev-17",
+    "url": "https://nserc-crsng.canada.ca/en/funding-opportunity/canada-graduate-research-scholarship-doctoral-program",
+    "passage": "two terms of part-time study count as one term of full-time study",
+    "retrieved_at": "2026-12-23T04:09:04Z"
+   },
+   {
+    "id": "ev-18",
+    "url": "https://nserc-crsng.canada.ca/en/funding-opportunity/canada-graduate-research-scholarship-doctoral-program",
+    "passage": "the agencies count all studies toward the doctoral degree for which funding is requested, whether or not they were completed in the same program or at the same institution",
+    "retrieved_at": "2026-12-23T04:09:04Z"
+   },
+   {
+    "id": "ev-19",
+    "url": "https://nserc-crsng.canada.ca/en/funding-opportunity/canada-graduate-research-scholarship-doctoral-program",
+    "passage": "Fast-track programs: If you were registered in a master’s program and subsequently transferred to a doctoral program (fast-track), the months of study completed are calculated starting from the date on which you transferred into the doctoral program.",
+    "retrieved_at": "2026-12-23T04:09:04Z"
+   },
+   {
+    "id": "ev-20",
+    "url": "https://nserc-crsng.canada.ca/en/funding-opportunity/canada-graduate-research-scholarship-doctoral-program",
+    "passage": "Joint programs: If you are registered in a joint program and will obtain a master’s degree as part of the program (for example, MA/PhD, MSc/PhD, MBA/PhD), the months of study are calculated starting from the date on which you officially registered in either portion of the joint program (including the master’s portion of the program).",
+    "retrieved_at": "2026-12-23T04:09:04Z"
+   },
+   {
+    "id": "ev-21",
+    "url": "https://nserc-crsng.canada.ca/en/funding-opportunity/canada-graduate-research-scholarship-doctoral-program",
+    "passage": "Joint professional undergraduate/PhD programs: If you are registered in a joint professional undergraduate/PhD program (such as MD/PhD, JD/PhD, DVM/PhD), only the months of study in the PhD portion will be counted.",
+    "retrieved_at": "2026-12-23T04:09:04Z"
+   },
+   {
+    "id": "ev-22",
+    "url": "https://nserc-crsng.canada.ca/en/funding-opportunity/canada-graduate-research-scholarship-doctoral-program",
+    "passage": "You can apply to only one CRTAS program per academic year through CIHR, NSERC or SSHRC. If you apply to more than one program, only the first eligible application submitted to the agencies will be retained.",
+    "retrieved_at": "2026-12-23T04:09:04Z"
+   },
+   {
+    "id": "ev-23",
+    "url": "https://nserc-crsng.canada.ca/en/funding-opportunity/canada-graduate-research-scholarship-doctoral-program",
+    "passage": "You can apply a maximum of three times to the CGRS D program.",
+    "retrieved_at": "2026-12-23T04:09:04Z"
+   },
+   {
+    "id": "ev-24",
+    "url": "https://nserc-crsng.canada.ca/en/funding-opportunity/canada-graduate-research-scholarship-doctoral-program",
+    "passage": "You cannot have already received a doctoral-level scholarship from CIHR, NSERC or SSHRC (including a Vanier Canada Graduate Scholarship).",
+    "retrieved_at": "2026-12-23T04:09:04Z"
+   },
+   {
+    "id": "ev-25",
+    "url": "https://nserc-crsng.canada.ca/en/funding-opportunity/canada-graduate-research-scholarship-doctoral-program",
+    "passage": "If you receive an award from CIHR or NSERC, you cannot hold a tenure or tenure-track appointment or be on leave from such an appointment concurrently with your CGRS D award.",
+    "retrieved_at": "2026-12-23T04:09:04Z"
+   },
+   {
+    "id": "ev-26",
+    "url": "https://nserc-crsng.canada.ca/en/funding-opportunity/canada-graduate-research-scholarship-doctoral-program",
+    "passage": "If you receive an award from SSHRC, you may hold this award while on an approved leave of absence from a tenure or tenure-track position to undertake your first doctoral degree. You should contact SSHRC as soon as possible to determine eligibility if you are uncertain.",
+    "retrieved_at": "2026-12-23T04:09:04Z"
+   },
+   {
+    "id": "ev-27",
+    "url": "https://nserc-crsng.canada.ca/en/funding-opportunity/canada-graduate-research-scholarship-doctoral-program",
+    "passage": "Joint programs with a professional degree (for example, MD/PhD, DVM/PhD, JD/PhD, MBA/PhD), as well as clinically oriented programs of study, including clinical psychology, are eligible if they have a significant autonomous research component as described above.",
+    "retrieved_at": "2026-12-23T04:09:04Z"
+   },
+   {
+    "id": "ev-28",
+    "url": "https://nserc-crsng.canada.ca/en/funding-opportunity/canada-graduate-research-scholarship-doctoral-program",
+    "passage": "If you are not a Canadian citizen, permanent resident of Canada or protected person under subsection 95(2) of the Immigration and Refugee Protection Act (Canada), you must be registered in your doctoral program of study at an eligible Canadian institution by the application deadline. Up to 15% of awards will be available to international applicants.",
+    "retrieved_at": "2026-12-23T04:09:04Z"
+   },
+   {
+    "id": "ev-29",
+    "url": "https://nserc-crsng.canada.ca/en/funding-opportunity/canada-graduate-research-scholarship-doctoral-program",
+    "passage": "You may propose to hold your CGRS D at any eligible Canadian or degree-granting institution outside of Canada (or eligible CIHR institution paid). To be eligible to hold your award at a degree-granting institution outside of Canada, you must both:\nbe a Canadian citizen, permanent resident of Canada or protected person under subsection 95(2) of the Immigration and Refugee Protection Act (Canada) as of the application deadline",
+    "retrieved_at": "2026-12-23T04:09:04Z"
+   },
+   {
+    "id": "ev-30",
+    "url": "https://nserc-crsng.canada.ca/en/funding-opportunity/canada-graduate-research-scholarship-doctoral-program",
+    "passage": "You may propose to hold your CGRS D at any eligible Canadian or degree-granting institution outside of Canada (or eligible CIHR institution paid). To be eligible to hold your award at a degree-granting institution outside of Canada, you must both:\nbe a Canadian citizen, permanent resident of Canada or protected person under subsection 95(2) of the Immigration and Refugee Protection Act (Canada) as of the application deadline\nhave completed at least one previous undergraduate or graduate degree at a Canadian institution",
+    "retrieved_at": "2026-12-23T04:09:04Z"
+   },
+   {
+    "id": "ev-31",
+    "url": "https://nserc-crsng.canada.ca/en/funding-opportunity/canada-graduate-research-scholarship-doctoral-program",
+    "passage": "You must apply either through a Canadian institution or directly to the appropriate agency, depending on your registration status on the application deadline date and/or your registration status during the calendar year of application. Where you intend to hold the award has no impact on the channel through which you must apply. If you fail to submit your application through the correct channel, your application will be rejected.",
+    "retrieved_at": "2026-12-23T04:09:04Z"
+   },
+   {
+    "id": "ev-32",
+    "url": "https://nserc-crsng.canada.ca/en/funding-opportunity/canada-graduate-research-scholarship-doctoral-program",
+    "passage": "As the application deadline approaches, the high volume of users accessing the online application systems may cause delays that prevent you from submitting your application on time. It is your responsibility to strictly follow the instructions for completing an application by the deadline. Late applications will not be accepted.",
+    "retrieved_at": "2026-12-23T04:09:04Z"
+   }
+  ],
+  "programmes": [
+   {
+    "id": "doctoral-research-study",
+    "name": "Doctoral research study",
+    "country": "CA",
+    "institution": null,
+    "degree_level": "doctoral",
+    "duration_years": null,
+    "research_component": true
+   }
+  ],
+  "scheme_name": "Canada Graduate Research Scholarship – Doctoral (CGRS D)",
+  "destinations": [
+   "CA"
+  ],
+  "eligibility_rules": [
+   {
+    "id": "complete-application",
+    "kind": "other",
+    "blocking": true,
+    "requirement": "Applications must be complete and meet all eligibility criteria to be considered.",
+    "evidence_refs": [
+     "ev-14"
+    ]
+   },
+   {
+    "id": "max-36-months-study",
+    "kind": "degree_duration",
+    "blocking": true,
+    "requirement": "By December 31 of the calendar year of application, the applicant must have completed no more than 36 months of full-time equivalent study in the doctoral program, the PhD portion of a joint professional undergraduate/PhD program, or the joint program for which funding is requested.",
+    "evidence_refs": [
+     "ev-15"
+    ]
+   },
+   {
+    "id": "full-time-months-count",
+    "kind": "degree_duration",
+    "blocking": false,
+    "requirement": "All months of full-time study, including summer months, count toward the degree for which funding is requested.",
+    "evidence_refs": [
+     "ev-16"
+    ]
+   },
+   {
+    "id": "part-time-equivalence",
+    "kind": "degree_duration",
+    "blocking": false,
+    "requirement": "Two terms of part-time study count as one term of full-time study.",
+    "evidence_refs": [
+     "ev-17"
+    ]
+   },
+   {
+    "id": "all-doctoral-studies-count",
+    "kind": "degree_duration",
+    "blocking": false,
+    "requirement": "All studies toward the doctoral degree for which funding is requested count, whether or not they were completed in the same program or at the same institution.",
+    "evidence_refs": [
+     "ev-18"
+    ]
+   },
+   {
+    "id": "fast-track-start-date",
+    "kind": "degree_duration",
+    "blocking": false,
+    "requirement": "For a master's-to-doctoral fast-track, completed months are calculated from the date of transfer into the doctoral program.",
+    "evidence_refs": [
+     "ev-19"
+    ]
+   },
+   {
+    "id": "joint-program-master-count",
+    "kind": "degree_duration",
+    "blocking": false,
+    "requirement": "For a joint program that includes a master's degree, months are calculated from official registration in either portion, including the master's portion.",
+    "evidence_refs": [
+     "ev-20"
+    ]
+   },
+   {
+    "id": "joint-professional-phd-count",
+    "kind": "degree_duration",
+    "blocking": false,
+    "requirement": "For a joint professional undergraduate/PhD program, only months in the PhD portion count.",
+    "evidence_refs": [
+     "ev-21"
+    ]
+   },
+   {
+    "id": "one-crtas-program",
+    "kind": "other",
+    "blocking": true,
+    "requirement": "An applicant can apply to only one CRTAS program per academic year through CIHR, NSERC or SSHRC; if more than one is submitted, only the first eligible application submitted to the agencies is retained.",
+    "evidence_refs": [
+     "ev-22"
+    ]
+   },
+   {
+    "id": "max-three-applications",
+    "kind": "other",
+    "blocking": true,
+    "requirement": "An applicant can apply to the CGRS D program a maximum of three times.",
+    "evidence_refs": [
+     "ev-23"
+    ]
+   },
+   {
+    "id": "no-prior-doctoral-scholarship",
+    "kind": "other",
+    "blocking": true,
+    "requirement": "An applicant cannot have already received a doctoral-level scholarship from CIHR, NSERC or SSHRC, including a Vanier Canada Graduate Scholarship.",
+    "evidence_refs": [
+     "ev-24"
+    ]
+   },
+   {
+    "id": "cihr-nserc-tenure-restriction",
+    "kind": "other",
+    "blocking": true,
+    "requirement": "A recipient of a CIHR or NSERC award cannot hold a tenure or tenure-track appointment, or be on leave from such an appointment, concurrently with a CGRS D award.",
+    "evidence_refs": [
+     "ev-25"
+    ]
+   },
+   {
+    "id": "sshrc-leave-allowance",
+    "kind": "other",
+    "blocking": false,
+    "requirement": "An SSHRC award may be held while on an approved leave of absence from a tenure or tenure-track position to undertake the first doctoral degree; applicants uncertain of eligibility should contact SSHRC.",
+    "evidence_refs": [
+     "ev-26"
+    ]
+   },
+   {
+    "id": "research-oriented-program",
+    "kind": "degree_type",
+    "blocking": true,
+    "requirement": "The doctoral program must be predominantly research-oriented and lead to completion of a thesis, major research project, dissertation, scholarly publication, performance, recital and/or exhibit that is merit-reviewed by an institutional panel of experts as a program completion requirement.",
+    "evidence_refs": [
+     "ev-2"
+    ]
+   },
+   {
+    "id": "professional-clinical-research-component",
+    "kind": "degree_type",
+    "blocking": true,
+    "requirement": "Joint programs with a professional degree and clinically oriented programs, including clinical psychology, are eligible if they have a significant autonomous research component as described in the research-oriented program rule.",
+    "evidence_refs": [
+     "ev-27"
+    ]
+   },
+   {
+    "id": "international-registration",
+    "kind": "nationality",
+    "blocking": true,
+    "requirement": "An applicant who is not a Canadian citizen, permanent resident of Canada or protected person under subsection 95(2) of the Immigration and Refugee Protection Act (Canada) must be registered in their doctoral program at an eligible Canadian institution by the application deadline.",
+    "evidence_refs": [
+     "ev-28"
+    ]
+   },
+   {
+    "id": "outside-canada-citizenship-status",
+    "kind": "nationality",
+    "blocking": true,
+    "requirement": "To hold the CGRS D at a degree-granting institution outside Canada, the applicant must be a Canadian citizen, permanent resident of Canada or protected person under subsection 95(2) of the Immigration and Refugee Protection Act (Canada) as of the application deadline.",
+    "evidence_refs": [
+     "ev-29"
+    ]
+   },
+   {
+    "id": "outside-canada-prior-canadian-degree",
+    "kind": "degree_status",
+    "blocking": true,
+    "requirement": "To hold the CGRS D at a degree-granting institution outside Canada, the applicant must have completed at least one previous undergraduate or graduate degree at a Canadian institution.",
+    "evidence_refs": [
+     "ev-30"
+    ]
+   },
+   {
+    "id": "correct-application-channel",
+    "kind": "other",
+    "blocking": true,
+    "requirement": "The applicant must apply either through a Canadian institution or directly to the appropriate agency according to registration status on the application deadline and/or during the calendar year of application; an application submitted through the incorrect channel will be rejected.",
+    "evidence_refs": [
+     "ev-31"
+    ]
+   },
+   {
+    "id": "late-applications-not-accepted",
+    "kind": "other",
+    "blocking": true,
+    "requirement": "Late applications will not be accepted.",
+    "evidence_refs": [
+     "ev-32"
+    ]
+   }
+  ],
+  "last_retrieved_at": "2026-12-23T04:09:04Z",
+  "funding_components": [
+   {
+    "id": "award-value",
+    "kind": "other",
+    "amount": "40000",
+    "period": "per year",
+    "status": "specified",
+    "currency": null,
+    "conditions": [
+     "Duration: 36 months."
+    ],
+    "description": "Award value of $40,000 per year for 36 months.",
+    "relationship": "grant",
+    "evidence_refs": [
+     "ev-3",
+     "ev-4",
+     "ev-5",
+     "ev-6"
+    ]
+   },
+   {
+    "id": "indigenous-scholars-supplement",
+    "kind": "other",
+    "amount": "5000",
+    "period": "for one year",
+    "status": "specified",
+    "currency": null,
+    "conditions": [
+     "Offered to meritorious Indigenous students (First Nations, Inuit and Métis) whose nations or communities are located in Canada, subject to the limit of available funding.",
+     "Applicants must have applied to the CGRS D program through NSERC or SSHRC and be successful in the CGRS D competition.",
+     "Successful applicants must provide documentation as outlined in the Tri-Agency Policy on Indigenous Citizenship and Membership Affirmation and the associated directive."
+    ],
+    "description": "Indigenous Scholars Supplement valued at $5,000 for one year, offered to successful Indigenous CGRS D applicants through NSERC or SSHRC.",
+    "relationship": "grant",
+    "evidence_refs": [
+     "ev-7",
+     "ev-8"
+    ]
+   }
+  ]
+ },
+ "report": {
+  "facts": {
+   "facts": [
+    {
+     "kind": "summary",
+     "state": "stated",
+     "value": "The Canada Graduate Research Scholarship – Doctoral is for doctoral study and provides $40,000 per year for 36 months. Applications go through a Canadian institution or directly to the agency.",
+     "reason": null,
+     "subject": "record",
+     "readings": [
+      {
+       "value": "The Canada Graduate Research Scholarship – Doctoral is for doctoral study and provides $40,000 per year for 36 months. Applications go through a Canadian institution or directly to the agency.",
+       "excerpt": "Canada Graduate Research Scholarship – Doctoral program\nOverview\nOverview\nValue | $40,000 per year\nDuration | 36 months\nApplication deadline | Through a Canadian institution: Contact your institution (often significantly earlier than the agency’s deadline) Directly to the agency: October 17",
+       "evidence_id": "ev-1",
+       "snapshot_id": "nserc-crsng-canada-ca-canada-graduate-research-scholarship-doctoral-pr-ebf2dc18"
+      }
+     ]
+    },
+    {
+     "kind": "programme",
+     "state": "stated",
+     "value": "{\"name\":\"Doctoral research study\",\"degree_level\":\"doctoral\",\"institution\":null,\"country\":\"CA\",\"duration_years\":null,\"research_component\":true}",
+     "reason": null,
+     "subject": "programme:doctoral-research-study",
+     "readings": [
+      {
+       "value": "{\"name\":\"Doctoral research study\",\"degree_level\":\"doctoral\",\"institution\":null,\"country\":\"CA\",\"duration_years\":null,\"research_component\":true}",
+       "excerpt": "An eligible doctoral program must be predominantly research-oriented, leading to the completion of a thesis, major research project, dissertation, scholarly publication, performance, recital and/or exhibit that is merit-reviewed by a panel of experts at the institution as a requirement for completing the program.",
+       "evidence_id": "ev-2",
+       "snapshot_id": "nserc-crsng-canada-ca-canada-graduate-research-scholarship-doctoral-pr-ebf2dc18"
+      }
+     ]
+    },
+    {
+     "kind": "description",
+     "state": "stated",
+     "value": "Award value of $40,000 per year for 36 months.",
+     "reason": null,
+     "subject": "component:award-value",
+     "readings": [
+      {
+       "value": "Award value of $40,000 per year for 36 months.",
+       "excerpt": "Value | $40,000 per year\nDuration | 36 months",
+       "evidence_id": "ev-3",
+       "snapshot_id": "nserc-crsng-canada-ca-canada-graduate-research-scholarship-doctoral-pr-ebf2dc18"
+      }
+     ]
+    },
+    {
+     "kind": "conditions",
+     "state": "stated",
+     "value": "Duration: 36 months.",
+     "reason": null,
+     "subject": "component:award-value",
+     "readings": [
+      {
+       "value": "Duration: 36 months.",
+       "excerpt": "Duration | 36 months",
+       "evidence_id": "ev-4",
+       "snapshot_id": "nserc-crsng-canada-ca-canada-graduate-research-scholarship-doctoral-pr-ebf2dc18"
+      }
+     ]
+    },
+    {
+     "kind": "period",
+     "state": "stated",
+     "value": "per year",
+     "reason": null,
+     "subject": "component:award-value",
+     "readings": [
+      {
+       "value": "per year",
+       "excerpt": "Value | $40,000 per year",
+       "evidence_id": "ev-5",
+       "snapshot_id": "nserc-crsng-canada-ca-canada-graduate-research-scholarship-doctoral-pr-ebf2dc18"
+      }
+     ]
+    },
+    {
+     "kind": "coverage",
+     "state": "unspecified",
+     "value": null,
+     "reason": "The benefit is not identified as full tuition, living costs or flights.",
+     "subject": "component:award-value",
+     "readings": []
+    },
+    {
+     "kind": "amount",
+     "state": "stated",
+     "value": "40000",
+     "reason": null,
+     "subject": "component:award-value",
+     "readings": [
+      {
+       "value": "40000",
+       "excerpt": "Value | $40,000 per year",
+       "evidence_id": "ev-5",
+       "snapshot_id": "nserc-crsng-canada-ca-canada-graduate-research-scholarship-doctoral-pr-ebf2dc18"
+      }
+     ]
+    },
+    {
+     "kind": "currency",
+     "state": "unspecified",
+     "value": null,
+     "reason": "The source prints a bare '$' and does not name the currency.",
+     "subject": "component:award-value",
+     "readings": []
+    },
+    {
+     "kind": "funding_relationship",
+     "state": "stated",
+     "value": "grant",
+     "reason": null,
+     "subject": "component:award-value",
+     "readings": [
+      {
+       "value": "grant",
+       "excerpt": "The Canada Graduate Research Scholarship – Doctoral (CGRS D) is a scholarship in the Canada Research Training Awards Suite (CRTAS) administered by the Canadian Institutes of Health Research (CIHR), the Natural Sciences and Engineering Research Council of Canada (NSERC) and the Social Sciences and Humanities Research Council (SSHRC). The CRTAS includes the following programs: the Canada Graduate Research Scholarship – Master’s (CGRS M), the CGRS D and the Canada Postdoctoral Research Award (CPRA). The CRTAS recognizes and empowers the next generation of highly qualified innovators, knowledge workers and creative thinkers. It supports outstanding graduate students and postdoctoral researchers in developing their research skills and provides the funding and flexibility needed to support their contributions to building world-class research capacity and to Canada’s prosperity and competitiveness.",
+       "evidence_id": "ev-6",
+       "snapshot_id": "nserc-crsng-canada-ca-canada-graduate-research-scholarship-doctoral-pr-ebf2dc18"
+      }
+     ]
+    },
+    {
+     "kind": "rate_year",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No rate year is given on the amount's line.",
+     "subject": "component:award-value",
+     "readings": []
+    },
+    {
+     "kind": "description",
+     "state": "stated",
+     "value": "Indigenous Scholars Supplement valued at $5,000 for one year, offered to successful Indigenous CGRS D applicants through NSERC or SSHRC.",
+     "reason": null,
+     "subject": "component:indigenous-scholars-supplement",
+     "readings": [
+      {
+       "value": "Indigenous Scholars Supplement valued at $5,000 for one year, offered to successful Indigenous CGRS D applicants through NSERC or SSHRC.",
+       "excerpt": "The Indigenous Scholars Awards and Supplements Pilot Initiative provides financial support to meritorious Indigenous students (First Nations, Inuit and Métis) whose nations or communities are located in Canada and who have applied to the CGRS D program through NSERC or SSHRC. To the limit of available funding, Indigenous students who are successful in the CGRS D competition will be offered the Indigenous Scholars Supplement valued at $5,000 for one year. Additional CGRS D awards and supplements may be offered to select meritorious applicants who have not been offered an award in this competition.",
+       "evidence_id": "ev-7",
+       "snapshot_id": "nserc-crsng-canada-ca-canada-graduate-research-scholarship-doctoral-pr-ebf2dc18"
+      }
+     ]
+    },
+    {
+     "kind": "conditions",
+     "state": "stated",
+     "value": "Offered to meritorious Indigenous students (First Nations, Inuit and Métis) whose nations or communities are located in Canada, subject to the limit of available funding.\nApplicants must have applied to the CGRS D program through NSERC or SSHRC and be successful in the CGRS D competition.\nSuccessful applicants must provide documentation as outlined in the Tri-Agency Policy on Indigenous Citizenship and Membership Affirmation and the associated directive.",
+     "reason": null,
+     "subject": "component:indigenous-scholars-supplement",
+     "readings": [
+      {
+       "value": "Offered to meritorious Indigenous students (First Nations, Inuit and Métis) whose nations or communities are located in Canada, subject to the limit of available funding.\nApplicants must have applied to the CGRS D program through NSERC or SSHRC and be successful in the CGRS D competition.\nSuccessful applicants must provide documentation as outlined in the Tri-Agency Policy on Indigenous Citizenship and Membership Affirmation and the associated directive.",
+       "excerpt": "The Indigenous Scholars Awards and Supplements Pilot Initiative provides financial support to meritorious Indigenous students (First Nations, Inuit and Métis) whose nations or communities are located in Canada and who have applied to the CGRS D program through NSERC or SSHRC. To the limit of available funding, Indigenous students who are successful in the CGRS D competition will be offered the Indigenous Scholars Supplement valued at $5,000 for one year. Additional CGRS D awards and supplements may be offered to select meritorious applicants who have not been offered an award in this competition.\nThe Tri-Agency Policy on Indigenous Citizenship and Membership Affirmation and the associated directive apply to these awards and supplements; successful applicants must provide documentation as outlined in the Policy and Directive.",
+       "evidence_id": "ev-8",
+       "snapshot_id": "nserc-crsng-canada-ca-canada-graduate-research-scholarship-doctoral-pr-ebf2dc18"
+      }
+     ]
+    },
+    {
+     "kind": "period",
+     "state": "stated",
+     "value": "for one year",
+     "reason": null,
+     "subject": "component:indigenous-scholars-supplement",
+     "readings": [
+      {
+       "value": "for one year",
+       "excerpt": "The Indigenous Scholars Awards and Supplements Pilot Initiative provides financial support to meritorious Indigenous students (First Nations, Inuit and Métis) whose nations or communities are located in Canada and who have applied to the CGRS D program through NSERC or SSHRC. To the limit of available funding, Indigenous students who are successful in the CGRS D competition will be offered the Indigenous Scholars Supplement valued at $5,000 for one year. Additional CGRS D awards and supplements may be offered to select meritorious applicants who have not been offered an award in this competition.",
+       "evidence_id": "ev-7",
+       "snapshot_id": "nserc-crsng-canada-ca-canada-graduate-research-scholarship-doctoral-pr-ebf2dc18"
+      }
+     ]
+    },
+    {
+     "kind": "coverage",
+     "state": "unspecified",
+     "value": null,
+     "reason": "The benefit is not identified as full tuition, living costs or flights.",
+     "subject": "component:indigenous-scholars-supplement",
+     "readings": []
+    },
+    {
+     "kind": "amount",
+     "state": "stated",
+     "value": "5000",
+     "reason": null,
+     "subject": "component:indigenous-scholars-supplement",
+     "readings": [
+      {
+       "value": "5000",
+       "excerpt": "The Indigenous Scholars Awards and Supplements Pilot Initiative provides financial support to meritorious Indigenous students (First Nations, Inuit and Métis) whose nations or communities are located in Canada and who have applied to the CGRS D program through NSERC or SSHRC. To the limit of available funding, Indigenous students who are successful in the CGRS D competition will be offered the Indigenous Scholars Supplement valued at $5,000 for one year. Additional CGRS D awards and supplements may be offered to select meritorious applicants who have not been offered an award in this competition.",
+       "evidence_id": "ev-7",
+       "snapshot_id": "nserc-crsng-canada-ca-canada-graduate-research-scholarship-doctoral-pr-ebf2dc18"
+      }
+     ]
+    },
+    {
+     "kind": "currency",
+     "state": "unspecified",
+     "value": null,
+     "reason": "The source prints a bare '$' and does not name the currency.",
+     "subject": "component:indigenous-scholars-supplement",
+     "readings": []
+    },
+    {
+     "kind": "funding_relationship",
+     "state": "stated",
+     "value": "grant",
+     "reason": null,
+     "subject": "component:indigenous-scholars-supplement",
+     "readings": [
+      {
+       "value": "grant",
+       "excerpt": "The Indigenous Scholars Awards and Supplements Pilot Initiative provides financial support to meritorious Indigenous students (First Nations, Inuit and Métis) whose nations or communities are located in Canada and who have applied to the CGRS D program through NSERC or SSHRC. To the limit of available funding, Indigenous students who are successful in the CGRS D competition will be offered the Indigenous Scholars Supplement valued at $5,000 for one year. Additional CGRS D awards and supplements may be offered to select meritorious applicants who have not been offered an award in this competition.",
+       "evidence_id": "ev-7",
+       "snapshot_id": "nserc-crsng-canada-ca-canada-graduate-research-scholarship-doctoral-pr-ebf2dc18"
+      }
+     ]
+    },
+    {
+     "kind": "rate_year",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No rate year is given on the amount's line.",
+     "subject": "component:indigenous-scholars-supplement",
+     "readings": []
+    },
+    {
+     "kind": "label",
+     "state": "stated",
+     "value": "Institution deadline",
+     "reason": null,
+     "subject": "round:through-institution",
+     "readings": [
+      {
+       "value": "Institution deadline",
+       "excerpt": "Institution deadline",
+       "evidence_id": "ev-9",
+       "snapshot_id": "nserc-crsng-canada-ca-canada-graduate-research-scholarship-doctoral-pr-ebf2dc18"
+      }
+     ]
+    },
+    {
+     "kind": "intake",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No intake or start term is stated.",
+     "subject": "round:through-institution",
+     "readings": []
+    },
+    {
+     "kind": "application_route",
+     "state": "stated",
+     "value": "Through a Canadian institution",
+     "reason": null,
+     "subject": "round:through-institution",
+     "readings": [
+      {
+       "value": "Through a Canadian institution",
+       "excerpt": "Application deadline | Through a Canadian institution: Contact your institution (often significantly earlier than the agency’s deadline) Directly to the agency: October 17",
+       "evidence_id": "ev-10",
+       "snapshot_id": "nserc-crsng-canada-ca-canada-graduate-research-scholarship-doctoral-pr-ebf2dc18"
+      }
+     ]
+    },
+    {
+     "kind": "deadline",
+     "state": "unspecified",
+     "value": null,
+     "reason": "The source says the institution sets the deadline and gives no fixed date.",
+     "subject": "round:through-institution",
+     "readings": []
+    },
+    {
+     "kind": "stage",
+     "state": "stated",
+     "value": "university",
+     "reason": null,
+     "subject": "round:through-institution",
+     "readings": [
+      {
+       "value": "university",
+       "excerpt": "Institution deadline\nIf you are applying through an institution, you must submit your application by the deadline set by the institution, which may be well in advance of the agency deadline.\nFor more information about institutional deadlines, contact your faculty of graduate studies (or its equivalent).",
+       "evidence_id": "ev-11",
+       "snapshot_id": "nserc-crsng-canada-ca-canada-graduate-research-scholarship-doctoral-pr-ebf2dc18"
+      }
+     ]
+    },
+    {
+     "kind": "label",
+     "state": "stated",
+     "value": "Agency deadline",
+     "reason": null,
+     "subject": "round:direct-to-agency",
+     "readings": [
+      {
+       "value": "Agency deadline",
+       "excerpt": "Agency deadline",
+       "evidence_id": "ev-12",
+       "snapshot_id": "nserc-crsng-canada-ca-canada-graduate-research-scholarship-doctoral-pr-ebf2dc18"
+      }
+     ]
+    },
+    {
+     "kind": "intake",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No intake or start term is stated.",
+     "subject": "round:direct-to-agency",
+     "readings": []
+    },
+    {
+     "kind": "application_route",
+     "state": "stated",
+     "value": "Directly to the agency",
+     "reason": null,
+     "subject": "round:direct-to-agency",
+     "readings": [
+      {
+       "value": "Directly to the agency",
+       "excerpt": "Application deadline | Through a Canadian institution: Contact your institution (often significantly earlier than the agency’s deadline) Directly to the agency: October 17",
+       "evidence_id": "ev-10",
+       "snapshot_id": "nserc-crsng-canada-ca-canada-graduate-research-scholarship-doctoral-pr-ebf2dc18"
+      }
+     ]
+    },
+    {
+     "kind": "deadline",
+     "state": "stated",
+     "value": "October 17",
+     "reason": null,
+     "subject": "round:direct-to-agency",
+     "readings": [
+      {
+       "value": "October 17",
+       "excerpt": "If you are eligible to apply directly to one of the agencies, you must submit your application using the appropriate agency application portal before 8:00 pm (ET) on October 17. If the deadline falls on a weekend, applications can be submitted the following business day before 8:00 pm (ET).",
+       "evidence_id": "ev-13",
+       "snapshot_id": "nserc-crsng-canada-ca-canada-graduate-research-scholarship-doctoral-pr-ebf2dc18"
+      }
+     ]
+    },
+    {
+     "kind": "stage",
+     "state": "stated",
+     "value": "scholarship",
+     "reason": null,
+     "subject": "round:direct-to-agency",
+     "readings": [
+      {
+       "value": "scholarship",
+       "excerpt": "If you are eligible to apply directly to one of the agencies, you must submit your application using the appropriate agency application portal before 8:00 pm (ET) on October 17. If the deadline falls on a weekend, applications can be submitted the following business day before 8:00 pm (ET).",
+       "evidence_id": "ev-13",
+       "snapshot_id": "nserc-crsng-canada-ca-canada-graduate-research-scholarship-doctoral-pr-ebf2dc18"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Applications must be complete and meet all eligibility criteria to be considered.",
+     "reason": null,
+     "subject": "rule:complete-application",
+     "readings": [
+      {
+       "value": "Applications must be complete and meet all eligibility criteria to be considered.",
+       "excerpt": "Applications must be complete and meet all the eligibility criteria to be considered.",
+       "evidence_id": "ev-14",
+       "snapshot_id": "nserc-crsng-canada-ca-canada-graduate-research-scholarship-doctoral-pr-ebf2dc18"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "By December 31 of the calendar year of application, the applicant must have completed no more than 36 months of full-time equivalent study in the doctoral program, the PhD portion of a joint professional undergraduate/PhD program, or the joint program for which funding is requested.",
+     "reason": null,
+     "subject": "rule:max-36-months-study",
+     "readings": [
+      {
+       "value": "By December 31 of the calendar year of application, the applicant must have completed no more than 36 months of full-time equivalent study in the doctoral program, the PhD portion of a joint professional undergraduate/PhD program, or the joint program for which funding is requested.",
+       "excerpt": "To be eligible to apply to the CGRS D program, you must have completed no more than 36 months of full-time equivalent study in the doctoral program, the PhD portion of the joint professional undergraduate/PhD program or the joint program for which you are requesting funding by December 31 of the calendar year of your application.",
+       "evidence_id": "ev-15",
+       "snapshot_id": "nserc-crsng-canada-ca-canada-graduate-research-scholarship-doctoral-pr-ebf2dc18"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "All months of full-time study, including summer months, count toward the degree for which funding is requested.",
+     "reason": null,
+     "subject": "rule:full-time-months-count",
+     "readings": [
+      {
+       "value": "All months of full-time study, including summer months, count toward the degree for which funding is requested.",
+       "excerpt": "all months of full-time study, including summer months, count toward the degree for which you are requesting funding",
+       "evidence_id": "ev-16",
+       "snapshot_id": "nserc-crsng-canada-ca-canada-graduate-research-scholarship-doctoral-pr-ebf2dc18"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Two terms of part-time study count as one term of full-time study.",
+     "reason": null,
+     "subject": "rule:part-time-equivalence",
+     "readings": [
+      {
+       "value": "Two terms of part-time study count as one term of full-time study.",
+       "excerpt": "two terms of part-time study count as one term of full-time study",
+       "evidence_id": "ev-17",
+       "snapshot_id": "nserc-crsng-canada-ca-canada-graduate-research-scholarship-doctoral-pr-ebf2dc18"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "All studies toward the doctoral degree for which funding is requested count, whether or not they were completed in the same program or at the same institution.",
+     "reason": null,
+     "subject": "rule:all-doctoral-studies-count",
+     "readings": [
+      {
+       "value": "All studies toward the doctoral degree for which funding is requested count, whether or not they were completed in the same program or at the same institution.",
+       "excerpt": "the agencies count all studies toward the doctoral degree for which funding is requested, whether or not they were completed in the same program or at the same institution",
+       "evidence_id": "ev-18",
+       "snapshot_id": "nserc-crsng-canada-ca-canada-graduate-research-scholarship-doctoral-pr-ebf2dc18"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "For a master's-to-doctoral fast-track, completed months are calculated from the date of transfer into the doctoral program.",
+     "reason": null,
+     "subject": "rule:fast-track-start-date",
+     "readings": [
+      {
+       "value": "For a master's-to-doctoral fast-track, completed months are calculated from the date of transfer into the doctoral program.",
+       "excerpt": "Fast-track programs: If you were registered in a master’s program and subsequently transferred to a doctoral program (fast-track), the months of study completed are calculated starting from the date on which you transferred into the doctoral program.",
+       "evidence_id": "ev-19",
+       "snapshot_id": "nserc-crsng-canada-ca-canada-graduate-research-scholarship-doctoral-pr-ebf2dc18"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "For a joint program that includes a master's degree, months are calculated from official registration in either portion, including the master's portion.",
+     "reason": null,
+     "subject": "rule:joint-program-master-count",
+     "readings": [
+      {
+       "value": "For a joint program that includes a master's degree, months are calculated from official registration in either portion, including the master's portion.",
+       "excerpt": "Joint programs: If you are registered in a joint program and will obtain a master’s degree as part of the program (for example, MA/PhD, MSc/PhD, MBA/PhD), the months of study are calculated starting from the date on which you officially registered in either portion of the joint program (including the master’s portion of the program).",
+       "evidence_id": "ev-20",
+       "snapshot_id": "nserc-crsng-canada-ca-canada-graduate-research-scholarship-doctoral-pr-ebf2dc18"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "For a joint professional undergraduate/PhD program, only months in the PhD portion count.",
+     "reason": null,
+     "subject": "rule:joint-professional-phd-count",
+     "readings": [
+      {
+       "value": "For a joint professional undergraduate/PhD program, only months in the PhD portion count.",
+       "excerpt": "Joint professional undergraduate/PhD programs: If you are registered in a joint professional undergraduate/PhD program (such as MD/PhD, JD/PhD, DVM/PhD), only the months of study in the PhD portion will be counted.",
+       "evidence_id": "ev-21",
+       "snapshot_id": "nserc-crsng-canada-ca-canada-graduate-research-scholarship-doctoral-pr-ebf2dc18"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "An applicant can apply to only one CRTAS program per academic year through CIHR, NSERC or SSHRC; if more than one is submitted, only the first eligible application submitted to the agencies is retained.",
+     "reason": null,
+     "subject": "rule:one-crtas-program",
+     "readings": [
+      {
+       "value": "An applicant can apply to only one CRTAS program per academic year through CIHR, NSERC or SSHRC; if more than one is submitted, only the first eligible application submitted to the agencies is retained.",
+       "excerpt": "You can apply to only one CRTAS program per academic year through CIHR, NSERC or SSHRC. If you apply to more than one program, only the first eligible application submitted to the agencies will be retained.",
+       "evidence_id": "ev-22",
+       "snapshot_id": "nserc-crsng-canada-ca-canada-graduate-research-scholarship-doctoral-pr-ebf2dc18"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "An applicant can apply to the CGRS D program a maximum of three times.",
+     "reason": null,
+     "subject": "rule:max-three-applications",
+     "readings": [
+      {
+       "value": "An applicant can apply to the CGRS D program a maximum of three times.",
+       "excerpt": "You can apply a maximum of three times to the CGRS D program.",
+       "evidence_id": "ev-23",
+       "snapshot_id": "nserc-crsng-canada-ca-canada-graduate-research-scholarship-doctoral-pr-ebf2dc18"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "An applicant cannot have already received a doctoral-level scholarship from CIHR, NSERC or SSHRC, including a Vanier Canada Graduate Scholarship.",
+     "reason": null,
+     "subject": "rule:no-prior-doctoral-scholarship",
+     "readings": [
+      {
+       "value": "An applicant cannot have already received a doctoral-level scholarship from CIHR, NSERC or SSHRC, including a Vanier Canada Graduate Scholarship.",
+       "excerpt": "You cannot have already received a doctoral-level scholarship from CIHR, NSERC or SSHRC (including a Vanier Canada Graduate Scholarship).",
+       "evidence_id": "ev-24",
+       "snapshot_id": "nserc-crsng-canada-ca-canada-graduate-research-scholarship-doctoral-pr-ebf2dc18"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "A recipient of a CIHR or NSERC award cannot hold a tenure or tenure-track appointment, or be on leave from such an appointment, concurrently with a CGRS D award.",
+     "reason": null,
+     "subject": "rule:cihr-nserc-tenure-restriction",
+     "readings": [
+      {
+       "value": "A recipient of a CIHR or NSERC award cannot hold a tenure or tenure-track appointment, or be on leave from such an appointment, concurrently with a CGRS D award.",
+       "excerpt": "If you receive an award from CIHR or NSERC, you cannot hold a tenure or tenure-track appointment or be on leave from such an appointment concurrently with your CGRS D award.",
+       "evidence_id": "ev-25",
+       "snapshot_id": "nserc-crsng-canada-ca-canada-graduate-research-scholarship-doctoral-pr-ebf2dc18"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "An SSHRC award may be held while on an approved leave of absence from a tenure or tenure-track position to undertake the first doctoral degree; applicants uncertain of eligibility should contact SSHRC.",
+     "reason": null,
+     "subject": "rule:sshrc-leave-allowance",
+     "readings": [
+      {
+       "value": "An SSHRC award may be held while on an approved leave of absence from a tenure or tenure-track position to undertake the first doctoral degree; applicants uncertain of eligibility should contact SSHRC.",
+       "excerpt": "If you receive an award from SSHRC, you may hold this award while on an approved leave of absence from a tenure or tenure-track position to undertake your first doctoral degree. You should contact SSHRC as soon as possible to determine eligibility if you are uncertain.",
+       "evidence_id": "ev-26",
+       "snapshot_id": "nserc-crsng-canada-ca-canada-graduate-research-scholarship-doctoral-pr-ebf2dc18"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "The doctoral program must be predominantly research-oriented and lead to completion of a thesis, major research project, dissertation, scholarly publication, performance, recital and/or exhibit that is merit-reviewed by an institutional panel of experts as a program completion requirement.",
+     "reason": null,
+     "subject": "rule:research-oriented-program",
+     "readings": [
+      {
+       "value": "The doctoral program must be predominantly research-oriented and lead to completion of a thesis, major research project, dissertation, scholarly publication, performance, recital and/or exhibit that is merit-reviewed by an institutional panel of experts as a program completion requirement.",
+       "excerpt": "An eligible doctoral program must be predominantly research-oriented, leading to the completion of a thesis, major research project, dissertation, scholarly publication, performance, recital and/or exhibit that is merit-reviewed by a panel of experts at the institution as a requirement for completing the program.",
+       "evidence_id": "ev-2",
+       "snapshot_id": "nserc-crsng-canada-ca-canada-graduate-research-scholarship-doctoral-pr-ebf2dc18"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Joint programs with a professional degree and clinically oriented programs, including clinical psychology, are eligible if they have a significant autonomous research component as described in the research-oriented program rule.",
+     "reason": null,
+     "subject": "rule:professional-clinical-research-component",
+     "readings": [
+      {
+       "value": "Joint programs with a professional degree and clinically oriented programs, including clinical psychology, are eligible if they have a significant autonomous research component as described in the research-oriented program rule.",
+       "excerpt": "Joint programs with a professional degree (for example, MD/PhD, DVM/PhD, JD/PhD, MBA/PhD), as well as clinically oriented programs of study, including clinical psychology, are eligible if they have a significant autonomous research component as described above.",
+       "evidence_id": "ev-27",
+       "snapshot_id": "nserc-crsng-canada-ca-canada-graduate-research-scholarship-doctoral-pr-ebf2dc18"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "An applicant who is not a Canadian citizen, permanent resident of Canada or protected person under subsection 95(2) of the Immigration and Refugee Protection Act (Canada) must be registered in their doctoral program at an eligible Canadian institution by the application deadline.",
+     "reason": null,
+     "subject": "rule:international-registration",
+     "readings": [
+      {
+       "value": "An applicant who is not a Canadian citizen, permanent resident of Canada or protected person under subsection 95(2) of the Immigration and Refugee Protection Act (Canada) must be registered in their doctoral program at an eligible Canadian institution by the application deadline.",
+       "excerpt": "If you are not a Canadian citizen, permanent resident of Canada or protected person under subsection 95(2) of the Immigration and Refugee Protection Act (Canada), you must be registered in your doctoral program of study at an eligible Canadian institution by the application deadline. Up to 15% of awards will be available to international applicants.",
+       "evidence_id": "ev-28",
+       "snapshot_id": "nserc-crsng-canada-ca-canada-graduate-research-scholarship-doctoral-pr-ebf2dc18"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "To hold the CGRS D at a degree-granting institution outside Canada, the applicant must be a Canadian citizen, permanent resident of Canada or protected person under subsection 95(2) of the Immigration and Refugee Protection Act (Canada) as of the application deadline.",
+     "reason": null,
+     "subject": "rule:outside-canada-citizenship-status",
+     "readings": [
+      {
+       "value": "To hold the CGRS D at a degree-granting institution outside Canada, the applicant must be a Canadian citizen, permanent resident of Canada or protected person under subsection 95(2) of the Immigration and Refugee Protection Act (Canada) as of the application deadline.",
+       "excerpt": "You may propose to hold your CGRS D at any eligible Canadian or degree-granting institution outside of Canada (or eligible CIHR institution paid). To be eligible to hold your award at a degree-granting institution outside of Canada, you must both:\nbe a Canadian citizen, permanent resident of Canada or protected person under subsection 95(2) of the Immigration and Refugee Protection Act (Canada) as of the application deadline",
+       "evidence_id": "ev-29",
+       "snapshot_id": "nserc-crsng-canada-ca-canada-graduate-research-scholarship-doctoral-pr-ebf2dc18"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "To hold the CGRS D at a degree-granting institution outside Canada, the applicant must have completed at least one previous undergraduate or graduate degree at a Canadian institution.",
+     "reason": null,
+     "subject": "rule:outside-canada-prior-canadian-degree",
+     "readings": [
+      {
+       "value": "To hold the CGRS D at a degree-granting institution outside Canada, the applicant must have completed at least one previous undergraduate or graduate degree at a Canadian institution.",
+       "excerpt": "You may propose to hold your CGRS D at any eligible Canadian or degree-granting institution outside of Canada (or eligible CIHR institution paid). To be eligible to hold your award at a degree-granting institution outside of Canada, you must both:\nbe a Canadian citizen, permanent resident of Canada or protected person under subsection 95(2) of the Immigration and Refugee Protection Act (Canada) as of the application deadline\nhave completed at least one previous undergraduate or graduate degree at a Canadian institution",
+       "evidence_id": "ev-30",
+       "snapshot_id": "nserc-crsng-canada-ca-canada-graduate-research-scholarship-doctoral-pr-ebf2dc18"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "The applicant must apply either through a Canadian institution or directly to the appropriate agency according to registration status on the application deadline and/or during the calendar year of application; an application submitted through the incorrect channel will be rejected.",
+     "reason": null,
+     "subject": "rule:correct-application-channel",
+     "readings": [
+      {
+       "value": "The applicant must apply either through a Canadian institution or directly to the appropriate agency according to registration status on the application deadline and/or during the calendar year of application; an application submitted through the incorrect channel will be rejected.",
+       "excerpt": "You must apply either through a Canadian institution or directly to the appropriate agency, depending on your registration status on the application deadline date and/or your registration status during the calendar year of application. Where you intend to hold the award has no impact on the channel through which you must apply. If you fail to submit your application through the correct channel, your application will be rejected.",
+       "evidence_id": "ev-31",
+       "snapshot_id": "nserc-crsng-canada-ca-canada-graduate-research-scholarship-doctoral-pr-ebf2dc18"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Late applications will not be accepted.",
+     "reason": null,
+     "subject": "rule:late-applications-not-accepted",
+     "readings": [
+      {
+       "value": "Late applications will not be accepted.",
+       "excerpt": "As the application deadline approaches, the high volume of users accessing the online application systems may cause delays that prevent you from submitting your application on time. It is your responsibility to strictly follow the instructions for completing an application by the deadline. Late applications will not be accepted.",
+       "evidence_id": "ev-32",
+       "snapshot_id": "nserc-crsng-canada-ca-canada-graduate-research-scholarship-doctoral-pr-ebf2dc18"
+      }
+     ]
+    }
+   ]
+  },
+  "checks": [
+   {
+    "fact": "record.summary",
+    "claim": "summary for record",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Canada Graduate Research Scholarship – Doctoral program\nOverview\nOverview\nValue | $40,000 per year\nDuration | 36 months\nApplication deadline | Through a Canadian institution: Contact your institution (often significantly earlier than the agency’s deadline) Directly to the agency: October 17",
+    "applies_to": {
+     "note": "The page names the Canada Graduate Research Scholarship – Doctoral, states a value of $40,000 per year and a duration of 36 months, and lists application through a Canadian institution or directly to the agency.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Canada Graduate Research Scholarship – Doctoral (CGRS D)",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-1",
+    "snapshot_id": "nserc-crsng-canada-ca-canada-graduate-research-scholarship-doctoral-pr-ebf2dc18"
+   },
+   {
+    "fact": "programme:doctoral-research-study.programme",
+    "claim": "programme for programme:doctoral-research-study",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "An eligible doctoral program must be predominantly research-oriented, leading to the completion of a thesis, major research project, dissertation, scholarly publication, performance, recital and/or exhibit that is merit-reviewed by a panel of experts at the institution as a requirement for completing the program.",
+    "applies_to": {
+     "note": "An eligible doctoral program must be predominantly research-oriented and lead to completion of a thesis, major research project, dissertation, scholarly publication, performance, recital and/or exhibit merit-reviewed by an institutional panel as a program completion requirement.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Canada Graduate Research Scholarship – Doctoral (CGRS D)",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-2",
+    "snapshot_id": "nserc-crsng-canada-ca-canada-graduate-research-scholarship-doctoral-pr-ebf2dc18"
+   },
+   {
+    "fact": "component:award-value.description",
+    "claim": "description for component:award-value",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Value | $40,000 per year\nDuration | 36 months",
+    "applies_to": {
+     "note": "The award has a value of $40,000 per year and a duration of 36 months.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Canada Graduate Research Scholarship – Doctoral (CGRS D)",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-3",
+    "snapshot_id": "nserc-crsng-canada-ca-canada-graduate-research-scholarship-doctoral-pr-ebf2dc18"
+   },
+   {
+    "fact": "component:award-value.conditions",
+    "claim": "conditions for component:award-value",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Duration | 36 months",
+    "applies_to": {
+     "note": "The duration is 36 months.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Canada Graduate Research Scholarship – Doctoral (CGRS D)",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-4",
+    "snapshot_id": "nserc-crsng-canada-ca-canada-graduate-research-scholarship-doctoral-pr-ebf2dc18"
+   },
+   {
+    "fact": "component:award-value.period",
+    "claim": "period for component:award-value",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Value | $40,000 per year",
+    "applies_to": {
+     "note": "The value is stated per year.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Canada Graduate Research Scholarship – Doctoral (CGRS D)",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-5",
+    "snapshot_id": "nserc-crsng-canada-ca-canada-graduate-research-scholarship-doctoral-pr-ebf2dc18"
+   },
+   {
+    "fact": "component:award-value.amount",
+    "claim": "amount for component:award-value",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Value | $40,000 per year",
+    "applies_to": {
+     "note": "The stated amount is $40,000.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Canada Graduate Research Scholarship – Doctoral (CGRS D)",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-5",
+    "snapshot_id": "nserc-crsng-canada-ca-canada-graduate-research-scholarship-doctoral-pr-ebf2dc18"
+   },
+   {
+    "fact": "component:award-value.funding_relationship",
+    "claim": "funding relationship for component:award-value",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "The Canada Graduate Research Scholarship – Doctoral (CGRS D) is a scholarship in the Canada Research Training Awards Suite (CRTAS) administered by the Canadian Institutes of Health Research (CIHR), the Natural Sciences and Engineering Research Council of Canada (NSERC) and the Social Sciences and Humanities Research Council (SSHRC). The CRTAS includes the following programs: the Canada Graduate Research Scholarship – Master’s (CGRS M), the CGRS D and the Canada Postdoctoral Research Award (CPRA). The CRTAS recognizes and empowers the next generation of highly qualified innovators, knowledge workers and creative thinkers. It supports outstanding graduate students and postdoctoral researchers in developing their research skills and provides the funding and flexibility needed to support their contributions to building world-class research capacity and to Canada’s prosperity and competitiveness.",
+    "applies_to": {
+     "note": "The CGRS D is described as a scholarship within the Canada Research Training Awards Suite, administered by CIHR, NSERC and SSHRC to support outstanding graduate students and postdoctoral researchers and provide research funding.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Canada Graduate Research Scholarship – Doctoral (CGRS D)",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-6",
+    "snapshot_id": "nserc-crsng-canada-ca-canada-graduate-research-scholarship-doctoral-pr-ebf2dc18"
+   },
+   {
+    "fact": "component:indigenous-scholars-supplement.description",
+    "claim": "description for component:indigenous-scholars-supplement",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "The Indigenous Scholars Awards and Supplements Pilot Initiative provides financial support to meritorious Indigenous students (First Nations, Inuit and Métis) whose nations or communities are located in Canada and who have applied to the CGRS D program through NSERC or SSHRC. To the limit of available funding, Indigenous students who are successful in the CGRS D competition will be offered the Indigenous Scholars Supplement valued at $5,000 for one year. Additional CGRS D awards and supplements may be offered to select meritorious applicants who have not been offered an award in this competition.",
+    "applies_to": {
+     "note": "To the limit of available funding, meritorious Indigenous students whose nations or communities are located in Canada and who applied to CGRS D through NSERC or SSHRC and are successful in the competition will be offered the Indigenous Scholars Supplement, valued at $5,000 for one year.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Canada Graduate Research Scholarship – Doctoral (CGRS D)",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-7",
+    "snapshot_id": "nserc-crsng-canada-ca-canada-graduate-research-scholarship-doctoral-pr-ebf2dc18"
+   },
+   {
+    "fact": "component:indigenous-scholars-supplement.conditions",
+    "claim": "conditions for component:indigenous-scholars-supplement",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "The Indigenous Scholars Awards and Supplements Pilot Initiative provides financial support to meritorious Indigenous students (First Nations, Inuit and Métis) whose nations or communities are located in Canada and who have applied to the CGRS D program through NSERC or SSHRC. To the limit of available funding, Indigenous students who are successful in the CGRS D competition will be offered the Indigenous Scholars Supplement valued at $5,000 for one year. Additional CGRS D awards and supplements may be offered to select meritorious applicants who have not been offered an award in this competition.\nThe Tri-Agency Policy on Indigenous Citizenship and Membership Affirmation and the associated directive apply to these awards and supplements; successful applicants must provide documentation as outlined in the Policy and Directive.",
+    "applies_to": {
+     "note": "The supplement is offered to meritorious First Nations, Inuit and Métis students whose nations or communities are in Canada, subject to available funding, after a successful NSERC or SSHRC CGRS D application. Successful applicants must provide documentation under the Tri-Agency Policy and Directive on Indigenous Citizenship and Membership Affirmation.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Canada Graduate Research Scholarship – Doctoral (CGRS D)",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-8",
+    "snapshot_id": "nserc-crsng-canada-ca-canada-graduate-research-scholarship-doctoral-pr-ebf2dc18"
+   },
+   {
+    "fact": "component:indigenous-scholars-supplement.period",
+    "claim": "period for component:indigenous-scholars-supplement",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "The Indigenous Scholars Awards and Supplements Pilot Initiative provides financial support to meritorious Indigenous students (First Nations, Inuit and Métis) whose nations or communities are located in Canada and who have applied to the CGRS D program through NSERC or SSHRC. To the limit of available funding, Indigenous students who are successful in the CGRS D competition will be offered the Indigenous Scholars Supplement valued at $5,000 for one year. Additional CGRS D awards and supplements may be offered to select meritorious applicants who have not been offered an award in this competition.",
+    "applies_to": {
+     "note": "The supplement is valued for one year.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Canada Graduate Research Scholarship – Doctoral (CGRS D)",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-7",
+    "snapshot_id": "nserc-crsng-canada-ca-canada-graduate-research-scholarship-doctoral-pr-ebf2dc18"
+   },
+   {
+    "fact": "component:indigenous-scholars-supplement.amount",
+    "claim": "amount for component:indigenous-scholars-supplement",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "The Indigenous Scholars Awards and Supplements Pilot Initiative provides financial support to meritorious Indigenous students (First Nations, Inuit and Métis) whose nations or communities are located in Canada and who have applied to the CGRS D program through NSERC or SSHRC. To the limit of available funding, Indigenous students who are successful in the CGRS D competition will be offered the Indigenous Scholars Supplement valued at $5,000 for one year. Additional CGRS D awards and supplements may be offered to select meritorious applicants who have not been offered an award in this competition.",
+    "applies_to": {
+     "note": "The supplement is valued at $5,000.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Canada Graduate Research Scholarship – Doctoral (CGRS D)",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-7",
+    "snapshot_id": "nserc-crsng-canada-ca-canada-graduate-research-scholarship-doctoral-pr-ebf2dc18"
+   },
+   {
+    "fact": "component:indigenous-scholars-supplement.funding_relationship",
+    "claim": "funding relationship for component:indigenous-scholars-supplement",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "The Indigenous Scholars Awards and Supplements Pilot Initiative provides financial support to meritorious Indigenous students (First Nations, Inuit and Métis) whose nations or communities are located in Canada and who have applied to the CGRS D program through NSERC or SSHRC. To the limit of available funding, Indigenous students who are successful in the CGRS D competition will be offered the Indigenous Scholars Supplement valued at $5,000 for one year. Additional CGRS D awards and supplements may be offered to select meritorious applicants who have not been offered an award in this competition.",
+    "applies_to": {
+     "note": "The supplement is described as financial support to meritorious Indigenous students; it is non-repayable support.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Canada Graduate Research Scholarship – Doctoral (CGRS D)",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-7",
+    "snapshot_id": "nserc-crsng-canada-ca-canada-graduate-research-scholarship-doctoral-pr-ebf2dc18"
+   },
+   {
+    "fact": "round:through-institution.label",
+    "claim": "label for round:through-institution",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Institution deadline",
+    "applies_to": {
+     "note": "The source has a heading called Institution deadline for the route through a Canadian institution.",
+     "rounds": [
+      "through-institution"
+     ],
+     "rate_year": null,
+     "scholarship": "Canada Graduate Research Scholarship – Doctoral (CGRS D)",
+     "degree_level": null,
+     "application_route": "Through a Canadian institution",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-9",
+    "snapshot_id": "nserc-crsng-canada-ca-canada-graduate-research-scholarship-doctoral-pr-ebf2dc18"
+   },
+   {
+    "fact": "round:through-institution.application_route",
+    "claim": "application route for round:through-institution",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Application deadline | Through a Canadian institution: Contact your institution (often significantly earlier than the agency’s deadline) Directly to the agency: October 17",
+    "applies_to": {
+     "note": "One application route is through a Canadian institution, with applicants contacting their institution about its deadline.",
+     "rounds": [
+      "through-institution"
+     ],
+     "rate_year": null,
+     "scholarship": "Canada Graduate Research Scholarship – Doctoral (CGRS D)",
+     "degree_level": null,
+     "application_route": "Through a Canadian institution",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-10",
+    "snapshot_id": "nserc-crsng-canada-ca-canada-graduate-research-scholarship-doctoral-pr-ebf2dc18"
+   },
+   {
+    "fact": "round:through-institution.stage",
+    "claim": "stage for round:through-institution",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Institution deadline\nIf you are applying through an institution, you must submit your application by the deadline set by the institution, which may be well in advance of the agency deadline.\nFor more information about institutional deadlines, contact your faculty of graduate studies (or its equivalent).",
+    "applies_to": {
+     "note": "Applicants applying through an institution must meet the deadline set by that institution, which may be well before the agency deadline; no fixed date is given.",
+     "rounds": [
+      "through-institution"
+     ],
+     "rate_year": null,
+     "scholarship": "Canada Graduate Research Scholarship – Doctoral (CGRS D)",
+     "degree_level": null,
+     "application_route": "Through a Canadian institution",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-11",
+    "snapshot_id": "nserc-crsng-canada-ca-canada-graduate-research-scholarship-doctoral-pr-ebf2dc18"
+   },
+   {
+    "fact": "round:direct-to-agency.label",
+    "claim": "label for round:direct-to-agency",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Agency deadline",
+    "applies_to": {
+     "note": "The source has a heading called Agency deadline for applications submitted directly to an agency.",
+     "rounds": [
+      "direct-to-agency"
+     ],
+     "rate_year": null,
+     "scholarship": "Canada Graduate Research Scholarship – Doctoral (CGRS D)",
+     "degree_level": null,
+     "application_route": "Directly to the agency",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-12",
+    "snapshot_id": "nserc-crsng-canada-ca-canada-graduate-research-scholarship-doctoral-pr-ebf2dc18"
+   },
+   {
+    "fact": "round:direct-to-agency.application_route",
+    "claim": "application route for round:direct-to-agency",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Application deadline | Through a Canadian institution: Contact your institution (often significantly earlier than the agency’s deadline) Directly to the agency: October 17",
+    "applies_to": {
+     "note": "The other application route is directly to the agency.",
+     "rounds": [
+      "direct-to-agency"
+     ],
+     "rate_year": null,
+     "scholarship": "Canada Graduate Research Scholarship – Doctoral (CGRS D)",
+     "degree_level": null,
+     "application_route": "Directly to the agency",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-10",
+    "snapshot_id": "nserc-crsng-canada-ca-canada-graduate-research-scholarship-doctoral-pr-ebf2dc18"
+   },
+   {
+    "fact": "round:direct-to-agency.deadline",
+    "claim": "deadline for round:direct-to-agency",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "If you are eligible to apply directly to one of the agencies, you must submit your application using the appropriate agency application portal before 8:00 pm (ET) on October 17. If the deadline falls on a weekend, applications can be submitted the following business day before 8:00 pm (ET).",
+    "applies_to": {
+     "note": "Direct-to-agency applications must be submitted before 8:00 pm ET on October 17; if that date is a weekend, submission is allowed before 8:00 pm ET on the following business day.",
+     "rounds": [
+      "direct-to-agency"
+     ],
+     "rate_year": null,
+     "scholarship": "Canada Graduate Research Scholarship – Doctoral (CGRS D)",
+     "degree_level": null,
+     "application_route": "Directly to the agency",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-13",
+    "snapshot_id": "nserc-crsng-canada-ca-canada-graduate-research-scholarship-doctoral-pr-ebf2dc18"
+   },
+   {
+    "fact": "round:direct-to-agency.stage",
+    "claim": "stage for round:direct-to-agency",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "If you are eligible to apply directly to one of the agencies, you must submit your application using the appropriate agency application portal before 8:00 pm (ET) on October 17. If the deadline falls on a weekend, applications can be submitted the following business day before 8:00 pm (ET).",
+    "applies_to": {
+     "note": "The direct-agency deadline applies to submitting the CGRS D scholarship application using the agency portal.",
+     "rounds": [
+      "direct-to-agency"
+     ],
+     "rate_year": null,
+     "scholarship": "Canada Graduate Research Scholarship – Doctoral (CGRS D)",
+     "degree_level": null,
+     "application_route": "Directly to the agency",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-13",
+    "snapshot_id": "nserc-crsng-canada-ca-canada-graduate-research-scholarship-doctoral-pr-ebf2dc18"
+   },
+   {
+    "fact": "rule:complete-application.eligibility_restriction",
+    "claim": "eligibility restriction for rule:complete-application",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Applications must be complete and meet all the eligibility criteria to be considered.",
+    "applies_to": {
+     "note": "Applications must be complete and meet all eligibility criteria to be considered.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Canada Graduate Research Scholarship – Doctoral (CGRS D)",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-14",
+    "snapshot_id": "nserc-crsng-canada-ca-canada-graduate-research-scholarship-doctoral-pr-ebf2dc18"
+   },
+   {
+    "fact": "rule:max-36-months-study.eligibility_restriction",
+    "claim": "eligibility restriction for rule:max-36-months-study",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "To be eligible to apply to the CGRS D program, you must have completed no more than 36 months of full-time equivalent study in the doctoral program, the PhD portion of the joint professional undergraduate/PhD program or the joint program for which you are requesting funding by December 31 of the calendar year of your application.",
+    "applies_to": {
+     "note": "By December 31 of the application calendar year, the applicant must have completed no more than 36 months of full-time-equivalent study in the doctoral program, the PhD portion of a joint professional undergraduate/PhD program, or the joint program for which funding is sought.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Canada Graduate Research Scholarship – Doctoral (CGRS D)",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-15",
+    "snapshot_id": "nserc-crsng-canada-ca-canada-graduate-research-scholarship-doctoral-pr-ebf2dc18"
+   },
+   {
+    "fact": "rule:full-time-months-count.eligibility_restriction",
+    "claim": "eligibility restriction for rule:full-time-months-count",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "all months of full-time study, including summer months, count toward the degree for which you are requesting funding",
+    "applies_to": {
+     "note": "All months of full-time study, including summer months, count toward the degree for which funding is requested.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Canada Graduate Research Scholarship – Doctoral (CGRS D)",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-16",
+    "snapshot_id": "nserc-crsng-canada-ca-canada-graduate-research-scholarship-doctoral-pr-ebf2dc18"
+   },
+   {
+    "fact": "rule:part-time-equivalence.eligibility_restriction",
+    "claim": "eligibility restriction for rule:part-time-equivalence",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "two terms of part-time study count as one term of full-time study",
+    "applies_to": {
+     "note": "Two terms of part-time study count as one term of full-time study.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Canada Graduate Research Scholarship – Doctoral (CGRS D)",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-17",
+    "snapshot_id": "nserc-crsng-canada-ca-canada-graduate-research-scholarship-doctoral-pr-ebf2dc18"
+   },
+   {
+    "fact": "rule:all-doctoral-studies-count.eligibility_restriction",
+    "claim": "eligibility restriction for rule:all-doctoral-studies-count",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "the agencies count all studies toward the doctoral degree for which funding is requested, whether or not they were completed in the same program or at the same institution",
+    "applies_to": {
+     "note": "The agencies count all studies toward the funded doctoral degree, whether or not they were in the same program or institution.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Canada Graduate Research Scholarship – Doctoral (CGRS D)",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-18",
+    "snapshot_id": "nserc-crsng-canada-ca-canada-graduate-research-scholarship-doctoral-pr-ebf2dc18"
+   },
+   {
+    "fact": "rule:fast-track-start-date.eligibility_restriction",
+    "claim": "eligibility restriction for rule:fast-track-start-date",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Fast-track programs: If you were registered in a master’s program and subsequently transferred to a doctoral program (fast-track), the months of study completed are calculated starting from the date on which you transferred into the doctoral program.",
+    "applies_to": {
+     "note": "For a fast-track transfer from a master’s to a doctoral program, completed months are calculated from the transfer date into the doctoral program.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Canada Graduate Research Scholarship – Doctoral (CGRS D)",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-19",
+    "snapshot_id": "nserc-crsng-canada-ca-canada-graduate-research-scholarship-doctoral-pr-ebf2dc18"
+   },
+   {
+    "fact": "rule:joint-program-master-count.eligibility_restriction",
+    "claim": "eligibility restriction for rule:joint-program-master-count",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Joint programs: If you are registered in a joint program and will obtain a master’s degree as part of the program (for example, MA/PhD, MSc/PhD, MBA/PhD), the months of study are calculated starting from the date on which you officially registered in either portion of the joint program (including the master’s portion of the program).",
+    "applies_to": {
+     "note": "For a joint program that includes a master’s degree, months are calculated from official registration in either portion, including the master’s portion.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Canada Graduate Research Scholarship – Doctoral (CGRS D)",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-20",
+    "snapshot_id": "nserc-crsng-canada-ca-canada-graduate-research-scholarship-doctoral-pr-ebf2dc18"
+   },
+   {
+    "fact": "rule:joint-professional-phd-count.eligibility_restriction",
+    "claim": "eligibility restriction for rule:joint-professional-phd-count",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Joint professional undergraduate/PhD programs: If you are registered in a joint professional undergraduate/PhD program (such as MD/PhD, JD/PhD, DVM/PhD), only the months of study in the PhD portion will be counted.",
+    "applies_to": {
+     "note": "For a joint professional undergraduate/PhD program, only months in the PhD portion count.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Canada Graduate Research Scholarship – Doctoral (CGRS D)",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-21",
+    "snapshot_id": "nserc-crsng-canada-ca-canada-graduate-research-scholarship-doctoral-pr-ebf2dc18"
+   },
+   {
+    "fact": "rule:one-crtas-program.eligibility_restriction",
+    "claim": "eligibility restriction for rule:one-crtas-program",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "You can apply to only one CRTAS program per academic year through CIHR, NSERC or SSHRC. If you apply to more than one program, only the first eligible application submitted to the agencies will be retained.",
+    "applies_to": {
+     "note": "An applicant can apply to only one CRTAS program per academic year through the three agencies; if more than one is submitted, only the first eligible application submitted to the agencies is retained.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Canada Graduate Research Scholarship – Doctoral (CGRS D)",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-22",
+    "snapshot_id": "nserc-crsng-canada-ca-canada-graduate-research-scholarship-doctoral-pr-ebf2dc18"
+   },
+   {
+    "fact": "rule:max-three-applications.eligibility_restriction",
+    "claim": "eligibility restriction for rule:max-three-applications",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "You can apply a maximum of three times to the CGRS D program.",
+    "applies_to": {
+     "note": "An applicant may apply to the CGRS D program a maximum of three times.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Canada Graduate Research Scholarship – Doctoral (CGRS D)",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-23",
+    "snapshot_id": "nserc-crsng-canada-ca-canada-graduate-research-scholarship-doctoral-pr-ebf2dc18"
+   },
+   {
+    "fact": "rule:no-prior-doctoral-scholarship.eligibility_restriction",
+    "claim": "eligibility restriction for rule:no-prior-doctoral-scholarship",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "You cannot have already received a doctoral-level scholarship from CIHR, NSERC or SSHRC (including a Vanier Canada Graduate Scholarship).",
+    "applies_to": {
+     "note": "An applicant cannot already have received a doctoral-level scholarship from CIHR, NSERC or SSHRC, including a Vanier Canada Graduate Scholarship.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Canada Graduate Research Scholarship – Doctoral (CGRS D)",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-24",
+    "snapshot_id": "nserc-crsng-canada-ca-canada-graduate-research-scholarship-doctoral-pr-ebf2dc18"
+   },
+   {
+    "fact": "rule:cihr-nserc-tenure-restriction.eligibility_restriction",
+    "claim": "eligibility restriction for rule:cihr-nserc-tenure-restriction",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "If you receive an award from CIHR or NSERC, you cannot hold a tenure or tenure-track appointment or be on leave from such an appointment concurrently with your CGRS D award.",
+    "applies_to": {
+     "note": "A recipient of a CIHR or NSERC award cannot hold or be on leave from a tenure or tenure-track appointment concurrently with a CGRS D award.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Canada Graduate Research Scholarship – Doctoral (CGRS D)",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-25",
+    "snapshot_id": "nserc-crsng-canada-ca-canada-graduate-research-scholarship-doctoral-pr-ebf2dc18"
+   },
+   {
+    "fact": "rule:sshrc-leave-allowance.eligibility_restriction",
+    "claim": "eligibility restriction for rule:sshrc-leave-allowance",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "If you receive an award from SSHRC, you may hold this award while on an approved leave of absence from a tenure or tenure-track position to undertake your first doctoral degree. You should contact SSHRC as soon as possible to determine eligibility if you are uncertain.",
+    "applies_to": {
+     "note": "An SSHRC award holder may hold the award while on an approved leave from a tenure or tenure-track position to undertake the first doctoral degree, and should contact SSHRC if uncertain about eligibility.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Canada Graduate Research Scholarship – Doctoral (CGRS D)",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-26",
+    "snapshot_id": "nserc-crsng-canada-ca-canada-graduate-research-scholarship-doctoral-pr-ebf2dc18"
+   },
+   {
+    "fact": "rule:research-oriented-program.eligibility_restriction",
+    "claim": "eligibility restriction for rule:research-oriented-program",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "An eligible doctoral program must be predominantly research-oriented, leading to the completion of a thesis, major research project, dissertation, scholarly publication, performance, recital and/or exhibit that is merit-reviewed by a panel of experts at the institution as a requirement for completing the program.",
+    "applies_to": {
+     "note": "The doctoral program must be predominantly research-oriented and lead to a thesis, major research project, dissertation, scholarly publication, performance, recital and/or exhibit merit-reviewed by an institutional panel as a completion requirement.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Canada Graduate Research Scholarship – Doctoral (CGRS D)",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-2",
+    "snapshot_id": "nserc-crsng-canada-ca-canada-graduate-research-scholarship-doctoral-pr-ebf2dc18"
+   },
+   {
+    "fact": "rule:professional-clinical-research-component.eligibility_restriction",
+    "claim": "eligibility restriction for rule:professional-clinical-research-component",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Joint programs with a professional degree (for example, MD/PhD, DVM/PhD, JD/PhD, MBA/PhD), as well as clinically oriented programs of study, including clinical psychology, are eligible if they have a significant autonomous research component as described above.",
+    "applies_to": {
+     "note": "Joint programs with a professional degree, and clinically oriented programs including clinical psychology, are eligible if they have a significant autonomous research component as described in the research-oriented program rule.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Canada Graduate Research Scholarship – Doctoral (CGRS D)",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-27",
+    "snapshot_id": "nserc-crsng-canada-ca-canada-graduate-research-scholarship-doctoral-pr-ebf2dc18"
+   },
+   {
+    "fact": "rule:international-registration.eligibility_restriction",
+    "claim": "eligibility restriction for rule:international-registration",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "If you are not a Canadian citizen, permanent resident of Canada or protected person under subsection 95(2) of the Immigration and Refugee Protection Act (Canada), you must be registered in your doctoral program of study at an eligible Canadian institution by the application deadline. Up to 15% of awards will be available to international applicants.",
+    "applies_to": {
+     "note": "Applicants who are not Canadian citizens, permanent residents or protected persons under subsection 95(2) must be registered in their doctoral program at an eligible Canadian institution by the application deadline; up to 15% of awards will be available to international applicants.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Canada Graduate Research Scholarship – Doctoral (CGRS D)",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-28",
+    "snapshot_id": "nserc-crsng-canada-ca-canada-graduate-research-scholarship-doctoral-pr-ebf2dc18"
+   },
+   {
+    "fact": "rule:outside-canada-citizenship-status.eligibility_restriction",
+    "claim": "eligibility restriction for rule:outside-canada-citizenship-status",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "You may propose to hold your CGRS D at any eligible Canadian or degree-granting institution outside of Canada (or eligible CIHR institution paid). To be eligible to hold your award at a degree-granting institution outside of Canada, you must both:\nbe a Canadian citizen, permanent resident of Canada or protected person under subsection 95(2) of the Immigration and Refugee Protection Act (Canada) as of the application deadline",
+    "applies_to": {
+     "note": "To hold the CGRS D at a degree-granting institution outside Canada, the applicant must be a Canadian citizen, permanent resident or protected person under subsection 95(2) as of the application deadline.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Canada Graduate Research Scholarship – Doctoral (CGRS D)",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-29",
+    "snapshot_id": "nserc-crsng-canada-ca-canada-graduate-research-scholarship-doctoral-pr-ebf2dc18"
+   },
+   {
+    "fact": "rule:outside-canada-prior-canadian-degree.eligibility_restriction",
+    "claim": "eligibility restriction for rule:outside-canada-prior-canadian-degree",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "You may propose to hold your CGRS D at any eligible Canadian or degree-granting institution outside of Canada (or eligible CIHR institution paid). To be eligible to hold your award at a degree-granting institution outside of Canada, you must both:\nbe a Canadian citizen, permanent resident of Canada or protected person under subsection 95(2) of the Immigration and Refugee Protection Act (Canada) as of the application deadline\nhave completed at least one previous undergraduate or graduate degree at a Canadian institution",
+    "applies_to": {
+     "note": "To hold the award at a degree-granting institution outside Canada, the applicant must have completed at least one previous undergraduate or graduate degree at a Canadian institution.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Canada Graduate Research Scholarship – Doctoral (CGRS D)",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-30",
+    "snapshot_id": "nserc-crsng-canada-ca-canada-graduate-research-scholarship-doctoral-pr-ebf2dc18"
+   },
+   {
+    "fact": "rule:correct-application-channel.eligibility_restriction",
+    "claim": "eligibility restriction for rule:correct-application-channel",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "You must apply either through a Canadian institution or directly to the appropriate agency, depending on your registration status on the application deadline date and/or your registration status during the calendar year of application. Where you intend to hold the award has no impact on the channel through which you must apply. If you fail to submit your application through the correct channel, your application will be rejected.",
+    "applies_to": {
+     "note": "Applicants must use either the Canadian-institution route or the direct-to-agency route according to their registration status at the application deadline and/or during the application year; using the wrong channel results in rejection.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Canada Graduate Research Scholarship – Doctoral (CGRS D)",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-31",
+    "snapshot_id": "nserc-crsng-canada-ca-canada-graduate-research-scholarship-doctoral-pr-ebf2dc18"
+   },
+   {
+    "fact": "rule:late-applications-not-accepted.eligibility_restriction",
+    "claim": "eligibility restriction for rule:late-applications-not-accepted",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "As the application deadline approaches, the high volume of users accessing the online application systems may cause delays that prevent you from submitting your application on time. It is your responsibility to strictly follow the instructions for completing an application by the deadline. Late applications will not be accepted.",
+    "applies_to": {
+     "note": "Applicants are responsible for submitting by the deadline, and late applications will not be accepted.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Canada Graduate Research Scholarship – Doctoral (CGRS D)",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-32",
+    "snapshot_id": "nserc-crsng-canada-ca-canada-graduate-research-scholarship-doctoral-pr-ebf2dc18"
+   }
+  ],
+  "omissions": [
+   {
+    "fact": "component:award-value.coverage",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:award-value.currency",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:award-value.rate_year",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:indigenous-scholars-supplement.coverage",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:indigenous-scholars-supplement.currency",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:indigenous-scholars-supplement.rate_year",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "round:through-institution.intake",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "round:through-institution.deadline",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "round:direct-to-agency.intake",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   }
+  ],
+  "checked_at": "2026-12-23T04:49:46.365121Z",
+  "facts_hash": "37347b10d5e858d3477f80d2432595713b67dadd1f0bf9734aa6cb270ded2c9c",
+  "content_hash": "d9f8ba7db434dd5e8563928b6c184f92a48310ecdf2b22cf8c9184427cd65555",
+  "opportunity_id": "cgsd-doctoral",
+  "policy_version": "s01.publication.6",
+  "snapshot_hashes": {
+   "nserc-crsng-canada-ca-canada-graduate-research-scholarship-doctoral-pr-ebf2dc18": "21f9df9fa628795ea34f15641567b451ee1a30447f46d8e456fbb12dbca14933"
+  }
+ },
+ "snapshots": [
+  {
+   "id": "nserc-crsng-canada-ca-canada-graduate-research-scholarship-doctoral-pr-ebf2dc18",
+   "url": "https://nserc-crsng.canada.ca/en/funding-opportunity/canada-graduate-research-scholarship-doctoral-program",
+   "body": "Funding opportunity\nCanada Graduate Research Scholarship – Doctoral program\nOverview\nOverview\nValue | $40,000 per year\nDuration | 36 months\nApplication deadline | Through a Canadian institution: Contact your institution (often significantly earlier than the agency’s deadline) Directly to the agency: October 17\nHow to apply | See Application\nOn this page\nDescription\nEligibility\nFunding\nApplication\nReview\nAward\nPost-award requirements\nRegulations, policies and guidelines\nResources\nDescription\nThe Canada Graduate Research Scholarship – Doctoral (CGRS D) is a scholarship in the Canada Research Training Awards Suite (CRTAS) administered by the Canadian Institutes of Health Research (CIHR), the Natural Sciences and Engineering Research Council of Canada (NSERC) and the Social Sciences and Humanities Research Council (SSHRC). The CRTAS includes the following programs: the Canada Graduate Research Scholarship – Master’s (CGRS M), the CGRS D and the Canada Postdoctoral Research Award (CPRA). The CRTAS recognizes and empowers the next generation of highly qualified innovators, knowledge workers and creative thinkers. It supports outstanding graduate students and postdoctoral researchers in developing their research skills and provides the funding and flexibility needed to support their contributions to building world-class research capacity and to Canada’s prosperity and competitiveness.\nThe CGRS D program supports and promotes research excellence in a wide variety of disciplines and broad fields of health, natural sciences and engineering and social sciences and humanities, including interdisciplinary and multidisciplinary research. This support allows scholars to concentrate on their doctoral studies more fully, to seek out the best research mentors in their chosen fields and to contribute to the Canadian research ecosystem during and beyond the tenure of their awards.\nEligibility\nApplications must be complete and meet all the eligibility criteria to be considered.\nNote: If you are eligible to apply to the CGRS M program, you may be able to maximize your potential period of funding by applying to the CGRS M program for your first year of doctoral funding instead of the CGRS D program. You are responsible for choosing the award program to which you apply. See Other restrictions below for more information.\nTo be eligible to apply to the CGRS D program, you must have completed no more than 36 months of full-time equivalent study in the doctoral program, the PhD portion of the joint professional undergraduate/PhD program or the joint program for which you are requesting funding by December 31 of the calendar year of your application.\nMonths of study are calculated as follows:\nall months of full-time study, including summer months, count toward the degree for which you are requesting funding\ntwo terms of part-time study count as one term of full-time study\nthe agencies count all studies toward the doctoral degree for which funding is requested, whether or not they were completed in the same program or at the same institution\nThe following rules apply to specific program types:\nFast-track programs: If you were registered in a master’s program and subsequently transferred to a doctoral program (fast-track), the months of study completed are calculated starting from the date on which you transferred into the doctoral program.\nJoint programs: If you are registered in a joint program and will obtain a master’s degree as part of the program (for example, MA/PhD, MSc/PhD, MBA/PhD), the months of study are calculated starting from the date on which you officially registered in either portion of the joint program (including the master’s portion of the program).\nJoint professional undergraduate/PhD programs: If you are registered in a joint professional undergraduate/PhD program (such as MD/PhD, JD/PhD, DVM/PhD), only the months of study in the PhD portion will be counted.\nOther restrictions\nYou can apply to only one CRTAS program per academic year through CIHR, NSERC or SSHRC. If you apply to more than one program, only the first eligible application submitted to the agencies will be retained.\nYou can apply a maximum of three times to the CGRS D program.\nYou cannot have already received a doctoral-level scholarship from CIHR, NSERC or SSHRC (including a Vanier Canada Graduate Scholarship).\nIf you receive an award from CIHR or NSERC, you cannot hold a tenure or tenure-track appointment or be on leave from such an appointment concurrently with your CGRS D award.\nIf you receive an award from SSHRC, you may hold this award while on an approved leave of absence from a tenure or tenure-track position to undertake your first doctoral degree. You should contact SSHRC as soon as possible to determine eligibility if you are uncertain.\nProgram of study\nAn eligible doctoral program must be predominantly research-oriented, leading to the completion of a thesis, major research project, dissertation, scholarly publication, performance, recital and/or exhibit that is merit-reviewed by a panel of experts at the institution as a requirement for completing the program.\nJoint programs with a professional degree (for example, MD/PhD, DVM/PhD, JD/PhD, MBA/PhD), as well as clinically oriented programs of study, including clinical psychology, are eligible if they have a significant autonomous research component as described above.\nInternational applicants\nIf you are not a Canadian citizen, permanent resident of Canada or protected person under subsection 95(2) of the Immigration and Refugee Protection Act (Canada), you must be registered in your doctoral program of study at an eligible Canadian institution by the application deadline. Up to 15% of awards will be available to international applicants.\nLocations of tenure\nYou may propose to hold your CGRS D at any eligible Canadian or degree-granting institution outside of Canada (or eligible CIHR institution paid). To be eligible to hold your award at a degree-granting institution outside of Canada, you must both:\nbe a Canadian citizen, permanent resident of Canada or protected person under subsection 95(2) of the Immigration and Refugee Protection Act (Canada) as of the application deadline\nhave completed at least one previous undergraduate or graduate degree at a Canadian institution\nUp to 20% of all doctoral awards will be available to be held outside of Canada.\nWhen considering locations of tenure outside of Canada and to help you plan for safe travels and to safeguard your research abroad, you are encouraged to consult the Government of Canada’s resources related to travel and research security. These include the following pages:\nTravel advice and advisories by destination\nTravel health notices\nRegistration of Canadians abroad\nEmergency assistance outside Canada\nSafeguarding Your Research portal, which includes resources such as a Travel security guide for university researchers and staff, a series of self-directed research security training courses and Canada’s list of Named Research Organizations\nSafeguarding Science Initiative, which offers virtual training modules including on the protection of your research while travelling abroad\nPlease note that the Policy on Sensitive Technology Research and Affiliations of Concern (STRAC Policy) does not apply to scholarship and fellowship programs, such as the Canada Research Training Awards Suite (CRTAS). However, all Canadian researchers are encouraged to consult the Tri-agency guidance on research security and associated resources in order to exercise due diligence when managing their research.\nFundingPriority research areas\nIn Budget 2024, funding was provided to support an increase in the number of awards, a portion of which will be dedicated to supporting priority research areas. The agencies will make additional award offers for select meritorious applications that align with one or more of the following priority research areas:\nAdvanced digital technologies (including AI, quantum, and cybersecurity)\nHealth, including biotechnology\nClean technology and resource value chains\nEnvironment, climate resilience, and the Arctic\nFood and water security\nDemocratic and community resilience\nManufacturing and advanced materials\nDefence and dual-use technologies\nSee agency-specific application instructions for guidance on how to identify your research as being aligned with a priority research area.\nJoint initiatives and supplements\nThe agencies may offer supplementary funding to award holders, some of which is offered through joint initiatives (collaborations with organizations from across the not-for-profit, private and public sectors to support and promote training, research and connection activities). Joint initiatives and supplements are designed to reflect the strategic objectives and mandates of each respective agency, inform decision-makers and, in certain cases, address specific needs of their partners. See the agency websites (CIHR, NSERC, SSHRC) for more information on related opportunities.\nIndigenous student researchers and Indigenous research\nThe Indigenous Scholars Awards and Supplements Pilot Initiative provides financial support to meritorious Indigenous students (First Nations, Inuit and Métis) whose nations or communities are located in Canada and who have applied to the CGRS D program through NSERC or SSHRC. To the limit of available funding, Indigenous students who are successful in the CGRS D competition will be offered the Indigenous Scholars Supplement valued at $5,000 for one year. Additional CGRS D awards and supplements may be offered to select meritorious applicants who have not been offered an award in this competition.\nThe Tri-Agency Policy on Indigenous Citizenship and Membership Affirmation and the associated directive apply to these awards and supplements; successful applicants must provide documentation as outlined in the Policy and Directive.\nFor more information, refer to the Indigenous Scholars Awards and Supplements Pilot Initiative web page.\nCIHR will also provide designated funding for Indigenous students applying to the CGRS D program via an agency specific funding mechanism. See CIHR’s CGRS D Funding Opportunity for more information.\nThe agencies have implemented measures to support Indigenous research and to ensure that researchers who conduct Indigenous research, whether they are Indigenous or non-Indigenous themselves, commit to respectful relationships with all Indigenous Peoples and their communities. These measures include:\nan opportunity for self-identified Indigenous doctoral applicants whose nations or communities are located in Canada to have their application considered for submission beyond their institution’s quota, provided that self-identified Indigenous student researchers agree to the use of their personal information for this purpose by making the appropriate selection in the application form\na checkbox in the application form to identify a proposed program of study as Indigenous research, such that the Guidelines for the merit review of Indigenous research will apply (CIHR and SSHRC only)\ninstructions for members of the review committees to consider special circumstances that may have had an impact on the academic or career paths of Indigenous applicants\nconcerted efforts by the agencies to include Indigenous members and experts in Indigenous research on review committees\nBlack student researchers\nThe Government of Canada has provided additional funds to increase direct support for Black student researchers. Meritorious CGRS D applicants who self-identify as Black and provide consent to be considered for funds designated for specific groups may be selected to receive this funding. Each agency has up to 10 additional awards reserved for Black student researchers.\nApplication\nHow to apply\nApply to the agency best aligned with your research subject matter to ensure your application will be reviewed by experts in disciplines closest to your field(s) of study. For more information, see Selecting the Appropriate Federal Granting Agency.\nIf you are applying to CIHR, consider the information on CIHR’s website.\nIf you are applying to NSERC, see the Addendum to the guidelines for the eligibility of applications related to health, which has additional information and specific examples relating to subject matter.\nIf you are applying to SSHRC, see the information on SSHRC's Subject Matter Eligibility web page.\nIf you are still unsure after consulting these resources, contact the relevant agencies.\nIt is your responsibility to select the funding agency that best suits your application.\nTo complete the application process, see the appropriate agency’s website and instructions:\nCIHR: ResearchNET and instructions\nNSERC: Online system and instructions\nSSHRC: Registration and login and instructions\nYou must submit your application electronically through the relevant agency’s platform. All references must use the appropriate online application system to submit their supporting letters before the deadline.\nIf you need help while preparing your application, write to the appropriate program contact well before the application deadline.\nWhere to submit an application\nYou must apply either through a Canadian institution or directly to the appropriate agency, depending on your registration status on the application deadline date and/or your registration status during the calendar year of application. Where you intend to hold the award has no impact on the channel through which you must apply. If you fail to submit your application through the correct channel, your application will be rejected.\nTo determine the correct channel:\ndetermine your registration status during the calendar year of application\ndetermine if that institution has a quota for your selected agency\nrefer to the tables below\nIf you are a Canadian citizen, permanent resident of Canada or protected person:\nWhere to submit your application based on applicant status at the time of application\nYour status at time of application | Where to submit your application\nYou are currently registered in a degree program at a Canadian institution with a doctoral award quota for the selected agency. This includes if you are registered concurrently at a Canadian institution and at a foreign institution (e.g., in a cotutelle). | The Canadian institution where you are currently registered\nYou are not currently registered in a degree program but were registered at any other time during the calendar year of application in a degree program at a Canadian institution with doctoral award quota for the selected agency. | The Canadian institution where you were registered\nYou are currently registered in a degree program at a foreign institution or a Canadian institution without a doctoral award quota for the selected agency (even if you were previously registered in a degree program at a Canadian institution with a doctoral award quota earlier in the calendar year). | Directly to the appropriate agency\nYou were not registered at any time during the calendar year of application in a degree program at a Canadian institution with a doctoral award quota for the selected agency. | Directly to the appropriate agency\nIf you are an international applicant:\nWhere to submit your application based on applicant status at the time of application\nYour status at time of application | Where to submit your application\nYou are currently registered in a doctoral program at a Canadian institution with a doctoral award quota for the selected agency. This includes if you are registered concurrently at a Canadian institution and at a foreign institution (e.g., in a cotutelle). | The Canadian institution where you are currently registered\nYou are currently registered in a doctoral program at a Canadian institution without a doctoral award quota for the selected agency. | Directly to the appropriate agency\nNote: If you are on an approved leave of absence from an institution you are considered to be registered at that institution.\nIf you are unsure of your registration status in the calendar year of application, contact your faculty of graduate studies (or its equivalent).\nQuotas\nThe term “quota” refers to the maximum number of applications an institution can forward to each agency. Institutions receive separate quotas from each agency (CIHR, NSERC and SSHRC).\nApplication deadline\nAs the application deadline approaches, the high volume of users accessing the online application systems may cause delays that prevent you from submitting your application on time. It is your responsibility to strictly follow the instructions for completing an application by the deadline. Late applications will not be accepted.\nWith the exception of personal contact information, you cannot make any changes or updates to your submitted application either before or after the deadline. You may update your personal contact information by sending an email to the relevant agency.\nInstitution deadline\nIf you are applying through an institution, you must submit your application by the deadline set by the institution, which may be well in advance of the agency deadline.\nFor more information about institutional deadlines, contact your faculty of graduate studies (or its equivalent).\nAgency deadline\nIf you are eligible to apply directly to one of the agencies, you must submit your application using the appropriate agency application portal before 8:00 pm (ET) on October 17. If the deadline falls on a weekend, applications can be submitted the following business day before 8:00 pm (ET).\nReviewInstitutional review\nThe faculty of graduate studies (or its equivalent) at each Canadian institution is responsible for coordinating an institutional evaluation of CGRS D applications. Institutions then submit applications according to their quotas to each agency for consideration.\nAgency review\nAgency-specific review committees evaluate applications submitted to the agencies (either directly or via the Canadian institutions).\nSelection criteria\nThe evaluation of CGRS D applications, whether by institutions or the agencies, is based on the following criteria:\nSelection criteria, descriptions, and weights\nSelection criteria | Description | Weight\nResearch potential | Indicators of research potential: quality of research proposal: specific, focused and feasible research question(s) and/or objective(s) clear description and soundness of the proposed methodology significance and expected contributions to research in the fields of health, natural sciences, engineering, social sciences and/or humanities research demonstration of potential to carry out proposed research relative to the stage of study, lived experience and knowledge systems quality of contributions and extent to which they advance the field of research–contributions may include publications, patents, reports, posters, abstracts, monographs, presentations, creative outputs, knowledge translation outputs, community products, etc. demonstration of sound judgment and ability to think critically integration of EDI considerations (if applicable) demonstration of responsible and ethical research conduct, including honest and thoughtful inquiry, rigorous analysis, commitment to safety and dissemination of research results and adherence to professional standards demonstration of originality, initiative, autonomy, relevant community involvement and outreach ability to communicate theoretical, technical and/or scientific concepts clearly and logically in written and oral formats quality of presentation of application | 50%\nRelevant experience and achievements obtained within and beyond academia | Indicators of relevant experience and achievements obtained within and beyond academia: relevant training, such as academic training, lived experience and traditional teachings scholarships, awards and distinctions (amount, duration and prestige) academic record: transcripts duration of previous studies program requirements and courses pursued course load relative standing in program (if available) professional, academic and extracurricular activities, as well as collaborations with supervisors, colleagues, peers, students and members of the community, such as: teaching, mentoring, supervising and/or coaching managing projects participating in science and/or research promotion participating in community outreach, volunteer work and/or civic engagement chairing committees and/or organizing conferences and meetings participating in departmental or institutional organizations, associations, societies and/or clubs | 50%\nAwardNotification of results\nYou will be notified of the results by April 30.\nIf you accept an award, the relevant agency will publish your name (and other basic award information) on its website.\nFor more information, see the Access to Information Act and the Privacy Act.\nPost-award requirements\nAward holders must comply with the policies and guidelines set out in the Tri-agency research training award holder’s guide and in any other documents related to scholarship applications and awards.\nThe agencies reserve the right to interpret and enforce the policies and guidelines for their funding opportunities set out in their published materials.\nAward holders may be eligible to hold their awards part time. See the Tri-agency research training award holder’s guide for further information.\nRegulations, policies and guidelinesIndividual development plans\nActive career planning has been shown to improve success in degree progression and success in securing awards.\nThe agencies encourage applicants and award holders to make use of available resources to develop a career plan that reflects their values, strengths and goals, and helps identify any skill gaps. There are tools, such as individual development plans (IDPs), available to support you throughout your training.\nFor more information, including IDP training modules and an IDP form, see the resources available at CIHR’s Individual Development Plans website.\nIDPs are not a CGRS D selection or evaluation criterion.\nEquity, diversity and inclusion\nThe agencies are acting on evidence that achieving a more equitable, diverse and inclusive Canadian research enterprise is essential to creating the excellent, innovative and impactful research necessary to advance knowledge and understanding and to respond to local, national and global challenges. This principle informs the commitments described in the Tri-Agency Statement on Equity, Diversity and Inclusion (EDI) and is aligned with the objectives of the Tri-Agency EDI Action Plan.\nSelf-identification data and consent provided with applications may be used to determine eligibility for additional awards or priority funding opportunities designated for specific underrepresented groups.\nSan Francisco Declaration on Research Assessment\nCIHR, NSERC and SSHRC, along with other Canadian research funding agencies, are signatories of the San Francisco Declaration on Research Assessment (DORA). The agencies are committed to meaningful assessment of excellence in research funding and to ensuring that a wide range of research results and outcomes are considered and valued as part of the review process. The agencies will continue to work to ensure that their strategies, policies and guidance align with DORA.\nOfficial languages\nYou may submit your application in either of Canada’s official languages, English or French. If you have supporting documents written in a language other than English or French, you must submit a certified translation of these documents.\nInstitutions must have mechanisms in place to review applications in the official language in which they were submitted. For more information about the review of applications in Canada’s two official languages, applicants and institutions may contact the funding agencies.\nResourcesContact\nFor more information, contact the agency closest to your field of study:\nCIHR contact centre\nsupport-soutien@cihr-irsc.gc.ca\nNSERC\nnsercscholarships-boursescrsng@nserc-crsng.gc.ca\nSSHRC\nfellowships@sshrc-crsh.gc.ca\nResults\nThe table below shows the last 5 years of funding recipients by the year they applied.\nYou can find older results by searching NSERC’s Awards Database.\nFunding decisions\nView funding decisions\nJointly administered by:",
+   "response_status": 200,
+   "retrieved_at": "2026-12-23T04:09:04Z",
+   "parser_version": "html-text/3"
+  }
+ ]
+}

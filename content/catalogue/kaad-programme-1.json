@@ -1,0 +1,1322 @@
+{
+ "record": {
+  "id": "kaad-programme-1",
+  "links": {
+   "portal_url": "https://www.kaad.de/en/stipendien/stipendienprogramm-1",
+   "summary_url": "https://www.kaad.de/en/stipendien/stipendienprogramm-1",
+   "requirements_url": "https://www.kaad.de/en/stipendien/stipendienprogramm-1"
+  },
+  "funder": "Catholic Academic Exchange Service (KAAD)",
+  "rounds": [
+   {
+    "id": "online-application",
+    "label": "Online Application",
+    "route": "Online Application",
+    "intake": null
+   }
+  ],
+  "summary": "KAAD Scholarship Programme 1 is for applicants who come from and currently reside in a developing or emerging country in Africa, Asia, the Middle East or Latin America, have a university degree and professional experience in their home country, and wish to pursue a Master's degree, a PhD or other postgraduate studies at a German university, or plan a post-doc or research stay (2-6 months for academics). Applicants must be of Catholic denomination or generally belong to a Christian denomination (with an exception for applicants of another religion proposed by Catholic partners for interreligious dialogue), and must show above-average performance potential, religious and social commitment or willingness to engage in inter-religious dialogue, German language skills prior to entry, and at least level B1 (or at least A2 for English-language degree programmes) for participation in KAAD's compulsory educational programme. KAAD can provide a German language course of max. 6 months in Germany; the source does not state the scholarship amount or specific benefits. The scholarship is considered a loan if studies or research are not oriented towards permanent reintegration into the respective home region.",
+  "evidence": [
+   {
+    "id": "ev-1",
+    "url": "https://www.kaad.de/en/stipendien/stipendienprogramm-1",
+    "passage": "come from and currently reside in a developing or emerging country in Africa, Asia, the Middle East or Latin America,\nhave a university degree and professional experience in your home country\nwould like to pursue a Master's degree, a PhD or other postgraduate studies, or are planning a post-doc or a research stay (2-6 months for academics) at a German university\nare of Catholic denomination (or generally belong to a Christian denomination, especially for applicants from the Near and Middle East). Applicants of another religion can be funded if they are proposed by Catholic partners in view of a documentable willingness to engage in interreligious dialogue.\nhave German language skills prior to entry (KAAD can provide for a German language course of max. 6 months in Germany).\nan above-average performance potential for studies or research,\norientation of studies or research towards a permanent reintegration into the respective home region (otherwise the scholarship is considered a loan),\nreligious and social commitment or willingness to engage in inter-religious dialogue\nGerman language skills of at least level B1 (or at least A2 in the case of English-language degree programmes) for participation in our compulsory educational programme. Preparatory German courses in the home country are expected. In addition, there is the possibility to apply for a language course (full-time or during studies).",
+    "retrieved_at": "2026-12-23T04:21:39Z"
+   },
+   {
+    "id": "ev-2",
+    "url": "https://www.kaad.de/en/stipendien/stipendienprogramm-1",
+    "passage": "would like to pursue a Master's degree, a PhD or other postgraduate studies, or are planning a post-doc or a research stay (2-6 months for academics) at a German university",
+    "retrieved_at": "2026-12-23T04:21:39Z"
+   },
+   {
+    "id": "ev-3",
+    "url": "https://www.kaad.de/en/stipendien/stipendienprogramm-1",
+    "passage": "orientation of studies or research towards a permanent reintegration into the respective home region (otherwise the scholarship is considered a loan),",
+    "retrieved_at": "2026-12-23T04:21:39Z"
+   },
+   {
+    "id": "ev-4",
+    "url": "https://www.kaad.de/en/stipendien/stipendienprogramm-1",
+    "passage": "have German language skills prior to entry (KAAD can provide for a German language course of max. 6 months in Germany).\nan above-average performance potential for studies or research,\norientation of studies or research towards a permanent reintegration into the respective home region (otherwise the scholarship is considered a loan),\nreligious and social commitment or willingness to engage in inter-religious dialogue\nGerman language skills of at least level B1 (or at least A2 in the case of English-language degree programmes) for participation in our compulsory educational programme. Preparatory German courses in the home country are expected. In addition, there is the possibility to apply for a language course (full-time or during studies).",
+    "retrieved_at": "2026-12-23T04:21:39Z"
+   },
+   {
+    "id": "ev-5",
+    "url": "https://www.kaad.de/en/stipendien/stipendienprogramm-1",
+    "passage": "have German language skills prior to entry (KAAD can provide for a German language course of max. 6 months in Germany).",
+    "retrieved_at": "2026-12-23T04:21:39Z"
+   },
+   {
+    "id": "ev-6",
+    "url": "https://www.kaad.de/en/stipendien/stipendienprogramm-1",
+    "passage": "Online Application",
+    "retrieved_at": "2026-12-23T04:21:39Z"
+   },
+   {
+    "id": "ev-7",
+    "url": "https://www.kaad.de/en/stipendien/stipendienprogramm-1",
+    "passage": "come from and currently reside in a developing or emerging country in Africa, Asia, the Middle East or Latin America,",
+    "retrieved_at": "2026-12-23T04:21:39Z"
+   },
+   {
+    "id": "ev-8",
+    "url": "https://www.kaad.de/en/stipendien/stipendienprogramm-1",
+    "passage": "have a university degree and professional experience in your home country",
+    "retrieved_at": "2026-12-23T04:21:39Z"
+   },
+   {
+    "id": "ev-9",
+    "url": "https://www.kaad.de/en/stipendien/stipendienprogramm-1",
+    "passage": "are of Catholic denomination (or generally belong to a Christian denomination, especially for applicants from the Near and Middle East). Applicants of another religion can be funded if they are proposed by Catholic partners in view of a documentable willingness to engage in interreligious dialogue.",
+    "retrieved_at": "2026-12-23T04:21:39Z"
+   },
+   {
+    "id": "ev-10",
+    "url": "https://www.kaad.de/en/stipendien/stipendienprogramm-1",
+    "passage": "an above-average performance potential for studies or research,",
+    "retrieved_at": "2026-12-23T04:21:39Z"
+   },
+   {
+    "id": "ev-11",
+    "url": "https://www.kaad.de/en/stipendien/stipendienprogramm-1",
+    "passage": "religious and social commitment or willingness to engage in inter-religious dialogue",
+    "retrieved_at": "2026-12-23T04:21:39Z"
+   },
+   {
+    "id": "ev-12",
+    "url": "https://www.kaad.de/en/stipendien/stipendienprogramm-1",
+    "passage": "German language skills of at least level B1 (or at least A2 in the case of English-language degree programmes) for participation in our compulsory educational programme. Preparatory German courses in the home country are expected. In addition, there is the possibility to apply for a language course (full-time or during studies).",
+    "retrieved_at": "2026-12-23T04:21:39Z"
+   },
+   {
+    "id": "ev-13",
+    "url": "https://www.kaad.de/en/stipendien/stipendienprogramm-1",
+    "passage": "KAAD works with focus and partner countries in your region. Applications are proceeded via our partner committees. Applications from other countries can only be considered in exceptional cases.",
+    "retrieved_at": "2026-12-23T04:21:39Z"
+   }
+  ],
+  "programmes": [
+   {
+    "id": "masters-study",
+    "name": "Master's degree study",
+    "country": "DE",
+    "institution": null,
+    "degree_level": "taught_master",
+    "duration_years": null,
+    "research_component": null
+   },
+   {
+    "id": "doctoral-study",
+    "name": "PhD or doctoral study",
+    "country": "DE",
+    "institution": null,
+    "degree_level": "doctoral",
+    "duration_years": null,
+    "research_component": null
+   }
+  ],
+  "scheme_name": "KAAD Scholarship Programme 1",
+  "destinations": [
+   "DE"
+  ],
+  "eligibility_rules": [
+   {
+    "id": "origin-country",
+    "kind": "nationality",
+    "blocking": true,
+    "requirement": "Applicants must come from a developing or emerging country in Africa, Asia, the Middle East or Latin America.",
+    "evidence_refs": [
+     "ev-7"
+    ]
+   },
+   {
+    "id": "current-residence",
+    "kind": "residence",
+    "blocking": true,
+    "requirement": "Applicants must currently reside in a developing or emerging country in Africa, Asia, the Middle East or Latin America.",
+    "evidence_refs": [
+     "ev-7"
+    ]
+   },
+   {
+    "id": "university-degree",
+    "kind": "degree_status",
+    "blocking": true,
+    "requirement": "Applicants must have a university degree.",
+    "evidence_refs": [
+     "ev-8"
+    ]
+   },
+   {
+    "id": "professional-experience",
+    "kind": "other",
+    "blocking": true,
+    "requirement": "Applicants must have professional experience in their home country.",
+    "evidence_refs": [
+     "ev-8"
+    ]
+   },
+   {
+    "id": "intended-study",
+    "kind": "degree_level",
+    "blocking": true,
+    "requirement": "Applicants must want to pursue a Master's degree, a PhD or other postgraduate studies, or must be planning a post-doc or a research stay (2-6 months for academics) at a German university.",
+    "evidence_refs": [
+     "ev-2"
+    ]
+   },
+   {
+    "id": "denomination",
+    "kind": "other",
+    "blocking": true,
+    "requirement": "Applicants must be of Catholic denomination (or generally belong to a Christian denomination, especially for applicants from the Near and Middle East). Applicants of another religion can be funded if they are proposed by Catholic partners in view of a documentable willingness to engage in interreligious dialogue.",
+    "evidence_refs": [
+     "ev-9"
+    ]
+   },
+   {
+    "id": "german-before-entry",
+    "kind": "other",
+    "blocking": true,
+    "requirement": "Applicants must have German language skills prior to entry; KAAD can provide for a German language course of max. 6 months in Germany.",
+    "evidence_refs": [
+     "ev-5"
+    ]
+   },
+   {
+    "id": "performance-potential",
+    "kind": "grade",
+    "blocking": true,
+    "requirement": "Applicants must show an above-average performance potential for studies or research.",
+    "evidence_refs": [
+     "ev-10"
+    ]
+   },
+   {
+    "id": "reintegration-orientation",
+    "kind": "other",
+    "blocking": false,
+    "requirement": "Applicants' studies or research must be oriented towards permanent reintegration into the respective home region; otherwise the scholarship is considered a loan.",
+    "evidence_refs": [
+     "ev-3"
+    ]
+   },
+   {
+    "id": "religious-social-commitment",
+    "kind": "other",
+    "blocking": true,
+    "requirement": "Applicants must have religious and social commitment or willingness to engage in inter-religious dialogue.",
+    "evidence_refs": [
+     "ev-11"
+    ]
+   },
+   {
+    "id": "german-level",
+    "kind": "other",
+    "blocking": true,
+    "requirement": "Applicants must have German language skills of at least level B1 (or at least A2 in the case of English-language degree programmes) for participation in KAAD's compulsory educational programme.",
+    "evidence_refs": [
+     "ev-12"
+    ]
+   },
+   {
+    "id": "preparatory-german-courses",
+    "kind": "other",
+    "blocking": false,
+    "requirement": "Preparatory German courses in the home country are expected.",
+    "evidence_refs": [
+     "ev-12"
+    ]
+   },
+   {
+    "id": "focus-and-partner-countries",
+    "kind": "other",
+    "blocking": false,
+    "requirement": "KAAD works with focus and partner countries in the applicant's region; applications from other countries can only be considered in exceptional cases.",
+    "evidence_refs": [
+     "ev-13"
+    ]
+   },
+   {
+    "id": "partner-committees",
+    "kind": "other",
+    "blocking": false,
+    "requirement": "Applications are proceeded via KAAD partner committees.",
+    "evidence_refs": [
+     "ev-13"
+    ]
+   }
+  ],
+  "last_retrieved_at": "2026-12-23T04:21:39Z",
+  "funding_components": [
+   {
+    "id": "scholarship-support",
+    "kind": "other",
+    "amount": null,
+    "period": null,
+    "status": "unspecified",
+    "currency": null,
+    "conditions": [
+     "The scholarship is considered a loan if studies or research are not oriented towards permanent reintegration into the respective home region."
+    ],
+    "description": "Scholarship support under KAAD Scholarship Programme 1; the source does not state the amount or specific benefits.",
+    "relationship": "grant",
+    "evidence_refs": [
+     "ev-3"
+    ]
+   },
+   {
+    "id": "german-language-course",
+    "kind": "other",
+    "amount": null,
+    "period": null,
+    "status": "specified",
+    "currency": null,
+    "conditions": [
+     "Maximum duration: 6 months."
+    ],
+    "description": "KAAD can provide a German language course of max. 6 months in Germany; the source also mentions the possibility to apply for a language course (full-time or during studies).",
+    "relationship": "not_stated",
+    "evidence_refs": [
+     "ev-4",
+     "ev-5"
+    ]
+   }
+  ]
+ },
+ "report": {
+  "facts": {
+   "facts": [
+    {
+     "kind": "summary",
+     "state": "stated",
+     "value": "KAAD Scholarship Programme 1 is for applicants who come from and currently reside in a developing or emerging country in Africa, Asia, the Middle East or Latin America, have a university degree and professional experience in their home country, and wish to pursue a Master's degree, a PhD or other postgraduate studies at a German university, or plan a post-doc or research stay (2-6 months for academics). Applicants must be of Catholic denomination or generally belong to a Christian denomination (with an exception for applicants of another religion proposed by Catholic partners for interreligious dialogue), and must show above-average performance potential, religious and social commitment or willingness to engage in inter-religious dialogue, German language skills prior to entry, and at least level B1 (or at least A2 for English-language degree programmes) for participation in KAAD's compulsory educational programme. KAAD can provide a German language course of max. 6 months in Germany; the source does not state the scholarship amount or specific benefits. The scholarship is considered a loan if studies or research are not oriented towards permanent reintegration into the respective home region.",
+     "reason": null,
+     "subject": "record",
+     "readings": [
+      {
+       "value": "KAAD Scholarship Programme 1 is for applicants who come from and currently reside in a developing or emerging country in Africa, Asia, the Middle East or Latin America, have a university degree and professional experience in their home country, and wish to pursue a Master's degree, a PhD or other postgraduate studies at a German university, or plan a post-doc or research stay (2-6 months for academics). Applicants must be of Catholic denomination or generally belong to a Christian denomination (with an exception for applicants of another religion proposed by Catholic partners for interreligious dialogue), and must show above-average performance potential, religious and social commitment or willingness to engage in inter-religious dialogue, German language skills prior to entry, and at least level B1 (or at least A2 for English-language degree programmes) for participation in KAAD's compulsory educational programme. KAAD can provide a German language course of max. 6 months in Germany; the source does not state the scholarship amount or specific benefits. The scholarship is considered a loan if studies or research are not oriented towards permanent reintegration into the respective home region.",
+       "excerpt": "come from and currently reside in a developing or emerging country in Africa, Asia, the Middle East or Latin America,\nhave a university degree and professional experience in your home country\nwould like to pursue a Master's degree, a PhD or other postgraduate studies, or are planning a post-doc or a research stay (2-6 months for academics) at a German university\nare of Catholic denomination (or generally belong to a Christian denomination, especially for applicants from the Near and Middle East). Applicants of another religion can be funded if they are proposed by Catholic partners in view of a documentable willingness to engage in interreligious dialogue.\nhave German language skills prior to entry (KAAD can provide for a German language course of max. 6 months in Germany).\nan above-average performance potential for studies or research,\norientation of studies or research towards a permanent reintegration into the respective home region (otherwise the scholarship is considered a loan),\nreligious and social commitment or willingness to engage in inter-religious dialogue\nGerman language skills of at least level B1 (or at least A2 in the case of English-language degree programmes) for participation in our compulsory educational programme. Preparatory German courses in the home country are expected. In addition, there is the possibility to apply for a language course (full-time or during studies).",
+       "evidence_id": "ev-1",
+       "snapshot_id": "www-kaad-de-en-stipendien-stipendienprogramm-1-c1a0da5a"
+      }
+     ]
+    },
+    {
+     "kind": "programme",
+     "state": "stated",
+     "value": "{\"name\":\"Master's degree study\",\"degree_level\":\"taught_master\",\"institution\":null,\"country\":\"DE\",\"duration_years\":null,\"research_component\":null}",
+     "reason": null,
+     "subject": "programme:masters-study",
+     "readings": [
+      {
+       "value": "{\"name\":\"Master's degree study\",\"degree_level\":\"taught_master\",\"institution\":null,\"country\":\"DE\",\"duration_years\":null,\"research_component\":null}",
+       "excerpt": "would like to pursue a Master's degree, a PhD or other postgraduate studies, or are planning a post-doc or a research stay (2-6 months for academics) at a German university",
+       "evidence_id": "ev-2",
+       "snapshot_id": "www-kaad-de-en-stipendien-stipendienprogramm-1-c1a0da5a"
+      }
+     ]
+    },
+    {
+     "kind": "programme",
+     "state": "stated",
+     "value": "{\"name\":\"PhD or doctoral study\",\"degree_level\":\"doctoral\",\"institution\":null,\"country\":\"DE\",\"duration_years\":null,\"research_component\":null}",
+     "reason": null,
+     "subject": "programme:doctoral-study",
+     "readings": [
+      {
+       "value": "{\"name\":\"PhD or doctoral study\",\"degree_level\":\"doctoral\",\"institution\":null,\"country\":\"DE\",\"duration_years\":null,\"research_component\":null}",
+       "excerpt": "would like to pursue a Master's degree, a PhD or other postgraduate studies, or are planning a post-doc or a research stay (2-6 months for academics) at a German university",
+       "evidence_id": "ev-2",
+       "snapshot_id": "www-kaad-de-en-stipendien-stipendienprogramm-1-c1a0da5a"
+      }
+     ]
+    },
+    {
+     "kind": "description",
+     "state": "stated",
+     "value": "Scholarship support under KAAD Scholarship Programme 1; the source does not state the amount or specific benefits.",
+     "reason": null,
+     "subject": "component:scholarship-support",
+     "readings": [
+      {
+       "value": "Scholarship support under KAAD Scholarship Programme 1; the source does not state the amount or specific benefits.",
+       "excerpt": "orientation of studies or research towards a permanent reintegration into the respective home region (otherwise the scholarship is considered a loan),",
+       "evidence_id": "ev-3",
+       "snapshot_id": "www-kaad-de-en-stipendien-stipendienprogramm-1-c1a0da5a"
+      }
+     ]
+    },
+    {
+     "kind": "conditions",
+     "state": "stated",
+     "value": "The scholarship is considered a loan if studies or research are not oriented towards permanent reintegration into the respective home region.",
+     "reason": null,
+     "subject": "component:scholarship-support",
+     "readings": [
+      {
+       "value": "The scholarship is considered a loan if studies or research are not oriented towards permanent reintegration into the respective home region.",
+       "excerpt": "orientation of studies or research towards a permanent reintegration into the respective home region (otherwise the scholarship is considered a loan),",
+       "evidence_id": "ev-3",
+       "snapshot_id": "www-kaad-de-en-stipendien-stipendienprogramm-1-c1a0da5a"
+      }
+     ]
+    },
+    {
+     "kind": "period",
+     "state": "unspecified",
+     "value": null,
+     "reason": "The source does not state a payment period.",
+     "subject": "component:scholarship-support",
+     "readings": []
+    },
+    {
+     "kind": "coverage",
+     "state": "unspecified",
+     "value": null,
+     "reason": "The source does not state coverage of tuition, living costs or flights.",
+     "subject": "component:scholarship-support",
+     "readings": []
+    },
+    {
+     "kind": "amount",
+     "state": "unspecified",
+     "value": null,
+     "reason": "The source does not state an amount.",
+     "subject": "component:scholarship-support",
+     "readings": []
+    },
+    {
+     "kind": "currency",
+     "state": "unspecified",
+     "value": null,
+     "reason": "The source does not state a currency.",
+     "subject": "component:scholarship-support",
+     "readings": []
+    },
+    {
+     "kind": "funding_relationship",
+     "state": "stated",
+     "value": "grant",
+     "reason": null,
+     "subject": "component:scholarship-support",
+     "readings": [
+      {
+       "value": "grant",
+       "excerpt": "orientation of studies or research towards a permanent reintegration into the respective home region (otherwise the scholarship is considered a loan),",
+       "evidence_id": "ev-3",
+       "snapshot_id": "www-kaad-de-en-stipendien-stipendienprogramm-1-c1a0da5a"
+      }
+     ]
+    },
+    {
+     "kind": "rate_year",
+     "state": "unspecified",
+     "value": null,
+     "reason": "The source does not state a year.",
+     "subject": "component:scholarship-support",
+     "readings": []
+    },
+    {
+     "kind": "description",
+     "state": "stated",
+     "value": "KAAD can provide a German language course of max. 6 months in Germany; the source also mentions the possibility to apply for a language course (full-time or during studies).",
+     "reason": null,
+     "subject": "component:german-language-course",
+     "readings": [
+      {
+       "value": "KAAD can provide a German language course of max. 6 months in Germany; the source also mentions the possibility to apply for a language course (full-time or during studies).",
+       "excerpt": "have German language skills prior to entry (KAAD can provide for a German language course of max. 6 months in Germany).\nan above-average performance potential for studies or research,\norientation of studies or research towards a permanent reintegration into the respective home region (otherwise the scholarship is considered a loan),\nreligious and social commitment or willingness to engage in inter-religious dialogue\nGerman language skills of at least level B1 (or at least A2 in the case of English-language degree programmes) for participation in our compulsory educational programme. Preparatory German courses in the home country are expected. In addition, there is the possibility to apply for a language course (full-time or during studies).",
+       "evidence_id": "ev-4",
+       "snapshot_id": "www-kaad-de-en-stipendien-stipendienprogramm-1-c1a0da5a"
+      }
+     ]
+    },
+    {
+     "kind": "conditions",
+     "state": "stated",
+     "value": "Maximum duration: 6 months.",
+     "reason": null,
+     "subject": "component:german-language-course",
+     "readings": [
+      {
+       "value": "Maximum duration: 6 months.",
+       "excerpt": "have German language skills prior to entry (KAAD can provide for a German language course of max. 6 months in Germany).",
+       "evidence_id": "ev-5",
+       "snapshot_id": "www-kaad-de-en-stipendien-stipendienprogramm-1-c1a0da5a"
+      }
+     ]
+    },
+    {
+     "kind": "period",
+     "state": "unspecified",
+     "value": null,
+     "reason": "The source states a maximum course duration, not a payment period.",
+     "subject": "component:german-language-course",
+     "readings": []
+    },
+    {
+     "kind": "coverage",
+     "state": "unspecified",
+     "value": null,
+     "reason": "The source does not state coverage of tuition, living costs or flights.",
+     "subject": "component:german-language-course",
+     "readings": []
+    },
+    {
+     "kind": "amount",
+     "state": "unspecified",
+     "value": null,
+     "reason": "The source does not state a monetary amount for the language course.",
+     "subject": "component:german-language-course",
+     "readings": []
+    },
+    {
+     "kind": "currency",
+     "state": "unspecified",
+     "value": null,
+     "reason": "The source does not state a currency.",
+     "subject": "component:german-language-course",
+     "readings": []
+    },
+    {
+     "kind": "funding_relationship",
+     "state": "unspecified",
+     "value": null,
+     "reason": "The source does not state the funding relationship for the German language course.",
+     "subject": "component:german-language-course",
+     "readings": []
+    },
+    {
+     "kind": "rate_year",
+     "state": "unspecified",
+     "value": null,
+     "reason": "The source does not state a year.",
+     "subject": "component:german-language-course",
+     "readings": []
+    },
+    {
+     "kind": "label",
+     "state": "stated",
+     "value": "Online Application",
+     "reason": null,
+     "subject": "round:online-application",
+     "readings": [
+      {
+       "value": "Online Application",
+       "excerpt": "Online Application",
+       "evidence_id": "ev-6",
+       "snapshot_id": "www-kaad-de-en-stipendien-stipendienprogramm-1-c1a0da5a"
+      }
+     ]
+    },
+    {
+     "kind": "intake",
+     "state": "unspecified",
+     "value": null,
+     "reason": "The source does not state an intake.",
+     "subject": "round:online-application",
+     "readings": []
+    },
+    {
+     "kind": "application_route",
+     "state": "stated",
+     "value": "Online Application",
+     "reason": null,
+     "subject": "round:online-application",
+     "readings": [
+      {
+       "value": "Online Application",
+       "excerpt": "Online Application",
+       "evidence_id": "ev-6",
+       "snapshot_id": "www-kaad-de-en-stipendien-stipendienprogramm-1-c1a0da5a"
+      }
+     ]
+    },
+    {
+     "kind": "deadline",
+     "state": "unspecified",
+     "value": null,
+     "reason": "The source does not state a deadline.",
+     "subject": "round:online-application",
+     "readings": []
+    },
+    {
+     "kind": "stage",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No deadline is stated to classify by stage.",
+     "subject": "round:online-application",
+     "readings": []
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Applicants must come from a developing or emerging country in Africa, Asia, the Middle East or Latin America.",
+     "reason": null,
+     "subject": "rule:origin-country",
+     "readings": [
+      {
+       "value": "Applicants must come from a developing or emerging country in Africa, Asia, the Middle East or Latin America.",
+       "excerpt": "come from and currently reside in a developing or emerging country in Africa, Asia, the Middle East or Latin America,",
+       "evidence_id": "ev-7",
+       "snapshot_id": "www-kaad-de-en-stipendien-stipendienprogramm-1-c1a0da5a"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Applicants must currently reside in a developing or emerging country in Africa, Asia, the Middle East or Latin America.",
+     "reason": null,
+     "subject": "rule:current-residence",
+     "readings": [
+      {
+       "value": "Applicants must currently reside in a developing or emerging country in Africa, Asia, the Middle East or Latin America.",
+       "excerpt": "come from and currently reside in a developing or emerging country in Africa, Asia, the Middle East or Latin America,",
+       "evidence_id": "ev-7",
+       "snapshot_id": "www-kaad-de-en-stipendien-stipendienprogramm-1-c1a0da5a"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Applicants must have a university degree.",
+     "reason": null,
+     "subject": "rule:university-degree",
+     "readings": [
+      {
+       "value": "Applicants must have a university degree.",
+       "excerpt": "have a university degree and professional experience in your home country",
+       "evidence_id": "ev-8",
+       "snapshot_id": "www-kaad-de-en-stipendien-stipendienprogramm-1-c1a0da5a"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Applicants must have professional experience in their home country.",
+     "reason": null,
+     "subject": "rule:professional-experience",
+     "readings": [
+      {
+       "value": "Applicants must have professional experience in their home country.",
+       "excerpt": "have a university degree and professional experience in your home country",
+       "evidence_id": "ev-8",
+       "snapshot_id": "www-kaad-de-en-stipendien-stipendienprogramm-1-c1a0da5a"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Applicants must want to pursue a Master's degree, a PhD or other postgraduate studies, or must be planning a post-doc or a research stay (2-6 months for academics) at a German university.",
+     "reason": null,
+     "subject": "rule:intended-study",
+     "readings": [
+      {
+       "value": "Applicants must want to pursue a Master's degree, a PhD or other postgraduate studies, or must be planning a post-doc or a research stay (2-6 months for academics) at a German university.",
+       "excerpt": "would like to pursue a Master's degree, a PhD or other postgraduate studies, or are planning a post-doc or a research stay (2-6 months for academics) at a German university",
+       "evidence_id": "ev-2",
+       "snapshot_id": "www-kaad-de-en-stipendien-stipendienprogramm-1-c1a0da5a"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Applicants must be of Catholic denomination (or generally belong to a Christian denomination, especially for applicants from the Near and Middle East). Applicants of another religion can be funded if they are proposed by Catholic partners in view of a documentable willingness to engage in interreligious dialogue.",
+     "reason": null,
+     "subject": "rule:denomination",
+     "readings": [
+      {
+       "value": "Applicants must be of Catholic denomination (or generally belong to a Christian denomination, especially for applicants from the Near and Middle East). Applicants of another religion can be funded if they are proposed by Catholic partners in view of a documentable willingness to engage in interreligious dialogue.",
+       "excerpt": "are of Catholic denomination (or generally belong to a Christian denomination, especially for applicants from the Near and Middle East). Applicants of another religion can be funded if they are proposed by Catholic partners in view of a documentable willingness to engage in interreligious dialogue.",
+       "evidence_id": "ev-9",
+       "snapshot_id": "www-kaad-de-en-stipendien-stipendienprogramm-1-c1a0da5a"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Applicants must have German language skills prior to entry; KAAD can provide for a German language course of max. 6 months in Germany.",
+     "reason": null,
+     "subject": "rule:german-before-entry",
+     "readings": [
+      {
+       "value": "Applicants must have German language skills prior to entry; KAAD can provide for a German language course of max. 6 months in Germany.",
+       "excerpt": "have German language skills prior to entry (KAAD can provide for a German language course of max. 6 months in Germany).",
+       "evidence_id": "ev-5",
+       "snapshot_id": "www-kaad-de-en-stipendien-stipendienprogramm-1-c1a0da5a"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Applicants must show an above-average performance potential for studies or research.",
+     "reason": null,
+     "subject": "rule:performance-potential",
+     "readings": [
+      {
+       "value": "Applicants must show an above-average performance potential for studies or research.",
+       "excerpt": "an above-average performance potential for studies or research,",
+       "evidence_id": "ev-10",
+       "snapshot_id": "www-kaad-de-en-stipendien-stipendienprogramm-1-c1a0da5a"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Applicants' studies or research must be oriented towards permanent reintegration into the respective home region; otherwise the scholarship is considered a loan.",
+     "reason": null,
+     "subject": "rule:reintegration-orientation",
+     "readings": [
+      {
+       "value": "Applicants' studies or research must be oriented towards permanent reintegration into the respective home region; otherwise the scholarship is considered a loan.",
+       "excerpt": "orientation of studies or research towards a permanent reintegration into the respective home region (otherwise the scholarship is considered a loan),",
+       "evidence_id": "ev-3",
+       "snapshot_id": "www-kaad-de-en-stipendien-stipendienprogramm-1-c1a0da5a"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Applicants must have religious and social commitment or willingness to engage in inter-religious dialogue.",
+     "reason": null,
+     "subject": "rule:religious-social-commitment",
+     "readings": [
+      {
+       "value": "Applicants must have religious and social commitment or willingness to engage in inter-religious dialogue.",
+       "excerpt": "religious and social commitment or willingness to engage in inter-religious dialogue",
+       "evidence_id": "ev-11",
+       "snapshot_id": "www-kaad-de-en-stipendien-stipendienprogramm-1-c1a0da5a"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Applicants must have German language skills of at least level B1 (or at least A2 in the case of English-language degree programmes) for participation in KAAD's compulsory educational programme.",
+     "reason": null,
+     "subject": "rule:german-level",
+     "readings": [
+      {
+       "value": "Applicants must have German language skills of at least level B1 (or at least A2 in the case of English-language degree programmes) for participation in KAAD's compulsory educational programme.",
+       "excerpt": "German language skills of at least level B1 (or at least A2 in the case of English-language degree programmes) for participation in our compulsory educational programme. Preparatory German courses in the home country are expected. In addition, there is the possibility to apply for a language course (full-time or during studies).",
+       "evidence_id": "ev-12",
+       "snapshot_id": "www-kaad-de-en-stipendien-stipendienprogramm-1-c1a0da5a"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Preparatory German courses in the home country are expected.",
+     "reason": null,
+     "subject": "rule:preparatory-german-courses",
+     "readings": [
+      {
+       "value": "Preparatory German courses in the home country are expected.",
+       "excerpt": "German language skills of at least level B1 (or at least A2 in the case of English-language degree programmes) for participation in our compulsory educational programme. Preparatory German courses in the home country are expected. In addition, there is the possibility to apply for a language course (full-time or during studies).",
+       "evidence_id": "ev-12",
+       "snapshot_id": "www-kaad-de-en-stipendien-stipendienprogramm-1-c1a0da5a"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "KAAD works with focus and partner countries in the applicant's region; applications from other countries can only be considered in exceptional cases.",
+     "reason": null,
+     "subject": "rule:focus-and-partner-countries",
+     "readings": [
+      {
+       "value": "KAAD works with focus and partner countries in the applicant's region; applications from other countries can only be considered in exceptional cases.",
+       "excerpt": "KAAD works with focus and partner countries in your region. Applications are proceeded via our partner committees. Applications from other countries can only be considered in exceptional cases.",
+       "evidence_id": "ev-13",
+       "snapshot_id": "www-kaad-de-en-stipendien-stipendienprogramm-1-c1a0da5a"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Applications are proceeded via KAAD partner committees.",
+     "reason": null,
+     "subject": "rule:partner-committees",
+     "readings": [
+      {
+       "value": "Applications are proceeded via KAAD partner committees.",
+       "excerpt": "KAAD works with focus and partner countries in your region. Applications are proceeded via our partner committees. Applications from other countries can only be considered in exceptional cases.",
+       "evidence_id": "ev-13",
+       "snapshot_id": "www-kaad-de-en-stipendien-stipendienprogramm-1-c1a0da5a"
+      }
+     ]
+    }
+   ]
+  },
+  "checks": [
+   {
+    "fact": "record.summary",
+    "claim": "summary for record",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "come from and currently reside in a developing or emerging country in Africa, Asia, the Middle East or Latin America,\nhave a university degree and professional experience in your home country\nwould like to pursue a Master's degree, a PhD or other postgraduate studies, or are planning a post-doc or a research stay (2-6 months for academics) at a German university\nare of Catholic denomination (or generally belong to a Christian denomination, especially for applicants from the Near and Middle East). Applicants of another religion can be funded if they are proposed by Catholic partners in view of a documentable willingness to engage in interreligious dialogue.\nhave German language skills prior to entry (KAAD can provide for a German language course of max. 6 months in Germany).\nan above-average performance potential for studies or research,\norientation of studies or research towards a permanent reintegration into the respective home region (otherwise the scholarship is considered a loan),\nreligious and social commitment or willingness to engage in inter-religious dialogue\nGerman language skills of at least level B1 (or at least A2 in the case of English-language degree programmes) for participation in our compulsory educational programme. Preparatory German courses in the home country are expected. In addition, there is the possibility to apply for a language course (full-time or during studies).",
+    "applies_to": {
+     "note": "KAAD Scholarship Programme 1 is open to applicants who come from and currently reside in a developing or emerging country in Africa, Asia, the Middle East or Latin America; have a university degree and professional experience in their home country; and wish to pursue a Master's, PhD or other postgraduate study, or plan a post-doc or research stay (2–6 months for academics), at a German university.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "KAAD Scholarship Programme 1",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-1",
+    "snapshot_id": "www-kaad-de-en-stipendien-stipendienprogramm-1-c1a0da5a"
+   },
+   {
+    "fact": "programme:masters-study.programme",
+    "claim": "programme for programme:masters-study",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "would like to pursue a Master's degree, a PhD or other postgraduate studies, or are planning a post-doc or a research stay (2-6 months for academics) at a German university",
+    "applies_to": {
+     "note": "The source lists pursuing a Master's degree at a German university as one intended study option.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "KAAD Scholarship Programme 1",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-2",
+    "snapshot_id": "www-kaad-de-en-stipendien-stipendienprogramm-1-c1a0da5a"
+   },
+   {
+    "fact": "programme:doctoral-study.programme",
+    "claim": "programme for programme:doctoral-study",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "would like to pursue a Master's degree, a PhD or other postgraduate studies, or are planning a post-doc or a research stay (2-6 months for academics) at a German university",
+    "applies_to": {
+     "note": "The source lists pursuing a PhD at a German university as one intended study option.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "KAAD Scholarship Programme 1",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-2",
+    "snapshot_id": "www-kaad-de-en-stipendien-stipendienprogramm-1-c1a0da5a"
+   },
+   {
+    "fact": "component:scholarship-support.description",
+    "claim": "description for component:scholarship-support",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "orientation of studies or research towards a permanent reintegration into the respective home region (otherwise the scholarship is considered a loan),",
+    "applies_to": {
+     "note": "The source refers to the scholarship and its possible loan treatment but does not give an amount or describe specific scholarship benefits.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "KAAD Scholarship Programme 1",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-3",
+    "snapshot_id": "www-kaad-de-en-stipendien-stipendienprogramm-1-c1a0da5a"
+   },
+   {
+    "fact": "component:scholarship-support.conditions",
+    "claim": "conditions for component:scholarship-support",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "orientation of studies or research towards a permanent reintegration into the respective home region (otherwise the scholarship is considered a loan),",
+    "applies_to": {
+     "note": "If studies or research are not oriented towards permanent reintegration into the respective home region, the scholarship is considered a loan.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "KAAD Scholarship Programme 1",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-3",
+    "snapshot_id": "www-kaad-de-en-stipendien-stipendienprogramm-1-c1a0da5a"
+   },
+   {
+    "fact": "component:scholarship-support.funding_relationship",
+    "claim": "funding relationship for component:scholarship-support",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "orientation of studies or research towards a permanent reintegration into the respective home region (otherwise the scholarship is considered a loan),",
+    "applies_to": {
+     "note": "The source calls the support a scholarship, while saying it is considered a loan only where studies or research are not oriented towards permanent reintegration into the home region.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "KAAD Scholarship Programme 1",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-3",
+    "snapshot_id": "www-kaad-de-en-stipendien-stipendienprogramm-1-c1a0da5a"
+   },
+   {
+    "fact": "component:german-language-course.description",
+    "claim": "description for component:german-language-course",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "have German language skills prior to entry (KAAD can provide for a German language course of max. 6 months in Germany).\nan above-average performance potential for studies or research,\norientation of studies or research towards a permanent reintegration into the respective home region (otherwise the scholarship is considered a loan),\nreligious and social commitment or willingness to engage in inter-religious dialogue\nGerman language skills of at least level B1 (or at least A2 in the case of English-language degree programmes) for participation in our compulsory educational programme. Preparatory German courses in the home country are expected. In addition, there is the possibility to apply for a language course (full-time or during studies).",
+    "applies_to": {
+     "note": "KAAD can provide a German language course of at most six months in Germany, and the source also mentions the possibility of applying for a language course either full-time or during studies.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "KAAD Scholarship Programme 1",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-4",
+    "snapshot_id": "www-kaad-de-en-stipendien-stipendienprogramm-1-c1a0da5a"
+   },
+   {
+    "fact": "component:german-language-course.conditions",
+    "claim": "conditions for component:german-language-course",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "have German language skills prior to entry (KAAD can provide for a German language course of max. 6 months in Germany).",
+    "applies_to": {
+     "note": "The KAAD-provided German language course in Germany can last at most six months.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "KAAD Scholarship Programme 1",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-5",
+    "snapshot_id": "www-kaad-de-en-stipendien-stipendienprogramm-1-c1a0da5a"
+   },
+   {
+    "fact": "round:online-application.label",
+    "claim": "label for round:online-application",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Online Application",
+    "applies_to": {
+     "note": "The source gives 'Online Application' as the application heading.",
+     "rounds": [
+      "online-application"
+     ],
+     "rate_year": null,
+     "scholarship": "KAAD Scholarship Programme 1",
+     "degree_level": null,
+     "application_route": "Online Application",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-6",
+    "snapshot_id": "www-kaad-de-en-stipendien-stipendienprogramm-1-c1a0da5a"
+   },
+   {
+    "fact": "round:online-application.application_route",
+    "claim": "application route for round:online-application",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Online Application",
+    "applies_to": {
+     "note": "The source labels the application route as 'Online Application'.",
+     "rounds": [
+      "online-application"
+     ],
+     "rate_year": null,
+     "scholarship": "KAAD Scholarship Programme 1",
+     "degree_level": null,
+     "application_route": "Online Application",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-6",
+    "snapshot_id": "www-kaad-de-en-stipendien-stipendienprogramm-1-c1a0da5a"
+   },
+   {
+    "fact": "rule:origin-country.eligibility_restriction",
+    "claim": "eligibility restriction for rule:origin-country",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "come from and currently reside in a developing or emerging country in Africa, Asia, the Middle East or Latin America,",
+    "applies_to": {
+     "note": "Applicants must come from a developing or emerging country in Africa, Asia, the Middle East or Latin America.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "KAAD Scholarship Programme 1",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-7",
+    "snapshot_id": "www-kaad-de-en-stipendien-stipendienprogramm-1-c1a0da5a"
+   },
+   {
+    "fact": "rule:current-residence.eligibility_restriction",
+    "claim": "eligibility restriction for rule:current-residence",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "come from and currently reside in a developing or emerging country in Africa, Asia, the Middle East or Latin America,",
+    "applies_to": {
+     "note": "Applicants must currently reside in a developing or emerging country in Africa, Asia, the Middle East or Latin America.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "KAAD Scholarship Programme 1",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-7",
+    "snapshot_id": "www-kaad-de-en-stipendien-stipendienprogramm-1-c1a0da5a"
+   },
+   {
+    "fact": "rule:university-degree.eligibility_restriction",
+    "claim": "eligibility restriction for rule:university-degree",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "have a university degree and professional experience in your home country",
+    "applies_to": {
+     "note": "Applicants must have a university degree.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "KAAD Scholarship Programme 1",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-8",
+    "snapshot_id": "www-kaad-de-en-stipendien-stipendienprogramm-1-c1a0da5a"
+   },
+   {
+    "fact": "rule:professional-experience.eligibility_restriction",
+    "claim": "eligibility restriction for rule:professional-experience",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "have a university degree and professional experience in your home country",
+    "applies_to": {
+     "note": "Applicants must have professional experience in their home country.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "KAAD Scholarship Programme 1",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-8",
+    "snapshot_id": "www-kaad-de-en-stipendien-stipendienprogramm-1-c1a0da5a"
+   },
+   {
+    "fact": "rule:intended-study.eligibility_restriction",
+    "claim": "eligibility restriction for rule:intended-study",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "would like to pursue a Master's degree, a PhD or other postgraduate studies, or are planning a post-doc or a research stay (2-6 months for academics) at a German university",
+    "applies_to": {
+     "note": "Applicants must wish to pursue a Master's, PhD or other postgraduate studies, or plan a post-doc or research stay (2–6 months for academics), at a German university.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "KAAD Scholarship Programme 1",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-2",
+    "snapshot_id": "www-kaad-de-en-stipendien-stipendienprogramm-1-c1a0da5a"
+   },
+   {
+    "fact": "rule:denomination.eligibility_restriction",
+    "claim": "eligibility restriction for rule:denomination",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "are of Catholic denomination (or generally belong to a Christian denomination, especially for applicants from the Near and Middle East). Applicants of another religion can be funded if they are proposed by Catholic partners in view of a documentable willingness to engage in interreligious dialogue.",
+    "applies_to": {
+     "note": "Applicants must be Catholic or generally Christian, especially in the Near and Middle East case, but applicants of another religion can be funded if proposed by Catholic partners in view of a documentable willingness to engage in interreligious dialogue.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "KAAD Scholarship Programme 1",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-9",
+    "snapshot_id": "www-kaad-de-en-stipendien-stipendienprogramm-1-c1a0da5a"
+   },
+   {
+    "fact": "rule:german-before-entry.eligibility_restriction",
+    "claim": "eligibility restriction for rule:german-before-entry",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "have German language skills prior to entry (KAAD can provide for a German language course of max. 6 months in Germany).",
+    "applies_to": {
+     "note": "Applicants must have German language skills before entry, and KAAD can provide a German language course of at most six months in Germany.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "KAAD Scholarship Programme 1",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-5",
+    "snapshot_id": "www-kaad-de-en-stipendien-stipendienprogramm-1-c1a0da5a"
+   },
+   {
+    "fact": "rule:performance-potential.eligibility_restriction",
+    "claim": "eligibility restriction for rule:performance-potential",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "an above-average performance potential for studies or research,",
+    "applies_to": {
+     "note": "Applicants must show above-average performance potential for studies or research.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "KAAD Scholarship Programme 1",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-10",
+    "snapshot_id": "www-kaad-de-en-stipendien-stipendienprogramm-1-c1a0da5a"
+   },
+   {
+    "fact": "rule:reintegration-orientation.eligibility_restriction",
+    "claim": "eligibility restriction for rule:reintegration-orientation",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "orientation of studies or research towards a permanent reintegration into the respective home region (otherwise the scholarship is considered a loan),",
+    "applies_to": {
+     "note": "The source lists orientation of studies or research towards permanent reintegration into the respective home region as a criterion, adding that otherwise the scholarship is considered a loan.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "KAAD Scholarship Programme 1",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-3",
+    "snapshot_id": "www-kaad-de-en-stipendien-stipendienprogramm-1-c1a0da5a"
+   },
+   {
+    "fact": "rule:religious-social-commitment.eligibility_restriction",
+    "claim": "eligibility restriction for rule:religious-social-commitment",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "religious and social commitment or willingness to engage in inter-religious dialogue",
+    "applies_to": {
+     "note": "Applicants must have religious and social commitment or willingness to engage in interreligious dialogue.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "KAAD Scholarship Programme 1",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-11",
+    "snapshot_id": "www-kaad-de-en-stipendien-stipendienprogramm-1-c1a0da5a"
+   },
+   {
+    "fact": "rule:german-level.eligibility_restriction",
+    "claim": "eligibility restriction for rule:german-level",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "German language skills of at least level B1 (or at least A2 in the case of English-language degree programmes) for participation in our compulsory educational programme. Preparatory German courses in the home country are expected. In addition, there is the possibility to apply for a language course (full-time or during studies).",
+    "applies_to": {
+     "note": "Applicants must have German skills of at least B1, or at least A2 for English-language degree programmes, to participate in KAAD's compulsory educational programme.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "KAAD Scholarship Programme 1",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-12",
+    "snapshot_id": "www-kaad-de-en-stipendien-stipendienprogramm-1-c1a0da5a"
+   },
+   {
+    "fact": "rule:preparatory-german-courses.eligibility_restriction",
+    "claim": "eligibility restriction for rule:preparatory-german-courses",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "German language skills of at least level B1 (or at least A2 in the case of English-language degree programmes) for participation in our compulsory educational programme. Preparatory German courses in the home country are expected. In addition, there is the possibility to apply for a language course (full-time or during studies).",
+    "applies_to": {
+     "note": "Preparatory German courses in the applicant's home country are expected.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "KAAD Scholarship Programme 1",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-12",
+    "snapshot_id": "www-kaad-de-en-stipendien-stipendienprogramm-1-c1a0da5a"
+   },
+   {
+    "fact": "rule:focus-and-partner-countries.eligibility_restriction",
+    "claim": "eligibility restriction for rule:focus-and-partner-countries",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "KAAD works with focus and partner countries in your region. Applications are proceeded via our partner committees. Applications from other countries can only be considered in exceptional cases.",
+    "applies_to": {
+     "note": "KAAD works with focus and partner countries in the applicant's region, and applications from other countries can only be considered in exceptional cases.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "KAAD Scholarship Programme 1",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-13",
+    "snapshot_id": "www-kaad-de-en-stipendien-stipendienprogramm-1-c1a0da5a"
+   },
+   {
+    "fact": "rule:partner-committees.eligibility_restriction",
+    "claim": "eligibility restriction for rule:partner-committees",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "KAAD works with focus and partner countries in your region. Applications are proceeded via our partner committees. Applications from other countries can only be considered in exceptional cases.",
+    "applies_to": {
+     "note": "Applications are processed through KAAD's partner committees.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "KAAD Scholarship Programme 1",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-13",
+    "snapshot_id": "www-kaad-de-en-stipendien-stipendienprogramm-1-c1a0da5a"
+   }
+  ],
+  "omissions": [
+   {
+    "fact": "component:scholarship-support.period",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:scholarship-support.coverage",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:scholarship-support.amount",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:scholarship-support.currency",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:scholarship-support.rate_year",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:german-language-course.period",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:german-language-course.coverage",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:german-language-course.amount",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:german-language-course.currency",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:german-language-course.funding_relationship",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:german-language-course.rate_year",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "round:online-application.intake",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "round:online-application.deadline",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "round:online-application.stage",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   }
+  ],
+  "checked_at": "2026-12-23T04:51:08.889164Z",
+  "facts_hash": "62f20603a91b682472be3c3efdcab10e6e59fc5f98448696ce885797a8fae449",
+  "content_hash": "a3d850cbdae36c8f0979cc0dcbcc8c97262fcb0ae133dc9f88e44157d446068c",
+  "opportunity_id": "kaad-programme-1",
+  "policy_version": "s01.publication.6",
+  "snapshot_hashes": {
+   "www-kaad-de-en-stipendien-stipendienprogramm-1-c1a0da5a": "0ead91d6239379d483c7da19c6578224940b46e3cfa5cf486c2ce5ded04262d0"
+  }
+ },
+ "snapshots": [
+  {
+   "id": "www-kaad-de-en-stipendien-stipendienprogramm-1-c1a0da5a",
+   "url": "https://www.kaad.de/en/stipendien/stipendienprogramm-1",
+   "body": "You can apply for KAAD Scholarship Programme 1 if you:\ncome from and currently reside in a developing or emerging country in Africa, Asia, the Middle East or Latin America,\nhave a university degree and professional experience in your home country\nwould like to pursue a Master's degree, a PhD or other postgraduate studies, or are planning a post-doc or a research stay (2-6 months for academics) at a German university\nare of Catholic denomination (or generally belong to a Christian denomination, especially for applicants from the Near and Middle East). Applicants of another religion can be funded if they are proposed by Catholic partners in view of a documentable willingness to engage in interreligious dialogue.\nhave German language skills prior to entry (KAAD can provide for a German language course of max. 6 months in Germany).\nan above-average performance potential for studies or research,\norientation of studies or research towards a permanent reintegration into the respective home region (otherwise the scholarship is considered a loan),\nreligious and social commitment or willingness to engage in inter-religious dialogue\nGerman language skills of at least level B1 (or at least A2 in the case of English-language degree programmes) for participation in our compulsory educational programme. Preparatory German courses in the home country are expected. In addition, there is the possibility to apply for a language course (full-time or during studies).\nKAAD works with focus and partner countries in your region. Applications are proceeded via our partner committees. Applications from other countries can only be considered in exceptional cases.\nOnline Application\nFunded by",
+   "response_status": 200,
+   "retrieved_at": "2026-12-23T04:21:39Z",
+   "parser_version": "html-text/3"
+  }
+ ]
+}

@@ -1,0 +1,1217 @@
+{
+ "record": {
+  "id": "kaad-eastern-europe",
+  "links": {
+   "portal_url": "https://www.kaad.de/en/stipendien/osteuropaprogramm",
+   "summary_url": "https://www.kaad.de/en/stipendien/osteuropaprogramm",
+   "requirements_url": "https://www.kaad.de/en/stipendien/osteuropaprogramm"
+  },
+  "funder": "Catholic Academic Exchange Service (KAAD)",
+  "rounds": [
+   {
+    "id": "march-scholarship-award",
+    "label": "Second stage, March scholarship award",
+    "route": "KAAD has a two-step application procedure. Please fill in the application form.",
+    "intake": "March scholarship award"
+   },
+   {
+    "id": "september-scholarship-award",
+    "label": "Second stage, September scholarship award",
+    "route": "KAAD has a two-step application procedure. Please fill in the application form.",
+    "intake": "September scholarship award"
+   }
+  ],
+  "summary": "The KAAD Eastern Europe Programme is for applicants from Central, Eastern and South-Eastern Europe, Central Asia and the Caucasus who are of Catholic denomination, or in exceptional cases of another Christian denomination if proposed by Catholic partners. It supports postgraduates with a Bachelor's degree pursuing a Master's degree at a German university for up to 24 months, and young academics working towards a PhD in Germany for up to 36 months. Scholarships are awarded for all disciplines except theological courses, for which applicants should contact Renovabis. Tuition fees for fee-based Master's degree programmes can be funded in justified exceptional cases.",
+  "evidence": [
+   {
+    "id": "ev-1",
+    "url": "https://www.kaad.de/en/stipendien/osteuropaprogramm",
+    "passage": "Applicants from all countries of Central, Eastern and South-Eastern Europe, Central Asia and the Caucasus and of Catholic denomination (in exceptional cases also of another Christian denomination, provided they are proposed by Catholic partners).\nPostgraduates with a Bachelor's degree who wish to pursue a Master's degree at a German university (max. 24 months). Tuition fees for fee-based Master's degree programmes can be funded in justified exceptional cases.\nYoung academics who are working towards a PhD degree in Germany (max. 36 months)\nYoung academics who are working on a doctorate or habilitation in their home country and are planning a research stay in Germany (up to 12 months)\nPostgraduates who are planning a research stay or a deepening of existing scientific knowledge in Germany after having completed their examination in their home country or who are planning a non-consecutive postgraduate or supplementary course of study (this also applies to further training for licensed medical practitioners).\nUniversity teachers who are planning a research stay (up to 6 months) in Germany.\nStudents in Master's programmes in their home country who are planning a study visit (up to 6 months) to collect material at a university in Germany.\nScholarships are awarded for all disciplines (with the exception of theological courses, for this please contact Renovabis).",
+    "retrieved_at": "2026-12-23T04:31:59Z"
+   },
+   {
+    "id": "ev-2",
+    "url": "https://www.kaad.de/en/stipendien/osteuropaprogramm",
+    "passage": "Postgraduates with a Bachelor's degree who wish to pursue a Master's degree at a German university (max. 24 months). Tuition fees for fee-based Master's degree programmes can be funded in justified exceptional cases.",
+    "retrieved_at": "2026-12-23T04:31:59Z"
+   },
+   {
+    "id": "ev-3",
+    "url": "https://www.kaad.de/en/stipendien/osteuropaprogramm",
+    "passage": "Young academics who are working towards a PhD degree in Germany (max. 36 months)",
+    "retrieved_at": "2026-12-23T04:31:59Z"
+   },
+   {
+    "id": "ev-4",
+    "url": "https://www.kaad.de/en/stipendien/osteuropaprogramm",
+    "passage": "Scholarships are awarded for all disciplines (with the exception of theological courses, for this please contact Renovabis).",
+    "retrieved_at": "2026-12-23T04:31:59Z"
+   },
+   {
+    "id": "ev-5",
+    "url": "https://www.kaad.de/en/stipendien/osteuropaprogramm",
+    "passage": "Postgraduates with a Bachelor's degree who wish to pursue a Master's degree at a German university (max. 24 months). Tuition fees for fee-based Master's degree programmes can be funded in justified exceptional cases.\nYoung academics who are working towards a PhD degree in Germany (max. 36 months)",
+    "retrieved_at": "2026-12-23T04:31:59Z"
+   },
+   {
+    "id": "ev-6",
+    "url": "https://www.kaad.de/en/stipendien/osteuropaprogramm",
+    "passage": "If you are eligible for the second stage of the application process, the necessary application documents will be sent to you. The application deadlines for the second stage are 15 January (March scholarship award) and 30 June (September scholarship award) each year.",
+    "retrieved_at": "2026-12-23T04:31:59Z"
+   },
+   {
+    "id": "ev-7",
+    "url": "https://www.kaad.de/en/stipendien/osteuropaprogramm",
+    "passage": "KAAD has a two-step application procedure. Please fill in the application form.",
+    "retrieved_at": "2026-12-23T04:31:59Z"
+   },
+   {
+    "id": "ev-8",
+    "url": "https://www.kaad.de/en/stipendien/osteuropaprogramm",
+    "passage": "Applicants from all countries of Central, Eastern and South-Eastern Europe, Central Asia and the Caucasus and of Catholic denomination (in exceptional cases also of another Christian denomination, provided they are proposed by Catholic partners).",
+    "retrieved_at": "2026-12-23T04:31:59Z"
+   }
+  ],
+  "programmes": [
+   {
+    "id": "master-germany",
+    "name": "Master's degree at a German university",
+    "country": "DE",
+    "institution": null,
+    "degree_level": "taught_master",
+    "duration_years": null,
+    "research_component": null
+   },
+   {
+    "id": "doctoral-germany",
+    "name": "PhD degree in Germany",
+    "country": "DE",
+    "institution": null,
+    "degree_level": "doctoral",
+    "duration_years": null,
+    "research_component": null
+   }
+  ],
+  "scheme_name": "KAAD Eastern Europe Programme",
+  "destinations": [
+   "DE"
+  ],
+  "eligibility_rules": [
+   {
+    "id": "eligible-region",
+    "kind": "nationality",
+    "blocking": true,
+    "requirement": "Applicants must be from one of the countries of Central, Eastern and South-Eastern Europe, Central Asia or the Caucasus.",
+    "evidence_refs": [
+     "ev-8"
+    ]
+   },
+   {
+    "id": "catholic-denomination",
+    "kind": "other",
+    "blocking": true,
+    "requirement": "Applicants must be of Catholic denomination; in exceptional cases, applicants of another Christian denomination may qualify if proposed by Catholic partners.",
+    "evidence_refs": [
+     "ev-8"
+    ]
+   },
+   {
+    "id": "master-bachelors-degree",
+    "kind": "degree_type",
+    "blocking": true,
+    "requirement": "Master's applicants must be postgraduates with a Bachelor's degree.",
+    "evidence_refs": [
+     "ev-2"
+    ]
+   },
+   {
+    "id": "master-german-university",
+    "kind": "degree_level",
+    "blocking": true,
+    "requirement": "Master's applicants must wish to pursue a Master's degree at a German university.",
+    "evidence_refs": [
+     "ev-2"
+    ]
+   },
+   {
+    "id": "doctoral-phd-germany",
+    "kind": "degree_level",
+    "blocking": true,
+    "requirement": "Doctoral applicants must be young academics working towards a PhD degree in Germany.",
+    "evidence_refs": [
+     "ev-3"
+    ]
+   },
+   {
+    "id": "theological-courses-excluded",
+    "kind": "other",
+    "blocking": true,
+    "requirement": "Theological courses are excluded; applicants for these should contact Renovabis.",
+    "evidence_refs": [
+     "ev-4"
+    ]
+   }
+  ],
+  "last_retrieved_at": "2026-12-23T04:31:59Z",
+  "funding_components": [
+   {
+    "id": "scholarship",
+    "kind": "other",
+    "amount": null,
+    "period": null,
+    "status": "unspecified",
+    "currency": null,
+    "conditions": [
+     "max. 24 months for a Master's degree",
+     "max. 36 months for a PhD degree"
+    ],
+    "description": "Scholarships are awarded for all disciplines, with the exception of theological courses; for theological courses, contact Renovabis.",
+    "relationship": "grant",
+    "evidence_refs": [
+     "ev-4",
+     "ev-5"
+    ]
+   },
+   {
+    "id": "tuition-fees",
+    "kind": "tuition",
+    "amount": null,
+    "period": null,
+    "status": "unspecified",
+    "currency": null,
+    "conditions": [
+     "Only for fee-based Master's degree programmes.",
+     "Only in justified exceptional cases."
+    ],
+    "description": "Tuition fees for fee-based Master's degree programmes can be funded in justified exceptional cases.",
+    "relationship": "tuition_reduction",
+    "evidence_refs": [
+     "ev-2"
+    ]
+   }
+  ]
+ },
+ "report": {
+  "facts": {
+   "facts": [
+    {
+     "kind": "summary",
+     "state": "stated",
+     "value": "The KAAD Eastern Europe Programme is for applicants from Central, Eastern and South-Eastern Europe, Central Asia and the Caucasus who are of Catholic denomination, or in exceptional cases of another Christian denomination if proposed by Catholic partners. It supports postgraduates with a Bachelor's degree pursuing a Master's degree at a German university for up to 24 months, and young academics working towards a PhD in Germany for up to 36 months. Scholarships are awarded for all disciplines except theological courses, for which applicants should contact Renovabis. Tuition fees for fee-based Master's degree programmes can be funded in justified exceptional cases.",
+     "reason": null,
+     "subject": "record",
+     "readings": [
+      {
+       "value": "The KAAD Eastern Europe Programme is for applicants from Central, Eastern and South-Eastern Europe, Central Asia and the Caucasus who are of Catholic denomination, or in exceptional cases of another Christian denomination if proposed by Catholic partners. It supports postgraduates with a Bachelor's degree pursuing a Master's degree at a German university for up to 24 months, and young academics working towards a PhD in Germany for up to 36 months. Scholarships are awarded for all disciplines except theological courses, for which applicants should contact Renovabis. Tuition fees for fee-based Master's degree programmes can be funded in justified exceptional cases.",
+       "excerpt": "Applicants from all countries of Central, Eastern and South-Eastern Europe, Central Asia and the Caucasus and of Catholic denomination (in exceptional cases also of another Christian denomination, provided they are proposed by Catholic partners).\nPostgraduates with a Bachelor's degree who wish to pursue a Master's degree at a German university (max. 24 months). Tuition fees for fee-based Master's degree programmes can be funded in justified exceptional cases.\nYoung academics who are working towards a PhD degree in Germany (max. 36 months)\nYoung academics who are working on a doctorate or habilitation in their home country and are planning a research stay in Germany (up to 12 months)\nPostgraduates who are planning a research stay or a deepening of existing scientific knowledge in Germany after having completed their examination in their home country or who are planning a non-consecutive postgraduate or supplementary course of study (this also applies to further training for licensed medical practitioners).\nUniversity teachers who are planning a research stay (up to 6 months) in Germany.\nStudents in Master's programmes in their home country who are planning a study visit (up to 6 months) to collect material at a university in Germany.\nScholarships are awarded for all disciplines (with the exception of theological courses, for this please contact Renovabis).",
+       "evidence_id": "ev-1",
+       "snapshot_id": "www-kaad-de-en-stipendien-osteuropaprogramm-edae8aa3"
+      }
+     ]
+    },
+    {
+     "kind": "programme",
+     "state": "stated",
+     "value": "{\"name\":\"Master's degree at a German university\",\"degree_level\":\"taught_master\",\"institution\":null,\"country\":\"DE\",\"duration_years\":null,\"research_component\":null}",
+     "reason": null,
+     "subject": "programme:master-germany",
+     "readings": [
+      {
+       "value": "{\"name\":\"Master's degree at a German university\",\"degree_level\":\"taught_master\",\"institution\":null,\"country\":\"DE\",\"duration_years\":null,\"research_component\":null}",
+       "excerpt": "Postgraduates with a Bachelor's degree who wish to pursue a Master's degree at a German university (max. 24 months). Tuition fees for fee-based Master's degree programmes can be funded in justified exceptional cases.",
+       "evidence_id": "ev-2",
+       "snapshot_id": "www-kaad-de-en-stipendien-osteuropaprogramm-edae8aa3"
+      }
+     ]
+    },
+    {
+     "kind": "programme",
+     "state": "stated",
+     "value": "{\"name\":\"PhD degree in Germany\",\"degree_level\":\"doctoral\",\"institution\":null,\"country\":\"DE\",\"duration_years\":null,\"research_component\":null}",
+     "reason": null,
+     "subject": "programme:doctoral-germany",
+     "readings": [
+      {
+       "value": "{\"name\":\"PhD degree in Germany\",\"degree_level\":\"doctoral\",\"institution\":null,\"country\":\"DE\",\"duration_years\":null,\"research_component\":null}",
+       "excerpt": "Young academics who are working towards a PhD degree in Germany (max. 36 months)",
+       "evidence_id": "ev-3",
+       "snapshot_id": "www-kaad-de-en-stipendien-osteuropaprogramm-edae8aa3"
+      }
+     ]
+    },
+    {
+     "kind": "description",
+     "state": "stated",
+     "value": "Scholarships are awarded for all disciplines, with the exception of theological courses; for theological courses, contact Renovabis.",
+     "reason": null,
+     "subject": "component:scholarship",
+     "readings": [
+      {
+       "value": "Scholarships are awarded for all disciplines, with the exception of theological courses; for theological courses, contact Renovabis.",
+       "excerpt": "Scholarships are awarded for all disciplines (with the exception of theological courses, for this please contact Renovabis).",
+       "evidence_id": "ev-4",
+       "snapshot_id": "www-kaad-de-en-stipendien-osteuropaprogramm-edae8aa3"
+      }
+     ]
+    },
+    {
+     "kind": "conditions",
+     "state": "stated",
+     "value": "max. 24 months for a Master's degree\nmax. 36 months for a PhD degree",
+     "reason": null,
+     "subject": "component:scholarship",
+     "readings": [
+      {
+       "value": "max. 24 months for a Master's degree\nmax. 36 months for a PhD degree",
+       "excerpt": "Postgraduates with a Bachelor's degree who wish to pursue a Master's degree at a German university (max. 24 months). Tuition fees for fee-based Master's degree programmes can be funded in justified exceptional cases.\nYoung academics who are working towards a PhD degree in Germany (max. 36 months)",
+       "evidence_id": "ev-5",
+       "snapshot_id": "www-kaad-de-en-stipendien-osteuropaprogramm-edae8aa3"
+      }
+     ]
+    },
+    {
+     "kind": "period",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No payment period or stipend rate is stated.",
+     "subject": "component:scholarship",
+     "readings": []
+    },
+    {
+     "kind": "coverage",
+     "state": "unspecified",
+     "value": null,
+     "reason": "The purpose of the scholarship is not specified, so a coverage category does not apply.",
+     "subject": "component:scholarship",
+     "readings": []
+    },
+    {
+     "kind": "amount",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No scholarship amount is stated.",
+     "subject": "component:scholarship",
+     "readings": []
+    },
+    {
+     "kind": "currency",
+     "state": "unspecified",
+     "value": null,
+     "reason": "The source does not name a currency.",
+     "subject": "component:scholarship",
+     "readings": []
+    },
+    {
+     "kind": "funding_relationship",
+     "state": "stated",
+     "value": "grant",
+     "reason": null,
+     "subject": "component:scholarship",
+     "readings": [
+      {
+       "value": "grant",
+       "excerpt": "Scholarships are awarded for all disciplines (with the exception of theological courses, for this please contact Renovabis).",
+       "evidence_id": "ev-4",
+       "snapshot_id": "www-kaad-de-en-stipendien-osteuropaprogramm-edae8aa3"
+      }
+     ]
+    },
+    {
+     "kind": "rate_year",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No rate year is stated.",
+     "subject": "component:scholarship",
+     "readings": []
+    },
+    {
+     "kind": "description",
+     "state": "stated",
+     "value": "Tuition fees for fee-based Master's degree programmes can be funded in justified exceptional cases.",
+     "reason": null,
+     "subject": "component:tuition-fees",
+     "readings": [
+      {
+       "value": "Tuition fees for fee-based Master's degree programmes can be funded in justified exceptional cases.",
+       "excerpt": "Postgraduates with a Bachelor's degree who wish to pursue a Master's degree at a German university (max. 24 months). Tuition fees for fee-based Master's degree programmes can be funded in justified exceptional cases.",
+       "evidence_id": "ev-2",
+       "snapshot_id": "www-kaad-de-en-stipendien-osteuropaprogramm-edae8aa3"
+      }
+     ]
+    },
+    {
+     "kind": "conditions",
+     "state": "stated",
+     "value": "Only for fee-based Master's degree programmes.\nOnly in justified exceptional cases.",
+     "reason": null,
+     "subject": "component:tuition-fees",
+     "readings": [
+      {
+       "value": "Only for fee-based Master's degree programmes.\nOnly in justified exceptional cases.",
+       "excerpt": "Postgraduates with a Bachelor's degree who wish to pursue a Master's degree at a German university (max. 24 months). Tuition fees for fee-based Master's degree programmes can be funded in justified exceptional cases.",
+       "evidence_id": "ev-2",
+       "snapshot_id": "www-kaad-de-en-stipendien-osteuropaprogramm-edae8aa3"
+      }
+     ]
+    },
+    {
+     "kind": "period",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No tuition payment period is stated.",
+     "subject": "component:tuition-fees",
+     "readings": []
+    },
+    {
+     "kind": "coverage",
+     "state": "unspecified",
+     "value": null,
+     "reason": "The source does not say that the full, whole or 100% tuition fee is covered.",
+     "subject": "component:tuition-fees",
+     "readings": []
+    },
+    {
+     "kind": "amount",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No tuition amount is stated.",
+     "subject": "component:tuition-fees",
+     "readings": []
+    },
+    {
+     "kind": "currency",
+     "state": "unspecified",
+     "value": null,
+     "reason": "The source does not name a currency.",
+     "subject": "component:tuition-fees",
+     "readings": []
+    },
+    {
+     "kind": "funding_relationship",
+     "state": "stated",
+     "value": "tuition_reduction",
+     "reason": null,
+     "subject": "component:tuition-fees",
+     "readings": [
+      {
+       "value": "tuition_reduction",
+       "excerpt": "Postgraduates with a Bachelor's degree who wish to pursue a Master's degree at a German university (max. 24 months). Tuition fees for fee-based Master's degree programmes can be funded in justified exceptional cases.",
+       "evidence_id": "ev-2",
+       "snapshot_id": "www-kaad-de-en-stipendien-osteuropaprogramm-edae8aa3"
+      }
+     ]
+    },
+    {
+     "kind": "rate_year",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No rate year is stated.",
+     "subject": "component:tuition-fees",
+     "readings": []
+    },
+    {
+     "kind": "label",
+     "state": "stated",
+     "value": "Second stage, March scholarship award",
+     "reason": null,
+     "subject": "round:march-scholarship-award",
+     "readings": [
+      {
+       "value": "Second stage, March scholarship award",
+       "excerpt": "If you are eligible for the second stage of the application process, the necessary application documents will be sent to you. The application deadlines for the second stage are 15 January (March scholarship award) and 30 June (September scholarship award) each year.",
+       "evidence_id": "ev-6",
+       "snapshot_id": "www-kaad-de-en-stipendien-osteuropaprogramm-edae8aa3"
+      }
+     ]
+    },
+    {
+     "kind": "intake",
+     "state": "stated",
+     "value": "March scholarship award",
+     "reason": null,
+     "subject": "round:march-scholarship-award",
+     "readings": [
+      {
+       "value": "March scholarship award",
+       "excerpt": "If you are eligible for the second stage of the application process, the necessary application documents will be sent to you. The application deadlines for the second stage are 15 January (March scholarship award) and 30 June (September scholarship award) each year.",
+       "evidence_id": "ev-6",
+       "snapshot_id": "www-kaad-de-en-stipendien-osteuropaprogramm-edae8aa3"
+      }
+     ]
+    },
+    {
+     "kind": "application_route",
+     "state": "stated",
+     "value": "KAAD has a two-step application procedure. Please fill in the application form.",
+     "reason": null,
+     "subject": "round:march-scholarship-award",
+     "readings": [
+      {
+       "value": "KAAD has a two-step application procedure. Please fill in the application form.",
+       "excerpt": "KAAD has a two-step application procedure. Please fill in the application form.",
+       "evidence_id": "ev-7",
+       "snapshot_id": "www-kaad-de-en-stipendien-osteuropaprogramm-edae8aa3"
+      }
+     ]
+    },
+    {
+     "kind": "deadline",
+     "state": "stated",
+     "value": "15 January",
+     "reason": null,
+     "subject": "round:march-scholarship-award",
+     "readings": [
+      {
+       "value": "15 January",
+       "excerpt": "If you are eligible for the second stage of the application process, the necessary application documents will be sent to you. The application deadlines for the second stage are 15 January (March scholarship award) and 30 June (September scholarship award) each year.",
+       "evidence_id": "ev-6",
+       "snapshot_id": "www-kaad-de-en-stipendien-osteuropaprogramm-edae8aa3"
+      }
+     ]
+    },
+    {
+     "kind": "stage",
+     "state": "stated",
+     "value": "scholarship",
+     "reason": null,
+     "subject": "round:march-scholarship-award",
+     "readings": [
+      {
+       "value": "scholarship",
+       "excerpt": "If you are eligible for the second stage of the application process, the necessary application documents will be sent to you. The application deadlines for the second stage are 15 January (March scholarship award) and 30 June (September scholarship award) each year.",
+       "evidence_id": "ev-6",
+       "snapshot_id": "www-kaad-de-en-stipendien-osteuropaprogramm-edae8aa3"
+      }
+     ]
+    },
+    {
+     "kind": "label",
+     "state": "stated",
+     "value": "Second stage, September scholarship award",
+     "reason": null,
+     "subject": "round:september-scholarship-award",
+     "readings": [
+      {
+       "value": "Second stage, September scholarship award",
+       "excerpt": "If you are eligible for the second stage of the application process, the necessary application documents will be sent to you. The application deadlines for the second stage are 15 January (March scholarship award) and 30 June (September scholarship award) each year.",
+       "evidence_id": "ev-6",
+       "snapshot_id": "www-kaad-de-en-stipendien-osteuropaprogramm-edae8aa3"
+      }
+     ]
+    },
+    {
+     "kind": "intake",
+     "state": "stated",
+     "value": "September scholarship award",
+     "reason": null,
+     "subject": "round:september-scholarship-award",
+     "readings": [
+      {
+       "value": "September scholarship award",
+       "excerpt": "If you are eligible for the second stage of the application process, the necessary application documents will be sent to you. The application deadlines for the second stage are 15 January (March scholarship award) and 30 June (September scholarship award) each year.",
+       "evidence_id": "ev-6",
+       "snapshot_id": "www-kaad-de-en-stipendien-osteuropaprogramm-edae8aa3"
+      }
+     ]
+    },
+    {
+     "kind": "application_route",
+     "state": "stated",
+     "value": "KAAD has a two-step application procedure. Please fill in the application form.",
+     "reason": null,
+     "subject": "round:september-scholarship-award",
+     "readings": [
+      {
+       "value": "KAAD has a two-step application procedure. Please fill in the application form.",
+       "excerpt": "KAAD has a two-step application procedure. Please fill in the application form.",
+       "evidence_id": "ev-7",
+       "snapshot_id": "www-kaad-de-en-stipendien-osteuropaprogramm-edae8aa3"
+      }
+     ]
+    },
+    {
+     "kind": "deadline",
+     "state": "stated",
+     "value": "30 June",
+     "reason": null,
+     "subject": "round:september-scholarship-award",
+     "readings": [
+      {
+       "value": "30 June",
+       "excerpt": "If you are eligible for the second stage of the application process, the necessary application documents will be sent to you. The application deadlines for the second stage are 15 January (March scholarship award) and 30 June (September scholarship award) each year.",
+       "evidence_id": "ev-6",
+       "snapshot_id": "www-kaad-de-en-stipendien-osteuropaprogramm-edae8aa3"
+      }
+     ]
+    },
+    {
+     "kind": "stage",
+     "state": "stated",
+     "value": "scholarship",
+     "reason": null,
+     "subject": "round:september-scholarship-award",
+     "readings": [
+      {
+       "value": "scholarship",
+       "excerpt": "If you are eligible for the second stage of the application process, the necessary application documents will be sent to you. The application deadlines for the second stage are 15 January (March scholarship award) and 30 June (September scholarship award) each year.",
+       "evidence_id": "ev-6",
+       "snapshot_id": "www-kaad-de-en-stipendien-osteuropaprogramm-edae8aa3"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Applicants must be from one of the countries of Central, Eastern and South-Eastern Europe, Central Asia or the Caucasus.",
+     "reason": null,
+     "subject": "rule:eligible-region",
+     "readings": [
+      {
+       "value": "Applicants must be from one of the countries of Central, Eastern and South-Eastern Europe, Central Asia or the Caucasus.",
+       "excerpt": "Applicants from all countries of Central, Eastern and South-Eastern Europe, Central Asia and the Caucasus and of Catholic denomination (in exceptional cases also of another Christian denomination, provided they are proposed by Catholic partners).",
+       "evidence_id": "ev-8",
+       "snapshot_id": "www-kaad-de-en-stipendien-osteuropaprogramm-edae8aa3"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Applicants must be of Catholic denomination; in exceptional cases, applicants of another Christian denomination may qualify if proposed by Catholic partners.",
+     "reason": null,
+     "subject": "rule:catholic-denomination",
+     "readings": [
+      {
+       "value": "Applicants must be of Catholic denomination; in exceptional cases, applicants of another Christian denomination may qualify if proposed by Catholic partners.",
+       "excerpt": "Applicants from all countries of Central, Eastern and South-Eastern Europe, Central Asia and the Caucasus and of Catholic denomination (in exceptional cases also of another Christian denomination, provided they are proposed by Catholic partners).",
+       "evidence_id": "ev-8",
+       "snapshot_id": "www-kaad-de-en-stipendien-osteuropaprogramm-edae8aa3"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Master's applicants must be postgraduates with a Bachelor's degree.",
+     "reason": null,
+     "subject": "rule:master-bachelors-degree",
+     "readings": [
+      {
+       "value": "Master's applicants must be postgraduates with a Bachelor's degree.",
+       "excerpt": "Postgraduates with a Bachelor's degree who wish to pursue a Master's degree at a German university (max. 24 months). Tuition fees for fee-based Master's degree programmes can be funded in justified exceptional cases.",
+       "evidence_id": "ev-2",
+       "snapshot_id": "www-kaad-de-en-stipendien-osteuropaprogramm-edae8aa3"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Master's applicants must wish to pursue a Master's degree at a German university.",
+     "reason": null,
+     "subject": "rule:master-german-university",
+     "readings": [
+      {
+       "value": "Master's applicants must wish to pursue a Master's degree at a German university.",
+       "excerpt": "Postgraduates with a Bachelor's degree who wish to pursue a Master's degree at a German university (max. 24 months). Tuition fees for fee-based Master's degree programmes can be funded in justified exceptional cases.",
+       "evidence_id": "ev-2",
+       "snapshot_id": "www-kaad-de-en-stipendien-osteuropaprogramm-edae8aa3"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Doctoral applicants must be young academics working towards a PhD degree in Germany.",
+     "reason": null,
+     "subject": "rule:doctoral-phd-germany",
+     "readings": [
+      {
+       "value": "Doctoral applicants must be young academics working towards a PhD degree in Germany.",
+       "excerpt": "Young academics who are working towards a PhD degree in Germany (max. 36 months)",
+       "evidence_id": "ev-3",
+       "snapshot_id": "www-kaad-de-en-stipendien-osteuropaprogramm-edae8aa3"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Theological courses are excluded; applicants for these should contact Renovabis.",
+     "reason": null,
+     "subject": "rule:theological-courses-excluded",
+     "readings": [
+      {
+       "value": "Theological courses are excluded; applicants for these should contact Renovabis.",
+       "excerpt": "Scholarships are awarded for all disciplines (with the exception of theological courses, for this please contact Renovabis).",
+       "evidence_id": "ev-4",
+       "snapshot_id": "www-kaad-de-en-stipendien-osteuropaprogramm-edae8aa3"
+      }
+     ]
+    }
+   ]
+  },
+  "checks": [
+   {
+    "fact": "record.summary",
+    "claim": "summary for record",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Applicants from all countries of Central, Eastern and South-Eastern Europe, Central Asia and the Caucasus and of Catholic denomination (in exceptional cases also of another Christian denomination, provided they are proposed by Catholic partners).\nPostgraduates with a Bachelor's degree who wish to pursue a Master's degree at a German university (max. 24 months). Tuition fees for fee-based Master's degree programmes can be funded in justified exceptional cases.\nYoung academics who are working towards a PhD degree in Germany (max. 36 months)\nYoung academics who are working on a doctorate or habilitation in their home country and are planning a research stay in Germany (up to 12 months)\nPostgraduates who are planning a research stay or a deepening of existing scientific knowledge in Germany after having completed their examination in their home country or who are planning a non-consecutive postgraduate or supplementary course of study (this also applies to further training for licensed medical practitioners).\nUniversity teachers who are planning a research stay (up to 6 months) in Germany.\nStudents in Master's programmes in their home country who are planning a study visit (up to 6 months) to collect material at a university in Germany.\nScholarships are awarded for all disciplines (with the exception of theological courses, for this please contact Renovabis).",
+    "applies_to": {
+     "note": "The programme is open to applicants from all countries of Central, Eastern and South-Eastern Europe, Central Asia and the Caucasus who are Catholic, or exceptionally of another Christian denomination if proposed by Catholic partners. It covers postgraduates with a Bachelor's degree studying for a Master's at a German university for a maximum of 24 months and young academics working towards a PhD i",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "KAAD Eastern Europe Programme",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-1",
+    "snapshot_id": "www-kaad-de-en-stipendien-osteuropaprogramm-edae8aa3"
+   },
+   {
+    "fact": "programme:master-germany.programme",
+    "claim": "programme for programme:master-germany",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Postgraduates with a Bachelor's degree who wish to pursue a Master's degree at a German university (max. 24 months). Tuition fees for fee-based Master's degree programmes can be funded in justified exceptional cases.",
+    "applies_to": {
+     "note": "Postgraduates with a Bachelor's degree may pursue a Master's degree at a German university for a maximum of 24 months.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "KAAD Eastern Europe Programme",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-2",
+    "snapshot_id": "www-kaad-de-en-stipendien-osteuropaprogramm-edae8aa3"
+   },
+   {
+    "fact": "programme:doctoral-germany.programme",
+    "claim": "programme for programme:doctoral-germany",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Young academics who are working towards a PhD degree in Germany (max. 36 months)",
+    "applies_to": {
+     "note": "Young academics working towards a PhD degree in Germany are supported for a maximum of 36 months.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "KAAD Eastern Europe Programme",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-3",
+    "snapshot_id": "www-kaad-de-en-stipendien-osteuropaprogramm-edae8aa3"
+   },
+   {
+    "fact": "component:scholarship.description",
+    "claim": "description for component:scholarship",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Scholarships are awarded for all disciplines (with the exception of theological courses, for this please contact Renovabis).",
+    "applies_to": {
+     "note": "Scholarships are awarded in all disciplines except theological courses; applicants for theological courses should contact Renovabis.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "KAAD Eastern Europe Programme",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-4",
+    "snapshot_id": "www-kaad-de-en-stipendien-osteuropaprogramm-edae8aa3"
+   },
+   {
+    "fact": "component:scholarship.conditions",
+    "claim": "conditions for component:scholarship",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Postgraduates with a Bachelor's degree who wish to pursue a Master's degree at a German university (max. 24 months). Tuition fees for fee-based Master's degree programmes can be funded in justified exceptional cases.\nYoung academics who are working towards a PhD degree in Germany (max. 36 months)",
+    "applies_to": {
+     "note": "The scholarship has a maximum duration of 24 months for a Master's degree and 36 months for a PhD degree.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "KAAD Eastern Europe Programme",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-5",
+    "snapshot_id": "www-kaad-de-en-stipendien-osteuropaprogramm-edae8aa3"
+   },
+   {
+    "fact": "component:scholarship.funding_relationship",
+    "claim": "funding relationship for component:scholarship",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Scholarships are awarded for all disciplines (with the exception of theological courses, for this please contact Renovabis).",
+    "applies_to": {
+     "note": "Scholarships are awarded in all disciplines except theological courses, for which applicants should contact Renovabis.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "KAAD Eastern Europe Programme",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-4",
+    "snapshot_id": "www-kaad-de-en-stipendien-osteuropaprogramm-edae8aa3"
+   },
+   {
+    "fact": "component:tuition-fees.description",
+    "claim": "description for component:tuition-fees",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Postgraduates with a Bachelor's degree who wish to pursue a Master's degree at a German university (max. 24 months). Tuition fees for fee-based Master's degree programmes can be funded in justified exceptional cases.",
+    "applies_to": {
+     "note": "Tuition fees for fee-based Master's degree programmes can be funded in justified exceptional cases.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "KAAD Eastern Europe Programme",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-2",
+    "snapshot_id": "www-kaad-de-en-stipendien-osteuropaprogramm-edae8aa3"
+   },
+   {
+    "fact": "component:tuition-fees.conditions",
+    "claim": "conditions for component:tuition-fees",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Postgraduates with a Bachelor's degree who wish to pursue a Master's degree at a German university (max. 24 months). Tuition fees for fee-based Master's degree programmes can be funded in justified exceptional cases.",
+    "applies_to": {
+     "note": "Tuition funding applies to fee-based Master's degree programmes and can be provided in justified exceptional cases.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "KAAD Eastern Europe Programme",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-2",
+    "snapshot_id": "www-kaad-de-en-stipendien-osteuropaprogramm-edae8aa3"
+   },
+   {
+    "fact": "component:tuition-fees.funding_relationship",
+    "claim": "funding relationship for component:tuition-fees",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Postgraduates with a Bachelor's degree who wish to pursue a Master's degree at a German university (max. 24 months). Tuition fees for fee-based Master's degree programmes can be funded in justified exceptional cases.",
+    "applies_to": {
+     "note": "Tuition fees for fee-based Master's degree programmes can be funded in justified exceptional cases.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "KAAD Eastern Europe Programme",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-2",
+    "snapshot_id": "www-kaad-de-en-stipendien-osteuropaprogramm-edae8aa3"
+   },
+   {
+    "fact": "round:march-scholarship-award.label",
+    "claim": "label for round:march-scholarship-award",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "If you are eligible for the second stage of the application process, the necessary application documents will be sent to you. The application deadlines for the second stage are 15 January (March scholarship award) and 30 June (September scholarship award) each year.",
+    "applies_to": {
+     "note": "The second-stage deadline of 15 January applies to the March scholarship award.",
+     "rounds": [
+      "march-scholarship-award"
+     ],
+     "rate_year": null,
+     "scholarship": "KAAD Eastern Europe Programme",
+     "degree_level": null,
+     "application_route": "KAAD has a two-step application procedure. Please fill in the application form.",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-6",
+    "snapshot_id": "www-kaad-de-en-stipendien-osteuropaprogramm-edae8aa3"
+   },
+   {
+    "fact": "round:march-scholarship-award.intake",
+    "claim": "intake for round:march-scholarship-award",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "If you are eligible for the second stage of the application process, the necessary application documents will be sent to you. The application deadlines for the second stage are 15 January (March scholarship award) and 30 June (September scholarship award) each year.",
+    "applies_to": {
+     "note": "The 15 January second-stage deadline corresponds to the March scholarship award.",
+     "rounds": [
+      "march-scholarship-award"
+     ],
+     "rate_year": null,
+     "scholarship": "KAAD Eastern Europe Programme",
+     "degree_level": null,
+     "application_route": "KAAD has a two-step application procedure. Please fill in the application form.",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-6",
+    "snapshot_id": "www-kaad-de-en-stipendien-osteuropaprogramm-edae8aa3"
+   },
+   {
+    "fact": "round:march-scholarship-award.application_route",
+    "claim": "application route for round:march-scholarship-award",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "KAAD has a two-step application procedure. Please fill in the application form.",
+    "applies_to": {
+     "note": "KAAD has a two-step application procedure and instructs applicants to fill in the application form.",
+     "rounds": [
+      "march-scholarship-award"
+     ],
+     "rate_year": null,
+     "scholarship": "KAAD Eastern Europe Programme",
+     "degree_level": null,
+     "application_route": "KAAD has a two-step application procedure. Please fill in the application form.",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-7",
+    "snapshot_id": "www-kaad-de-en-stipendien-osteuropaprogramm-edae8aa3"
+   },
+   {
+    "fact": "round:march-scholarship-award.deadline",
+    "claim": "deadline for round:march-scholarship-award",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "If you are eligible for the second stage of the application process, the necessary application documents will be sent to you. The application deadlines for the second stage are 15 January (March scholarship award) and 30 June (September scholarship award) each year.",
+    "applies_to": {
+     "note": "The second-stage application deadline for the March scholarship award is 15 January each year.",
+     "rounds": [
+      "march-scholarship-award"
+     ],
+     "rate_year": null,
+     "scholarship": "KAAD Eastern Europe Programme",
+     "degree_level": null,
+     "application_route": "KAAD has a two-step application procedure. Please fill in the application form.",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-6",
+    "snapshot_id": "www-kaad-de-en-stipendien-osteuropaprogramm-edae8aa3"
+   },
+   {
+    "fact": "round:march-scholarship-award.stage",
+    "claim": "stage for round:march-scholarship-award",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "If you are eligible for the second stage of the application process, the necessary application documents will be sent to you. The application deadlines for the second stage are 15 January (March scholarship award) and 30 June (September scholarship award) each year.",
+    "applies_to": {
+     "note": "The second-stage deadline of 15 January is for the March scholarship award under the scholarship application process.",
+     "rounds": [
+      "march-scholarship-award"
+     ],
+     "rate_year": null,
+     "scholarship": "KAAD Eastern Europe Programme",
+     "degree_level": null,
+     "application_route": "KAAD has a two-step application procedure. Please fill in the application form.",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-6",
+    "snapshot_id": "www-kaad-de-en-stipendien-osteuropaprogramm-edae8aa3"
+   },
+   {
+    "fact": "round:september-scholarship-award.label",
+    "claim": "label for round:september-scholarship-award",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "If you are eligible for the second stage of the application process, the necessary application documents will be sent to you. The application deadlines for the second stage are 15 January (March scholarship award) and 30 June (September scholarship award) each year.",
+    "applies_to": {
+     "note": "The second-stage deadline of 30 June applies to the September scholarship award.",
+     "rounds": [
+      "september-scholarship-award"
+     ],
+     "rate_year": null,
+     "scholarship": "KAAD Eastern Europe Programme",
+     "degree_level": null,
+     "application_route": "KAAD has a two-step application procedure. Please fill in the application form.",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-6",
+    "snapshot_id": "www-kaad-de-en-stipendien-osteuropaprogramm-edae8aa3"
+   },
+   {
+    "fact": "round:september-scholarship-award.intake",
+    "claim": "intake for round:september-scholarship-award",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "If you are eligible for the second stage of the application process, the necessary application documents will be sent to you. The application deadlines for the second stage are 15 January (March scholarship award) and 30 June (September scholarship award) each year.",
+    "applies_to": {
+     "note": "The 30 June second-stage deadline corresponds to the September scholarship award.",
+     "rounds": [
+      "september-scholarship-award"
+     ],
+     "rate_year": null,
+     "scholarship": "KAAD Eastern Europe Programme",
+     "degree_level": null,
+     "application_route": "KAAD has a two-step application procedure. Please fill in the application form.",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-6",
+    "snapshot_id": "www-kaad-de-en-stipendien-osteuropaprogramm-edae8aa3"
+   },
+   {
+    "fact": "round:september-scholarship-award.application_route",
+    "claim": "application route for round:september-scholarship-award",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "KAAD has a two-step application procedure. Please fill in the application form.",
+    "applies_to": {
+     "note": "KAAD has a two-step application procedure and instructs applicants to fill in the application form.",
+     "rounds": [
+      "september-scholarship-award"
+     ],
+     "rate_year": null,
+     "scholarship": "KAAD Eastern Europe Programme",
+     "degree_level": null,
+     "application_route": "KAAD has a two-step application procedure. Please fill in the application form.",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-7",
+    "snapshot_id": "www-kaad-de-en-stipendien-osteuropaprogramm-edae8aa3"
+   },
+   {
+    "fact": "round:september-scholarship-award.deadline",
+    "claim": "deadline for round:september-scholarship-award",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "If you are eligible for the second stage of the application process, the necessary application documents will be sent to you. The application deadlines for the second stage are 15 January (March scholarship award) and 30 June (September scholarship award) each year.",
+    "applies_to": {
+     "note": "The second-stage application deadline for the September scholarship award is 30 June each year.",
+     "rounds": [
+      "september-scholarship-award"
+     ],
+     "rate_year": null,
+     "scholarship": "KAAD Eastern Europe Programme",
+     "degree_level": null,
+     "application_route": "KAAD has a two-step application procedure. Please fill in the application form.",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-6",
+    "snapshot_id": "www-kaad-de-en-stipendien-osteuropaprogramm-edae8aa3"
+   },
+   {
+    "fact": "round:september-scholarship-award.stage",
+    "claim": "stage for round:september-scholarship-award",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "If you are eligible for the second stage of the application process, the necessary application documents will be sent to you. The application deadlines for the second stage are 15 January (March scholarship award) and 30 June (September scholarship award) each year.",
+    "applies_to": {
+     "note": "The second-stage deadline of 30 June is for the September scholarship award under the scholarship application process.",
+     "rounds": [
+      "september-scholarship-award"
+     ],
+     "rate_year": null,
+     "scholarship": "KAAD Eastern Europe Programme",
+     "degree_level": null,
+     "application_route": "KAAD has a two-step application procedure. Please fill in the application form.",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-6",
+    "snapshot_id": "www-kaad-de-en-stipendien-osteuropaprogramm-edae8aa3"
+   },
+   {
+    "fact": "rule:eligible-region.eligibility_restriction",
+    "claim": "eligibility restriction for rule:eligible-region",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Applicants from all countries of Central, Eastern and South-Eastern Europe, Central Asia and the Caucasus and of Catholic denomination (in exceptional cases also of another Christian denomination, provided they are proposed by Catholic partners).",
+    "applies_to": {
+     "note": "Applicants are drawn from all countries of Central, Eastern and South-Eastern Europe, Central Asia and the Caucasus.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "KAAD Eastern Europe Programme",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-8",
+    "snapshot_id": "www-kaad-de-en-stipendien-osteuropaprogramm-edae8aa3"
+   },
+   {
+    "fact": "rule:catholic-denomination.eligibility_restriction",
+    "claim": "eligibility restriction for rule:catholic-denomination",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Applicants from all countries of Central, Eastern and South-Eastern Europe, Central Asia and the Caucasus and of Catholic denomination (in exceptional cases also of another Christian denomination, provided they are proposed by Catholic partners).",
+    "applies_to": {
+     "note": "Applicants must be Catholic; exceptionally, applicants of another Christian denomination may qualify if proposed by Catholic partners.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "KAAD Eastern Europe Programme",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-8",
+    "snapshot_id": "www-kaad-de-en-stipendien-osteuropaprogramm-edae8aa3"
+   },
+   {
+    "fact": "rule:master-bachelors-degree.eligibility_restriction",
+    "claim": "eligibility restriction for rule:master-bachelors-degree",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Postgraduates with a Bachelor's degree who wish to pursue a Master's degree at a German university (max. 24 months). Tuition fees for fee-based Master's degree programmes can be funded in justified exceptional cases.",
+    "applies_to": {
+     "note": "Master's applicants are postgraduates with a Bachelor's degree.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "KAAD Eastern Europe Programme",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-2",
+    "snapshot_id": "www-kaad-de-en-stipendien-osteuropaprogramm-edae8aa3"
+   },
+   {
+    "fact": "rule:master-german-university.eligibility_restriction",
+    "claim": "eligibility restriction for rule:master-german-university",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Postgraduates with a Bachelor's degree who wish to pursue a Master's degree at a German university (max. 24 months). Tuition fees for fee-based Master's degree programmes can be funded in justified exceptional cases.",
+    "applies_to": {
+     "note": "Master's applicants wish to pursue a Master's degree at a German university.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "KAAD Eastern Europe Programme",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-2",
+    "snapshot_id": "www-kaad-de-en-stipendien-osteuropaprogramm-edae8aa3"
+   },
+   {
+    "fact": "rule:doctoral-phd-germany.eligibility_restriction",
+    "claim": "eligibility restriction for rule:doctoral-phd-germany",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Young academics who are working towards a PhD degree in Germany (max. 36 months)",
+    "applies_to": {
+     "note": "Doctoral applicants are young academics working towards a PhD degree in Germany.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "KAAD Eastern Europe Programme",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-3",
+    "snapshot_id": "www-kaad-de-en-stipendien-osteuropaprogramm-edae8aa3"
+   },
+   {
+    "fact": "rule:theological-courses-excluded.eligibility_restriction",
+    "claim": "eligibility restriction for rule:theological-courses-excluded",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Scholarships are awarded for all disciplines (with the exception of theological courses, for this please contact Renovabis).",
+    "applies_to": {
+     "note": "Theological courses are excluded from the scholarship; applicants for them should contact Renovabis.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "KAAD Eastern Europe Programme",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-4",
+    "snapshot_id": "www-kaad-de-en-stipendien-osteuropaprogramm-edae8aa3"
+   }
+  ],
+  "omissions": [
+   {
+    "fact": "component:scholarship.period",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:scholarship.coverage",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:scholarship.amount",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:scholarship.currency",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:scholarship.rate_year",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:tuition-fees.period",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:tuition-fees.coverage",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:tuition-fees.amount",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:tuition-fees.currency",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:tuition-fees.rate_year",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   }
+  ],
+  "checked_at": "2026-12-23T04:49:57.118874Z",
+  "facts_hash": "436e289ebbad49f6df3946c4ff355cd8911801f2ee8a12110046d194b880b8f1",
+  "content_hash": "259434379fb736abb288b26a03f37528dc9f699d7f0bc26fff4a138fd338a147",
+  "opportunity_id": "kaad-eastern-europe",
+  "policy_version": "s01.publication.6",
+  "snapshot_hashes": {
+   "www-kaad-de-en-stipendien-osteuropaprogramm-edae8aa3": "161485d0453381ffda070e19585cad6b323d9f727c4841d7b20820560888b89f"
+  }
+ },
+ "snapshots": [
+  {
+   "id": "www-kaad-de-en-stipendien-osteuropaprogramm-edae8aa3",
+   "url": "https://www.kaad.de/en/stipendien/osteuropaprogramm",
+   "body": "Applicants from all countries of Central, Eastern and South-Eastern Europe, Central Asia and the Caucasus and of Catholic denomination (in exceptional cases also of another Christian denomination, provided they are proposed by Catholic partners).\nPostgraduates with a Bachelor's degree who wish to pursue a Master's degree at a German university (max. 24 months). Tuition fees for fee-based Master's degree programmes can be funded in justified exceptional cases.\nYoung academics who are working towards a PhD degree in Germany (max. 36 months)\nYoung academics who are working on a doctorate or habilitation in their home country and are planning a research stay in Germany (up to 12 months)\nPostgraduates who are planning a research stay or a deepening of existing scientific knowledge in Germany after having completed their examination in their home country or who are planning a non-consecutive postgraduate or supplementary course of study (this also applies to further training for licensed medical practitioners).\nUniversity teachers who are planning a research stay (up to 6 months) in Germany.\nStudents in Master's programmes in their home country who are planning a study visit (up to 6 months) to collect material at a university in Germany.\nScholarships are awarded for all disciplines (with the exception of theological courses, for this please contact Renovabis).\nEastern Europe Department\nKAAD has a two-step application procedure. Please fill in the application form.\nOnline Application\nIf you are eligible for the second stage of the application process, the necessary application documents will be sent to you. The application deadlines for the second stage are 15 January (March scholarship award) and 30 June (September scholarship award) each year.\nSo please apply in time!\nFunded by",
+   "response_status": 200,
+   "retrieved_at": "2026-12-23T04:31:59Z",
+   "parser_version": "html-text/3"
+  }
+ ]
+}

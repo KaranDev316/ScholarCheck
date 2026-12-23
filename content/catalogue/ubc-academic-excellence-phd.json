@@ -1,0 +1,1629 @@
+{
+ "record": {
+  "id": "ubc-academic-excellence-phd",
+  "links": {
+   "portal_url": "https://www.grad.ubc.ca/awards/presidents-academic-excellence-initiative-phd-award",
+   "summary_url": "https://www.grad.ubc.ca/awards/presidents-academic-excellence-initiative-phd-award",
+   "requirements_url": "https://www.grad.ubc.ca/awards/presidents-academic-excellence-initiative-phd-award"
+  },
+  "funder": "University of British Columbia",
+  "rounds": [
+   {
+    "id": "automatic-assignment",
+    "label": "Automatic assignment",
+    "route": "The award will be assigned automatically to eligible students; students do not need to apply.",
+    "intake": null
+   }
+  ],
+  "summary": "The President's Academic Excellence Initiative PhD Awards recognize the contributions of PhD students to research and are available to new and continuing PhD students, except Joint PhD students who are not being assessed tuition at UBC for the term. Awards total approximately $4.3 million per year, with individual values of approximately $585, $810, $930, $1,260, or $1,500 per year depending on domestic or international status and tuition/year category. Each award is assigned in three instalments of one-third of the annual amount at the beginning of the September, January, and May terms.",
+  "evidence": [
+   {
+    "id": "ev-1",
+    "url": "https://www.grad.ubc.ca/awards/presidents-academic-excellence-initiative-phd-award",
+    "passage": "President's Academic Excellence Initiative PhD Awards (PAEIPA) totalling approximately $4.3 million per year are provided to recognize the significant contributions of PhD students to the research activities of the university. The awards are available to all new and continuing PhD students, except Joint PhD students who are not being assessed tuition at UBC for the term (see \"Eligiblity\" for details).\nAward values per student will be approximately:\n$585 per year for domestic students being assessed continuing tuition fees (year 4 to 6), domestic MDPHD students (year 7 onwards), domestic part-time students (year 6 to 9), and PhD/Diplomas in Dentistry (PHDEDT, PHDORT, PHDPED, PHDPDT, PHDPTH)(years 4 to 6) ($195/term)\n$810 per year for domestic students being assessed extension tuition fees (year 7 onwards) ($270/term)\n$930 per year for domestic part-time students (years 1 to 5) ($310/term)\n$1,260 per year for domestic students being assessed full tuition fees (years 1 to 3), domestic MDPHD students (years 1 to 6), and domestic MPTPHD students (years 1 to 2) ($420/term)\n$1,500 per year for international students in any year ($500/term)\nNote: As with all tuition awards at UBC, students are assigned this funding in three instalments - each instalment is 1/3 of the total annual amount, assigned at the beginning of each term (September, January and May) of the academic year.\nEligibility\nThe awards are available to all new and continuing PhD students except:\nThose students who are not assessed tuition (ie. Joint PhD students who are not being assessed tuition at UBC for the term)",
+    "retrieved_at": "2026-12-23T04:33:44Z"
+   },
+   {
+    "id": "ev-2",
+    "url": "https://www.grad.ubc.ca/awards/presidents-academic-excellence-initiative-phd-award",
+    "passage": "Doctoral\nPresident's Academic Excellence Initiative PhD Awards (PAEIPA) totalling approximately $4.3 million per year are provided to recognize the significant contributions of PhD students to the research activities of the university. The awards are available to all new and continuing PhD students, except Joint PhD students who are not being assessed tuition at UBC for the term (see \"Eligiblity\" for details).",
+    "retrieved_at": "2026-12-23T04:33:44Z"
+   },
+   {
+    "id": "ev-3",
+    "url": "https://www.grad.ubc.ca/awards/presidents-academic-excellence-initiative-phd-award",
+    "passage": "Award values per student will be approximately:\n$585 per year for domestic students being assessed continuing tuition fees (year 4 to 6), domestic MDPHD students (year 7 onwards), domestic part-time students (year 6 to 9), and PhD/Diplomas in Dentistry (PHDEDT, PHDORT, PHDPED, PHDPDT, PHDPTH)(years 4 to 6) ($195/term)",
+    "retrieved_at": "2026-12-23T04:33:44Z"
+   },
+   {
+    "id": "ev-4",
+    "url": "https://www.grad.ubc.ca/awards/presidents-academic-excellence-initiative-phd-award",
+    "passage": "Note: As with all tuition awards at UBC, students are assigned this funding in three instalments - each instalment is 1/3 of the total annual amount, assigned at the beginning of each term (September, January and May) of the academic year.",
+    "retrieved_at": "2026-12-23T04:33:44Z"
+   },
+   {
+    "id": "ev-5",
+    "url": "https://www.grad.ubc.ca/awards/presidents-academic-excellence-initiative-phd-award",
+    "passage": "$585 per year for domestic students being assessed continuing tuition fees (year 4 to 6), domestic MDPHD students (year 7 onwards), domestic part-time students (year 6 to 9), and PhD/Diplomas in Dentistry (PHDEDT, PHDORT, PHDPED, PHDPDT, PHDPTH)(years 4 to 6) ($195/term)",
+    "retrieved_at": "2026-12-23T04:33:44Z"
+   },
+   {
+    "id": "ev-6",
+    "url": "https://www.grad.ubc.ca/awards/presidents-academic-excellence-initiative-phd-award",
+    "passage": "Award values per student will be approximately:\n$585 per year for domestic students being assessed continuing tuition fees (year 4 to 6), domestic MDPHD students (year 7 onwards), domestic part-time students (year 6 to 9), and PhD/Diplomas in Dentistry (PHDEDT, PHDORT, PHDPED, PHDPDT, PHDPTH)(years 4 to 6) ($195/term)\n$810 per year for domestic students being assessed extension tuition fees (year 7 onwards) ($270/term)",
+    "retrieved_at": "2026-12-23T04:33:44Z"
+   },
+   {
+    "id": "ev-7",
+    "url": "https://www.grad.ubc.ca/awards/presidents-academic-excellence-initiative-phd-award",
+    "passage": "$810 per year for domestic students being assessed extension tuition fees (year 7 onwards) ($270/term)",
+    "retrieved_at": "2026-12-23T04:33:44Z"
+   },
+   {
+    "id": "ev-8",
+    "url": "https://www.grad.ubc.ca/awards/presidents-academic-excellence-initiative-phd-award",
+    "passage": "Award values per student will be approximately:\n$585 per year for domestic students being assessed continuing tuition fees (year 4 to 6), domestic MDPHD students (year 7 onwards), domestic part-time students (year 6 to 9), and PhD/Diplomas in Dentistry (PHDEDT, PHDORT, PHDPED, PHDPDT, PHDPTH)(years 4 to 6) ($195/term)\n$810 per year for domestic students being assessed extension tuition fees (year 7 onwards) ($270/term)\n$930 per year for domestic part-time students (years 1 to 5) ($310/term)",
+    "retrieved_at": "2026-12-23T04:33:44Z"
+   },
+   {
+    "id": "ev-9",
+    "url": "https://www.grad.ubc.ca/awards/presidents-academic-excellence-initiative-phd-award",
+    "passage": "$930 per year for domestic part-time students (years 1 to 5) ($310/term)",
+    "retrieved_at": "2026-12-23T04:33:44Z"
+   },
+   {
+    "id": "ev-10",
+    "url": "https://www.grad.ubc.ca/awards/presidents-academic-excellence-initiative-phd-award",
+    "passage": "Award values per student will be approximately:\n$585 per year for domestic students being assessed continuing tuition fees (year 4 to 6), domestic MDPHD students (year 7 onwards), domestic part-time students (year 6 to 9), and PhD/Diplomas in Dentistry (PHDEDT, PHDORT, PHDPED, PHDPDT, PHDPTH)(years 4 to 6) ($195/term)\n$810 per year for domestic students being assessed extension tuition fees (year 7 onwards) ($270/term)\n$930 per year for domestic part-time students (years 1 to 5) ($310/term)\n$1,260 per year for domestic students being assessed full tuition fees (years 1 to 3), domestic MDPHD students (years 1 to 6), and domestic MPTPHD students (years 1 to 2) ($420/term)",
+    "retrieved_at": "2026-12-23T04:33:44Z"
+   },
+   {
+    "id": "ev-11",
+    "url": "https://www.grad.ubc.ca/awards/presidents-academic-excellence-initiative-phd-award",
+    "passage": "$1,260 per year for domestic students being assessed full tuition fees (years 1 to 3), domestic MDPHD students (years 1 to 6), and domestic MPTPHD students (years 1 to 2) ($420/term)",
+    "retrieved_at": "2026-12-23T04:33:44Z"
+   },
+   {
+    "id": "ev-12",
+    "url": "https://www.grad.ubc.ca/awards/presidents-academic-excellence-initiative-phd-award",
+    "passage": "Award values per student will be approximately:\n$585 per year for domestic students being assessed continuing tuition fees (year 4 to 6), domestic MDPHD students (year 7 onwards), domestic part-time students (year 6 to 9), and PhD/Diplomas in Dentistry (PHDEDT, PHDORT, PHDPED, PHDPDT, PHDPTH)(years 4 to 6) ($195/term)\n$810 per year for domestic students being assessed extension tuition fees (year 7 onwards) ($270/term)\n$930 per year for domestic part-time students (years 1 to 5) ($310/term)\n$1,260 per year for domestic students being assessed full tuition fees (years 1 to 3), domestic MDPHD students (years 1 to 6), and domestic MPTPHD students (years 1 to 2) ($420/term)\n$1,500 per year for international students in any year ($500/term)",
+    "retrieved_at": "2026-12-23T04:33:44Z"
+   },
+   {
+    "id": "ev-13",
+    "url": "https://www.grad.ubc.ca/awards/presidents-academic-excellence-initiative-phd-award",
+    "passage": "$1,500 per year for international students in any year ($500/term)",
+    "retrieved_at": "2026-12-23T04:33:44Z"
+   },
+   {
+    "id": "ev-14",
+    "url": "https://www.grad.ubc.ca/awards/presidents-academic-excellence-initiative-phd-award",
+    "passage": "The award will be assigned automatically to eligible students; students do not need to apply.",
+    "retrieved_at": "2026-12-23T04:33:44Z"
+   },
+   {
+    "id": "ev-15",
+    "url": "https://www.grad.ubc.ca/awards/presidents-academic-excellence-initiative-phd-award",
+    "passage": "Likely in December 2026",
+    "retrieved_at": "2026-12-23T04:33:44Z"
+   },
+   {
+    "id": "ev-16",
+    "url": "https://www.grad.ubc.ca/awards/presidents-academic-excellence-initiative-phd-award",
+    "passage": "Deadline\nLikely in December 2026",
+    "retrieved_at": "2026-12-23T04:33:44Z"
+   },
+   {
+    "id": "ev-17",
+    "url": "https://www.grad.ubc.ca/awards/presidents-academic-excellence-initiative-phd-award",
+    "passage": "Citizenship\nCanadian\nPermanent Resident\nInternational",
+    "retrieved_at": "2026-12-23T04:33:44Z"
+   },
+   {
+    "id": "ev-18",
+    "url": "https://www.grad.ubc.ca/awards/presidents-academic-excellence-initiative-phd-award",
+    "passage": "President's Academic Excellence Initiative PhD Awards (PAEIPA) totalling approximately $4.3 million per year are provided to recognize the significant contributions of PhD students to the research activities of the university. The awards are available to all new and continuing PhD students, except Joint PhD students who are not being assessed tuition at UBC for the term (see \"Eligiblity\" for details).",
+    "retrieved_at": "2026-12-23T04:33:44Z"
+   },
+   {
+    "id": "ev-19",
+    "url": "https://www.grad.ubc.ca/awards/presidents-academic-excellence-initiative-phd-award",
+    "passage": "The awards are available to all new and continuing PhD students except:\nThose students who are not assessed tuition (ie. Joint PhD students who are not being assessed tuition at UBC for the term)",
+    "retrieved_at": "2026-12-23T04:33:44Z"
+   },
+   {
+    "id": "ev-20",
+    "url": "https://www.grad.ubc.ca/awards/presidents-academic-excellence-initiative-phd-award",
+    "passage": "Note: Prior to September 2022, students who had their tuition paid by a sponsor or students who received a UBC staff tuition waiver were not eligible for the PAEIPA. As of September 2022, they are now eligible.",
+    "retrieved_at": "2026-12-23T04:33:44Z"
+   }
+  ],
+  "programmes": [
+   {
+    "id": "doctoral-study",
+    "name": "Doctoral study (PhD)",
+    "country": "CA",
+    "institution": "UBC",
+    "degree_level": "doctoral",
+    "duration_years": null,
+    "research_component": null
+   }
+  ],
+  "scheme_name": "President's Academic Excellence Initiative PhD Award",
+  "destinations": [
+   "CA"
+  ],
+  "eligibility_rules": [
+   {
+    "id": "citizenship-open",
+    "kind": "nationality",
+    "blocking": false,
+    "requirement": "Open to Canadian, Permanent Resident, and international students.",
+    "evidence_refs": [
+     "ev-17"
+    ]
+   },
+   {
+    "id": "phd-student",
+    "kind": "degree_level",
+    "blocking": true,
+    "requirement": "Available to all new and continuing PhD students.",
+    "evidence_refs": [
+     "ev-18"
+    ]
+   },
+   {
+    "id": "not-assessed-tuition-excluded",
+    "kind": "other",
+    "blocking": true,
+    "requirement": "Not available to students who are not assessed tuition, including Joint PhD students who are not being assessed tuition at UBC for the term.",
+    "evidence_refs": [
+     "ev-19"
+    ]
+   },
+   {
+    "id": "sponsor-or-staff-waiver-eligible",
+    "kind": "other",
+    "blocking": false,
+    "requirement": "As of September 2022, students whose tuition is paid by a sponsor or who receive a UBC staff tuition waiver are eligible.",
+    "evidence_refs": [
+     "ev-20"
+    ]
+   }
+  ],
+  "last_retrieved_at": "2026-12-23T04:33:44Z",
+  "funding_components": [
+   {
+    "id": "continuing-domestic",
+    "kind": "tuition",
+    "amount": null,
+    "period": "per year",
+    "status": "specified",
+    "currency": null,
+    "conditions": [
+     "Assigned in three instalments; each instalment is 1/3 of the total annual amount, at the beginning of each term (September, January and May) of the academic year."
+    ],
+    "description": "Approximately $585 per year ($195 per term) for domestic students being assessed continuing tuition fees (years 4 to 6), domestic MDPHD students (year 7 onwards), domestic part-time students (years 6 to 9), and PhD/Diplomas in Dentistry (PHDEDT, PHDORT, PHDPED, PHDPDT, PHDPTH) (years 4 to 6).",
+    "relationship": "tuition_reduction",
+    "evidence_refs": [
+     "ev-3",
+     "ev-4",
+     "ev-5"
+    ]
+   },
+   {
+    "id": "extension-domestic",
+    "kind": "tuition",
+    "amount": null,
+    "period": "per year",
+    "status": "specified",
+    "currency": null,
+    "conditions": [
+     "Assigned in three instalments; each instalment is 1/3 of the total annual amount, at the beginning of each term (September, January and May) of the academic year."
+    ],
+    "description": "Approximately $810 per year ($270 per term) for domestic students being assessed extension tuition fees (year 7 onwards).",
+    "relationship": "tuition_reduction",
+    "evidence_refs": [
+     "ev-6",
+     "ev-4",
+     "ev-7"
+    ]
+   },
+   {
+    "id": "part-time-domestic-years-1-5",
+    "kind": "tuition",
+    "amount": null,
+    "period": "per year",
+    "status": "specified",
+    "currency": null,
+    "conditions": [
+     "Assigned in three instalments; each instalment is 1/3 of the total annual amount, at the beginning of each term (September, January and May) of the academic year."
+    ],
+    "description": "Approximately $930 per year ($310 per term) for domestic part-time students (years 1 to 5).",
+    "relationship": "tuition_reduction",
+    "evidence_refs": [
+     "ev-8",
+     "ev-4",
+     "ev-9"
+    ]
+   },
+   {
+    "id": "full-tuition-domestic",
+    "kind": "tuition",
+    "amount": null,
+    "period": "per year",
+    "status": "specified",
+    "currency": null,
+    "conditions": [
+     "Assigned in three instalments; each instalment is 1/3 of the total annual amount, at the beginning of each term (September, January and May) of the academic year."
+    ],
+    "description": "Approximately $1,260 per year ($420 per term) for domestic students being assessed full tuition fees (years 1 to 3), domestic MDPHD students (years 1 to 6), and domestic MPTPHD students (years 1 to 2).",
+    "relationship": "tuition_reduction",
+    "evidence_refs": [
+     "ev-10",
+     "ev-4",
+     "ev-11"
+    ]
+   },
+   {
+    "id": "international-any-year",
+    "kind": "tuition",
+    "amount": null,
+    "period": "per year",
+    "status": "specified",
+    "currency": null,
+    "conditions": [
+     "Assigned in three instalments; each instalment is 1/3 of the total annual amount, at the beginning of each term (September, January and May) of the academic year."
+    ],
+    "description": "Approximately $1,500 per year ($500 per term) for international students in any year.",
+    "relationship": "tuition_reduction",
+    "evidence_refs": [
+     "ev-12",
+     "ev-4",
+     "ev-13"
+    ]
+   }
+  ]
+ },
+ "report": {
+  "facts": {
+   "facts": [
+    {
+     "kind": "summary",
+     "state": "stated",
+     "value": "The President's Academic Excellence Initiative PhD Awards recognize the contributions of PhD students to research and are available to new and continuing PhD students, except Joint PhD students who are not being assessed tuition at UBC for the term. Awards total approximately $4.3 million per year, with individual values of approximately $585, $810, $930, $1,260, or $1,500 per year depending on domestic or international status and tuition/year category. Each award is assigned in three instalments of one-third of the annual amount at the beginning of the September, January, and May terms.",
+     "reason": null,
+     "subject": "record",
+     "readings": [
+      {
+       "value": "The President's Academic Excellence Initiative PhD Awards recognize the contributions of PhD students to research and are available to new and continuing PhD students, except Joint PhD students who are not being assessed tuition at UBC for the term. Awards total approximately $4.3 million per year, with individual values of approximately $585, $810, $930, $1,260, or $1,500 per year depending on domestic or international status and tuition/year category. Each award is assigned in three instalments of one-third of the annual amount at the beginning of the September, January, and May terms.",
+       "excerpt": "President's Academic Excellence Initiative PhD Awards (PAEIPA) totalling approximately $4.3 million per year are provided to recognize the significant contributions of PhD students to the research activities of the university. The awards are available to all new and continuing PhD students, except Joint PhD students who are not being assessed tuition at UBC for the term (see \"Eligiblity\" for details).\nAward values per student will be approximately:\n$585 per year for domestic students being assessed continuing tuition fees (year 4 to 6), domestic MDPHD students (year 7 onwards), domestic part-time students (year 6 to 9), and PhD/Diplomas in Dentistry (PHDEDT, PHDORT, PHDPED, PHDPDT, PHDPTH)(years 4 to 6) ($195/term)\n$810 per year for domestic students being assessed extension tuition fees (year 7 onwards) ($270/term)\n$930 per year for domestic part-time students (years 1 to 5) ($310/term)\n$1,260 per year for domestic students being assessed full tuition fees (years 1 to 3), domestic MDPHD students (years 1 to 6), and domestic MPTPHD students (years 1 to 2) ($420/term)\n$1,500 per year for international students in any year ($500/term)\nNote: As with all tuition awards at UBC, students are assigned this funding in three instalments - each instalment is 1/3 of the total annual amount, assigned at the beginning of each term (September, January and May) of the academic year.\nEligibility\nThe awards are available to all new and continuing PhD students except:\nThose students who are not assessed tuition (ie. Joint PhD students who are not being assessed tuition at UBC for the term)",
+       "evidence_id": "ev-1",
+       "snapshot_id": "www-grad-ubc-ca-presidents-academic-excellence-initiative-phd-award-594720f7"
+      }
+     ]
+    },
+    {
+     "kind": "programme",
+     "state": "stated",
+     "value": "{\"name\":\"Doctoral study (PhD)\",\"degree_level\":\"doctoral\",\"institution\":\"UBC\",\"country\":\"CA\",\"duration_years\":null,\"research_component\":null}",
+     "reason": null,
+     "subject": "programme:doctoral-study",
+     "readings": [
+      {
+       "value": "{\"name\":\"Doctoral study (PhD)\",\"degree_level\":\"doctoral\",\"institution\":\"UBC\",\"country\":\"CA\",\"duration_years\":null,\"research_component\":null}",
+       "excerpt": "Doctoral\nPresident's Academic Excellence Initiative PhD Awards (PAEIPA) totalling approximately $4.3 million per year are provided to recognize the significant contributions of PhD students to the research activities of the university. The awards are available to all new and continuing PhD students, except Joint PhD students who are not being assessed tuition at UBC for the term (see \"Eligiblity\" for details).",
+       "evidence_id": "ev-2",
+       "snapshot_id": "www-grad-ubc-ca-presidents-academic-excellence-initiative-phd-award-594720f7"
+      }
+     ]
+    },
+    {
+     "kind": "description",
+     "state": "stated",
+     "value": "Approximately $585 per year ($195 per term) for domestic students being assessed continuing tuition fees (years 4 to 6), domestic MDPHD students (year 7 onwards), domestic part-time students (years 6 to 9), and PhD/Diplomas in Dentistry (PHDEDT, PHDORT, PHDPED, PHDPDT, PHDPTH) (years 4 to 6).",
+     "reason": null,
+     "subject": "component:continuing-domestic",
+     "readings": [
+      {
+       "value": "Approximately $585 per year ($195 per term) for domestic students being assessed continuing tuition fees (years 4 to 6), domestic MDPHD students (year 7 onwards), domestic part-time students (years 6 to 9), and PhD/Diplomas in Dentistry (PHDEDT, PHDORT, PHDPED, PHDPDT, PHDPTH) (years 4 to 6).",
+       "excerpt": "Award values per student will be approximately:\n$585 per year for domestic students being assessed continuing tuition fees (year 4 to 6), domestic MDPHD students (year 7 onwards), domestic part-time students (year 6 to 9), and PhD/Diplomas in Dentistry (PHDEDT, PHDORT, PHDPED, PHDPDT, PHDPTH)(years 4 to 6) ($195/term)",
+       "evidence_id": "ev-3",
+       "snapshot_id": "www-grad-ubc-ca-presidents-academic-excellence-initiative-phd-award-594720f7"
+      }
+     ]
+    },
+    {
+     "kind": "conditions",
+     "state": "stated",
+     "value": "Assigned in three instalments; each instalment is 1/3 of the total annual amount, at the beginning of each term (September, January and May) of the academic year.",
+     "reason": null,
+     "subject": "component:continuing-domestic",
+     "readings": [
+      {
+       "value": "Assigned in three instalments; each instalment is 1/3 of the total annual amount, at the beginning of each term (September, January and May) of the academic year.",
+       "excerpt": "Note: As with all tuition awards at UBC, students are assigned this funding in three instalments - each instalment is 1/3 of the total annual amount, assigned at the beginning of each term (September, January and May) of the academic year.",
+       "evidence_id": "ev-4",
+       "snapshot_id": "www-grad-ubc-ca-presidents-academic-excellence-initiative-phd-award-594720f7"
+      }
+     ]
+    },
+    {
+     "kind": "period",
+     "state": "stated",
+     "value": "per year",
+     "reason": null,
+     "subject": "component:continuing-domestic",
+     "readings": [
+      {
+       "value": "per year",
+       "excerpt": "$585 per year for domestic students being assessed continuing tuition fees (year 4 to 6), domestic MDPHD students (year 7 onwards), domestic part-time students (year 6 to 9), and PhD/Diplomas in Dentistry (PHDEDT, PHDORT, PHDPED, PHDPDT, PHDPTH)(years 4 to 6) ($195/term)",
+       "evidence_id": "ev-5",
+       "snapshot_id": "www-grad-ubc-ca-presidents-academic-excellence-initiative-phd-award-594720f7"
+      }
+     ]
+    },
+    {
+     "kind": "coverage",
+     "state": "unspecified",
+     "value": null,
+     "reason": "The source does not state that full tuition is covered.",
+     "subject": "component:continuing-domestic",
+     "readings": []
+    },
+    {
+     "kind": "amount",
+     "state": "unspecified",
+     "value": null,
+     "reason": "The source qualifies the figure as 'approximately', so it is not an exact sum.",
+     "subject": "component:continuing-domestic",
+     "readings": []
+    },
+    {
+     "kind": "currency",
+     "state": "unspecified",
+     "value": null,
+     "reason": "The source uses a bare '$' and does not name the currency.",
+     "subject": "component:continuing-domestic",
+     "readings": []
+    },
+    {
+     "kind": "funding_relationship",
+     "state": "stated",
+     "value": "tuition_reduction",
+     "reason": null,
+     "subject": "component:continuing-domestic",
+     "readings": [
+      {
+       "value": "tuition_reduction",
+       "excerpt": "Note: As with all tuition awards at UBC, students are assigned this funding in three instalments - each instalment is 1/3 of the total annual amount, assigned at the beginning of each term (September, January and May) of the academic year.",
+       "evidence_id": "ev-4",
+       "snapshot_id": "www-grad-ubc-ca-presidents-academic-excellence-initiative-phd-award-594720f7"
+      }
+     ]
+    },
+    {
+     "kind": "rate_year",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No four-digit year is printed with this value.",
+     "subject": "component:continuing-domestic",
+     "readings": []
+    },
+    {
+     "kind": "description",
+     "state": "stated",
+     "value": "Approximately $810 per year ($270 per term) for domestic students being assessed extension tuition fees (year 7 onwards).",
+     "reason": null,
+     "subject": "component:extension-domestic",
+     "readings": [
+      {
+       "value": "Approximately $810 per year ($270 per term) for domestic students being assessed extension tuition fees (year 7 onwards).",
+       "excerpt": "Award values per student will be approximately:\n$585 per year for domestic students being assessed continuing tuition fees (year 4 to 6), domestic MDPHD students (year 7 onwards), domestic part-time students (year 6 to 9), and PhD/Diplomas in Dentistry (PHDEDT, PHDORT, PHDPED, PHDPDT, PHDPTH)(years 4 to 6) ($195/term)\n$810 per year for domestic students being assessed extension tuition fees (year 7 onwards) ($270/term)",
+       "evidence_id": "ev-6",
+       "snapshot_id": "www-grad-ubc-ca-presidents-academic-excellence-initiative-phd-award-594720f7"
+      }
+     ]
+    },
+    {
+     "kind": "conditions",
+     "state": "stated",
+     "value": "Assigned in three instalments; each instalment is 1/3 of the total annual amount, at the beginning of each term (September, January and May) of the academic year.",
+     "reason": null,
+     "subject": "component:extension-domestic",
+     "readings": [
+      {
+       "value": "Assigned in three instalments; each instalment is 1/3 of the total annual amount, at the beginning of each term (September, January and May) of the academic year.",
+       "excerpt": "Note: As with all tuition awards at UBC, students are assigned this funding in three instalments - each instalment is 1/3 of the total annual amount, assigned at the beginning of each term (September, January and May) of the academic year.",
+       "evidence_id": "ev-4",
+       "snapshot_id": "www-grad-ubc-ca-presidents-academic-excellence-initiative-phd-award-594720f7"
+      }
+     ]
+    },
+    {
+     "kind": "period",
+     "state": "stated",
+     "value": "per year",
+     "reason": null,
+     "subject": "component:extension-domestic",
+     "readings": [
+      {
+       "value": "per year",
+       "excerpt": "$810 per year for domestic students being assessed extension tuition fees (year 7 onwards) ($270/term)",
+       "evidence_id": "ev-7",
+       "snapshot_id": "www-grad-ubc-ca-presidents-academic-excellence-initiative-phd-award-594720f7"
+      }
+     ]
+    },
+    {
+     "kind": "coverage",
+     "state": "unspecified",
+     "value": null,
+     "reason": "The source does not state that full tuition is covered.",
+     "subject": "component:extension-domestic",
+     "readings": []
+    },
+    {
+     "kind": "amount",
+     "state": "unspecified",
+     "value": null,
+     "reason": "The source qualifies the figure as 'approximately', so it is not an exact sum.",
+     "subject": "component:extension-domestic",
+     "readings": []
+    },
+    {
+     "kind": "currency",
+     "state": "unspecified",
+     "value": null,
+     "reason": "The source uses a bare '$' and does not name the currency.",
+     "subject": "component:extension-domestic",
+     "readings": []
+    },
+    {
+     "kind": "funding_relationship",
+     "state": "stated",
+     "value": "tuition_reduction",
+     "reason": null,
+     "subject": "component:extension-domestic",
+     "readings": [
+      {
+       "value": "tuition_reduction",
+       "excerpt": "Note: As with all tuition awards at UBC, students are assigned this funding in three instalments - each instalment is 1/3 of the total annual amount, assigned at the beginning of each term (September, January and May) of the academic year.",
+       "evidence_id": "ev-4",
+       "snapshot_id": "www-grad-ubc-ca-presidents-academic-excellence-initiative-phd-award-594720f7"
+      }
+     ]
+    },
+    {
+     "kind": "rate_year",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No four-digit year is printed with this value.",
+     "subject": "component:extension-domestic",
+     "readings": []
+    },
+    {
+     "kind": "description",
+     "state": "stated",
+     "value": "Approximately $930 per year ($310 per term) for domestic part-time students (years 1 to 5).",
+     "reason": null,
+     "subject": "component:part-time-domestic-years-1-5",
+     "readings": [
+      {
+       "value": "Approximately $930 per year ($310 per term) for domestic part-time students (years 1 to 5).",
+       "excerpt": "Award values per student will be approximately:\n$585 per year for domestic students being assessed continuing tuition fees (year 4 to 6), domestic MDPHD students (year 7 onwards), domestic part-time students (year 6 to 9), and PhD/Diplomas in Dentistry (PHDEDT, PHDORT, PHDPED, PHDPDT, PHDPTH)(years 4 to 6) ($195/term)\n$810 per year for domestic students being assessed extension tuition fees (year 7 onwards) ($270/term)\n$930 per year for domestic part-time students (years 1 to 5) ($310/term)",
+       "evidence_id": "ev-8",
+       "snapshot_id": "www-grad-ubc-ca-presidents-academic-excellence-initiative-phd-award-594720f7"
+      }
+     ]
+    },
+    {
+     "kind": "conditions",
+     "state": "stated",
+     "value": "Assigned in three instalments; each instalment is 1/3 of the total annual amount, at the beginning of each term (September, January and May) of the academic year.",
+     "reason": null,
+     "subject": "component:part-time-domestic-years-1-5",
+     "readings": [
+      {
+       "value": "Assigned in three instalments; each instalment is 1/3 of the total annual amount, at the beginning of each term (September, January and May) of the academic year.",
+       "excerpt": "Note: As with all tuition awards at UBC, students are assigned this funding in three instalments - each instalment is 1/3 of the total annual amount, assigned at the beginning of each term (September, January and May) of the academic year.",
+       "evidence_id": "ev-4",
+       "snapshot_id": "www-grad-ubc-ca-presidents-academic-excellence-initiative-phd-award-594720f7"
+      }
+     ]
+    },
+    {
+     "kind": "period",
+     "state": "stated",
+     "value": "per year",
+     "reason": null,
+     "subject": "component:part-time-domestic-years-1-5",
+     "readings": [
+      {
+       "value": "per year",
+       "excerpt": "$930 per year for domestic part-time students (years 1 to 5) ($310/term)",
+       "evidence_id": "ev-9",
+       "snapshot_id": "www-grad-ubc-ca-presidents-academic-excellence-initiative-phd-award-594720f7"
+      }
+     ]
+    },
+    {
+     "kind": "coverage",
+     "state": "unspecified",
+     "value": null,
+     "reason": "The source does not state that full tuition is covered.",
+     "subject": "component:part-time-domestic-years-1-5",
+     "readings": []
+    },
+    {
+     "kind": "amount",
+     "state": "unspecified",
+     "value": null,
+     "reason": "The source qualifies the figure as 'approximately', so it is not an exact sum.",
+     "subject": "component:part-time-domestic-years-1-5",
+     "readings": []
+    },
+    {
+     "kind": "currency",
+     "state": "unspecified",
+     "value": null,
+     "reason": "The source uses a bare '$' and does not name the currency.",
+     "subject": "component:part-time-domestic-years-1-5",
+     "readings": []
+    },
+    {
+     "kind": "funding_relationship",
+     "state": "stated",
+     "value": "tuition_reduction",
+     "reason": null,
+     "subject": "component:part-time-domestic-years-1-5",
+     "readings": [
+      {
+       "value": "tuition_reduction",
+       "excerpt": "Note: As with all tuition awards at UBC, students are assigned this funding in three instalments - each instalment is 1/3 of the total annual amount, assigned at the beginning of each term (September, January and May) of the academic year.",
+       "evidence_id": "ev-4",
+       "snapshot_id": "www-grad-ubc-ca-presidents-academic-excellence-initiative-phd-award-594720f7"
+      }
+     ]
+    },
+    {
+     "kind": "rate_year",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No four-digit year is printed with this value.",
+     "subject": "component:part-time-domestic-years-1-5",
+     "readings": []
+    },
+    {
+     "kind": "description",
+     "state": "stated",
+     "value": "Approximately $1,260 per year ($420 per term) for domestic students being assessed full tuition fees (years 1 to 3), domestic MDPHD students (years 1 to 6), and domestic MPTPHD students (years 1 to 2).",
+     "reason": null,
+     "subject": "component:full-tuition-domestic",
+     "readings": [
+      {
+       "value": "Approximately $1,260 per year ($420 per term) for domestic students being assessed full tuition fees (years 1 to 3), domestic MDPHD students (years 1 to 6), and domestic MPTPHD students (years 1 to 2).",
+       "excerpt": "Award values per student will be approximately:\n$585 per year for domestic students being assessed continuing tuition fees (year 4 to 6), domestic MDPHD students (year 7 onwards), domestic part-time students (year 6 to 9), and PhD/Diplomas in Dentistry (PHDEDT, PHDORT, PHDPED, PHDPDT, PHDPTH)(years 4 to 6) ($195/term)\n$810 per year for domestic students being assessed extension tuition fees (year 7 onwards) ($270/term)\n$930 per year for domestic part-time students (years 1 to 5) ($310/term)\n$1,260 per year for domestic students being assessed full tuition fees (years 1 to 3), domestic MDPHD students (years 1 to 6), and domestic MPTPHD students (years 1 to 2) ($420/term)",
+       "evidence_id": "ev-10",
+       "snapshot_id": "www-grad-ubc-ca-presidents-academic-excellence-initiative-phd-award-594720f7"
+      }
+     ]
+    },
+    {
+     "kind": "conditions",
+     "state": "stated",
+     "value": "Assigned in three instalments; each instalment is 1/3 of the total annual amount, at the beginning of each term (September, January and May) of the academic year.",
+     "reason": null,
+     "subject": "component:full-tuition-domestic",
+     "readings": [
+      {
+       "value": "Assigned in three instalments; each instalment is 1/3 of the total annual amount, at the beginning of each term (September, January and May) of the academic year.",
+       "excerpt": "Note: As with all tuition awards at UBC, students are assigned this funding in three instalments - each instalment is 1/3 of the total annual amount, assigned at the beginning of each term (September, January and May) of the academic year.",
+       "evidence_id": "ev-4",
+       "snapshot_id": "www-grad-ubc-ca-presidents-academic-excellence-initiative-phd-award-594720f7"
+      }
+     ]
+    },
+    {
+     "kind": "period",
+     "state": "stated",
+     "value": "per year",
+     "reason": null,
+     "subject": "component:full-tuition-domestic",
+     "readings": [
+      {
+       "value": "per year",
+       "excerpt": "$1,260 per year for domestic students being assessed full tuition fees (years 1 to 3), domestic MDPHD students (years 1 to 6), and domestic MPTPHD students (years 1 to 2) ($420/term)",
+       "evidence_id": "ev-11",
+       "snapshot_id": "www-grad-ubc-ca-presidents-academic-excellence-initiative-phd-award-594720f7"
+      }
+     ]
+    },
+    {
+     "kind": "coverage",
+     "state": "unspecified",
+     "value": null,
+     "reason": "The source does not state that full tuition is covered.",
+     "subject": "component:full-tuition-domestic",
+     "readings": []
+    },
+    {
+     "kind": "amount",
+     "state": "unspecified",
+     "value": null,
+     "reason": "The source qualifies the figure as 'approximately', so it is not an exact sum.",
+     "subject": "component:full-tuition-domestic",
+     "readings": []
+    },
+    {
+     "kind": "currency",
+     "state": "unspecified",
+     "value": null,
+     "reason": "The source uses a bare '$' and does not name the currency.",
+     "subject": "component:full-tuition-domestic",
+     "readings": []
+    },
+    {
+     "kind": "funding_relationship",
+     "state": "stated",
+     "value": "tuition_reduction",
+     "reason": null,
+     "subject": "component:full-tuition-domestic",
+     "readings": [
+      {
+       "value": "tuition_reduction",
+       "excerpt": "Note: As with all tuition awards at UBC, students are assigned this funding in three instalments - each instalment is 1/3 of the total annual amount, assigned at the beginning of each term (September, January and May) of the academic year.",
+       "evidence_id": "ev-4",
+       "snapshot_id": "www-grad-ubc-ca-presidents-academic-excellence-initiative-phd-award-594720f7"
+      }
+     ]
+    },
+    {
+     "kind": "rate_year",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No four-digit year is printed with this value.",
+     "subject": "component:full-tuition-domestic",
+     "readings": []
+    },
+    {
+     "kind": "description",
+     "state": "stated",
+     "value": "Approximately $1,500 per year ($500 per term) for international students in any year.",
+     "reason": null,
+     "subject": "component:international-any-year",
+     "readings": [
+      {
+       "value": "Approximately $1,500 per year ($500 per term) for international students in any year.",
+       "excerpt": "Award values per student will be approximately:\n$585 per year for domestic students being assessed continuing tuition fees (year 4 to 6), domestic MDPHD students (year 7 onwards), domestic part-time students (year 6 to 9), and PhD/Diplomas in Dentistry (PHDEDT, PHDORT, PHDPED, PHDPDT, PHDPTH)(years 4 to 6) ($195/term)\n$810 per year for domestic students being assessed extension tuition fees (year 7 onwards) ($270/term)\n$930 per year for domestic part-time students (years 1 to 5) ($310/term)\n$1,260 per year for domestic students being assessed full tuition fees (years 1 to 3), domestic MDPHD students (years 1 to 6), and domestic MPTPHD students (years 1 to 2) ($420/term)\n$1,500 per year for international students in any year ($500/term)",
+       "evidence_id": "ev-12",
+       "snapshot_id": "www-grad-ubc-ca-presidents-academic-excellence-initiative-phd-award-594720f7"
+      }
+     ]
+    },
+    {
+     "kind": "conditions",
+     "state": "stated",
+     "value": "Assigned in three instalments; each instalment is 1/3 of the total annual amount, at the beginning of each term (September, January and May) of the academic year.",
+     "reason": null,
+     "subject": "component:international-any-year",
+     "readings": [
+      {
+       "value": "Assigned in three instalments; each instalment is 1/3 of the total annual amount, at the beginning of each term (September, January and May) of the academic year.",
+       "excerpt": "Note: As with all tuition awards at UBC, students are assigned this funding in three instalments - each instalment is 1/3 of the total annual amount, assigned at the beginning of each term (September, January and May) of the academic year.",
+       "evidence_id": "ev-4",
+       "snapshot_id": "www-grad-ubc-ca-presidents-academic-excellence-initiative-phd-award-594720f7"
+      }
+     ]
+    },
+    {
+     "kind": "period",
+     "state": "stated",
+     "value": "per year",
+     "reason": null,
+     "subject": "component:international-any-year",
+     "readings": [
+      {
+       "value": "per year",
+       "excerpt": "$1,500 per year for international students in any year ($500/term)",
+       "evidence_id": "ev-13",
+       "snapshot_id": "www-grad-ubc-ca-presidents-academic-excellence-initiative-phd-award-594720f7"
+      }
+     ]
+    },
+    {
+     "kind": "coverage",
+     "state": "unspecified",
+     "value": null,
+     "reason": "The source does not state that full tuition is covered.",
+     "subject": "component:international-any-year",
+     "readings": []
+    },
+    {
+     "kind": "amount",
+     "state": "unspecified",
+     "value": null,
+     "reason": "The source qualifies the figure as 'approximately', so it is not an exact sum.",
+     "subject": "component:international-any-year",
+     "readings": []
+    },
+    {
+     "kind": "currency",
+     "state": "unspecified",
+     "value": null,
+     "reason": "The source uses a bare '$' and does not name the currency.",
+     "subject": "component:international-any-year",
+     "readings": []
+    },
+    {
+     "kind": "funding_relationship",
+     "state": "stated",
+     "value": "tuition_reduction",
+     "reason": null,
+     "subject": "component:international-any-year",
+     "readings": [
+      {
+       "value": "tuition_reduction",
+       "excerpt": "Note: As with all tuition awards at UBC, students are assigned this funding in three instalments - each instalment is 1/3 of the total annual amount, assigned at the beginning of each term (September, January and May) of the academic year.",
+       "evidence_id": "ev-4",
+       "snapshot_id": "www-grad-ubc-ca-presidents-academic-excellence-initiative-phd-award-594720f7"
+      }
+     ]
+    },
+    {
+     "kind": "rate_year",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No four-digit year is printed with this value.",
+     "subject": "component:international-any-year",
+     "readings": []
+    },
+    {
+     "kind": "label",
+     "state": "stated",
+     "value": "Automatic assignment",
+     "reason": null,
+     "subject": "round:automatic-assignment",
+     "readings": [
+      {
+       "value": "Automatic assignment",
+       "excerpt": "The award will be assigned automatically to eligible students; students do not need to apply.",
+       "evidence_id": "ev-14",
+       "snapshot_id": "www-grad-ubc-ca-presidents-academic-excellence-initiative-phd-award-594720f7"
+      }
+     ]
+    },
+    {
+     "kind": "intake",
+     "state": "unspecified",
+     "value": null,
+     "reason": "The source does not state an intake term or start date.",
+     "subject": "round:automatic-assignment",
+     "readings": []
+    },
+    {
+     "kind": "application_route",
+     "state": "stated",
+     "value": "The award will be assigned automatically to eligible students; students do not need to apply.",
+     "reason": null,
+     "subject": "round:automatic-assignment",
+     "readings": [
+      {
+       "value": "The award will be assigned automatically to eligible students; students do not need to apply.",
+       "excerpt": "The award will be assigned automatically to eligible students; students do not need to apply.",
+       "evidence_id": "ev-14",
+       "snapshot_id": "www-grad-ubc-ca-presidents-academic-excellence-initiative-phd-award-594720f7"
+      }
+     ]
+    },
+    {
+     "kind": "deadline",
+     "state": "stated",
+     "value": "Likely in December 2026",
+     "reason": null,
+     "subject": "round:automatic-assignment",
+     "readings": [
+      {
+       "value": "Likely in December 2026",
+       "excerpt": "Likely in December 2026",
+       "evidence_id": "ev-15",
+       "snapshot_id": "www-grad-ubc-ca-presidents-academic-excellence-initiative-phd-award-594720f7"
+      }
+     ]
+    },
+    {
+     "kind": "stage",
+     "state": "stated",
+     "value": "scholarship",
+     "reason": null,
+     "subject": "round:automatic-assignment",
+     "readings": [
+      {
+       "value": "scholarship",
+       "excerpt": "Deadline\nLikely in December 2026",
+       "evidence_id": "ev-16",
+       "snapshot_id": "www-grad-ubc-ca-presidents-academic-excellence-initiative-phd-award-594720f7"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Open to Canadian, Permanent Resident, and international students.",
+     "reason": null,
+     "subject": "rule:citizenship-open",
+     "readings": [
+      {
+       "value": "Open to Canadian, Permanent Resident, and international students.",
+       "excerpt": "Citizenship\nCanadian\nPermanent Resident\nInternational",
+       "evidence_id": "ev-17",
+       "snapshot_id": "www-grad-ubc-ca-presidents-academic-excellence-initiative-phd-award-594720f7"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Available to all new and continuing PhD students.",
+     "reason": null,
+     "subject": "rule:phd-student",
+     "readings": [
+      {
+       "value": "Available to all new and continuing PhD students.",
+       "excerpt": "President's Academic Excellence Initiative PhD Awards (PAEIPA) totalling approximately $4.3 million per year are provided to recognize the significant contributions of PhD students to the research activities of the university. The awards are available to all new and continuing PhD students, except Joint PhD students who are not being assessed tuition at UBC for the term (see \"Eligiblity\" for details).",
+       "evidence_id": "ev-18",
+       "snapshot_id": "www-grad-ubc-ca-presidents-academic-excellence-initiative-phd-award-594720f7"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Not available to students who are not assessed tuition, including Joint PhD students who are not being assessed tuition at UBC for the term.",
+     "reason": null,
+     "subject": "rule:not-assessed-tuition-excluded",
+     "readings": [
+      {
+       "value": "Not available to students who are not assessed tuition, including Joint PhD students who are not being assessed tuition at UBC for the term.",
+       "excerpt": "The awards are available to all new and continuing PhD students except:\nThose students who are not assessed tuition (ie. Joint PhD students who are not being assessed tuition at UBC for the term)",
+       "evidence_id": "ev-19",
+       "snapshot_id": "www-grad-ubc-ca-presidents-academic-excellence-initiative-phd-award-594720f7"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "As of September 2022, students whose tuition is paid by a sponsor or who receive a UBC staff tuition waiver are eligible.",
+     "reason": null,
+     "subject": "rule:sponsor-or-staff-waiver-eligible",
+     "readings": [
+      {
+       "value": "As of September 2022, students whose tuition is paid by a sponsor or who receive a UBC staff tuition waiver are eligible.",
+       "excerpt": "Note: Prior to September 2022, students who had their tuition paid by a sponsor or students who received a UBC staff tuition waiver were not eligible for the PAEIPA. As of September 2022, they are now eligible.",
+       "evidence_id": "ev-20",
+       "snapshot_id": "www-grad-ubc-ca-presidents-academic-excellence-initiative-phd-award-594720f7"
+      }
+     ]
+    }
+   ]
+  },
+  "checks": [
+   {
+    "fact": "record.summary",
+    "claim": "summary for record",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "President's Academic Excellence Initiative PhD Awards (PAEIPA) totalling approximately $4.3 million per year are provided to recognize the significant contributions of PhD students to the research activities of the university. The awards are available to all new and continuing PhD students, except Joint PhD students who are not being assessed tuition at UBC for the term (see \"Eligiblity\" for details).\nAward values per student will be approximately:\n$585 per year for domestic students being assessed continuing tuition fees (year 4 to 6), domestic MDPHD students (year 7 onwards), domestic part-time students (year 6 to 9), and PhD/Diplomas in Dentistry (PHDEDT, PHDORT, PHDPED, PHDPDT, PHDPTH)(years 4 to 6) ($195/term)\n$810 per year for domestic students being assessed extension tuition fees (year 7 onwards) ($270/term)\n$930 per year for domestic part-time students (years 1 to 5) ($310/term)\n$1,260 per year for domestic students being assessed full tuition fees (years 1 to 3), domestic MDPHD students (years 1 to 6), and domestic MPTPHD students (years 1 to 2) ($420/term)\n$1,500 per year for international students in any year ($500/term)\nNote: As with all tuition awards at UBC, students are assigned this funding in three instalments - each instalment is 1/3 of the total annual amount, assigned at the beginning of each term (September, January and May) of the academic year.\nEligibility\nThe awards are available to all new and continuing PhD students except:\nThose students who are not assessed tuition (ie. Joint PhD students who are not being assessed tuition at UBC for the term)",
+    "applies_to": {
+     "note": "The awards recognize PhD students' research contributions and total approximately $4.3 million per year. They are available to new and continuing PhD students, except Joint PhD students not assessed tuition at UBC for the term. Individual awards are approximately $585, $810, $930, $1,260 or $1,500 per year by student category, paid in three equal one-third instalments at the start of the September",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "President's Academic Excellence Initiative PhD Award",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-1",
+    "snapshot_id": "www-grad-ubc-ca-presidents-academic-excellence-initiative-phd-award-594720f7"
+   },
+   {
+    "fact": "programme:doctoral-study.programme",
+    "claim": "programme for programme:doctoral-study",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Doctoral\nPresident's Academic Excellence Initiative PhD Awards (PAEIPA) totalling approximately $4.3 million per year are provided to recognize the significant contributions of PhD students to the research activities of the university. The awards are available to all new and continuing PhD students, except Joint PhD students who are not being assessed tuition at UBC for the term (see \"Eligiblity\" for details).",
+    "applies_to": {
+     "note": "The source is for a doctoral-level PhD award at UBC, open to new and continuing PhD students with a stated exception.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "President's Academic Excellence Initiative PhD Award",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-2",
+    "snapshot_id": "www-grad-ubc-ca-presidents-academic-excellence-initiative-phd-award-594720f7"
+   },
+   {
+    "fact": "component:continuing-domestic.description",
+    "claim": "description for component:continuing-domestic",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Award values per student will be approximately:\n$585 per year for domestic students being assessed continuing tuition fees (year 4 to 6), domestic MDPHD students (year 7 onwards), domestic part-time students (year 6 to 9), and PhD/Diplomas in Dentistry (PHDEDT, PHDORT, PHDPED, PHDPDT, PHDPTH)(years 4 to 6) ($195/term)",
+    "applies_to": {
+     "note": "Awards are approximately $585 per year ($195 per term) for domestic students assessed continuing tuition fees in years 4 to 6, listed MDPHD, part-time and dentistry categories in the stated years.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "President's Academic Excellence Initiative PhD Award",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-3",
+    "snapshot_id": "www-grad-ubc-ca-presidents-academic-excellence-initiative-phd-award-594720f7"
+   },
+   {
+    "fact": "component:continuing-domestic.conditions",
+    "claim": "conditions for component:continuing-domestic",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Note: As with all tuition awards at UBC, students are assigned this funding in three instalments - each instalment is 1/3 of the total annual amount, assigned at the beginning of each term (September, January and May) of the academic year.",
+    "applies_to": {
+     "note": "Funding is assigned in three instalments, each one-third of the annual amount, at the beginning of the September, January and May terms.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "President's Academic Excellence Initiative PhD Award",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-4",
+    "snapshot_id": "www-grad-ubc-ca-presidents-academic-excellence-initiative-phd-award-594720f7"
+   },
+   {
+    "fact": "component:continuing-domestic.period",
+    "claim": "period for component:continuing-domestic",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "$585 per year for domestic students being assessed continuing tuition fees (year 4 to 6), domestic MDPHD students (year 7 onwards), domestic part-time students (year 6 to 9), and PhD/Diplomas in Dentistry (PHDEDT, PHDORT, PHDPED, PHDPDT, PHDPTH)(years 4 to 6) ($195/term)",
+    "applies_to": {
+     "note": "The $585 amount is stated per year, with the equivalent $195 per term.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "President's Academic Excellence Initiative PhD Award",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-5",
+    "snapshot_id": "www-grad-ubc-ca-presidents-academic-excellence-initiative-phd-award-594720f7"
+   },
+   {
+    "fact": "component:continuing-domestic.funding_relationship",
+    "claim": "funding relationship for component:continuing-domestic",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Note: As with all tuition awards at UBC, students are assigned this funding in three instalments - each instalment is 1/3 of the total annual amount, assigned at the beginning of each term (September, January and May) of the academic year.",
+    "applies_to": {
+     "note": "The source describes these as tuition awards and says the funding is assigned in three instalments during the academic year.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "President's Academic Excellence Initiative PhD Award",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-4",
+    "snapshot_id": "www-grad-ubc-ca-presidents-academic-excellence-initiative-phd-award-594720f7"
+   },
+   {
+    "fact": "component:extension-domestic.description",
+    "claim": "description for component:extension-domestic",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Award values per student will be approximately:\n$585 per year for domestic students being assessed continuing tuition fees (year 4 to 6), domestic MDPHD students (year 7 onwards), domestic part-time students (year 6 to 9), and PhD/Diplomas in Dentistry (PHDEDT, PHDORT, PHDPED, PHDPDT, PHDPTH)(years 4 to 6) ($195/term)\n$810 per year for domestic students being assessed extension tuition fees (year 7 onwards) ($270/term)",
+    "applies_to": {
+     "note": "Awards are approximately $810 per year ($270 per term) for domestic students assessed extension tuition fees from year 7 onwards.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "President's Academic Excellence Initiative PhD Award",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-6",
+    "snapshot_id": "www-grad-ubc-ca-presidents-academic-excellence-initiative-phd-award-594720f7"
+   },
+   {
+    "fact": "component:extension-domestic.conditions",
+    "claim": "conditions for component:extension-domestic",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Note: As with all tuition awards at UBC, students are assigned this funding in three instalments - each instalment is 1/3 of the total annual amount, assigned at the beginning of each term (September, January and May) of the academic year.",
+    "applies_to": {
+     "note": "Funding is assigned in three instalments, each one-third of the annual amount, at the beginning of the September, January and May terms.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "President's Academic Excellence Initiative PhD Award",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-4",
+    "snapshot_id": "www-grad-ubc-ca-presidents-academic-excellence-initiative-phd-award-594720f7"
+   },
+   {
+    "fact": "component:extension-domestic.period",
+    "claim": "period for component:extension-domestic",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "$810 per year for domestic students being assessed extension tuition fees (year 7 onwards) ($270/term)",
+    "applies_to": {
+     "note": "The $810 amount is stated per year, with the equivalent $270 per term.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "President's Academic Excellence Initiative PhD Award",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-7",
+    "snapshot_id": "www-grad-ubc-ca-presidents-academic-excellence-initiative-phd-award-594720f7"
+   },
+   {
+    "fact": "component:extension-domestic.funding_relationship",
+    "claim": "funding relationship for component:extension-domestic",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Note: As with all tuition awards at UBC, students are assigned this funding in three instalments - each instalment is 1/3 of the total annual amount, assigned at the beginning of each term (September, January and May) of the academic year.",
+    "applies_to": {
+     "note": "The source describes these as tuition awards and says the funding is assigned in three instalments during the academic year.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "President's Academic Excellence Initiative PhD Award",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-4",
+    "snapshot_id": "www-grad-ubc-ca-presidents-academic-excellence-initiative-phd-award-594720f7"
+   },
+   {
+    "fact": "component:part-time-domestic-years-1-5.description",
+    "claim": "description for component:part-time-domestic-years-1-5",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Award values per student will be approximately:\n$585 per year for domestic students being assessed continuing tuition fees (year 4 to 6), domestic MDPHD students (year 7 onwards), domestic part-time students (year 6 to 9), and PhD/Diplomas in Dentistry (PHDEDT, PHDORT, PHDPED, PHDPDT, PHDPTH)(years 4 to 6) ($195/term)\n$810 per year for domestic students being assessed extension tuition fees (year 7 onwards) ($270/term)\n$930 per year for domestic part-time students (years 1 to 5) ($310/term)",
+    "applies_to": {
+     "note": "Awards are approximately $930 per year ($310 per term) for domestic part-time students in years 1 to 5.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "President's Academic Excellence Initiative PhD Award",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-8",
+    "snapshot_id": "www-grad-ubc-ca-presidents-academic-excellence-initiative-phd-award-594720f7"
+   },
+   {
+    "fact": "component:part-time-domestic-years-1-5.conditions",
+    "claim": "conditions for component:part-time-domestic-years-1-5",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Note: As with all tuition awards at UBC, students are assigned this funding in three instalments - each instalment is 1/3 of the total annual amount, assigned at the beginning of each term (September, January and May) of the academic year.",
+    "applies_to": {
+     "note": "Funding is assigned in three instalments, each one-third of the annual amount, at the beginning of the September, January and May terms.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "President's Academic Excellence Initiative PhD Award",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-4",
+    "snapshot_id": "www-grad-ubc-ca-presidents-academic-excellence-initiative-phd-award-594720f7"
+   },
+   {
+    "fact": "component:part-time-domestic-years-1-5.period",
+    "claim": "period for component:part-time-domestic-years-1-5",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "$930 per year for domestic part-time students (years 1 to 5) ($310/term)",
+    "applies_to": {
+     "note": "The $930 amount is stated per year, with the equivalent $310 per term.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "President's Academic Excellence Initiative PhD Award",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-9",
+    "snapshot_id": "www-grad-ubc-ca-presidents-academic-excellence-initiative-phd-award-594720f7"
+   },
+   {
+    "fact": "component:part-time-domestic-years-1-5.funding_relationship",
+    "claim": "funding relationship for component:part-time-domestic-years-1-5",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Note: As with all tuition awards at UBC, students are assigned this funding in three instalments - each instalment is 1/3 of the total annual amount, assigned at the beginning of each term (September, January and May) of the academic year.",
+    "applies_to": {
+     "note": "The source describes these as tuition awards and says the funding is assigned in three instalments during the academic year.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "President's Academic Excellence Initiative PhD Award",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-4",
+    "snapshot_id": "www-grad-ubc-ca-presidents-academic-excellence-initiative-phd-award-594720f7"
+   },
+   {
+    "fact": "component:full-tuition-domestic.description",
+    "claim": "description for component:full-tuition-domestic",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Award values per student will be approximately:\n$585 per year for domestic students being assessed continuing tuition fees (year 4 to 6), domestic MDPHD students (year 7 onwards), domestic part-time students (year 6 to 9), and PhD/Diplomas in Dentistry (PHDEDT, PHDORT, PHDPED, PHDPDT, PHDPTH)(years 4 to 6) ($195/term)\n$810 per year for domestic students being assessed extension tuition fees (year 7 onwards) ($270/term)\n$930 per year for domestic part-time students (years 1 to 5) ($310/term)\n$1,260 per year for domestic students being assessed full tuition fees (years 1 to 3), domestic MDPHD students (years 1 to 6), and domestic MPTPHD students (years 1 to 2) ($420/term)",
+    "applies_to": {
+     "note": "Awards are approximately $1,260 per year ($420 per term) for domestic students assessed full tuition fees in years 1 to 3, domestic MDPHD students in years 1 to 6, and domestic MPTPHD students in years 1 to 2.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "President's Academic Excellence Initiative PhD Award",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-10",
+    "snapshot_id": "www-grad-ubc-ca-presidents-academic-excellence-initiative-phd-award-594720f7"
+   },
+   {
+    "fact": "component:full-tuition-domestic.conditions",
+    "claim": "conditions for component:full-tuition-domestic",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Note: As with all tuition awards at UBC, students are assigned this funding in three instalments - each instalment is 1/3 of the total annual amount, assigned at the beginning of each term (September, January and May) of the academic year.",
+    "applies_to": {
+     "note": "Funding is assigned in three instalments, each one-third of the annual amount, at the beginning of the September, January and May terms.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "President's Academic Excellence Initiative PhD Award",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-4",
+    "snapshot_id": "www-grad-ubc-ca-presidents-academic-excellence-initiative-phd-award-594720f7"
+   },
+   {
+    "fact": "component:full-tuition-domestic.period",
+    "claim": "period for component:full-tuition-domestic",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "$1,260 per year for domestic students being assessed full tuition fees (years 1 to 3), domestic MDPHD students (years 1 to 6), and domestic MPTPHD students (years 1 to 2) ($420/term)",
+    "applies_to": {
+     "note": "The $1,260 amount is stated per year, with the equivalent $420 per term.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "President's Academic Excellence Initiative PhD Award",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-11",
+    "snapshot_id": "www-grad-ubc-ca-presidents-academic-excellence-initiative-phd-award-594720f7"
+   },
+   {
+    "fact": "component:full-tuition-domestic.funding_relationship",
+    "claim": "funding relationship for component:full-tuition-domestic",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Note: As with all tuition awards at UBC, students are assigned this funding in three instalments - each instalment is 1/3 of the total annual amount, assigned at the beginning of each term (September, January and May) of the academic year.",
+    "applies_to": {
+     "note": "The source describes these as tuition awards and says the funding is assigned in three instalments during the academic year.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "President's Academic Excellence Initiative PhD Award",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-4",
+    "snapshot_id": "www-grad-ubc-ca-presidents-academic-excellence-initiative-phd-award-594720f7"
+   },
+   {
+    "fact": "component:international-any-year.description",
+    "claim": "description for component:international-any-year",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Award values per student will be approximately:\n$585 per year for domestic students being assessed continuing tuition fees (year 4 to 6), domestic MDPHD students (year 7 onwards), domestic part-time students (year 6 to 9), and PhD/Diplomas in Dentistry (PHDEDT, PHDORT, PHDPED, PHDPDT, PHDPTH)(years 4 to 6) ($195/term)\n$810 per year for domestic students being assessed extension tuition fees (year 7 onwards) ($270/term)\n$930 per year for domestic part-time students (years 1 to 5) ($310/term)\n$1,260 per year for domestic students being assessed full tuition fees (years 1 to 3), domestic MDPHD students (years 1 to 6), and domestic MPTPHD students (years 1 to 2) ($420/term)\n$1,500 per year for international students in any year ($500/term)",
+    "applies_to": {
+     "note": "Awards are approximately $1,500 per year ($500 per term) for international students in any year.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "President's Academic Excellence Initiative PhD Award",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-12",
+    "snapshot_id": "www-grad-ubc-ca-presidents-academic-excellence-initiative-phd-award-594720f7"
+   },
+   {
+    "fact": "component:international-any-year.conditions",
+    "claim": "conditions for component:international-any-year",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Note: As with all tuition awards at UBC, students are assigned this funding in three instalments - each instalment is 1/3 of the total annual amount, assigned at the beginning of each term (September, January and May) of the academic year.",
+    "applies_to": {
+     "note": "Funding is assigned in three instalments, each one-third of the annual amount, at the beginning of the September, January and May terms.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "President's Academic Excellence Initiative PhD Award",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-4",
+    "snapshot_id": "www-grad-ubc-ca-presidents-academic-excellence-initiative-phd-award-594720f7"
+   },
+   {
+    "fact": "component:international-any-year.period",
+    "claim": "period for component:international-any-year",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "$1,500 per year for international students in any year ($500/term)",
+    "applies_to": {
+     "note": "The $1,500 amount is stated per year, with the equivalent $500 per term.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "President's Academic Excellence Initiative PhD Award",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-13",
+    "snapshot_id": "www-grad-ubc-ca-presidents-academic-excellence-initiative-phd-award-594720f7"
+   },
+   {
+    "fact": "component:international-any-year.funding_relationship",
+    "claim": "funding relationship for component:international-any-year",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Note: As with all tuition awards at UBC, students are assigned this funding in three instalments - each instalment is 1/3 of the total annual amount, assigned at the beginning of each term (September, January and May) of the academic year.",
+    "applies_to": {
+     "note": "The source describes these as tuition awards and says the funding is assigned in three instalments during the academic year.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "President's Academic Excellence Initiative PhD Award",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-4",
+    "snapshot_id": "www-grad-ubc-ca-presidents-academic-excellence-initiative-phd-award-594720f7"
+   },
+   {
+    "fact": "round:automatic-assignment.label",
+    "claim": "label for round:automatic-assignment",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "The award will be assigned automatically to eligible students; students do not need to apply.",
+    "applies_to": {
+     "note": "The award is assigned automatically to eligible students, and students do not need to apply.",
+     "rounds": [
+      "automatic-assignment"
+     ],
+     "rate_year": null,
+     "scholarship": "President's Academic Excellence Initiative PhD Award",
+     "degree_level": null,
+     "application_route": "The award will be assigned automatically to eligible students; students do not need to apply.",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-14",
+    "snapshot_id": "www-grad-ubc-ca-presidents-academic-excellence-initiative-phd-award-594720f7"
+   },
+   {
+    "fact": "round:automatic-assignment.application_route",
+    "claim": "application route for round:automatic-assignment",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "The award will be assigned automatically to eligible students; students do not need to apply.",
+    "applies_to": {
+     "note": "The award is assigned automatically to eligible students, and students do not need to apply.",
+     "rounds": [
+      "automatic-assignment"
+     ],
+     "rate_year": null,
+     "scholarship": "President's Academic Excellence Initiative PhD Award",
+     "degree_level": null,
+     "application_route": "The award will be assigned automatically to eligible students; students do not need to apply.",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-14",
+    "snapshot_id": "www-grad-ubc-ca-presidents-academic-excellence-initiative-phd-award-594720f7"
+   },
+   {
+    "fact": "round:automatic-assignment.deadline",
+    "claim": "deadline for round:automatic-assignment",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Likely in December 2026",
+    "applies_to": {
+     "note": "The deadline is stated to be likely in December 2026.",
+     "rounds": [
+      "automatic-assignment"
+     ],
+     "rate_year": null,
+     "scholarship": "President's Academic Excellence Initiative PhD Award",
+     "degree_level": null,
+     "application_route": "The award will be assigned automatically to eligible students; students do not need to apply.",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-15",
+    "snapshot_id": "www-grad-ubc-ca-presidents-academic-excellence-initiative-phd-award-594720f7"
+   },
+   {
+    "fact": "round:automatic-assignment.stage",
+    "claim": "stage for round:automatic-assignment",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Deadline\nLikely in December 2026",
+    "applies_to": {
+     "note": "The page lists the award deadline as likely in December 2026; the award is assigned automatically to eligible students.",
+     "rounds": [
+      "automatic-assignment"
+     ],
+     "rate_year": null,
+     "scholarship": "President's Academic Excellence Initiative PhD Award",
+     "degree_level": null,
+     "application_route": "The award will be assigned automatically to eligible students; students do not need to apply.",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-16",
+    "snapshot_id": "www-grad-ubc-ca-presidents-academic-excellence-initiative-phd-award-594720f7"
+   },
+   {
+    "fact": "rule:citizenship-open.eligibility_restriction",
+    "claim": "eligibility restriction for rule:citizenship-open",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Citizenship\nCanadian\nPermanent Resident\nInternational",
+    "applies_to": {
+     "note": "The listed citizenship categories are Canadian, Permanent Resident and International.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "President's Academic Excellence Initiative PhD Award",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-17",
+    "snapshot_id": "www-grad-ubc-ca-presidents-academic-excellence-initiative-phd-award-594720f7"
+   },
+   {
+    "fact": "rule:phd-student.eligibility_restriction",
+    "claim": "eligibility restriction for rule:phd-student",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "President's Academic Excellence Initiative PhD Awards (PAEIPA) totalling approximately $4.3 million per year are provided to recognize the significant contributions of PhD students to the research activities of the university. The awards are available to all new and continuing PhD students, except Joint PhD students who are not being assessed tuition at UBC for the term (see \"Eligiblity\" for details).",
+    "applies_to": {
+     "note": "The awards are available to all new and continuing PhD students, with the stated exception for Joint PhD students not being assessed tuition at UBC for the term.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "President's Academic Excellence Initiative PhD Award",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-18",
+    "snapshot_id": "www-grad-ubc-ca-presidents-academic-excellence-initiative-phd-award-594720f7"
+   },
+   {
+    "fact": "rule:not-assessed-tuition-excluded.eligibility_restriction",
+    "claim": "eligibility restriction for rule:not-assessed-tuition-excluded",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "The awards are available to all new and continuing PhD students except:\nThose students who are not assessed tuition (ie. Joint PhD students who are not being assessed tuition at UBC for the term)",
+    "applies_to": {
+     "note": "Students who are not assessed tuition are excluded, identified in the source as Joint PhD students not being assessed tuition at UBC for the term.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "President's Academic Excellence Initiative PhD Award",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-19",
+    "snapshot_id": "www-grad-ubc-ca-presidents-academic-excellence-initiative-phd-award-594720f7"
+   },
+   {
+    "fact": "rule:sponsor-or-staff-waiver-eligible.eligibility_restriction",
+    "claim": "eligibility restriction for rule:sponsor-or-staff-waiver-eligible",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Note: Prior to September 2022, students who had their tuition paid by a sponsor or students who received a UBC staff tuition waiver were not eligible for the PAEIPA. As of September 2022, they are now eligible.",
+    "applies_to": {
+     "note": "Before September 2022, students whose tuition was paid by a sponsor or who received a UBC staff tuition waiver were not eligible; as of September 2022 they are eligible.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "President's Academic Excellence Initiative PhD Award",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-20",
+    "snapshot_id": "www-grad-ubc-ca-presidents-academic-excellence-initiative-phd-award-594720f7"
+   }
+  ],
+  "omissions": [
+   {
+    "fact": "component:continuing-domestic.coverage",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:continuing-domestic.amount",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:continuing-domestic.currency",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:continuing-domestic.rate_year",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:extension-domestic.coverage",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:extension-domestic.amount",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:extension-domestic.currency",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:extension-domestic.rate_year",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:part-time-domestic-years-1-5.coverage",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:part-time-domestic-years-1-5.amount",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:part-time-domestic-years-1-5.currency",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:part-time-domestic-years-1-5.rate_year",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:full-tuition-domestic.coverage",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:full-tuition-domestic.amount",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:full-tuition-domestic.currency",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:full-tuition-domestic.rate_year",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:international-any-year.coverage",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:international-any-year.amount",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:international-any-year.currency",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:international-any-year.rate_year",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "round:automatic-assignment.intake",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   }
+  ],
+  "checked_at": "2026-12-23T04:49:09.328266Z",
+  "facts_hash": "a6eedcc039d316c696ba69fc32becebc012bdbbac80250ebf32a3a036f9b7cd2",
+  "content_hash": "dea8d02b2988ca256bab5fed46b7aeb17415dce7a851908e5e7c47cd74be2195",
+  "opportunity_id": "ubc-academic-excellence-phd",
+  "policy_version": "s01.publication.6",
+  "snapshot_hashes": {
+   "www-grad-ubc-ca-presidents-academic-excellence-initiative-phd-award-594720f7": "c16f4d1a3b101c6cc1b098966aa847ebb675f90d17db84714a2e371e2b99ad12"
+  }
+ },
+ "snapshots": [
+  {
+   "id": "www-grad-ubc-ca-presidents-academic-excellence-initiative-phd-award-594720f7",
+   "url": "https://www.grad.ubc.ca/awards/presidents-academic-excellence-initiative-phd-award",
+   "body": "View All Awards\nDeadline\nLikely in December 2026\nCitizenship\nCanadian\nPermanent Resident\nInternational\nDegree Level\nDoctoral\nPresident's Academic Excellence Initiative PhD Awards (PAEIPA) totalling approximately $4.3 million per year are provided to recognize the significant contributions of PhD students to the research activities of the university. The awards are available to all new and continuing PhD students, except Joint PhD students who are not being assessed tuition at UBC for the term (see \"Eligiblity\" for details).\nAward values per student will be approximately:\n$585 per year for domestic students being assessed continuing tuition fees (year 4 to 6), domestic MDPHD students (year 7 onwards), domestic part-time students (year 6 to 9), and PhD/Diplomas in Dentistry (PHDEDT, PHDORT, PHDPED, PHDPDT, PHDPTH)(years 4 to 6) ($195/term)\n$810 per year for domestic students being assessed extension tuition fees (year 7 onwards) ($270/term)\n$930 per year for domestic part-time students (years 1 to 5) ($310/term)\n$1,260 per year for domestic students being assessed full tuition fees (years 1 to 3), domestic MDPHD students (years 1 to 6), and domestic MPTPHD students (years 1 to 2) ($420/term)\n$1,500 per year for international students in any year ($500/term)\nNote: As with all tuition awards at UBC, students are assigned this funding in three instalments - each instalment is 1/3 of the total annual amount, assigned at the beginning of each term (September, January and May) of the academic year.\nEligibility\nThe awards are available to all new and continuing PhD students except:\nThose students who are not assessed tuition (ie. Joint PhD students who are not being assessed tuition at UBC for the term)\nNote: Prior to September 2022, students who had their tuition paid by a sponsor or students who received a UBC staff tuition waiver were not eligible for the PAEIPA. As of September 2022, they are now eligible.\nApplication Procedures\nThe award will be assigned automatically to eligible students; students do not need to apply.\nMeet Award Holders\nFrances Macapagal Maddalozzo\nDoctor of Philosophy in Language and Literacy Education (PhD)\nRelational Listening: Podcasts as social scholarship to equip pre-service teachers with reconciliatory, decolonial, and committed listening\nAlexi Hu\nDoctor of Philosophy in Population and Public Health (PhD)\nExtreme heat epidemiology\nShiho Ogura\nDoctor of Philosophy in Music, Emphasis in Ethnomusicology (PhD)\nMusic Imaginings of Others: Rethinking Thainess and Otherness through Samniang Phasaa in Thai Classical Music\nTamara Mihic\nDoctor of Philosophy in Pharmaceutical Sciences (PhD)\nOpioid Agonist Treatment Initiation and Continuation in a Hospital Setting\nV. Pauahi Souza\nDoctor of Philosophy in Gender, Race, Sexuality and Social Justice (PhD)\nCultural historical trauma: the impact of displacement, racism, and the idea of paradise as a social determinant of health\nManvi Bhalla\nDoctor of Philosophy in Resources, Environment and Sustainability (PhD)\nCo-Imagining Just Futures: Advancing Intersectional Environmental Justice in Canadian Environmental Health Policy-Making\nCharu Gupta\nDoctor of Philosophy in Language and Literacy Education (PhD)\nLanguage Ideologies and Attitudes Among Japanese Study Abroad Students\nCassandra Andrew\nDoctor of Philosophy in Population and Public Health (PhD)\nUnderstanding, monitoring and mitigating the risks of HPAI in British Columbia (BC) and the Yukon, Canada\nThea Brain\nDoctor of Philosophy in Special Education (PhD)\nDo, help, talk: Training teachers to implement a peer-mediated social skills intervention for elementary-school students with autism spectrum disorder\nParboti Roy\nDoctor of Philosophy in Asian Studies (PhD)\nViolence against Indigenous women in the Chittagong Hill Tracts, Bangladesh: the lived experiences of Adibashi women and their navigational mechanisms to address violence\nKiana Yazdani\nDoctor of Philosophy in Experimental Medicine (PhD)\nThe impact of opioid agonist therapy on the pharmacologic management of mental disorders\nErin Tattersall\nDoctor of Philosophy in Forestry (PhD)\nTowards Indigenous sovereignty in collaborative wildlife monitoring in northern Canada\nView All Stories\nSign up for an information session to connect with students, advisors and faculty from across UBC and gain application advice and insight.\nView upcoming sessions",
+   "response_status": 200,
+   "retrieved_at": "2026-12-23T04:33:44Z",
+   "parser_version": "html-text/3"
+  }
+ ]
+}

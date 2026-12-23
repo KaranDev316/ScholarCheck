@@ -1,0 +1,1636 @@
+{
+ "record": {
+  "id": "ubc-affiliated-fellowships-masters",
+  "links": {
+   "portal_url": "https://www.grad.ubc.ca/awards/affiliated-fellowships-masters-program",
+   "summary_url": "https://www.grad.ubc.ca/awards/affiliated-fellowships-masters-program",
+   "requirements_url": "https://www.grad.ubc.ca/awards/affiliated-fellowships-masters-program"
+  },
+  "funder": "University of British Columbia",
+  "rounds": [
+   {
+    "id": "likely-deadline",
+    "label": "Deadline",
+    "route": null,
+    "intake": null
+   },
+   {
+    "id": "master-application",
+    "label": "Applications for Master's-level funding",
+    "route": "submit their application materials to their UBC graduate program",
+    "intake": "September 2027"
+   },
+   {
+    "id": "cgrs-application",
+    "label": "CGRS M applicants",
+    "route": "apply for CGRS M in order to additionally be considered for the Affiliated Fellowships-Master’s awards",
+    "intake": "September 2027"
+   },
+   {
+    "id": "nomination",
+    "label": "Nomination Procedures",
+    "route": "Graduate programs review and rank the applications they receive, and forward their top applicants to the Faculty of Graduate and Postdoctoral Studies",
+    "intake": "September 2027"
+   }
+  ],
+  "summary": "The Affiliated Fellowships – Master's Program at UBC offers approximately 50 Affiliated Fellowships each year to meritorious current and prospective full-time students for study and/or research leading to a graduate degree. Awards are made on the basis of academic excellence, and fellowship values range from $175 to $16,000. Applicants must be enrolled in, have applied for, or will apply for full-time admission to an eligible graduate program with a significant research component, and as of December 31, 2026 must have completed between 0 and 12 months of full-time (or full-time equivalent) graduate-level studies. Successful applicants for Master's-level funding who plan to hold that funding as a doctoral student will receive a funding offer restricted to a maximum of 12 months and will not be considered for doctoral-level Affiliated Fellowships funding such as a Killam Doctoral Scholarship.",
+  "evidence": [
+   {
+    "id": "ev-1",
+    "url": "https://www.grad.ubc.ca/awards/affiliated-fellowships-masters-program",
+    "passage": "The Faculty of Graduate and Postdoctoral Studies offers approximately 50 Affiliated Fellowships each year to meritorious students for full-time study and/or research leading to a graduate degree. Awards are made on the basis of academic excellence, with applications open to current and prospective full-time UBC graduate students. Fellowship values range from $175 to $16,000.\nEligibility\nApplicants must meet all eligibility requirements.\nAcademic Standing\nStudents with a minimum first class standing in each of the last two years of full-time study are eligible to apply. GPA is calculated using all courses taken in a given year. For UBC courses, first class standing is 80% and higher. At other universities, first class standing is determined from marking keys that accompany transcripts. For transcripts that are not accompanied by marking keys, applicants should consult with their UBC graduate program staff.\nCitizenship\nAll students regardless of citizenship are eligible to apply. However, Canadian citizens and permanent residents are required to apply for Canada Graduate Research Scholarships-Master's (CGRS M) (or doctoral funding from CIHR, NSERC, or SSHRC), if they are eligible to do so, to additionally be considered for Affiliated funding.\nFields of Study / program of study\nStudents must be enrolled in, have applied for, or will apply for full-time admission to an eligible graduate program. Eligible graduate program must have a significant research component. A significant research component is considered to be original, autonomous research that leads to the completion of a thesis, major research project, dissertation, scholarly publication, performance, recital and/or exhibit that is merit/expert-reviewed at the institutional level as a requirement for completion of the program.\nWith the exception of those program listed below, students in all fields of graduate study are eligible to apply. Exceptions:\nPrograms that are not administered by the Faculty of Graduate and Postdoctoral Studies (such as MBA, MM, MDS)\nPrograms that do not include a significant research component (ie. coursework-based programs such as MPPGA, MOT, MPH, MPT, and MKIN)\nDoctor of Pharmacy\nStudent Status\nApplicants who will be registered full-time graduate students at UBC's Vancouver campus as of September 2027 are eligible to apply (current and prospective UBC students are both eligible to apply).\nMonths of Graduate Funding\nMaster’s-level Funding\nTo be eligible, applicants must have completed, as of December 31, 2026, between 0 and 12 months of full-time (or full-time equivalent) graduate-level studies.\nPlease note that:\nAll previous studies at the graduate level, regardless of institution and discipline, will be included in determining eligibility*. For example, a previous period of Master’s or PhD study (either completed or incomplete) at another institution would be counted as part of the total graduate-level months of study.\nSuccessful applicants for Master's-level funding who plan to hold that funding as a Master's student will not receive funding past the end of their 24th month of Master's-level study.\nSuccessful applicants for Master's-level funding who plan to hold that funding as a doctoral student will receive a funding offer restricted to a maximum of 12 months, and they will not be considered for doctoral-level Affiliated Fellowships funding such as a Killam Doctoral Scholarship.",
+    "retrieved_at": "2026-12-23T04:34:27Z"
+   },
+   {
+    "id": "ev-2",
+    "url": "https://www.grad.ubc.ca/awards/affiliated-fellowships-masters-program",
+    "passage": "Masters\nThe Faculty of Graduate and Postdoctoral Studies offers approximately 50 Affiliated Fellowships each year to meritorious students for full-time study and/or research leading to a graduate degree. Awards are made on the basis of academic excellence, with applications open to current and prospective full-time UBC graduate students. Fellowship values range from $175 to $16,000.",
+    "retrieved_at": "2026-12-23T04:34:27Z"
+   },
+   {
+    "id": "ev-3",
+    "url": "https://www.grad.ubc.ca/awards/affiliated-fellowships-masters-program",
+    "passage": "The Faculty of Graduate and Postdoctoral Studies offers approximately 50 Affiliated Fellowships each year to meritorious students for full-time study and/or research leading to a graduate degree. Awards are made on the basis of academic excellence, with applications open to current and prospective full-time UBC graduate students. Fellowship values range from $175 to $16,000.",
+    "retrieved_at": "2026-12-23T04:34:27Z"
+   },
+   {
+    "id": "ev-4",
+    "url": "https://www.grad.ubc.ca/awards/affiliated-fellowships-masters-program",
+    "passage": "Successful applicants for Master's-level funding who plan to hold that funding as a Master's student will not receive funding past the end of their 24th month of Master's-level study.\nSuccessful applicants for Master's-level funding who plan to hold that funding as a doctoral student will receive a funding offer restricted to a maximum of 12 months, and they will not be considered for doctoral-level Affiliated Fellowships funding such as a Killam Doctoral Scholarship.\nStudents in this category would be fast-track program (accelerated from a Master’s program into a doctoral program without obtaining the Master’s degree) or a direct-entry doctoral program (no Masters-level studies) who have completed between 0 and 12 months of graduate-level studies by December 31, 2026.\nStudents who will have completed more than 12 months of Master’s-level studies by December 31, 2026 should apply to the doctoral-level funding competition instead, if they are eligible to do so (ex. If they are planning to transfer to a PhD).\nOther funding\nWhile award recipients will be selected based on the evaluation criteria, priority will be given to eligible candidates who do not hold significant scholarship funding (i.e., $16,000 or higher) for the 2027/28 academic year (September 2027 to August 2028). If a student is offered Affiliated funding and later receives other scholarship funding for the same period, the Affiliated funding offer will normally be rescinded.\nExceptions:\nStudents are normally permitted to hold GSI, department-recommended donor-funded awards, and RA/TA positions at the same time that they hold Affiliated funding.",
+    "retrieved_at": "2026-12-23T04:34:27Z"
+   },
+   {
+    "id": "ev-5",
+    "url": "https://www.grad.ubc.ca/awards/affiliated-fellowships-masters-program",
+    "passage": "Deadline",
+    "retrieved_at": "2026-12-23T04:34:27Z"
+   },
+   {
+    "id": "ev-6",
+    "url": "https://www.grad.ubc.ca/awards/affiliated-fellowships-masters-program",
+    "passage": "Likely in December 2027",
+    "retrieved_at": "2026-12-23T04:34:27Z"
+   },
+   {
+    "id": "ev-7",
+    "url": "https://www.grad.ubc.ca/awards/affiliated-fellowships-masters-program",
+    "passage": "Deadline\nLikely in December 2027",
+    "retrieved_at": "2026-12-23T04:34:27Z"
+   },
+   {
+    "id": "ev-8",
+    "url": "https://www.grad.ubc.ca/awards/affiliated-fellowships-masters-program",
+    "passage": "Applications for Master's-level funding",
+    "retrieved_at": "2026-12-23T04:34:27Z"
+   },
+   {
+    "id": "ev-9",
+    "url": "https://www.grad.ubc.ca/awards/affiliated-fellowships-masters-program",
+    "passage": "Applicants who will be registered full-time graduate students at UBC's Vancouver campus as of September 2027 are eligible to apply (current and prospective UBC students are both eligible to apply).",
+    "retrieved_at": "2026-12-23T04:34:27Z"
+   },
+   {
+    "id": "ev-10",
+    "url": "https://www.grad.ubc.ca/awards/affiliated-fellowships-masters-program",
+    "passage": "Affiliated Fellowship applicants (such as international students) must submit their application materials to their UBC graduate program. The deadline by which applications for Master's-level funding must be submitted to the applicant's UBC graduate program is 1 December 2026 before 5:00 pm PT.",
+    "retrieved_at": "2026-12-23T04:34:27Z"
+   },
+   {
+    "id": "ev-11",
+    "url": "https://www.grad.ubc.ca/awards/affiliated-fellowships-masters-program",
+    "passage": "Note: Students who are eligible for the Canada Graduate Research Scholarships-Master’s (CGRS M) (such as Canadian citizens and permanent residents of Canada) are required to apply for CGRS M in order to additionally be considered for the Affiliated Fellowships-Master’s awards. Students who submit a CGRS M application to UBC are also automatically considered for ‘unrestricted/open’ Affiliated Fellowship funding, and do not need to submit a separate Affiliated Fellowship application. However, to be considered for 'restricted/criteria-based' Affiliated funding, CGRS M applicants must submit the list of criteria-based affiliated fellowships to their graduate program by the application deadline.",
+    "retrieved_at": "2026-12-23T04:34:27Z"
+   },
+   {
+    "id": "ev-12",
+    "url": "https://www.grad.ubc.ca/awards/affiliated-fellowships-masters-program",
+    "passage": "Nomination Procedures",
+    "retrieved_at": "2026-12-23T04:34:27Z"
+   },
+   {
+    "id": "ev-13",
+    "url": "https://www.grad.ubc.ca/awards/affiliated-fellowships-masters-program",
+    "passage": "Graduate programs review and rank the applications they receive, and forward their top applicants to the Faculty of Graduate and Postdoctoral Studies by 20 January 2027 at 4:00 pm PT. Graduate program resources will be posted on the Awards Administration webpage.",
+    "retrieved_at": "2026-12-23T04:34:27Z"
+   },
+   {
+    "id": "ev-14",
+    "url": "https://www.grad.ubc.ca/awards/affiliated-fellowships-masters-program",
+    "passage": "Nomination Procedures\nApplications for Master's-level funding\nGraduate programs review and rank the applications they receive, and forward their top applicants to the Faculty of Graduate and Postdoctoral Studies by 20 January 2027 at 4:00 pm PT. Graduate program resources will be posted on the Awards Administration webpage.",
+    "retrieved_at": "2026-12-23T04:34:27Z"
+   },
+   {
+    "id": "ev-15",
+    "url": "https://www.grad.ubc.ca/awards/affiliated-fellowships-masters-program",
+    "passage": "Students with a minimum first class standing in each of the last two years of full-time study are eligible to apply. GPA is calculated using all courses taken in a given year. For UBC courses, first class standing is 80% and higher. At other universities, first class standing is determined from marking keys that accompany transcripts. For transcripts that are not accompanied by marking keys, applicants should consult with their UBC graduate program staff.",
+    "retrieved_at": "2026-12-23T04:34:27Z"
+   },
+   {
+    "id": "ev-16",
+    "url": "https://www.grad.ubc.ca/awards/affiliated-fellowships-masters-program",
+    "passage": "All students regardless of citizenship are eligible to apply. However, Canadian citizens and permanent residents are required to apply for Canada Graduate Research Scholarships-Master's (CGRS M) (or doctoral funding from CIHR, NSERC, or SSHRC), if they are eligible to do so, to additionally be considered for Affiliated funding.",
+    "retrieved_at": "2026-12-23T04:34:27Z"
+   },
+   {
+    "id": "ev-17",
+    "url": "https://www.grad.ubc.ca/awards/affiliated-fellowships-masters-program",
+    "passage": "Students must be enrolled in, have applied for, or will apply for full-time admission to an eligible graduate program. Eligible graduate program must have a significant research component. A significant research component is considered to be original, autonomous research that leads to the completion of a thesis, major research project, dissertation, scholarly publication, performance, recital and/or exhibit that is merit/expert-reviewed at the institutional level as a requirement for completion of the program.",
+    "retrieved_at": "2026-12-23T04:34:27Z"
+   },
+   {
+    "id": "ev-18",
+    "url": "https://www.grad.ubc.ca/awards/affiliated-fellowships-masters-program",
+    "passage": "Programs that are not administered by the Faculty of Graduate and Postdoctoral Studies (such as MBA, MM, MDS)",
+    "retrieved_at": "2026-12-23T04:34:27Z"
+   },
+   {
+    "id": "ev-19",
+    "url": "https://www.grad.ubc.ca/awards/affiliated-fellowships-masters-program",
+    "passage": "Programs that do not include a significant research component (ie. coursework-based programs such as MPPGA, MOT, MPH, MPT, and MKIN)",
+    "retrieved_at": "2026-12-23T04:34:27Z"
+   },
+   {
+    "id": "ev-20",
+    "url": "https://www.grad.ubc.ca/awards/affiliated-fellowships-masters-program",
+    "passage": "Doctor of Pharmacy",
+    "retrieved_at": "2026-12-23T04:34:27Z"
+   },
+   {
+    "id": "ev-21",
+    "url": "https://www.grad.ubc.ca/awards/affiliated-fellowships-masters-program",
+    "passage": "To be eligible, applicants must have completed, as of December 31, 2026, between 0 and 12 months of full-time (or full-time equivalent) graduate-level studies.\nPlease note that:\nAll previous studies at the graduate level, regardless of institution and discipline, will be included in determining eligibility*. For example, a previous period of Master’s or PhD study (either completed or incomplete) at another institution would be counted as part of the total graduate-level months of study.",
+    "retrieved_at": "2026-12-23T04:34:27Z"
+   },
+   {
+    "id": "ev-22",
+    "url": "https://www.grad.ubc.ca/awards/affiliated-fellowships-masters-program",
+    "passage": "Students who will have completed more than 12 months of Master’s-level studies by December 31, 2026 should apply to the doctoral-level funding competition instead, if they are eligible to do so (ex. If they are planning to transfer to a PhD).",
+    "retrieved_at": "2026-12-23T04:34:27Z"
+   },
+   {
+    "id": "ev-23",
+    "url": "https://www.grad.ubc.ca/awards/affiliated-fellowships-masters-program",
+    "passage": "*All previous months of master's will be counted in assessing eligibility, except in cases where the previous master’s study was required by the Faculty of Graduate and Postdoctoral Studies as a basis of admission to the applicant's UBC graduate program. This exception may affect a small number of students from India, Bangladesh, Pakistan, and the Philippines. This exception does not apply in cases where the previous master’s study was required by the applicant’s graduate program, but not by the Faculty of Graduate and Postdoctoral Studies.",
+    "retrieved_at": "2026-12-23T04:34:27Z"
+   },
+   {
+    "id": "ev-24",
+    "url": "https://www.grad.ubc.ca/awards/affiliated-fellowships-masters-program",
+    "passage": "While award recipients will be selected based on the evaluation criteria, priority will be given to eligible candidates who do not hold significant scholarship funding (i.e., $16,000 or higher) for the 2027/28 academic year (September 2027 to August 2028). If a student is offered Affiliated funding and later receives other scholarship funding for the same period, the Affiliated funding offer will normally be rescinded.",
+    "retrieved_at": "2026-12-23T04:34:27Z"
+   }
+  ],
+  "programmes": [
+   {
+    "id": "research-master",
+    "name": "Master's study with a significant research component",
+    "country": "CA",
+    "institution": "University of British Columbia",
+    "degree_level": "research_master",
+    "duration_years": null,
+    "research_component": true
+   }
+  ],
+  "scheme_name": "Affiliated Fellowships – Master's Program",
+  "destinations": [
+   "CA"
+  ],
+  "eligibility_rules": [
+   {
+    "id": "academic-standing",
+    "kind": "grade",
+    "blocking": true,
+    "requirement": "Must have a minimum first-class standing in each of the last two years of full-time study, with GPA calculated using all courses taken in a given year; for UBC courses first-class standing is 80% and higher, while at other universities it is determined from the marking keys accompanying transcripts (applicants without marking keys should consult UBC graduate program staff).",
+    "evidence_refs": [
+     "ev-15"
+    ]
+   },
+   {
+    "id": "citizenship-open",
+    "kind": "nationality",
+    "blocking": false,
+    "requirement": "All students, regardless of citizenship, are eligible to apply.",
+    "evidence_refs": [
+     "ev-16"
+    ]
+   },
+   {
+    "id": "cgrs-required",
+    "kind": "nationality",
+    "blocking": true,
+    "requirement": "Canadian citizens and permanent residents who are eligible to do so are required to apply for the Canada Graduate Research Scholarships-Master's (CGRS M), or doctoral funding from CIHR, NSERC, or SSHRC, to additionally be considered for Affiliated funding.",
+    "evidence_refs": [
+     "ev-16"
+    ]
+   },
+   {
+    "id": "eligible-program",
+    "kind": "degree_type",
+    "blocking": true,
+    "requirement": "Must be enrolled in, have applied for, or will apply for full-time admission to an eligible graduate program that has a significant research component, meaning original, autonomous research leading to a thesis, major research project, dissertation, scholarly publication, performance, recital and/or exhibit that is merit/expert-reviewed at the institutional level and required for completion of the program.",
+    "evidence_refs": [
+     "ev-17"
+    ]
+   },
+   {
+    "id": "excluded-non-fogs",
+    "kind": "other",
+    "blocking": true,
+    "requirement": "Programs not administered by the Faculty of Graduate and Postdoctoral Studies, such as MBA, MM, and MDS, are excluded.",
+    "evidence_refs": [
+     "ev-18"
+    ]
+   },
+   {
+    "id": "excluded-coursework",
+    "kind": "degree_type",
+    "blocking": true,
+    "requirement": "Programs that do not include a significant research component are excluded, including coursework-based programs such as MPPGA, MOT, MPH, MPT, and MKIN.",
+    "evidence_refs": [
+     "ev-19"
+    ]
+   },
+   {
+    "id": "excluded-pharmd",
+    "kind": "other",
+    "blocking": true,
+    "requirement": "Doctor of Pharmacy is excluded.",
+    "evidence_refs": [
+     "ev-20"
+    ]
+   },
+   {
+    "id": "fulltime-ubc-vancouver",
+    "kind": "enrolment_status",
+    "blocking": true,
+    "requirement": "Must be registered as a full-time graduate student at UBC's Vancouver campus as of September 2027; current and prospective UBC students are both eligible to apply.",
+    "evidence_refs": [
+     "ev-9"
+    ]
+   },
+   {
+    "id": "graduate-months",
+    "kind": "degree_duration",
+    "blocking": true,
+    "requirement": "To be eligible for Master's-level funding, must have completed, as of December 31, 2026, between 0 and 12 months of full-time (or full-time equivalent) graduate-level studies; all previous graduate-level studies, regardless of institution and discipline, are included in the count.",
+    "evidence_refs": [
+     "ev-21"
+    ]
+   },
+   {
+    "id": "over-twelve-months",
+    "kind": "degree_duration",
+    "blocking": true,
+    "requirement": "Students who will have completed more than 12 months of Master's-level studies by December 31, 2026 should apply to the doctoral-level funding competition instead, if they are eligible to do so.",
+    "evidence_refs": [
+     "ev-22"
+    ]
+   },
+   {
+    "id": "previous-master-exception",
+    "kind": "degree_duration",
+    "blocking": false,
+    "requirement": "All previous months of master's-level study are counted in assessing eligibility, except where the previous master's study was required by the Faculty of Graduate and Postdoctoral Studies as a basis of admission to the applicant's UBC graduate program; this exception may affect students from India, Bangladesh, Pakistan, and the Philippines and does not apply when the previous master's was required only by the applicant's graduate program.",
+    "evidence_refs": [
+     "ev-23"
+    ]
+   },
+   {
+    "id": "other-funding-priority",
+    "kind": "other",
+    "blocking": false,
+    "requirement": "Priority will be given to eligible candidates who do not hold significant scholarship funding (i.e., $16,000 or higher) for the 2027/28 academic year (September 2027 to August 2028); this is a priority, not a stated requirement.",
+    "evidence_refs": [
+     "ev-24"
+    ]
+   }
+  ],
+  "last_retrieved_at": "2026-12-23T04:34:27Z",
+  "funding_components": [
+   {
+    "id": "affiliated-fellowship",
+    "kind": "other",
+    "amount": null,
+    "period": null,
+    "status": "specified",
+    "currency": null,
+    "conditions": [
+     "Successful applicants for Master's-level funding who plan to hold that funding as a Master's student will not receive funding past the end of their 24th month of Master's-level study.",
+     "Successful applicants for Master's-level funding who plan to hold that funding as a doctoral student will receive a funding offer restricted to a maximum of 12 months, and they will not be considered for doctoral-level Affiliated Fellowships funding such as a Killam Doctoral Scholarship.",
+     "If a student is offered Affiliated funding and later receives other scholarship funding for the same period, the Affiliated funding offer will normally be rescinded.",
+     "Students are normally permitted to hold GSI, department-recommended donor-funded awards, and RA/TA positions at the same time that they hold Affiliated funding."
+    ],
+    "description": "Affiliated Fellowships of $175 to $16,000 are offered each year, approximately 50 in total, to meritorious students for full-time study and/or research leading to a graduate degree.",
+    "relationship": "grant",
+    "evidence_refs": [
+     "ev-3",
+     "ev-4"
+    ]
+   }
+  ]
+ },
+ "report": {
+  "facts": {
+   "facts": [
+    {
+     "kind": "summary",
+     "state": "stated",
+     "value": "The Affiliated Fellowships – Master's Program at UBC offers approximately 50 Affiliated Fellowships each year to meritorious current and prospective full-time students for study and/or research leading to a graduate degree. Awards are made on the basis of academic excellence, and fellowship values range from $175 to $16,000. Applicants must be enrolled in, have applied for, or will apply for full-time admission to an eligible graduate program with a significant research component, and as of December 31, 2026 must have completed between 0 and 12 months of full-time (or full-time equivalent) graduate-level studies. Successful applicants for Master's-level funding who plan to hold that funding as a doctoral student will receive a funding offer restricted to a maximum of 12 months and will not be considered for doctoral-level Affiliated Fellowships funding such as a Killam Doctoral Scholarship.",
+     "reason": null,
+     "subject": "record",
+     "readings": [
+      {
+       "value": "The Affiliated Fellowships – Master's Program at UBC offers approximately 50 Affiliated Fellowships each year to meritorious current and prospective full-time students for study and/or research leading to a graduate degree. Awards are made on the basis of academic excellence, and fellowship values range from $175 to $16,000. Applicants must be enrolled in, have applied for, or will apply for full-time admission to an eligible graduate program with a significant research component, and as of December 31, 2026 must have completed between 0 and 12 months of full-time (or full-time equivalent) graduate-level studies. Successful applicants for Master's-level funding who plan to hold that funding as a doctoral student will receive a funding offer restricted to a maximum of 12 months and will not be considered for doctoral-level Affiliated Fellowships funding such as a Killam Doctoral Scholarship.",
+       "excerpt": "The Faculty of Graduate and Postdoctoral Studies offers approximately 50 Affiliated Fellowships each year to meritorious students for full-time study and/or research leading to a graduate degree. Awards are made on the basis of academic excellence, with applications open to current and prospective full-time UBC graduate students. Fellowship values range from $175 to $16,000.\nEligibility\nApplicants must meet all eligibility requirements.\nAcademic Standing\nStudents with a minimum first class standing in each of the last two years of full-time study are eligible to apply. GPA is calculated using all courses taken in a given year. For UBC courses, first class standing is 80% and higher. At other universities, first class standing is determined from marking keys that accompany transcripts. For transcripts that are not accompanied by marking keys, applicants should consult with their UBC graduate program staff.\nCitizenship\nAll students regardless of citizenship are eligible to apply. However, Canadian citizens and permanent residents are required to apply for Canada Graduate Research Scholarships-Master's (CGRS M) (or doctoral funding from CIHR, NSERC, or SSHRC), if they are eligible to do so, to additionally be considered for Affiliated funding.\nFields of Study / program of study\nStudents must be enrolled in, have applied for, or will apply for full-time admission to an eligible graduate program. Eligible graduate program must have a significant research component. A significant research component is considered to be original, autonomous research that leads to the completion of a thesis, major research project, dissertation, scholarly publication, performance, recital and/or exhibit that is merit/expert-reviewed at the institutional level as a requirement for completion of the program.\nWith the exception of those program listed below, students in all fields of graduate study are eligible to apply. Exceptions:\nPrograms that are not administered by the Faculty of Graduate and Postdoctoral Studies (such as MBA, MM, MDS)\nPrograms that do not include a significant research component (ie. coursework-based programs such as MPPGA, MOT, MPH, MPT, and MKIN)\nDoctor of Pharmacy\nStudent Status\nApplicants who will be registered full-time graduate students at UBC's Vancouver campus as of September 2027 are eligible to apply (current and prospective UBC students are both eligible to apply).\nMonths of Graduate Funding\nMaster’s-level Funding\nTo be eligible, applicants must have completed, as of December 31, 2026, between 0 and 12 months of full-time (or full-time equivalent) graduate-level studies.\nPlease note that:\nAll previous studies at the graduate level, regardless of institution and discipline, will be included in determining eligibility*. For example, a previous period of Master’s or PhD study (either completed or incomplete) at another institution would be counted as part of the total graduate-level months of study.\nSuccessful applicants for Master's-level funding who plan to hold that funding as a Master's student will not receive funding past the end of their 24th month of Master's-level study.\nSuccessful applicants for Master's-level funding who plan to hold that funding as a doctoral student will receive a funding offer restricted to a maximum of 12 months, and they will not be considered for doctoral-level Affiliated Fellowships funding such as a Killam Doctoral Scholarship.",
+       "evidence_id": "ev-1",
+       "snapshot_id": "www-grad-ubc-ca-awards-affiliated-fellowships-masters-program-02de9c45"
+      }
+     ]
+    },
+    {
+     "kind": "programme",
+     "state": "stated",
+     "value": "{\"name\":\"Master's study with a significant research component\",\"degree_level\":\"research_master\",\"institution\":\"University of British Columbia\",\"country\":\"CA\",\"duration_years\":null,\"research_component\":true}",
+     "reason": null,
+     "subject": "programme:research-master",
+     "readings": [
+      {
+       "value": "{\"name\":\"Master's study with a significant research component\",\"degree_level\":\"research_master\",\"institution\":\"University of British Columbia\",\"country\":\"CA\",\"duration_years\":null,\"research_component\":true}",
+       "excerpt": "Masters\nThe Faculty of Graduate and Postdoctoral Studies offers approximately 50 Affiliated Fellowships each year to meritorious students for full-time study and/or research leading to a graduate degree. Awards are made on the basis of academic excellence, with applications open to current and prospective full-time UBC graduate students. Fellowship values range from $175 to $16,000.",
+       "evidence_id": "ev-2",
+       "snapshot_id": "www-grad-ubc-ca-awards-affiliated-fellowships-masters-program-02de9c45"
+      }
+     ]
+    },
+    {
+     "kind": "description",
+     "state": "stated",
+     "value": "Affiliated Fellowships of $175 to $16,000 are offered each year, approximately 50 in total, to meritorious students for full-time study and/or research leading to a graduate degree.",
+     "reason": null,
+     "subject": "component:affiliated-fellowship",
+     "readings": [
+      {
+       "value": "Affiliated Fellowships of $175 to $16,000 are offered each year, approximately 50 in total, to meritorious students for full-time study and/or research leading to a graduate degree.",
+       "excerpt": "The Faculty of Graduate and Postdoctoral Studies offers approximately 50 Affiliated Fellowships each year to meritorious students for full-time study and/or research leading to a graduate degree. Awards are made on the basis of academic excellence, with applications open to current and prospective full-time UBC graduate students. Fellowship values range from $175 to $16,000.",
+       "evidence_id": "ev-3",
+       "snapshot_id": "www-grad-ubc-ca-awards-affiliated-fellowships-masters-program-02de9c45"
+      }
+     ]
+    },
+    {
+     "kind": "conditions",
+     "state": "stated",
+     "value": "Successful applicants for Master's-level funding who plan to hold that funding as a Master's student will not receive funding past the end of their 24th month of Master's-level study.\nSuccessful applicants for Master's-level funding who plan to hold that funding as a doctoral student will receive a funding offer restricted to a maximum of 12 months, and they will not be considered for doctoral-level Affiliated Fellowships funding such as a Killam Doctoral Scholarship.\nIf a student is offered Affiliated funding and later receives other scholarship funding for the same period, the Affiliated funding offer will normally be rescinded.\nStudents are normally permitted to hold GSI, department-recommended donor-funded awards, and RA/TA positions at the same time that they hold Affiliated funding.",
+     "reason": null,
+     "subject": "component:affiliated-fellowship",
+     "readings": [
+      {
+       "value": "Successful applicants for Master's-level funding who plan to hold that funding as a Master's student will not receive funding past the end of their 24th month of Master's-level study.\nSuccessful applicants for Master's-level funding who plan to hold that funding as a doctoral student will receive a funding offer restricted to a maximum of 12 months, and they will not be considered for doctoral-level Affiliated Fellowships funding such as a Killam Doctoral Scholarship.\nIf a student is offered Affiliated funding and later receives other scholarship funding for the same period, the Affiliated funding offer will normally be rescinded.\nStudents are normally permitted to hold GSI, department-recommended donor-funded awards, and RA/TA positions at the same time that they hold Affiliated funding.",
+       "excerpt": "Successful applicants for Master's-level funding who plan to hold that funding as a Master's student will not receive funding past the end of their 24th month of Master's-level study.\nSuccessful applicants for Master's-level funding who plan to hold that funding as a doctoral student will receive a funding offer restricted to a maximum of 12 months, and they will not be considered for doctoral-level Affiliated Fellowships funding such as a Killam Doctoral Scholarship.\nStudents in this category would be fast-track program (accelerated from a Master’s program into a doctoral program without obtaining the Master’s degree) or a direct-entry doctoral program (no Masters-level studies) who have completed between 0 and 12 months of graduate-level studies by December 31, 2026.\nStudents who will have completed more than 12 months of Master’s-level studies by December 31, 2026 should apply to the doctoral-level funding competition instead, if they are eligible to do so (ex. If they are planning to transfer to a PhD).\nOther funding\nWhile award recipients will be selected based on the evaluation criteria, priority will be given to eligible candidates who do not hold significant scholarship funding (i.e., $16,000 or higher) for the 2027/28 academic year (September 2027 to August 2028). If a student is offered Affiliated funding and later receives other scholarship funding for the same period, the Affiliated funding offer will normally be rescinded.\nExceptions:\nStudents are normally permitted to hold GSI, department-recommended donor-funded awards, and RA/TA positions at the same time that they hold Affiliated funding.",
+       "evidence_id": "ev-4",
+       "snapshot_id": "www-grad-ubc-ca-awards-affiliated-fellowships-masters-program-02de9c45"
+      }
+     ]
+    },
+    {
+     "kind": "period",
+     "state": "unspecified",
+     "value": null,
+     "reason": "The source does not state a payment period for the fellowship value.",
+     "subject": "component:affiliated-fellowship",
+     "readings": []
+    },
+    {
+     "kind": "coverage",
+     "state": "unspecified",
+     "value": null,
+     "reason": "Not applicable: the fellowship is not described as covering tuition, living costs or flights.",
+     "subject": "component:affiliated-fellowship",
+     "readings": []
+    },
+    {
+     "kind": "amount",
+     "state": "unspecified",
+     "value": null,
+     "reason": "The source gives a range, $175 to $16,000, rather than a single exact amount; the range is recorded in the description.",
+     "subject": "component:affiliated-fellowship",
+     "readings": []
+    },
+    {
+     "kind": "currency",
+     "state": "unspecified",
+     "value": null,
+     "reason": "The source prints a bare '$' without naming the currency.",
+     "subject": "component:affiliated-fellowship",
+     "readings": []
+    },
+    {
+     "kind": "funding_relationship",
+     "state": "stated",
+     "value": "grant",
+     "reason": null,
+     "subject": "component:affiliated-fellowship",
+     "readings": [
+      {
+       "value": "grant",
+       "excerpt": "The Faculty of Graduate and Postdoctoral Studies offers approximately 50 Affiliated Fellowships each year to meritorious students for full-time study and/or research leading to a graduate degree. Awards are made on the basis of academic excellence, with applications open to current and prospective full-time UBC graduate students. Fellowship values range from $175 to $16,000.",
+       "evidence_id": "ev-3",
+       "snapshot_id": "www-grad-ubc-ca-awards-affiliated-fellowships-masters-program-02de9c45"
+      }
+     ]
+    },
+    {
+     "kind": "rate_year",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No rate year is stated for the fellowship value.",
+     "subject": "component:affiliated-fellowship",
+     "readings": []
+    },
+    {
+     "kind": "label",
+     "state": "stated",
+     "value": "Deadline",
+     "reason": null,
+     "subject": "round:likely-deadline",
+     "readings": [
+      {
+       "value": "Deadline",
+       "excerpt": "Deadline",
+       "evidence_id": "ev-5",
+       "snapshot_id": "www-grad-ubc-ca-awards-affiliated-fellowships-masters-program-02de9c45"
+      }
+     ]
+    },
+    {
+     "kind": "intake",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No intake is stated for this deadline.",
+     "subject": "round:likely-deadline",
+     "readings": []
+    },
+    {
+     "kind": "application_route",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No application route is stated for this deadline.",
+     "subject": "round:likely-deadline",
+     "readings": []
+    },
+    {
+     "kind": "deadline",
+     "state": "stated",
+     "value": "Likely in December 2027",
+     "reason": null,
+     "subject": "round:likely-deadline",
+     "readings": [
+      {
+       "value": "Likely in December 2027",
+       "excerpt": "Likely in December 2027",
+       "evidence_id": "ev-6",
+       "snapshot_id": "www-grad-ubc-ca-awards-affiliated-fellowships-masters-program-02de9c45"
+      }
+     ]
+    },
+    {
+     "kind": "stage",
+     "state": "stated",
+     "value": "scholarship",
+     "reason": null,
+     "subject": "round:likely-deadline",
+     "readings": [
+      {
+       "value": "scholarship",
+       "excerpt": "Deadline\nLikely in December 2027",
+       "evidence_id": "ev-7",
+       "snapshot_id": "www-grad-ubc-ca-awards-affiliated-fellowships-masters-program-02de9c45"
+      }
+     ]
+    },
+    {
+     "kind": "label",
+     "state": "stated",
+     "value": "Applications for Master's-level funding",
+     "reason": null,
+     "subject": "round:master-application",
+     "readings": [
+      {
+       "value": "Applications for Master's-level funding",
+       "excerpt": "Applications for Master's-level funding",
+       "evidence_id": "ev-8",
+       "snapshot_id": "www-grad-ubc-ca-awards-affiliated-fellowships-masters-program-02de9c45"
+      }
+     ]
+    },
+    {
+     "kind": "intake",
+     "state": "stated",
+     "value": "September 2027",
+     "reason": null,
+     "subject": "round:master-application",
+     "readings": [
+      {
+       "value": "September 2027",
+       "excerpt": "Applicants who will be registered full-time graduate students at UBC's Vancouver campus as of September 2027 are eligible to apply (current and prospective UBC students are both eligible to apply).",
+       "evidence_id": "ev-9",
+       "snapshot_id": "www-grad-ubc-ca-awards-affiliated-fellowships-masters-program-02de9c45"
+      }
+     ]
+    },
+    {
+     "kind": "application_route",
+     "state": "stated",
+     "value": "submit their application materials to their UBC graduate program",
+     "reason": null,
+     "subject": "round:master-application",
+     "readings": [
+      {
+       "value": "submit their application materials to their UBC graduate program",
+       "excerpt": "Affiliated Fellowship applicants (such as international students) must submit their application materials to their UBC graduate program. The deadline by which applications for Master's-level funding must be submitted to the applicant's UBC graduate program is 1 December 2026 before 5:00 pm PT.",
+       "evidence_id": "ev-10",
+       "snapshot_id": "www-grad-ubc-ca-awards-affiliated-fellowships-masters-program-02de9c45"
+      }
+     ]
+    },
+    {
+     "kind": "deadline",
+     "state": "stated",
+     "value": "1 December 2026 before 5:00 pm PT",
+     "reason": null,
+     "subject": "round:master-application",
+     "readings": [
+      {
+       "value": "1 December 2026 before 5:00 pm PT",
+       "excerpt": "Affiliated Fellowship applicants (such as international students) must submit their application materials to their UBC graduate program. The deadline by which applications for Master's-level funding must be submitted to the applicant's UBC graduate program is 1 December 2026 before 5:00 pm PT.",
+       "evidence_id": "ev-10",
+       "snapshot_id": "www-grad-ubc-ca-awards-affiliated-fellowships-masters-program-02de9c45"
+      }
+     ]
+    },
+    {
+     "kind": "stage",
+     "state": "stated",
+     "value": "scholarship",
+     "reason": null,
+     "subject": "round:master-application",
+     "readings": [
+      {
+       "value": "scholarship",
+       "excerpt": "Affiliated Fellowship applicants (such as international students) must submit their application materials to their UBC graduate program. The deadline by which applications for Master's-level funding must be submitted to the applicant's UBC graduate program is 1 December 2026 before 5:00 pm PT.",
+       "evidence_id": "ev-10",
+       "snapshot_id": "www-grad-ubc-ca-awards-affiliated-fellowships-masters-program-02de9c45"
+      }
+     ]
+    },
+    {
+     "kind": "label",
+     "state": "stated",
+     "value": "CGRS M applicants",
+     "reason": null,
+     "subject": "round:cgrs-application",
+     "readings": [
+      {
+       "value": "CGRS M applicants",
+       "excerpt": "Note: Students who are eligible for the Canada Graduate Research Scholarships-Master’s (CGRS M) (such as Canadian citizens and permanent residents of Canada) are required to apply for CGRS M in order to additionally be considered for the Affiliated Fellowships-Master’s awards. Students who submit a CGRS M application to UBC are also automatically considered for ‘unrestricted/open’ Affiliated Fellowship funding, and do not need to submit a separate Affiliated Fellowship application. However, to be considered for 'restricted/criteria-based' Affiliated funding, CGRS M applicants must submit the list of criteria-based affiliated fellowships to their graduate program by the application deadline.",
+       "evidence_id": "ev-11",
+       "snapshot_id": "www-grad-ubc-ca-awards-affiliated-fellowships-masters-program-02de9c45"
+      }
+     ]
+    },
+    {
+     "kind": "intake",
+     "state": "stated",
+     "value": "September 2027",
+     "reason": null,
+     "subject": "round:cgrs-application",
+     "readings": [
+      {
+       "value": "September 2027",
+       "excerpt": "Applicants who will be registered full-time graduate students at UBC's Vancouver campus as of September 2027 are eligible to apply (current and prospective UBC students are both eligible to apply).",
+       "evidence_id": "ev-9",
+       "snapshot_id": "www-grad-ubc-ca-awards-affiliated-fellowships-masters-program-02de9c45"
+      }
+     ]
+    },
+    {
+     "kind": "application_route",
+     "state": "stated",
+     "value": "apply for CGRS M in order to additionally be considered for the Affiliated Fellowships-Master’s awards",
+     "reason": null,
+     "subject": "round:cgrs-application",
+     "readings": [
+      {
+       "value": "apply for CGRS M in order to additionally be considered for the Affiliated Fellowships-Master’s awards",
+       "excerpt": "Note: Students who are eligible for the Canada Graduate Research Scholarships-Master’s (CGRS M) (such as Canadian citizens and permanent residents of Canada) are required to apply for CGRS M in order to additionally be considered for the Affiliated Fellowships-Master’s awards. Students who submit a CGRS M application to UBC are also automatically considered for ‘unrestricted/open’ Affiliated Fellowship funding, and do not need to submit a separate Affiliated Fellowship application. However, to be considered for 'restricted/criteria-based' Affiliated funding, CGRS M applicants must submit the list of criteria-based affiliated fellowships to their graduate program by the application deadline.",
+       "evidence_id": "ev-11",
+       "snapshot_id": "www-grad-ubc-ca-awards-affiliated-fellowships-masters-program-02de9c45"
+      }
+     ]
+    },
+    {
+     "kind": "deadline",
+     "state": "unspecified",
+     "value": null,
+     "reason": "The line refers to 'the application deadline' but prints no date for this route.",
+     "subject": "round:cgrs-application",
+     "readings": []
+    },
+    {
+     "kind": "stage",
+     "state": "stated",
+     "value": "scholarship",
+     "reason": null,
+     "subject": "round:cgrs-application",
+     "readings": [
+      {
+       "value": "scholarship",
+       "excerpt": "Note: Students who are eligible for the Canada Graduate Research Scholarships-Master’s (CGRS M) (such as Canadian citizens and permanent residents of Canada) are required to apply for CGRS M in order to additionally be considered for the Affiliated Fellowships-Master’s awards. Students who submit a CGRS M application to UBC are also automatically considered for ‘unrestricted/open’ Affiliated Fellowship funding, and do not need to submit a separate Affiliated Fellowship application. However, to be considered for 'restricted/criteria-based' Affiliated funding, CGRS M applicants must submit the list of criteria-based affiliated fellowships to their graduate program by the application deadline.",
+       "evidence_id": "ev-11",
+       "snapshot_id": "www-grad-ubc-ca-awards-affiliated-fellowships-masters-program-02de9c45"
+      }
+     ]
+    },
+    {
+     "kind": "label",
+     "state": "stated",
+     "value": "Nomination Procedures",
+     "reason": null,
+     "subject": "round:nomination",
+     "readings": [
+      {
+       "value": "Nomination Procedures",
+       "excerpt": "Nomination Procedures",
+       "evidence_id": "ev-12",
+       "snapshot_id": "www-grad-ubc-ca-awards-affiliated-fellowships-masters-program-02de9c45"
+      }
+     ]
+    },
+    {
+     "kind": "intake",
+     "state": "stated",
+     "value": "September 2027",
+     "reason": null,
+     "subject": "round:nomination",
+     "readings": [
+      {
+       "value": "September 2027",
+       "excerpt": "Applicants who will be registered full-time graduate students at UBC's Vancouver campus as of September 2027 are eligible to apply (current and prospective UBC students are both eligible to apply).",
+       "evidence_id": "ev-9",
+       "snapshot_id": "www-grad-ubc-ca-awards-affiliated-fellowships-masters-program-02de9c45"
+      }
+     ]
+    },
+    {
+     "kind": "application_route",
+     "state": "stated",
+     "value": "Graduate programs review and rank the applications they receive, and forward their top applicants to the Faculty of Graduate and Postdoctoral Studies",
+     "reason": null,
+     "subject": "round:nomination",
+     "readings": [
+      {
+       "value": "Graduate programs review and rank the applications they receive, and forward their top applicants to the Faculty of Graduate and Postdoctoral Studies",
+       "excerpt": "Graduate programs review and rank the applications they receive, and forward their top applicants to the Faculty of Graduate and Postdoctoral Studies by 20 January 2027 at 4:00 pm PT. Graduate program resources will be posted on the Awards Administration webpage.",
+       "evidence_id": "ev-13",
+       "snapshot_id": "www-grad-ubc-ca-awards-affiliated-fellowships-masters-program-02de9c45"
+      }
+     ]
+    },
+    {
+     "kind": "deadline",
+     "state": "stated",
+     "value": "20 January 2027 at 4:00 pm PT",
+     "reason": null,
+     "subject": "round:nomination",
+     "readings": [
+      {
+       "value": "20 January 2027 at 4:00 pm PT",
+       "excerpt": "Graduate programs review and rank the applications they receive, and forward their top applicants to the Faculty of Graduate and Postdoctoral Studies by 20 January 2027 at 4:00 pm PT. Graduate program resources will be posted on the Awards Administration webpage.",
+       "evidence_id": "ev-13",
+       "snapshot_id": "www-grad-ubc-ca-awards-affiliated-fellowships-masters-program-02de9c45"
+      }
+     ]
+    },
+    {
+     "kind": "stage",
+     "state": "stated",
+     "value": "nomination",
+     "reason": null,
+     "subject": "round:nomination",
+     "readings": [
+      {
+       "value": "nomination",
+       "excerpt": "Nomination Procedures\nApplications for Master's-level funding\nGraduate programs review and rank the applications they receive, and forward their top applicants to the Faculty of Graduate and Postdoctoral Studies by 20 January 2027 at 4:00 pm PT. Graduate program resources will be posted on the Awards Administration webpage.",
+       "evidence_id": "ev-14",
+       "snapshot_id": "www-grad-ubc-ca-awards-affiliated-fellowships-masters-program-02de9c45"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Must have a minimum first-class standing in each of the last two years of full-time study, with GPA calculated using all courses taken in a given year; for UBC courses first-class standing is 80% and higher, while at other universities it is determined from the marking keys accompanying transcripts (applicants without marking keys should consult UBC graduate program staff).",
+     "reason": null,
+     "subject": "rule:academic-standing",
+     "readings": [
+      {
+       "value": "Must have a minimum first-class standing in each of the last two years of full-time study, with GPA calculated using all courses taken in a given year; for UBC courses first-class standing is 80% and higher, while at other universities it is determined from the marking keys accompanying transcripts (applicants without marking keys should consult UBC graduate program staff).",
+       "excerpt": "Students with a minimum first class standing in each of the last two years of full-time study are eligible to apply. GPA is calculated using all courses taken in a given year. For UBC courses, first class standing is 80% and higher. At other universities, first class standing is determined from marking keys that accompany transcripts. For transcripts that are not accompanied by marking keys, applicants should consult with their UBC graduate program staff.",
+       "evidence_id": "ev-15",
+       "snapshot_id": "www-grad-ubc-ca-awards-affiliated-fellowships-masters-program-02de9c45"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "All students, regardless of citizenship, are eligible to apply.",
+     "reason": null,
+     "subject": "rule:citizenship-open",
+     "readings": [
+      {
+       "value": "All students, regardless of citizenship, are eligible to apply.",
+       "excerpt": "All students regardless of citizenship are eligible to apply. However, Canadian citizens and permanent residents are required to apply for Canada Graduate Research Scholarships-Master's (CGRS M) (or doctoral funding from CIHR, NSERC, or SSHRC), if they are eligible to do so, to additionally be considered for Affiliated funding.",
+       "evidence_id": "ev-16",
+       "snapshot_id": "www-grad-ubc-ca-awards-affiliated-fellowships-masters-program-02de9c45"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Canadian citizens and permanent residents who are eligible to do so are required to apply for the Canada Graduate Research Scholarships-Master's (CGRS M), or doctoral funding from CIHR, NSERC, or SSHRC, to additionally be considered for Affiliated funding.",
+     "reason": null,
+     "subject": "rule:cgrs-required",
+     "readings": [
+      {
+       "value": "Canadian citizens and permanent residents who are eligible to do so are required to apply for the Canada Graduate Research Scholarships-Master's (CGRS M), or doctoral funding from CIHR, NSERC, or SSHRC, to additionally be considered for Affiliated funding.",
+       "excerpt": "All students regardless of citizenship are eligible to apply. However, Canadian citizens and permanent residents are required to apply for Canada Graduate Research Scholarships-Master's (CGRS M) (or doctoral funding from CIHR, NSERC, or SSHRC), if they are eligible to do so, to additionally be considered for Affiliated funding.",
+       "evidence_id": "ev-16",
+       "snapshot_id": "www-grad-ubc-ca-awards-affiliated-fellowships-masters-program-02de9c45"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Must be enrolled in, have applied for, or will apply for full-time admission to an eligible graduate program that has a significant research component, meaning original, autonomous research leading to a thesis, major research project, dissertation, scholarly publication, performance, recital and/or exhibit that is merit/expert-reviewed at the institutional level and required for completion of the program.",
+     "reason": null,
+     "subject": "rule:eligible-program",
+     "readings": [
+      {
+       "value": "Must be enrolled in, have applied for, or will apply for full-time admission to an eligible graduate program that has a significant research component, meaning original, autonomous research leading to a thesis, major research project, dissertation, scholarly publication, performance, recital and/or exhibit that is merit/expert-reviewed at the institutional level and required for completion of the program.",
+       "excerpt": "Students must be enrolled in, have applied for, or will apply for full-time admission to an eligible graduate program. Eligible graduate program must have a significant research component. A significant research component is considered to be original, autonomous research that leads to the completion of a thesis, major research project, dissertation, scholarly publication, performance, recital and/or exhibit that is merit/expert-reviewed at the institutional level as a requirement for completion of the program.",
+       "evidence_id": "ev-17",
+       "snapshot_id": "www-grad-ubc-ca-awards-affiliated-fellowships-masters-program-02de9c45"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Programs not administered by the Faculty of Graduate and Postdoctoral Studies, such as MBA, MM, and MDS, are excluded.",
+     "reason": null,
+     "subject": "rule:excluded-non-fogs",
+     "readings": [
+      {
+       "value": "Programs not administered by the Faculty of Graduate and Postdoctoral Studies, such as MBA, MM, and MDS, are excluded.",
+       "excerpt": "Programs that are not administered by the Faculty of Graduate and Postdoctoral Studies (such as MBA, MM, MDS)",
+       "evidence_id": "ev-18",
+       "snapshot_id": "www-grad-ubc-ca-awards-affiliated-fellowships-masters-program-02de9c45"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Programs that do not include a significant research component are excluded, including coursework-based programs such as MPPGA, MOT, MPH, MPT, and MKIN.",
+     "reason": null,
+     "subject": "rule:excluded-coursework",
+     "readings": [
+      {
+       "value": "Programs that do not include a significant research component are excluded, including coursework-based programs such as MPPGA, MOT, MPH, MPT, and MKIN.",
+       "excerpt": "Programs that do not include a significant research component (ie. coursework-based programs such as MPPGA, MOT, MPH, MPT, and MKIN)",
+       "evidence_id": "ev-19",
+       "snapshot_id": "www-grad-ubc-ca-awards-affiliated-fellowships-masters-program-02de9c45"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Doctor of Pharmacy is excluded.",
+     "reason": null,
+     "subject": "rule:excluded-pharmd",
+     "readings": [
+      {
+       "value": "Doctor of Pharmacy is excluded.",
+       "excerpt": "Doctor of Pharmacy",
+       "evidence_id": "ev-20",
+       "snapshot_id": "www-grad-ubc-ca-awards-affiliated-fellowships-masters-program-02de9c45"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Must be registered as a full-time graduate student at UBC's Vancouver campus as of September 2027; current and prospective UBC students are both eligible to apply.",
+     "reason": null,
+     "subject": "rule:fulltime-ubc-vancouver",
+     "readings": [
+      {
+       "value": "Must be registered as a full-time graduate student at UBC's Vancouver campus as of September 2027; current and prospective UBC students are both eligible to apply.",
+       "excerpt": "Applicants who will be registered full-time graduate students at UBC's Vancouver campus as of September 2027 are eligible to apply (current and prospective UBC students are both eligible to apply).",
+       "evidence_id": "ev-9",
+       "snapshot_id": "www-grad-ubc-ca-awards-affiliated-fellowships-masters-program-02de9c45"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "To be eligible for Master's-level funding, must have completed, as of December 31, 2026, between 0 and 12 months of full-time (or full-time equivalent) graduate-level studies; all previous graduate-level studies, regardless of institution and discipline, are included in the count.",
+     "reason": null,
+     "subject": "rule:graduate-months",
+     "readings": [
+      {
+       "value": "To be eligible for Master's-level funding, must have completed, as of December 31, 2026, between 0 and 12 months of full-time (or full-time equivalent) graduate-level studies; all previous graduate-level studies, regardless of institution and discipline, are included in the count.",
+       "excerpt": "To be eligible, applicants must have completed, as of December 31, 2026, between 0 and 12 months of full-time (or full-time equivalent) graduate-level studies.\nPlease note that:\nAll previous studies at the graduate level, regardless of institution and discipline, will be included in determining eligibility*. For example, a previous period of Master’s or PhD study (either completed or incomplete) at another institution would be counted as part of the total graduate-level months of study.",
+       "evidence_id": "ev-21",
+       "snapshot_id": "www-grad-ubc-ca-awards-affiliated-fellowships-masters-program-02de9c45"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Students who will have completed more than 12 months of Master's-level studies by December 31, 2026 should apply to the doctoral-level funding competition instead, if they are eligible to do so.",
+     "reason": null,
+     "subject": "rule:over-twelve-months",
+     "readings": [
+      {
+       "value": "Students who will have completed more than 12 months of Master's-level studies by December 31, 2026 should apply to the doctoral-level funding competition instead, if they are eligible to do so.",
+       "excerpt": "Students who will have completed more than 12 months of Master’s-level studies by December 31, 2026 should apply to the doctoral-level funding competition instead, if they are eligible to do so (ex. If they are planning to transfer to a PhD).",
+       "evidence_id": "ev-22",
+       "snapshot_id": "www-grad-ubc-ca-awards-affiliated-fellowships-masters-program-02de9c45"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "All previous months of master's-level study are counted in assessing eligibility, except where the previous master's study was required by the Faculty of Graduate and Postdoctoral Studies as a basis of admission to the applicant's UBC graduate program; this exception may affect students from India, Bangladesh, Pakistan, and the Philippines and does not apply when the previous master's was required only by the applicant's graduate program.",
+     "reason": null,
+     "subject": "rule:previous-master-exception",
+     "readings": [
+      {
+       "value": "All previous months of master's-level study are counted in assessing eligibility, except where the previous master's study was required by the Faculty of Graduate and Postdoctoral Studies as a basis of admission to the applicant's UBC graduate program; this exception may affect students from India, Bangladesh, Pakistan, and the Philippines and does not apply when the previous master's was required only by the applicant's graduate program.",
+       "excerpt": "*All previous months of master's will be counted in assessing eligibility, except in cases where the previous master’s study was required by the Faculty of Graduate and Postdoctoral Studies as a basis of admission to the applicant's UBC graduate program. This exception may affect a small number of students from India, Bangladesh, Pakistan, and the Philippines. This exception does not apply in cases where the previous master’s study was required by the applicant’s graduate program, but not by the Faculty of Graduate and Postdoctoral Studies.",
+       "evidence_id": "ev-23",
+       "snapshot_id": "www-grad-ubc-ca-awards-affiliated-fellowships-masters-program-02de9c45"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Priority will be given to eligible candidates who do not hold significant scholarship funding (i.e., $16,000 or higher) for the 2027/28 academic year (September 2027 to August 2028); this is a priority, not a stated requirement.",
+     "reason": null,
+     "subject": "rule:other-funding-priority",
+     "readings": [
+      {
+       "value": "Priority will be given to eligible candidates who do not hold significant scholarship funding (i.e., $16,000 or higher) for the 2027/28 academic year (September 2027 to August 2028); this is a priority, not a stated requirement.",
+       "excerpt": "While award recipients will be selected based on the evaluation criteria, priority will be given to eligible candidates who do not hold significant scholarship funding (i.e., $16,000 or higher) for the 2027/28 academic year (September 2027 to August 2028). If a student is offered Affiliated funding and later receives other scholarship funding for the same period, the Affiliated funding offer will normally be rescinded.",
+       "evidence_id": "ev-24",
+       "snapshot_id": "www-grad-ubc-ca-awards-affiliated-fellowships-masters-program-02de9c45"
+      }
+     ]
+    }
+   ]
+  },
+  "checks": [
+   {
+    "fact": "record.summary",
+    "claim": "summary for record",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "The Faculty of Graduate and Postdoctoral Studies offers approximately 50 Affiliated Fellowships each year to meritorious students for full-time study and/or research leading to a graduate degree. Awards are made on the basis of academic excellence, with applications open to current and prospective full-time UBC graduate students. Fellowship values range from $175 to $16,000.\nEligibility\nApplicants must meet all eligibility requirements.\nAcademic Standing\nStudents with a minimum first class standing in each of the last two years of full-time study are eligible to apply. GPA is calculated using all courses taken in a given year. For UBC courses, first class standing is 80% and higher. At other universities, first class standing is determined from marking keys that accompany transcripts. For transcripts that are not accompanied by marking keys, applicants should consult with their UBC graduate program staff.\nCitizenship\nAll students regardless of citizenship are eligible to apply. However, Canadian citizens and permanent residents are required to apply for Canada Graduate Research Scholarships-Master's (CGRS M) (or doctoral funding from CIHR, NSERC, or SSHRC), if they are eligible to do so, to additionally be considered for Affiliated funding.\nFields of Study / program of study\nStudents must be enrolled in, have applied for, or will apply for full-time admission to an eligible graduate program. Eligible graduate program must have a significant research component. A significant research component is considered to be original, autonomous research that leads to the completion of a thesis, major research project, dissertation, scholarly publication, performance, recital and/or exhibit that is merit/expert-reviewed at the institutional level as a requirement for completion of the program.\nWith the exception of those program listed below, students in all fields of graduate study are eligible to apply. Exceptions:\nPrograms that are not administered by the Faculty of Graduate and Postdoctoral Studies (such as MBA, MM, MDS)\nPrograms that do not include a significant research component (ie. coursework-based programs such as MPPGA, MOT, MPH, MPT, and MKIN)\nDoctor of Pharmacy\nStudent Status\nApplicants who will be registered full-time graduate students at UBC's Vancouver campus as of September 2027 are eligible to apply (current and prospective UBC students are both eligible to apply).\nMonths of Graduate Funding\nMaster’s-level Funding\nTo be eligible, applicants must have completed, as of December 31, 2026, between 0 and 12 months of full-time (or full-time equivalent) graduate-level studies.\nPlease note that:\nAll previous studies at the graduate level, regardless of institution and discipline, will be included in determining eligibility*. For example, a previous period of Master’s or PhD study (either completed or incomplete) at another institution would be counted as part of the total graduate-level months of study.\nSuccessful applicants for Master's-level funding who plan to hold that funding as a Master's student will not receive funding past the end of their 24th month of Master's-level study.\nSuccessful applicants for Master's-level funding who plan to hold that funding as a doctoral student will receive a funding offer restricted to a maximum of 12 months, and they will not be considered for doctoral-level Affiliated Fellowships funding such as a Killam Doctoral Scholarship.",
+    "applies_to": {
+     "note": "UBC's Faculty of Graduate and Postdoctoral Studies offers approximately 50 Affiliated Fellowships each year to meritorious students for full-time study and/or research leading to a graduate degree, with applications open to current and prospective full-time UBC graduate students. Awards are based on academic excellence, and values range from $175 to $16,000. Applicants must be enrolled in, have ap",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Affiliated Fellowships – Master's Program",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-1",
+    "snapshot_id": "www-grad-ubc-ca-awards-affiliated-fellowships-masters-program-02de9c45"
+   },
+   {
+    "fact": "programme:research-master.programme",
+    "claim": "programme for programme:research-master",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Masters\nThe Faculty of Graduate and Postdoctoral Studies offers approximately 50 Affiliated Fellowships each year to meritorious students for full-time study and/or research leading to a graduate degree. Awards are made on the basis of academic excellence, with applications open to current and prospective full-time UBC graduate students. Fellowship values range from $175 to $16,000.",
+    "applies_to": {
+     "note": "The page is for Master's-level study at UBC, and the fellowship supports full-time study and/or research leading to a graduate degree; eligible programs must have a significant research component, and approximately 50 fellowships are offered each year with values from $175 to $16,000.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Affiliated Fellowships – Master's Program",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-2",
+    "snapshot_id": "www-grad-ubc-ca-awards-affiliated-fellowships-masters-program-02de9c45"
+   },
+   {
+    "fact": "component:affiliated-fellowship.description",
+    "claim": "description for component:affiliated-fellowship",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "The Faculty of Graduate and Postdoctoral Studies offers approximately 50 Affiliated Fellowships each year to meritorious students for full-time study and/or research leading to a graduate degree. Awards are made on the basis of academic excellence, with applications open to current and prospective full-time UBC graduate students. Fellowship values range from $175 to $16,000.",
+    "applies_to": {
+     "note": "Approximately 50 Affiliated Fellowships are offered each year to meritorious students for full-time study and/or research leading to a graduate degree, with values ranging from $175 to $16,000.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Affiliated Fellowships – Master's Program",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-3",
+    "snapshot_id": "www-grad-ubc-ca-awards-affiliated-fellowships-masters-program-02de9c45"
+   },
+   {
+    "fact": "component:affiliated-fellowship.conditions",
+    "claim": "conditions for component:affiliated-fellowship",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Successful applicants for Master's-level funding who plan to hold that funding as a Master's student will not receive funding past the end of their 24th month of Master's-level study.\nSuccessful applicants for Master's-level funding who plan to hold that funding as a doctoral student will receive a funding offer restricted to a maximum of 12 months, and they will not be considered for doctoral-level Affiliated Fellowships funding such as a Killam Doctoral Scholarship.\nStudents in this category would be fast-track program (accelerated from a Master’s program into a doctoral program without obtaining the Master’s degree) or a direct-entry doctoral program (no Masters-level studies) who have completed between 0 and 12 months of graduate-level studies by December 31, 2026.\nStudents who will have completed more than 12 months of Master’s-level studies by December 31, 2026 should apply to the doctoral-level funding competition instead, if they are eligible to do so (ex. If they are planning to transfer to a PhD).\nOther funding\nWhile award recipients will be selected based on the evaluation criteria, priority will be given to eligible candidates who do not hold significant scholarship funding (i.e., $16,000 or higher) for the 2027/28 academic year (September 2027 to August 2028). If a student is offered Affiliated funding and later receives other scholarship funding for the same period, the Affiliated funding offer will normally be rescinded.\nExceptions:\nStudents are normally permitted to hold GSI, department-recommended donor-funded awards, and RA/TA positions at the same time that they hold Affiliated funding.",
+    "applies_to": {
+     "note": "Master's students receiving Master's-level funding do not receive funding past the end of their 24th month; those holding it as doctoral students receive at most 12 months and are not considered for doctoral-level Affiliated Fellowships funding such as Killam Doctoral Scholarships. An Affiliated offer is normally rescinded if the student later receives other scholarship funding for the same period",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Affiliated Fellowships – Master's Program",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-4",
+    "snapshot_id": "www-grad-ubc-ca-awards-affiliated-fellowships-masters-program-02de9c45"
+   },
+   {
+    "fact": "component:affiliated-fellowship.funding_relationship",
+    "claim": "funding relationship for component:affiliated-fellowship",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "The Faculty of Graduate and Postdoctoral Studies offers approximately 50 Affiliated Fellowships each year to meritorious students for full-time study and/or research leading to a graduate degree. Awards are made on the basis of academic excellence, with applications open to current and prospective full-time UBC graduate students. Fellowship values range from $175 to $16,000.",
+    "applies_to": {
+     "note": "The award is a fellowship provided to meritorious students for full-time study and/or research, with values from $175 to $16,000; the source does not describe repayment.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Affiliated Fellowships – Master's Program",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-3",
+    "snapshot_id": "www-grad-ubc-ca-awards-affiliated-fellowships-masters-program-02de9c45"
+   },
+   {
+    "fact": "round:likely-deadline.label",
+    "claim": "label for round:likely-deadline",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Deadline",
+    "applies_to": {
+     "note": "The page has a top-level label 'Deadline'.",
+     "rounds": [
+      "likely-deadline"
+     ],
+     "rate_year": null,
+     "scholarship": "Affiliated Fellowships – Master's Program",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-5",
+    "snapshot_id": "www-grad-ubc-ca-awards-affiliated-fellowships-masters-program-02de9c45"
+   },
+   {
+    "fact": "round:likely-deadline.deadline",
+    "claim": "deadline for round:likely-deadline",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Likely in December 2027",
+    "applies_to": {
+     "note": "Under 'Deadline', the page states 'Likely in December 2027'.",
+     "rounds": [
+      "likely-deadline"
+     ],
+     "rate_year": null,
+     "scholarship": "Affiliated Fellowships – Master's Program",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-6",
+    "snapshot_id": "www-grad-ubc-ca-awards-affiliated-fellowships-masters-program-02de9c45"
+   },
+   {
+    "fact": "round:likely-deadline.stage",
+    "claim": "stage for round:likely-deadline",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Deadline\nLikely in December 2027",
+    "applies_to": {
+     "note": "The page's Deadline field gives a likely date of December 2027 for the award competition.",
+     "rounds": [
+      "likely-deadline"
+     ],
+     "rate_year": null,
+     "scholarship": "Affiliated Fellowships – Master's Program",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-7",
+    "snapshot_id": "www-grad-ubc-ca-awards-affiliated-fellowships-masters-program-02de9c45"
+   },
+   {
+    "fact": "round:master-application.label",
+    "claim": "label for round:master-application",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Applications for Master's-level funding",
+    "applies_to": {
+     "note": "The page has a heading 'Applications for Master's-level funding'.",
+     "rounds": [
+      "master-application"
+     ],
+     "rate_year": null,
+     "scholarship": "Affiliated Fellowships – Master's Program",
+     "degree_level": null,
+     "application_route": "submit their application materials to their UBC graduate program",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-8",
+    "snapshot_id": "www-grad-ubc-ca-awards-affiliated-fellowships-masters-program-02de9c45"
+   },
+   {
+    "fact": "round:master-application.intake",
+    "claim": "intake for round:master-application",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Applicants who will be registered full-time graduate students at UBC's Vancouver campus as of September 2027 are eligible to apply (current and prospective UBC students are both eligible to apply).",
+    "applies_to": {
+     "note": "Applicants who will be registered full-time graduate students at UBC's Vancouver campus as of September 2027 are eligible; current and prospective UBC students may apply.",
+     "rounds": [
+      "master-application"
+     ],
+     "rate_year": null,
+     "scholarship": "Affiliated Fellowships – Master's Program",
+     "degree_level": null,
+     "application_route": "submit their application materials to their UBC graduate program",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-9",
+    "snapshot_id": "www-grad-ubc-ca-awards-affiliated-fellowships-masters-program-02de9c45"
+   },
+   {
+    "fact": "round:master-application.application_route",
+    "claim": "application route for round:master-application",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Affiliated Fellowship applicants (such as international students) must submit their application materials to their UBC graduate program. The deadline by which applications for Master's-level funding must be submitted to the applicant's UBC graduate program is 1 December 2026 before 5:00 pm PT.",
+    "applies_to": {
+     "note": "Affiliated Fellowship applicants, such as international students, must submit their application materials to their UBC graduate program.",
+     "rounds": [
+      "master-application"
+     ],
+     "rate_year": null,
+     "scholarship": "Affiliated Fellowships – Master's Program",
+     "degree_level": null,
+     "application_route": "submit their application materials to their UBC graduate program",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-10",
+    "snapshot_id": "www-grad-ubc-ca-awards-affiliated-fellowships-masters-program-02de9c45"
+   },
+   {
+    "fact": "round:master-application.deadline",
+    "claim": "deadline for round:master-application",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Affiliated Fellowship applicants (such as international students) must submit their application materials to their UBC graduate program. The deadline by which applications for Master's-level funding must be submitted to the applicant's UBC graduate program is 1 December 2026 before 5:00 pm PT.",
+    "applies_to": {
+     "note": "Applications for Master's-level funding must be submitted to the applicant's UBC graduate program by 1 December 2026 before 5:00 pm PT.",
+     "rounds": [
+      "master-application"
+     ],
+     "rate_year": null,
+     "scholarship": "Affiliated Fellowships – Master's Program",
+     "degree_level": null,
+     "application_route": "submit their application materials to their UBC graduate program",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-10",
+    "snapshot_id": "www-grad-ubc-ca-awards-affiliated-fellowships-masters-program-02de9c45"
+   },
+   {
+    "fact": "round:master-application.stage",
+    "claim": "stage for round:master-application",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Affiliated Fellowship applicants (such as international students) must submit their application materials to their UBC graduate program. The deadline by which applications for Master's-level funding must be submitted to the applicant's UBC graduate program is 1 December 2026 before 5:00 pm PT.",
+    "applies_to": {
+     "note": "This is the application deadline for Master's-level funding, submitted as a scholarship application to the graduate program.",
+     "rounds": [
+      "master-application"
+     ],
+     "rate_year": null,
+     "scholarship": "Affiliated Fellowships – Master's Program",
+     "degree_level": null,
+     "application_route": "submit their application materials to their UBC graduate program",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-10",
+    "snapshot_id": "www-grad-ubc-ca-awards-affiliated-fellowships-masters-program-02de9c45"
+   },
+   {
+    "fact": "round:cgrs-application.label",
+    "claim": "label for round:cgrs-application",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Note: Students who are eligible for the Canada Graduate Research Scholarships-Master’s (CGRS M) (such as Canadian citizens and permanent residents of Canada) are required to apply for CGRS M in order to additionally be considered for the Affiliated Fellowships-Master’s awards. Students who submit a CGRS M application to UBC are also automatically considered for ‘unrestricted/open’ Affiliated Fellowship funding, and do not need to submit a separate Affiliated Fellowship application. However, to be considered for 'restricted/criteria-based' Affiliated funding, CGRS M applicants must submit the list of criteria-based affiliated fellowships to their graduate program by the application deadline.",
+    "applies_to": {
+     "note": "A note addresses students eligible for the Canada Graduate Research Scholarships-Master's (CGRS M), such as Canadian citizens and permanent residents.",
+     "rounds": [
+      "cgrs-application"
+     ],
+     "rate_year": null,
+     "scholarship": "Affiliated Fellowships – Master's Program",
+     "degree_level": null,
+     "application_route": "apply for CGRS M in order to additionally be considered for the Affiliated Fellowships-Master’s awards",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-11",
+    "snapshot_id": "www-grad-ubc-ca-awards-affiliated-fellowships-masters-program-02de9c45"
+   },
+   {
+    "fact": "round:cgrs-application.intake",
+    "claim": "intake for round:cgrs-application",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Applicants who will be registered full-time graduate students at UBC's Vancouver campus as of September 2027 are eligible to apply (current and prospective UBC students are both eligible to apply).",
+    "applies_to": {
+     "note": "Applicants who will be registered full-time graduate students at UBC's Vancouver campus as of September 2027 are eligible to apply.",
+     "rounds": [
+      "cgrs-application"
+     ],
+     "rate_year": null,
+     "scholarship": "Affiliated Fellowships – Master's Program",
+     "degree_level": null,
+     "application_route": "apply for CGRS M in order to additionally be considered for the Affiliated Fellowships-Master’s awards",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-9",
+    "snapshot_id": "www-grad-ubc-ca-awards-affiliated-fellowships-masters-program-02de9c45"
+   },
+   {
+    "fact": "round:cgrs-application.application_route",
+    "claim": "application route for round:cgrs-application",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Note: Students who are eligible for the Canada Graduate Research Scholarships-Master’s (CGRS M) (such as Canadian citizens and permanent residents of Canada) are required to apply for CGRS M in order to additionally be considered for the Affiliated Fellowships-Master’s awards. Students who submit a CGRS M application to UBC are also automatically considered for ‘unrestricted/open’ Affiliated Fellowship funding, and do not need to submit a separate Affiliated Fellowship application. However, to be considered for 'restricted/criteria-based' Affiliated funding, CGRS M applicants must submit the list of criteria-based affiliated fellowships to their graduate program by the application deadline.",
+    "applies_to": {
+     "note": "Eligible Canadian citizens and permanent residents are required to apply for CGRS M to additionally be considered for the Affiliated Fellowships-Master's awards; CGRS M applicants to UBC are automatically considered for unrestricted/open Affiliated funding.",
+     "rounds": [
+      "cgrs-application"
+     ],
+     "rate_year": null,
+     "scholarship": "Affiliated Fellowships – Master's Program",
+     "degree_level": null,
+     "application_route": "apply for CGRS M in order to additionally be considered for the Affiliated Fellowships-Master’s awards",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-11",
+    "snapshot_id": "www-grad-ubc-ca-awards-affiliated-fellowships-masters-program-02de9c45"
+   },
+   {
+    "fact": "round:cgrs-application.stage",
+    "claim": "stage for round:cgrs-application",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Note: Students who are eligible for the Canada Graduate Research Scholarships-Master’s (CGRS M) (such as Canadian citizens and permanent residents of Canada) are required to apply for CGRS M in order to additionally be considered for the Affiliated Fellowships-Master’s awards. Students who submit a CGRS M application to UBC are also automatically considered for ‘unrestricted/open’ Affiliated Fellowship funding, and do not need to submit a separate Affiliated Fellowship application. However, to be considered for 'restricted/criteria-based' Affiliated funding, CGRS M applicants must submit the list of criteria-based affiliated fellowships to their graduate program by the application deadline.",
+    "applies_to": {
+     "note": "CGRS M applicants obtain consideration for Affiliated funding through a CGRS M scholarship application, with a separate list required for restricted/criteria-based awards by the application deadline.",
+     "rounds": [
+      "cgrs-application"
+     ],
+     "rate_year": null,
+     "scholarship": "Affiliated Fellowships – Master's Program",
+     "degree_level": null,
+     "application_route": "apply for CGRS M in order to additionally be considered for the Affiliated Fellowships-Master’s awards",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-11",
+    "snapshot_id": "www-grad-ubc-ca-awards-affiliated-fellowships-masters-program-02de9c45"
+   },
+   {
+    "fact": "round:nomination.label",
+    "claim": "label for round:nomination",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Nomination Procedures",
+    "applies_to": {
+     "note": "The page has a section heading 'Nomination Procedures'.",
+     "rounds": [
+      "nomination"
+     ],
+     "rate_year": null,
+     "scholarship": "Affiliated Fellowships – Master's Program",
+     "degree_level": null,
+     "application_route": "Graduate programs review and rank the applications they receive, and forward their top applicants to the Faculty of Graduate and Postdoctoral Studies",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-12",
+    "snapshot_id": "www-grad-ubc-ca-awards-affiliated-fellowships-masters-program-02de9c45"
+   },
+   {
+    "fact": "round:nomination.intake",
+    "claim": "intake for round:nomination",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Applicants who will be registered full-time graduate students at UBC's Vancouver campus as of September 2027 are eligible to apply (current and prospective UBC students are both eligible to apply).",
+    "applies_to": {
+     "note": "Applicants who will be registered full-time graduate students at UBC's Vancouver campus as of September 2027 are eligible to apply.",
+     "rounds": [
+      "nomination"
+     ],
+     "rate_year": null,
+     "scholarship": "Affiliated Fellowships – Master's Program",
+     "degree_level": null,
+     "application_route": "Graduate programs review and rank the applications they receive, and forward their top applicants to the Faculty of Graduate and Postdoctoral Studies",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-9",
+    "snapshot_id": "www-grad-ubc-ca-awards-affiliated-fellowships-masters-program-02de9c45"
+   },
+   {
+    "fact": "round:nomination.application_route",
+    "claim": "application route for round:nomination",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Graduate programs review and rank the applications they receive, and forward their top applicants to the Faculty of Graduate and Postdoctoral Studies by 20 January 2027 at 4:00 pm PT. Graduate program resources will be posted on the Awards Administration webpage.",
+    "applies_to": {
+     "note": "Graduate programs review and rank applications and forward their top applicants to the Faculty of Graduate and Postdoctoral Studies by 20 January 2027 at 4:00 pm PT.",
+     "rounds": [
+      "nomination"
+     ],
+     "rate_year": null,
+     "scholarship": "Affiliated Fellowships – Master's Program",
+     "degree_level": null,
+     "application_route": "Graduate programs review and rank the applications they receive, and forward their top applicants to the Faculty of Graduate and Postdoctoral Studies",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-13",
+    "snapshot_id": "www-grad-ubc-ca-awards-affiliated-fellowships-masters-program-02de9c45"
+   },
+   {
+    "fact": "round:nomination.deadline",
+    "claim": "deadline for round:nomination",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Graduate programs review and rank the applications they receive, and forward their top applicants to the Faculty of Graduate and Postdoctoral Studies by 20 January 2027 at 4:00 pm PT. Graduate program resources will be posted on the Awards Administration webpage.",
+    "applies_to": {
+     "note": "Under Nomination Procedures, graduate programs must forward their top applicants to the Faculty of Graduate and Postdoctoral Studies by 20 January 2027 at 4:00 pm PT.",
+     "rounds": [
+      "nomination"
+     ],
+     "rate_year": null,
+     "scholarship": "Affiliated Fellowships – Master's Program",
+     "degree_level": null,
+     "application_route": "Graduate programs review and rank the applications they receive, and forward their top applicants to the Faculty of Graduate and Postdoctoral Studies",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-13",
+    "snapshot_id": "www-grad-ubc-ca-awards-affiliated-fellowships-masters-program-02de9c45"
+   },
+   {
+    "fact": "round:nomination.stage",
+    "claim": "stage for round:nomination",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Nomination Procedures\nApplications for Master's-level funding\nGraduate programs review and rank the applications they receive, and forward their top applicants to the Faculty of Graduate and Postdoctoral Studies by 20 January 2027 at 4:00 pm PT. Graduate program resources will be posted on the Awards Administration webpage.",
+    "applies_to": {
+     "note": "Under 'Nomination Procedures', graduate programs review and rank applications and forward their top applicants to the Faculty of Graduate and Postdoctoral Studies.",
+     "rounds": [
+      "nomination"
+     ],
+     "rate_year": null,
+     "scholarship": "Affiliated Fellowships – Master's Program",
+     "degree_level": null,
+     "application_route": "Graduate programs review and rank the applications they receive, and forward their top applicants to the Faculty of Graduate and Postdoctoral Studies",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-14",
+    "snapshot_id": "www-grad-ubc-ca-awards-affiliated-fellowships-masters-program-02de9c45"
+   },
+   {
+    "fact": "rule:academic-standing.eligibility_restriction",
+    "claim": "eligibility restriction for rule:academic-standing",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Students with a minimum first class standing in each of the last two years of full-time study are eligible to apply. GPA is calculated using all courses taken in a given year. For UBC courses, first class standing is 80% and higher. At other universities, first class standing is determined from marking keys that accompany transcripts. For transcripts that are not accompanied by marking keys, applicants should consult with their UBC graduate program staff.",
+    "applies_to": {
+     "note": "Students with at least first-class standing in each of the last two full-time years are eligible; GPA uses all courses in a year, first-class standing at UBC is 80% or higher, other universities use transcript marking keys, and applicants without marking keys should consult their UBC graduate program staff.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Affiliated Fellowships – Master's Program",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-15",
+    "snapshot_id": "www-grad-ubc-ca-awards-affiliated-fellowships-masters-program-02de9c45"
+   },
+   {
+    "fact": "rule:citizenship-open.eligibility_restriction",
+    "claim": "eligibility restriction for rule:citizenship-open",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "All students regardless of citizenship are eligible to apply. However, Canadian citizens and permanent residents are required to apply for Canada Graduate Research Scholarships-Master's (CGRS M) (or doctoral funding from CIHR, NSERC, or SSHRC), if they are eligible to do so, to additionally be considered for Affiliated funding.",
+    "applies_to": {
+     "note": "All students, regardless of citizenship, are eligible to apply. However, Canadian citizens and permanent residents must apply for CGRS M, or eligible doctoral funding from CIHR, NSERC, or SSHRC, to additionally be considered for Affiliated funding.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Affiliated Fellowships – Master's Program",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-16",
+    "snapshot_id": "www-grad-ubc-ca-awards-affiliated-fellowships-masters-program-02de9c45"
+   },
+   {
+    "fact": "rule:cgrs-required.eligibility_restriction",
+    "claim": "eligibility restriction for rule:cgrs-required",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "All students regardless of citizenship are eligible to apply. However, Canadian citizens and permanent residents are required to apply for Canada Graduate Research Scholarships-Master's (CGRS M) (or doctoral funding from CIHR, NSERC, or SSHRC), if they are eligible to do so, to additionally be considered for Affiliated funding.",
+    "applies_to": {
+     "note": "Canadian citizens and permanent residents are required, if eligible, to apply for CGRS M or doctoral funding from CIHR, NSERC, or SSHRC to additionally be considered for Affiliated funding.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Affiliated Fellowships – Master's Program",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-16",
+    "snapshot_id": "www-grad-ubc-ca-awards-affiliated-fellowships-masters-program-02de9c45"
+   },
+   {
+    "fact": "rule:eligible-program.eligibility_restriction",
+    "claim": "eligibility restriction for rule:eligible-program",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Students must be enrolled in, have applied for, or will apply for full-time admission to an eligible graduate program. Eligible graduate program must have a significant research component. A significant research component is considered to be original, autonomous research that leads to the completion of a thesis, major research project, dissertation, scholarly publication, performance, recital and/or exhibit that is merit/expert-reviewed at the institutional level as a requirement for completion of the program.",
+    "applies_to": {
+     "note": "Students must be enrolled in, have applied for, or will apply for full-time admission to an eligible graduate program with a significant research component, defined as original autonomous research leading to a thesis, major research project, dissertation, scholarly publication, performance, recital and/or exhibit that is merit/expert-reviewed at the institutional level and required for program com",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Affiliated Fellowships – Master's Program",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-17",
+    "snapshot_id": "www-grad-ubc-ca-awards-affiliated-fellowships-masters-program-02de9c45"
+   },
+   {
+    "fact": "rule:excluded-non-fogs.eligibility_restriction",
+    "claim": "eligibility restriction for rule:excluded-non-fogs",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Programs that are not administered by the Faculty of Graduate and Postdoctoral Studies (such as MBA, MM, MDS)",
+    "applies_to": {
+     "note": "Programs not administered by the Faculty of Graduate and Postdoctoral Studies are exceptions, with examples including MBA, MM, and MDS.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Affiliated Fellowships – Master's Program",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-18",
+    "snapshot_id": "www-grad-ubc-ca-awards-affiliated-fellowships-masters-program-02de9c45"
+   },
+   {
+    "fact": "rule:excluded-coursework.eligibility_restriction",
+    "claim": "eligibility restriction for rule:excluded-coursework",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Programs that do not include a significant research component (ie. coursework-based programs such as MPPGA, MOT, MPH, MPT, and MKIN)",
+    "applies_to": {
+     "note": "Programs without a significant research component are exceptions, including coursework-based examples such as MPPGA, MOT, MPH, MPT, and MKIN.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Affiliated Fellowships – Master's Program",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-19",
+    "snapshot_id": "www-grad-ubc-ca-awards-affiliated-fellowships-masters-program-02de9c45"
+   },
+   {
+    "fact": "rule:excluded-pharmd.eligibility_restriction",
+    "claim": "eligibility restriction for rule:excluded-pharmd",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Doctor of Pharmacy",
+    "applies_to": {
+     "note": "Doctor of Pharmacy is listed as an exception/excluded program.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Affiliated Fellowships – Master's Program",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-20",
+    "snapshot_id": "www-grad-ubc-ca-awards-affiliated-fellowships-masters-program-02de9c45"
+   },
+   {
+    "fact": "rule:fulltime-ubc-vancouver.eligibility_restriction",
+    "claim": "eligibility restriction for rule:fulltime-ubc-vancouver",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Applicants who will be registered full-time graduate students at UBC's Vancouver campus as of September 2027 are eligible to apply (current and prospective UBC students are both eligible to apply).",
+    "applies_to": {
+     "note": "Applicants who will be registered full-time graduate students at UBC's Vancouver campus as of September 2027 are eligible, and both current and prospective UBC students may apply.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Affiliated Fellowships – Master's Program",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-9",
+    "snapshot_id": "www-grad-ubc-ca-awards-affiliated-fellowships-masters-program-02de9c45"
+   },
+   {
+    "fact": "rule:graduate-months.eligibility_restriction",
+    "claim": "eligibility restriction for rule:graduate-months",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "To be eligible, applicants must have completed, as of December 31, 2026, between 0 and 12 months of full-time (or full-time equivalent) graduate-level studies.\nPlease note that:\nAll previous studies at the graduate level, regardless of institution and discipline, will be included in determining eligibility*. For example, a previous period of Master’s or PhD study (either completed or incomplete) at another institution would be counted as part of the total graduate-level months of study.",
+    "applies_to": {
+     "note": "To be eligible for Master's-level funding, applicants must have completed between 0 and 12 months of full-time or equivalent graduate-level studies as of December 31, 2026; all previous graduate-level studies, regardless of institution and discipline, count, including completed or incomplete prior Master's or PhD study elsewhere.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Affiliated Fellowships – Master's Program",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-21",
+    "snapshot_id": "www-grad-ubc-ca-awards-affiliated-fellowships-masters-program-02de9c45"
+   },
+   {
+    "fact": "rule:over-twelve-months.eligibility_restriction",
+    "claim": "eligibility restriction for rule:over-twelve-months",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Students who will have completed more than 12 months of Master’s-level studies by December 31, 2026 should apply to the doctoral-level funding competition instead, if they are eligible to do so (ex. If they are planning to transfer to a PhD).",
+    "applies_to": {
+     "note": "Students who will have completed more than 12 months of Master's-level studies by December 31, 2026 should apply to the doctoral-level funding competition instead if eligible.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Affiliated Fellowships – Master's Program",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-22",
+    "snapshot_id": "www-grad-ubc-ca-awards-affiliated-fellowships-masters-program-02de9c45"
+   },
+   {
+    "fact": "rule:previous-master-exception.eligibility_restriction",
+    "claim": "eligibility restriction for rule:previous-master-exception",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "*All previous months of master's will be counted in assessing eligibility, except in cases where the previous master’s study was required by the Faculty of Graduate and Postdoctoral Studies as a basis of admission to the applicant's UBC graduate program. This exception may affect a small number of students from India, Bangladesh, Pakistan, and the Philippines. This exception does not apply in cases where the previous master’s study was required by the applicant’s graduate program, but not by the Faculty of Graduate and Postdoctoral Studies.",
+    "applies_to": {
+     "note": "All previous months of master's study count, except where the previous master's study was required by the Faculty of Graduate and Postdoctoral Studies as a basis of admission to the applicant's UBC graduate program. This may affect a small number of students from India, Bangladesh, Pakistan, and the Philippines, and does not apply when the previous master's was required only by the applicant's gra",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Affiliated Fellowships – Master's Program",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-23",
+    "snapshot_id": "www-grad-ubc-ca-awards-affiliated-fellowships-masters-program-02de9c45"
+   },
+   {
+    "fact": "rule:other-funding-priority.eligibility_restriction",
+    "claim": "eligibility restriction for rule:other-funding-priority",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "While award recipients will be selected based on the evaluation criteria, priority will be given to eligible candidates who do not hold significant scholarship funding (i.e., $16,000 or higher) for the 2027/28 academic year (September 2027 to August 2028). If a student is offered Affiliated funding and later receives other scholarship funding for the same period, the Affiliated funding offer will normally be rescinded.",
+    "applies_to": {
+     "note": "Priority will be given to eligible candidates who do not hold significant scholarship funding of $16,000 or higher for the 2027/28 academic year (September 2027 to August 2028); if an awardee later receives other scholarship funding for the same period, the Affiliated offer is normally rescinded.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Affiliated Fellowships – Master's Program",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-24",
+    "snapshot_id": "www-grad-ubc-ca-awards-affiliated-fellowships-masters-program-02de9c45"
+   }
+  ],
+  "omissions": [
+   {
+    "fact": "component:affiliated-fellowship.period",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:affiliated-fellowship.coverage",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:affiliated-fellowship.amount",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:affiliated-fellowship.currency",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:affiliated-fellowship.rate_year",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "round:likely-deadline.intake",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "round:likely-deadline.application_route",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "round:cgrs-application.deadline",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   }
+  ],
+  "checked_at": "2026-12-23T04:51:54.111826Z",
+  "facts_hash": "e277228ac652dd91466b9cf1ffa1d0eaf6da023e93c11ff3c84a02694080e00a",
+  "content_hash": "01494f51a676f8198bb8d86ccc1f2c669d24b1965147fe15aaebd84902789b5d",
+  "opportunity_id": "ubc-affiliated-fellowships-masters",
+  "policy_version": "s01.publication.6",
+  "snapshot_hashes": {
+   "www-grad-ubc-ca-awards-affiliated-fellowships-masters-program-02de9c45": "cb48e4276d42e5b10156590b429ca4dbc099605658d61565dab0624de2d0487f"
+  }
+ },
+ "snapshots": [
+  {
+   "id": "www-grad-ubc-ca-awards-affiliated-fellowships-masters-program-02de9c45",
+   "url": "https://www.grad.ubc.ca/awards/affiliated-fellowships-masters-program",
+   "body": "View All Awards\nDeadline\nLikely in December 2027\nValue\n$175 - $16,000\nCitizenship\nCanadian\nPermanent Resident\nInternational\nDegree Level\nMasters\nThe Faculty of Graduate and Postdoctoral Studies offers approximately 50 Affiliated Fellowships each year to meritorious students for full-time study and/or research leading to a graduate degree. Awards are made on the basis of academic excellence, with applications open to current and prospective full-time UBC graduate students. Fellowship values range from $175 to $16,000.\nEligibility\nApplicants must meet all eligibility requirements.\nAcademic Standing\nStudents with a minimum first class standing in each of the last two years of full-time study are eligible to apply. GPA is calculated using all courses taken in a given year. For UBC courses, first class standing is 80% and higher. At other universities, first class standing is determined from marking keys that accompany transcripts. For transcripts that are not accompanied by marking keys, applicants should consult with their UBC graduate program staff.\nCitizenship\nAll students regardless of citizenship are eligible to apply. However, Canadian citizens and permanent residents are required to apply for Canada Graduate Research Scholarships-Master's (CGRS M) (or doctoral funding from CIHR, NSERC, or SSHRC), if they are eligible to do so, to additionally be considered for Affiliated funding.\nFields of Study / program of study\nStudents must be enrolled in, have applied for, or will apply for full-time admission to an eligible graduate program. Eligible graduate program must have a significant research component. A significant research component is considered to be original, autonomous research that leads to the completion of a thesis, major research project, dissertation, scholarly publication, performance, recital and/or exhibit that is merit/expert-reviewed at the institutional level as a requirement for completion of the program.\nWith the exception of those program listed below, students in all fields of graduate study are eligible to apply. Exceptions:\nPrograms that are not administered by the Faculty of Graduate and Postdoctoral Studies (such as MBA, MM, MDS)\nPrograms that do not include a significant research component (ie. coursework-based programs such as MPPGA, MOT, MPH, MPT, and MKIN)\nDoctor of Pharmacy\nStudent Status\nApplicants who will be registered full-time graduate students at UBC's Vancouver campus as of September 2027 are eligible to apply (current and prospective UBC students are both eligible to apply).\nMonths of Graduate Funding\nMaster’s-level Funding\nTo be eligible, applicants must have completed, as of December 31, 2026, between 0 and 12 months of full-time (or full-time equivalent) graduate-level studies.\nPlease note that:\nAll previous studies at the graduate level, regardless of institution and discipline, will be included in determining eligibility*. For example, a previous period of Master’s or PhD study (either completed or incomplete) at another institution would be counted as part of the total graduate-level months of study.\nSuccessful applicants for Master's-level funding who plan to hold that funding as a Master's student will not receive funding past the end of their 24th month of Master's-level study.\nSuccessful applicants for Master's-level funding who plan to hold that funding as a doctoral student will receive a funding offer restricted to a maximum of 12 months, and they will not be considered for doctoral-level Affiliated Fellowships funding such as a Killam Doctoral Scholarship.\nStudents in this category would be fast-track program (accelerated from a Master’s program into a doctoral program without obtaining the Master’s degree) or a direct-entry doctoral program (no Masters-level studies) who have completed between 0 and 12 months of graduate-level studies by December 31, 2026.\nStudents who will have completed more than 12 months of Master’s-level studies by December 31, 2026 should apply to the doctoral-level funding competition instead, if they are eligible to do so (ex. If they are planning to transfer to a PhD).\nOther funding\nWhile award recipients will be selected based on the evaluation criteria, priority will be given to eligible candidates who do not hold significant scholarship funding (i.e., $16,000 or higher) for the 2027/28 academic year (September 2027 to August 2028). If a student is offered Affiliated funding and later receives other scholarship funding for the same period, the Affiliated funding offer will normally be rescinded.\nExceptions:\nStudents are normally permitted to hold GSI, department-recommended donor-funded awards, and RA/TA positions at the same time that they hold Affiliated funding.\nSome of the Affiliated awards have very niche award descriptions (eligibility requirements). If an Affiliated award receives a very low number of eligible applications, it may be awarded to a student who already has significant scholarship funding. This exception only typically only applies to 1 to 2 awards in the competition.\n*All previous months of master's will be counted in assessing eligibility, except in cases where the previous master’s study was required by the Faculty of Graduate and Postdoctoral Studies as a basis of admission to the applicant's UBC graduate program. This exception may affect a small number of students from India, Bangladesh, Pakistan, and the Philippines. This exception does not apply in cases where the previous master’s study was required by the applicant’s graduate program, but not by the Faculty of Graduate and Postdoctoral Studies.\nEvaluation Criteria\nThe evaluation of Affiliated Fellowship applications for Master’s funding - for all disciplines - is based on the following criteria:\nAcademic excellence - 50%\nAs demonstrated by past academic results, transcripts, awards and distinctions. Indicators of academic excellence:\nAcademic record\nScholarships and awards held\nDuration of previous studies\nType of program and courses pursued\nRelative standing (if available)\nResearch potential - 30%\nAs demonstrated by the applicant’s research history, their interest in discovery, the proposed research, its potential contribution to the advancement of knowledge in the field, and any anticipated outcomes. Indicators of research potential:\nQuality and originality of contributions to research and development\nRelevance of work experience and academic training to field of proposed research\nSignificance, feasibility and merit of proposed research\nSound judgment and ability to think critically\nAbility to apply skills and knowledge\nInitiative and autonomy\nResearch experience and achievements relative to expectations of someone with the candidate’s academic experience\nPersonal characteristics and interpersonal skills - 20%\nAs demonstrated by the applicant’s past professional and relevant extracurricular interactions and collaborations. Indicators of personal characteristics and interpersonal skills:\nWork experience\nLeadership experience\nProject management including organizing conferences and meetings\nThe ability or potential to communicate theoretical, technical and/or scientific concepts clearly and logically in written and oral formats\nInvolvement in academic life\nVolunteerism/community outreach\nApplication Procedures\nAffiliated Fellowship applicants (such as international students) must submit their application materials to their UBC graduate program. The deadline by which applications for Master's-level funding must be submitted to the applicant's UBC graduate program is 1 December 2026 before 5:00 pm PT.\nMany of the Affiliated Fellowships have no specific criteria (open/unrestricted), while many others have some affiliation or special research focus as part of their criteria (restricted/criteria-based). All graduate students in the Affiliated Fellowships competition are automatically considered for unrestricted awards. In order to additionally be considered for any criteria-based awards, students are asked to:\nreview the list of criteria-based affiliated awards at the end of the application to determine if they meet any of these awards' criteria\ncheck in their Affiliated Fellowships application the award numbers of any and all criteria-based affiliated awards for which they are eligible\napplication materials\napplication form and instructions\nreference form\nNote: Students who are eligible for the Canada Graduate Research Scholarships-Master’s (CGRS M) (such as Canadian citizens and permanent residents of Canada) are required to apply for CGRS M in order to additionally be considered for the Affiliated Fellowships-Master’s awards. Students who submit a CGRS M application to UBC are also automatically considered for ‘unrestricted/open’ Affiliated Fellowship funding, and do not need to submit a separate Affiliated Fellowship application. However, to be considered for 'restricted/criteria-based' Affiliated funding, CGRS M applicants must submit the list of criteria-based affiliated fellowships to their graduate program by the application deadline.\nNomination Procedures\nApplications for Master's-level funding\nGraduate programs review and rank the applications they receive, and forward their top applicants to the Faculty of Graduate and Postdoctoral Studies by 20 January 2027 at 4:00 pm PT. Graduate program resources will be posted on the Awards Administration webpage.\nAdjudication Procedures\nAffiliated Fellowships are adjudicated at both departmental and university levels. Rankings reached at each of these levels are independent, thus applicants' rankings at the departmental level may be different from their rankings at the university level.\nDepartment Ranking\nGraduate programs conduct their own internal Affiliated Fellowships review process, after which they recommend only their highest ranked candidates to the Faculty of Graduate and Postdoctoral Studies.\nUniversity-Wide Ranking\nThe Faculty of Graduate and Postdoctoral Studies co-ordinates the university-wide ranking which is carried out by six sub-committees comprising faculty members representing various disciplines.\nMeet Award Holders\nErick Navarro-Delgado\nDoctor of Philosophy in Bioinformatics (PhD)\nModelling the contribution of nature and nurture to human early life epigenetic differences.\nZeba Khan\nDoctor of Philosophy in Women+ and Children's Health Sciences (PhD)\nChoices for Alleviating Menstruation-Related Pelvic Pain Study - CrAMPPS\nJalisa Karim\nDoctor of Philosophy in Women+ and Children's Health Sciences (PhD)\nNavigating Endometriosis Treatments in the Context of Pregnancy Planning\nSadie Lye\nMaster of Science in Oceans and Fisheries (MSc)\nThe impact of the urban environment on land to sea connection in Burrard Inlet, B.C.\nDaniel Lipshutz Forrest\nDoctor of Philosophy in Resources, Environment and Sustainability (PhD)\nCo-constructing a mutualistic city: Envisioning future scenarios to support people and nature in urban landscapes\nSamuel Brown\nDoctor of Philosophy in Chemical and Biological Engineering (PhD)\nAdvanced Characterization of Flow and Deformation in Porous Media\nStarr Sandoval\nDoctor of Philosophy in Linguistics (PhD)\nExpressive meaning in Ktunaxa\nElise Ng-Cordell\nDoctor of Philosophy in Psychology (PhD)\nThe development and impact of co-occurring anxiety and ADHD in autism\nAhmed Kabil\nDoctor of Philosophy in Biomedical Engineering (PhD)\nDevelopment and functional diversity of innate lymphoid cells\nRebekah Kartal\nDoctor of Philosophy in Geography (PhD)\nThe search for solidarity in the U.S.-Mexico borderlands/occupied O'odham land\nGrace Melchers\nMaster of Science in Oceans and Fisheries (MSc)\nEmploying environmental DNA to understand the impacts of urbanization on nearshore fish communities and migrations\nMia Frier\nDoctor of Philosophy in Medical Genetics (PhD)\nRegulation of endosomal protein sorting by Vrl1 and the VINE complex\nView All Stories\nLearn about our faculties, research and more than 300 programs in our Graduate Viewbook!\nDownload your copy",
+   "response_status": 200,
+   "retrieved_at": "2026-12-23T04:34:27Z",
+   "parser_version": "html-text/3"
+  }
+ ]
+}

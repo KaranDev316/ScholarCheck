@@ -1,0 +1,1255 @@
+{
+ "record": {
+  "id": "utoronto-taiwan-scholarship",
+  "links": {
+   "portal_url": "https://www.sgs.utoronto.ca/awards/taiwan-u-of-t-scholarship/",
+   "summary_url": "https://www.sgs.utoronto.ca/awards/taiwan-u-of-t-scholarship/",
+   "requirements_url": "https://www.sgs.utoronto.ca/awards/taiwan-u-of-t-scholarship/"
+  },
+  "funder": "University of Toronto and the Ministry of Education, Taiwan",
+  "rounds": [
+   {
+    "id": "fall-2026-entry",
+    "label": "Fall 2026 entry",
+    "route": "Submit an application to MOE",
+    "intake": "fall 2026"
+   }
+  ],
+  "summary": "The Taiwan–U of T Scholarship is for citizens of the Republic of China (Taiwan) who normally reside in Taiwan, Penghu, Kinmen, or Matsu and receive an offer of admission to a U of T PhD program commencing fall 2026; current U of T PhD students are not eligible. It covers the full cost of tuition and mandatory fees, including UHIP, plus an annual stipend equal to that normally offered by the program. The scholarship is valued at no less than $40,000 per year CAD and is available for up to four years. The Ministry of Education in Taiwan and the University of Toronto share costs 1:1, and the program is expected to support up to five doctoral students per year for the initial five-year term (2026-27 to 2030-31).",
+  "evidence": [
+   {
+    "id": "ev-1",
+    "url": "https://www.sgs.utoronto.ca/awards/taiwan-u-of-t-scholarship/",
+    "passage": "The Taiwan-U of T Scholarship is a co-funded program in which MOE and U of T share (1:1) the costs of tuition, fees, and stipends (normal funding commitment) for eligible Taiwanese students admitted to a PhD program at U of T. The program is expected to support up to five (5) doctoral students per year for the initial five-year term (2026-27 to 2030-31), with funding for a maximum of four (4) years per student.\nValue & Duration\nThe Taiwan-U of T Scholarship covers the full cost of tuition and mandatory fees (including UHIP) as well as an annual stipend equal to that normally offered by the program. The scholarship is valued at no less than $40,000 per year CAD and is available for up to four years.\nEligibility\nIn order to qualify for the Taiwan-U of T Scholarship, applicants must:\nBe citizens of the Republic of China (Taiwan) and normally reside in Taiwan, Penghu, Kinmen, or Matsu;\nSubmit an application to MOE before the deadline stated in the MOE scholarship announcement in the fall;\nApply for admission to a U of T PhD program in accordance with the University’s standard procedures before the published scholarship application deadline (current U of T PhD students are not eligible);\nReceive an offer of admission to a U of T PhD program commencing fall 2026",
+    "retrieved_at": "2026-12-23T04:38:33Z"
+   },
+   {
+    "id": "ev-2",
+    "url": "https://www.sgs.utoronto.ca/awards/taiwan-u-of-t-scholarship/",
+    "passage": "Apply for admission to a U of T PhD program in accordance with the University’s standard procedures before the published scholarship application deadline (current U of T PhD students are not eligible);",
+    "retrieved_at": "2026-12-23T04:38:33Z"
+   },
+   {
+    "id": "ev-3",
+    "url": "https://www.sgs.utoronto.ca/awards/taiwan-u-of-t-scholarship/",
+    "passage": "The Taiwan-U of T Scholarship covers the full cost of tuition and mandatory fees (including UHIP) as well as an annual stipend equal to that normally offered by the program. The scholarship is valued at no less than $40,000 per year CAD and is available for up to four years.",
+    "retrieved_at": "2026-12-23T04:38:33Z"
+   },
+   {
+    "id": "ev-4",
+    "url": "https://www.sgs.utoronto.ca/awards/taiwan-u-of-t-scholarship/",
+    "passage": "Receive an offer of admission to a U of T PhD program commencing fall 2026",
+    "retrieved_at": "2026-12-23T04:38:33Z"
+   },
+   {
+    "id": "ev-5",
+    "url": "https://www.sgs.utoronto.ca/awards/taiwan-u-of-t-scholarship/",
+    "passage": "Submit an application to MOE before the deadline stated in the MOE scholarship announcement in the fall;",
+    "retrieved_at": "2026-12-23T04:38:33Z"
+   },
+   {
+    "id": "ev-6",
+    "url": "https://www.sgs.utoronto.ca/awards/taiwan-u-of-t-scholarship/",
+    "passage": "Level of Study: Doctoral",
+    "retrieved_at": "2026-12-23T04:38:33Z"
+   },
+   {
+    "id": "ev-7",
+    "url": "https://www.sgs.utoronto.ca/awards/taiwan-u-of-t-scholarship/",
+    "passage": "Required Legal Status: International",
+    "retrieved_at": "2026-12-23T04:38:33Z"
+   },
+   {
+    "id": "ev-8",
+    "url": "https://www.sgs.utoronto.ca/awards/taiwan-u-of-t-scholarship/",
+    "passage": "Be citizens of the Republic of China (Taiwan) and normally reside in Taiwan, Penghu, Kinmen, or Matsu;",
+    "retrieved_at": "2026-12-23T04:38:33Z"
+   },
+   {
+    "id": "ev-9",
+    "url": "https://www.sgs.utoronto.ca/awards/taiwan-u-of-t-scholarship/",
+    "passage": "Maintain enrollment and good academic standing throughout the period of scholarship support.",
+    "retrieved_at": "2026-12-23T04:38:33Z"
+   }
+  ],
+  "programmes": [
+   {
+    "id": "doctoral-phd-uoft",
+    "name": "Doctoral study (PhD)",
+    "country": "CA",
+    "institution": "University of Toronto",
+    "degree_level": "doctoral",
+    "duration_years": null,
+    "research_component": null
+   }
+  ],
+  "scheme_name": "Taiwan–U of T Scholarship",
+  "destinations": [
+   "CA"
+  ],
+  "eligibility_rules": [
+   {
+    "id": "doctoral-level",
+    "kind": "degree_level",
+    "blocking": true,
+    "requirement": "Applicants must be at the doctoral level of study.",
+    "evidence_refs": [
+     "ev-6"
+    ]
+   },
+   {
+    "id": "international-legal-status",
+    "kind": "other",
+    "blocking": true,
+    "requirement": "Applicants must have international legal status.",
+    "evidence_refs": [
+     "ev-7"
+    ]
+   },
+   {
+    "id": "taiwanese-citizenship",
+    "kind": "nationality",
+    "blocking": true,
+    "requirement": "Applicants must be citizens of the Republic of China (Taiwan).",
+    "evidence_refs": [
+     "ev-8"
+    ]
+   },
+   {
+    "id": "taiwan-residence",
+    "kind": "residence",
+    "blocking": true,
+    "requirement": "Applicants must normally reside in Taiwan, Penghu, Kinmen, or Matsu.",
+    "evidence_refs": [
+     "ev-8"
+    ]
+   },
+   {
+    "id": "moe-application",
+    "kind": "other",
+    "blocking": true,
+    "requirement": "Applicants must submit an application to MOE before the deadline stated in the MOE scholarship announcement in the fall.",
+    "evidence_refs": [
+     "ev-5"
+    ]
+   },
+   {
+    "id": "uoft-phd-application",
+    "kind": "other",
+    "blocking": true,
+    "requirement": "Applicants must apply for admission to a U of T PhD program in accordance with the University’s standard procedures before the published scholarship application deadline.",
+    "evidence_refs": [
+     "ev-2"
+    ]
+   },
+   {
+    "id": "current-uoft-phd-students-excluded",
+    "kind": "enrolment_status",
+    "blocking": true,
+    "requirement": "Current U of T PhD students are not eligible.",
+    "evidence_refs": [
+     "ev-2"
+    ]
+   },
+   {
+    "id": "admission-offer-fall-2026",
+    "kind": "other",
+    "blocking": true,
+    "requirement": "Applicants must receive an offer of admission to a U of T PhD program commencing fall 2026.",
+    "evidence_refs": [
+     "ev-4"
+    ]
+   },
+   {
+    "id": "maintain-enrolment",
+    "kind": "enrolment_status",
+    "blocking": true,
+    "requirement": "Recipients must maintain enrollment throughout the period of scholarship support.",
+    "evidence_refs": [
+     "ev-9"
+    ]
+   },
+   {
+    "id": "good-academic-standing",
+    "kind": "grade",
+    "blocking": true,
+    "requirement": "Recipients must maintain good academic standing throughout the period of scholarship support.",
+    "evidence_refs": [
+     "ev-9"
+    ]
+   }
+  ],
+  "last_retrieved_at": "2026-12-23T04:38:33Z",
+  "funding_components": [
+   {
+    "id": "full-tuition-and-mandatory-fees",
+    "kind": "tuition",
+    "amount": null,
+    "period": null,
+    "status": "specified",
+    "currency": null,
+    "conditions": [
+     "Available for up to four years."
+    ],
+    "description": "Covers the full cost of tuition and mandatory fees (including UHIP). The scholarship as a whole is valued at no less than $40,000 per year CAD.",
+    "relationship": "tuition_reduction",
+    "evidence_refs": [
+     "ev-3"
+    ]
+   },
+   {
+    "id": "annual-stipend",
+    "kind": "living_support",
+    "amount": null,
+    "period": "per year",
+    "status": "specified",
+    "currency": null,
+    "conditions": [
+     "Available for up to four years."
+    ],
+    "description": "An annual stipend equal to that normally offered by the program. The scholarship as a whole is valued at no less than $40,000 per year CAD.",
+    "relationship": "grant",
+    "evidence_refs": [
+     "ev-3"
+    ]
+   }
+  ]
+ },
+ "report": {
+  "facts": {
+   "facts": [
+    {
+     "kind": "summary",
+     "state": "stated",
+     "value": "The Taiwan–U of T Scholarship is for citizens of the Republic of China (Taiwan) who normally reside in Taiwan, Penghu, Kinmen, or Matsu and receive an offer of admission to a U of T PhD program commencing fall 2026; current U of T PhD students are not eligible. It covers the full cost of tuition and mandatory fees, including UHIP, plus an annual stipend equal to that normally offered by the program. The scholarship is valued at no less than $40,000 per year CAD and is available for up to four years. The Ministry of Education in Taiwan and the University of Toronto share costs 1:1, and the program is expected to support up to five doctoral students per year for the initial five-year term (2026-27 to 2030-31).",
+     "reason": null,
+     "subject": "record",
+     "readings": [
+      {
+       "value": "The Taiwan–U of T Scholarship is for citizens of the Republic of China (Taiwan) who normally reside in Taiwan, Penghu, Kinmen, or Matsu and receive an offer of admission to a U of T PhD program commencing fall 2026; current U of T PhD students are not eligible. It covers the full cost of tuition and mandatory fees, including UHIP, plus an annual stipend equal to that normally offered by the program. The scholarship is valued at no less than $40,000 per year CAD and is available for up to four years. The Ministry of Education in Taiwan and the University of Toronto share costs 1:1, and the program is expected to support up to five doctoral students per year for the initial five-year term (2026-27 to 2030-31).",
+       "excerpt": "The Taiwan-U of T Scholarship is a co-funded program in which MOE and U of T share (1:1) the costs of tuition, fees, and stipends (normal funding commitment) for eligible Taiwanese students admitted to a PhD program at U of T. The program is expected to support up to five (5) doctoral students per year for the initial five-year term (2026-27 to 2030-31), with funding for a maximum of four (4) years per student.\nValue & Duration\nThe Taiwan-U of T Scholarship covers the full cost of tuition and mandatory fees (including UHIP) as well as an annual stipend equal to that normally offered by the program. The scholarship is valued at no less than $40,000 per year CAD and is available for up to four years.\nEligibility\nIn order to qualify for the Taiwan-U of T Scholarship, applicants must:\nBe citizens of the Republic of China (Taiwan) and normally reside in Taiwan, Penghu, Kinmen, or Matsu;\nSubmit an application to MOE before the deadline stated in the MOE scholarship announcement in the fall;\nApply for admission to a U of T PhD program in accordance with the University’s standard procedures before the published scholarship application deadline (current U of T PhD students are not eligible);\nReceive an offer of admission to a U of T PhD program commencing fall 2026",
+       "evidence_id": "ev-1",
+       "snapshot_id": "www-sgs-utoronto-ca-awards-taiwan-u-of-t-scholarship-811129a2"
+      }
+     ]
+    },
+    {
+     "kind": "programme",
+     "state": "stated",
+     "value": "{\"name\":\"Doctoral study (PhD)\",\"degree_level\":\"doctoral\",\"institution\":\"University of Toronto\",\"country\":\"CA\",\"duration_years\":null,\"research_component\":null}",
+     "reason": null,
+     "subject": "programme:doctoral-phd-uoft",
+     "readings": [
+      {
+       "value": "{\"name\":\"Doctoral study (PhD)\",\"degree_level\":\"doctoral\",\"institution\":\"University of Toronto\",\"country\":\"CA\",\"duration_years\":null,\"research_component\":null}",
+       "excerpt": "Apply for admission to a U of T PhD program in accordance with the University’s standard procedures before the published scholarship application deadline (current U of T PhD students are not eligible);",
+       "evidence_id": "ev-2",
+       "snapshot_id": "www-sgs-utoronto-ca-awards-taiwan-u-of-t-scholarship-811129a2"
+      }
+     ]
+    },
+    {
+     "kind": "description",
+     "state": "stated",
+     "value": "Covers the full cost of tuition and mandatory fees (including UHIP). The scholarship as a whole is valued at no less than $40,000 per year CAD.",
+     "reason": null,
+     "subject": "component:full-tuition-and-mandatory-fees",
+     "readings": [
+      {
+       "value": "Covers the full cost of tuition and mandatory fees (including UHIP). The scholarship as a whole is valued at no less than $40,000 per year CAD.",
+       "excerpt": "The Taiwan-U of T Scholarship covers the full cost of tuition and mandatory fees (including UHIP) as well as an annual stipend equal to that normally offered by the program. The scholarship is valued at no less than $40,000 per year CAD and is available for up to four years.",
+       "evidence_id": "ev-3",
+       "snapshot_id": "www-sgs-utoronto-ca-awards-taiwan-u-of-t-scholarship-811129a2"
+      }
+     ]
+    },
+    {
+     "kind": "conditions",
+     "state": "stated",
+     "value": "Available for up to four years.",
+     "reason": null,
+     "subject": "component:full-tuition-and-mandatory-fees",
+     "readings": [
+      {
+       "value": "Available for up to four years.",
+       "excerpt": "The Taiwan-U of T Scholarship covers the full cost of tuition and mandatory fees (including UHIP) as well as an annual stipend equal to that normally offered by the program. The scholarship is valued at no less than $40,000 per year CAD and is available for up to four years.",
+       "evidence_id": "ev-3",
+       "snapshot_id": "www-sgs-utoronto-ca-awards-taiwan-u-of-t-scholarship-811129a2"
+      }
+     ]
+    },
+    {
+     "kind": "period",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No payment period is stated for the tuition and fee coverage.",
+     "subject": "component:full-tuition-and-mandatory-fees",
+     "readings": []
+    },
+    {
+     "kind": "coverage",
+     "state": "stated",
+     "value": "full tuition",
+     "reason": null,
+     "subject": "component:full-tuition-and-mandatory-fees",
+     "readings": [
+      {
+       "value": "full tuition",
+       "excerpt": "The Taiwan-U of T Scholarship covers the full cost of tuition and mandatory fees (including UHIP) as well as an annual stipend equal to that normally offered by the program. The scholarship is valued at no less than $40,000 per year CAD and is available for up to four years.",
+       "evidence_id": "ev-3",
+       "snapshot_id": "www-sgs-utoronto-ca-awards-taiwan-u-of-t-scholarship-811129a2"
+      }
+     ]
+    },
+    {
+     "kind": "amount",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No exact tuition figure is stated; line 9 gives only the qualified overall scholarship value 'no less than $40,000 per year CAD', which is stated with its qualifier in the description.",
+     "subject": "component:full-tuition-and-mandatory-fees",
+     "readings": []
+    },
+    {
+     "kind": "currency",
+     "state": "stated",
+     "value": "CAD",
+     "reason": null,
+     "subject": "component:full-tuition-and-mandatory-fees",
+     "readings": [
+      {
+       "value": "CAD",
+       "excerpt": "The Taiwan-U of T Scholarship covers the full cost of tuition and mandatory fees (including UHIP) as well as an annual stipend equal to that normally offered by the program. The scholarship is valued at no less than $40,000 per year CAD and is available for up to four years.",
+       "evidence_id": "ev-3",
+       "snapshot_id": "www-sgs-utoronto-ca-awards-taiwan-u-of-t-scholarship-811129a2"
+      }
+     ]
+    },
+    {
+     "kind": "funding_relationship",
+     "state": "stated",
+     "value": "tuition_reduction",
+     "reason": null,
+     "subject": "component:full-tuition-and-mandatory-fees",
+     "readings": [
+      {
+       "value": "tuition_reduction",
+       "excerpt": "The Taiwan-U of T Scholarship covers the full cost of tuition and mandatory fees (including UHIP) as well as an annual stipend equal to that normally offered by the program. The scholarship is valued at no less than $40,000 per year CAD and is available for up to four years.",
+       "evidence_id": "ev-3",
+       "snapshot_id": "www-sgs-utoronto-ca-awards-taiwan-u-of-t-scholarship-811129a2"
+      }
+     ]
+    },
+    {
+     "kind": "rate_year",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No year is attached to the tuition and fee coverage or to the valuation figure.",
+     "subject": "component:full-tuition-and-mandatory-fees",
+     "readings": []
+    },
+    {
+     "kind": "description",
+     "state": "stated",
+     "value": "An annual stipend equal to that normally offered by the program. The scholarship as a whole is valued at no less than $40,000 per year CAD.",
+     "reason": null,
+     "subject": "component:annual-stipend",
+     "readings": [
+      {
+       "value": "An annual stipend equal to that normally offered by the program. The scholarship as a whole is valued at no less than $40,000 per year CAD.",
+       "excerpt": "The Taiwan-U of T Scholarship covers the full cost of tuition and mandatory fees (including UHIP) as well as an annual stipend equal to that normally offered by the program. The scholarship is valued at no less than $40,000 per year CAD and is available for up to four years.",
+       "evidence_id": "ev-3",
+       "snapshot_id": "www-sgs-utoronto-ca-awards-taiwan-u-of-t-scholarship-811129a2"
+      }
+     ]
+    },
+    {
+     "kind": "conditions",
+     "state": "stated",
+     "value": "Available for up to four years.",
+     "reason": null,
+     "subject": "component:annual-stipend",
+     "readings": [
+      {
+       "value": "Available for up to four years.",
+       "excerpt": "The Taiwan-U of T Scholarship covers the full cost of tuition and mandatory fees (including UHIP) as well as an annual stipend equal to that normally offered by the program. The scholarship is valued at no less than $40,000 per year CAD and is available for up to four years.",
+       "evidence_id": "ev-3",
+       "snapshot_id": "www-sgs-utoronto-ca-awards-taiwan-u-of-t-scholarship-811129a2"
+      }
+     ]
+    },
+    {
+     "kind": "period",
+     "state": "stated",
+     "value": "per year",
+     "reason": null,
+     "subject": "component:annual-stipend",
+     "readings": [
+      {
+       "value": "per year",
+       "excerpt": "The Taiwan-U of T Scholarship covers the full cost of tuition and mandatory fees (including UHIP) as well as an annual stipend equal to that normally offered by the program. The scholarship is valued at no less than $40,000 per year CAD and is available for up to four years.",
+       "evidence_id": "ev-3",
+       "snapshot_id": "www-sgs-utoronto-ca-awards-taiwan-u-of-t-scholarship-811129a2"
+      }
+     ]
+    },
+    {
+     "kind": "coverage",
+     "state": "stated",
+     "value": "living costs",
+     "reason": null,
+     "subject": "component:annual-stipend",
+     "readings": [
+      {
+       "value": "living costs",
+       "excerpt": "The Taiwan-U of T Scholarship covers the full cost of tuition and mandatory fees (including UHIP) as well as an annual stipend equal to that normally offered by the program. The scholarship is valued at no less than $40,000 per year CAD and is available for up to four years.",
+       "evidence_id": "ev-3",
+       "snapshot_id": "www-sgs-utoronto-ca-awards-taiwan-u-of-t-scholarship-811129a2"
+      }
+     ]
+    },
+    {
+     "kind": "amount",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No exact stipend sum is stated; the only figure, $40,000 per year CAD, is a 'no less than' valuation of the whole scholarship and is stated with its qualifier in the description.",
+     "subject": "component:annual-stipend",
+     "readings": []
+    },
+    {
+     "kind": "currency",
+     "state": "stated",
+     "value": "CAD",
+     "reason": null,
+     "subject": "component:annual-stipend",
+     "readings": [
+      {
+       "value": "CAD",
+       "excerpt": "The Taiwan-U of T Scholarship covers the full cost of tuition and mandatory fees (including UHIP) as well as an annual stipend equal to that normally offered by the program. The scholarship is valued at no less than $40,000 per year CAD and is available for up to four years.",
+       "evidence_id": "ev-3",
+       "snapshot_id": "www-sgs-utoronto-ca-awards-taiwan-u-of-t-scholarship-811129a2"
+      }
+     ]
+    },
+    {
+     "kind": "funding_relationship",
+     "state": "stated",
+     "value": "grant",
+     "reason": null,
+     "subject": "component:annual-stipend",
+     "readings": [
+      {
+       "value": "grant",
+       "excerpt": "The Taiwan-U of T Scholarship covers the full cost of tuition and mandatory fees (including UHIP) as well as an annual stipend equal to that normally offered by the program. The scholarship is valued at no less than $40,000 per year CAD and is available for up to four years.",
+       "evidence_id": "ev-3",
+       "snapshot_id": "www-sgs-utoronto-ca-awards-taiwan-u-of-t-scholarship-811129a2"
+      }
+     ]
+    },
+    {
+     "kind": "rate_year",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No year is stated with the stipend or the scholarship value figure.",
+     "subject": "component:annual-stipend",
+     "readings": []
+    },
+    {
+     "kind": "label",
+     "state": "stated",
+     "value": "Fall 2026 entry",
+     "reason": null,
+     "subject": "round:fall-2026-entry",
+     "readings": [
+      {
+       "value": "Fall 2026 entry",
+       "excerpt": "Receive an offer of admission to a U of T PhD program commencing fall 2026",
+       "evidence_id": "ev-4",
+       "snapshot_id": "www-sgs-utoronto-ca-awards-taiwan-u-of-t-scholarship-811129a2"
+      }
+     ]
+    },
+    {
+     "kind": "intake",
+     "state": "stated",
+     "value": "fall 2026",
+     "reason": null,
+     "subject": "round:fall-2026-entry",
+     "readings": [
+      {
+       "value": "fall 2026",
+       "excerpt": "Receive an offer of admission to a U of T PhD program commencing fall 2026",
+       "evidence_id": "ev-4",
+       "snapshot_id": "www-sgs-utoronto-ca-awards-taiwan-u-of-t-scholarship-811129a2"
+      }
+     ]
+    },
+    {
+     "kind": "application_route",
+     "state": "stated",
+     "value": "Submit an application to MOE",
+     "reason": null,
+     "subject": "round:fall-2026-entry",
+     "readings": [
+      {
+       "value": "Submit an application to MOE",
+       "excerpt": "Submit an application to MOE before the deadline stated in the MOE scholarship announcement in the fall;",
+       "evidence_id": "ev-5",
+       "snapshot_id": "www-sgs-utoronto-ca-awards-taiwan-u-of-t-scholarship-811129a2"
+      }
+     ]
+    },
+    {
+     "kind": "deadline",
+     "state": "stated",
+     "value": "the deadline stated in the MOE scholarship announcement in the fall",
+     "reason": null,
+     "subject": "round:fall-2026-entry",
+     "readings": [
+      {
+       "value": "the deadline stated in the MOE scholarship announcement in the fall",
+       "excerpt": "Submit an application to MOE before the deadline stated in the MOE scholarship announcement in the fall;",
+       "evidence_id": "ev-5",
+       "snapshot_id": "www-sgs-utoronto-ca-awards-taiwan-u-of-t-scholarship-811129a2"
+      }
+     ]
+    },
+    {
+     "kind": "stage",
+     "state": "stated",
+     "value": "scholarship",
+     "reason": null,
+     "subject": "round:fall-2026-entry",
+     "readings": [
+      {
+       "value": "scholarship",
+       "excerpt": "Submit an application to MOE before the deadline stated in the MOE scholarship announcement in the fall;",
+       "evidence_id": "ev-5",
+       "snapshot_id": "www-sgs-utoronto-ca-awards-taiwan-u-of-t-scholarship-811129a2"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Applicants must be at the doctoral level of study.",
+     "reason": null,
+     "subject": "rule:doctoral-level",
+     "readings": [
+      {
+       "value": "Applicants must be at the doctoral level of study.",
+       "excerpt": "Level of Study: Doctoral",
+       "evidence_id": "ev-6",
+       "snapshot_id": "www-sgs-utoronto-ca-awards-taiwan-u-of-t-scholarship-811129a2"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Applicants must have international legal status.",
+     "reason": null,
+     "subject": "rule:international-legal-status",
+     "readings": [
+      {
+       "value": "Applicants must have international legal status.",
+       "excerpt": "Required Legal Status: International",
+       "evidence_id": "ev-7",
+       "snapshot_id": "www-sgs-utoronto-ca-awards-taiwan-u-of-t-scholarship-811129a2"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Applicants must be citizens of the Republic of China (Taiwan).",
+     "reason": null,
+     "subject": "rule:taiwanese-citizenship",
+     "readings": [
+      {
+       "value": "Applicants must be citizens of the Republic of China (Taiwan).",
+       "excerpt": "Be citizens of the Republic of China (Taiwan) and normally reside in Taiwan, Penghu, Kinmen, or Matsu;",
+       "evidence_id": "ev-8",
+       "snapshot_id": "www-sgs-utoronto-ca-awards-taiwan-u-of-t-scholarship-811129a2"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Applicants must normally reside in Taiwan, Penghu, Kinmen, or Matsu.",
+     "reason": null,
+     "subject": "rule:taiwan-residence",
+     "readings": [
+      {
+       "value": "Applicants must normally reside in Taiwan, Penghu, Kinmen, or Matsu.",
+       "excerpt": "Be citizens of the Republic of China (Taiwan) and normally reside in Taiwan, Penghu, Kinmen, or Matsu;",
+       "evidence_id": "ev-8",
+       "snapshot_id": "www-sgs-utoronto-ca-awards-taiwan-u-of-t-scholarship-811129a2"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Applicants must submit an application to MOE before the deadline stated in the MOE scholarship announcement in the fall.",
+     "reason": null,
+     "subject": "rule:moe-application",
+     "readings": [
+      {
+       "value": "Applicants must submit an application to MOE before the deadline stated in the MOE scholarship announcement in the fall.",
+       "excerpt": "Submit an application to MOE before the deadline stated in the MOE scholarship announcement in the fall;",
+       "evidence_id": "ev-5",
+       "snapshot_id": "www-sgs-utoronto-ca-awards-taiwan-u-of-t-scholarship-811129a2"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Applicants must apply for admission to a U of T PhD program in accordance with the University’s standard procedures before the published scholarship application deadline.",
+     "reason": null,
+     "subject": "rule:uoft-phd-application",
+     "readings": [
+      {
+       "value": "Applicants must apply for admission to a U of T PhD program in accordance with the University’s standard procedures before the published scholarship application deadline.",
+       "excerpt": "Apply for admission to a U of T PhD program in accordance with the University’s standard procedures before the published scholarship application deadline (current U of T PhD students are not eligible);",
+       "evidence_id": "ev-2",
+       "snapshot_id": "www-sgs-utoronto-ca-awards-taiwan-u-of-t-scholarship-811129a2"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Current U of T PhD students are not eligible.",
+     "reason": null,
+     "subject": "rule:current-uoft-phd-students-excluded",
+     "readings": [
+      {
+       "value": "Current U of T PhD students are not eligible.",
+       "excerpt": "Apply for admission to a U of T PhD program in accordance with the University’s standard procedures before the published scholarship application deadline (current U of T PhD students are not eligible);",
+       "evidence_id": "ev-2",
+       "snapshot_id": "www-sgs-utoronto-ca-awards-taiwan-u-of-t-scholarship-811129a2"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Applicants must receive an offer of admission to a U of T PhD program commencing fall 2026.",
+     "reason": null,
+     "subject": "rule:admission-offer-fall-2026",
+     "readings": [
+      {
+       "value": "Applicants must receive an offer of admission to a U of T PhD program commencing fall 2026.",
+       "excerpt": "Receive an offer of admission to a U of T PhD program commencing fall 2026",
+       "evidence_id": "ev-4",
+       "snapshot_id": "www-sgs-utoronto-ca-awards-taiwan-u-of-t-scholarship-811129a2"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Recipients must maintain enrollment throughout the period of scholarship support.",
+     "reason": null,
+     "subject": "rule:maintain-enrolment",
+     "readings": [
+      {
+       "value": "Recipients must maintain enrollment throughout the period of scholarship support.",
+       "excerpt": "Maintain enrollment and good academic standing throughout the period of scholarship support.",
+       "evidence_id": "ev-9",
+       "snapshot_id": "www-sgs-utoronto-ca-awards-taiwan-u-of-t-scholarship-811129a2"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Recipients must maintain good academic standing throughout the period of scholarship support.",
+     "reason": null,
+     "subject": "rule:good-academic-standing",
+     "readings": [
+      {
+       "value": "Recipients must maintain good academic standing throughout the period of scholarship support.",
+       "excerpt": "Maintain enrollment and good academic standing throughout the period of scholarship support.",
+       "evidence_id": "ev-9",
+       "snapshot_id": "www-sgs-utoronto-ca-awards-taiwan-u-of-t-scholarship-811129a2"
+      }
+     ]
+    }
+   ]
+  },
+  "checks": [
+   {
+    "fact": "record.summary",
+    "claim": "summary for record",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "The Taiwan-U of T Scholarship is a co-funded program in which MOE and U of T share (1:1) the costs of tuition, fees, and stipends (normal funding commitment) for eligible Taiwanese students admitted to a PhD program at U of T. The program is expected to support up to five (5) doctoral students per year for the initial five-year term (2026-27 to 2030-31), with funding for a maximum of four (4) years per student.\nValue & Duration\nThe Taiwan-U of T Scholarship covers the full cost of tuition and mandatory fees (including UHIP) as well as an annual stipend equal to that normally offered by the program. The scholarship is valued at no less than $40,000 per year CAD and is available for up to four years.\nEligibility\nIn order to qualify for the Taiwan-U of T Scholarship, applicants must:\nBe citizens of the Republic of China (Taiwan) and normally reside in Taiwan, Penghu, Kinmen, or Matsu;\nSubmit an application to MOE before the deadline stated in the MOE scholarship announcement in the fall;\nApply for admission to a U of T PhD program in accordance with the University’s standard procedures before the published scholarship application deadline (current U of T PhD students are not eligible);\nReceive an offer of admission to a U of T PhD program commencing fall 2026",
+    "applies_to": {
+     "note": "The scholarship is co-funded 1:1 by Taiwan's MOE and U of T for eligible Taiwanese PhD students; it is expected to support up to five doctoral students per year for the initial five-year term 2026-27 to 2030-31, with funding for a maximum of four years per student. It covers full tuition and mandatory fees, including UHIP, plus an annual stipend equal to the program's normal stipend; the scholarsh",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Taiwan–U of T Scholarship",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-1",
+    "snapshot_id": "www-sgs-utoronto-ca-awards-taiwan-u-of-t-scholarship-811129a2"
+   },
+   {
+    "fact": "programme:doctoral-phd-uoft.programme",
+    "claim": "programme for programme:doctoral-phd-uoft",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Apply for admission to a U of T PhD program in accordance with the University’s standard procedures before the published scholarship application deadline (current U of T PhD students are not eligible);",
+    "applies_to": {
+     "note": "The award applies to admission to a U of T PhD program; the surrounding page identifies the level as doctoral and the institution as the University of Toronto in Canada.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Taiwan–U of T Scholarship",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-2",
+    "snapshot_id": "www-sgs-utoronto-ca-awards-taiwan-u-of-t-scholarship-811129a2"
+   },
+   {
+    "fact": "component:full-tuition-and-mandatory-fees.description",
+    "claim": "description for component:full-tuition-and-mandatory-fees",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "The Taiwan-U of T Scholarship covers the full cost of tuition and mandatory fees (including UHIP) as well as an annual stipend equal to that normally offered by the program. The scholarship is valued at no less than $40,000 per year CAD and is available for up to four years.",
+    "applies_to": {
+     "note": "The scholarship covers the full cost of tuition and mandatory fees, including UHIP, and the scholarship as a whole is valued at no less than $40,000 per year CAD.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Taiwan–U of T Scholarship",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-3",
+    "snapshot_id": "www-sgs-utoronto-ca-awards-taiwan-u-of-t-scholarship-811129a2"
+   },
+   {
+    "fact": "component:full-tuition-and-mandatory-fees.conditions",
+    "claim": "conditions for component:full-tuition-and-mandatory-fees",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "The Taiwan-U of T Scholarship covers the full cost of tuition and mandatory fees (including UHIP) as well as an annual stipend equal to that normally offered by the program. The scholarship is valued at no less than $40,000 per year CAD and is available for up to four years.",
+    "applies_to": {
+     "note": "The scholarship is available for up to four years.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Taiwan–U of T Scholarship",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-3",
+    "snapshot_id": "www-sgs-utoronto-ca-awards-taiwan-u-of-t-scholarship-811129a2"
+   },
+   {
+    "fact": "component:full-tuition-and-mandatory-fees.coverage",
+    "claim": "coverage for component:full-tuition-and-mandatory-fees",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "The Taiwan-U of T Scholarship covers the full cost of tuition and mandatory fees (including UHIP) as well as an annual stipend equal to that normally offered by the program. The scholarship is valued at no less than $40,000 per year CAD and is available for up to four years.",
+    "applies_to": {
+     "note": "The scholarship covers the full cost of tuition and mandatory fees, including UHIP.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Taiwan–U of T Scholarship",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-3",
+    "snapshot_id": "www-sgs-utoronto-ca-awards-taiwan-u-of-t-scholarship-811129a2"
+   },
+   {
+    "fact": "component:full-tuition-and-mandatory-fees.currency",
+    "claim": "currency for component:full-tuition-and-mandatory-fees",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "The Taiwan-U of T Scholarship covers the full cost of tuition and mandatory fees (including UHIP) as well as an annual stipend equal to that normally offered by the program. The scholarship is valued at no less than $40,000 per year CAD and is available for up to four years.",
+    "applies_to": {
+     "note": "The scholarship valuation is expressed in CAD: no less than $40,000 per year CAD.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Taiwan–U of T Scholarship",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-3",
+    "snapshot_id": "www-sgs-utoronto-ca-awards-taiwan-u-of-t-scholarship-811129a2"
+   },
+   {
+    "fact": "component:full-tuition-and-mandatory-fees.funding_relationship",
+    "claim": "funding relationship for component:full-tuition-and-mandatory-fees",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "The Taiwan-U of T Scholarship covers the full cost of tuition and mandatory fees (including UHIP) as well as an annual stipend equal to that normally offered by the program. The scholarship is valued at no less than $40,000 per year CAD and is available for up to four years.",
+    "applies_to": {
+     "note": "The scholarship covers the full cost of tuition and mandatory fees, including UHIP, so the tuition cost is offset or paid rather than repaid.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Taiwan–U of T Scholarship",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-3",
+    "snapshot_id": "www-sgs-utoronto-ca-awards-taiwan-u-of-t-scholarship-811129a2"
+   },
+   {
+    "fact": "component:annual-stipend.description",
+    "claim": "description for component:annual-stipend",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "The Taiwan-U of T Scholarship covers the full cost of tuition and mandatory fees (including UHIP) as well as an annual stipend equal to that normally offered by the program. The scholarship is valued at no less than $40,000 per year CAD and is available for up to four years.",
+    "applies_to": {
+     "note": "The scholarship provides an annual stipend equal to that normally offered by the program, and the scholarship as a whole is valued at no less than $40,000 per year CAD.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Taiwan–U of T Scholarship",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-3",
+    "snapshot_id": "www-sgs-utoronto-ca-awards-taiwan-u-of-t-scholarship-811129a2"
+   },
+   {
+    "fact": "component:annual-stipend.conditions",
+    "claim": "conditions for component:annual-stipend",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "The Taiwan-U of T Scholarship covers the full cost of tuition and mandatory fees (including UHIP) as well as an annual stipend equal to that normally offered by the program. The scholarship is valued at no less than $40,000 per year CAD and is available for up to four years.",
+    "applies_to": {
+     "note": "The scholarship is available for up to four years.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Taiwan–U of T Scholarship",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-3",
+    "snapshot_id": "www-sgs-utoronto-ca-awards-taiwan-u-of-t-scholarship-811129a2"
+   },
+   {
+    "fact": "component:annual-stipend.period",
+    "claim": "period for component:annual-stipend",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "The Taiwan-U of T Scholarship covers the full cost of tuition and mandatory fees (including UHIP) as well as an annual stipend equal to that normally offered by the program. The scholarship is valued at no less than $40,000 per year CAD and is available for up to four years.",
+    "applies_to": {
+     "note": "The stipend is annual, and the scholarship valuation is stated per year.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Taiwan–U of T Scholarship",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-3",
+    "snapshot_id": "www-sgs-utoronto-ca-awards-taiwan-u-of-t-scholarship-811129a2"
+   },
+   {
+    "fact": "component:annual-stipend.coverage",
+    "claim": "coverage for component:annual-stipend",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "The Taiwan-U of T Scholarship covers the full cost of tuition and mandatory fees (including UHIP) as well as an annual stipend equal to that normally offered by the program. The scholarship is valued at no less than $40,000 per year CAD and is available for up to four years.",
+    "applies_to": {
+     "note": "The scholarship includes an annual stipend equal to that normally offered by the program, which is living support.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Taiwan–U of T Scholarship",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-3",
+    "snapshot_id": "www-sgs-utoronto-ca-awards-taiwan-u-of-t-scholarship-811129a2"
+   },
+   {
+    "fact": "component:annual-stipend.currency",
+    "claim": "currency for component:annual-stipend",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "The Taiwan-U of T Scholarship covers the full cost of tuition and mandatory fees (including UHIP) as well as an annual stipend equal to that normally offered by the program. The scholarship is valued at no less than $40,000 per year CAD and is available for up to four years.",
+    "applies_to": {
+     "note": "The scholarship valuation is expressed as CAD per year.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Taiwan–U of T Scholarship",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-3",
+    "snapshot_id": "www-sgs-utoronto-ca-awards-taiwan-u-of-t-scholarship-811129a2"
+   },
+   {
+    "fact": "component:annual-stipend.funding_relationship",
+    "claim": "funding relationship for component:annual-stipend",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "The Taiwan-U of T Scholarship covers the full cost of tuition and mandatory fees (including UHIP) as well as an annual stipend equal to that normally offered by the program. The scholarship is valued at no less than $40,000 per year CAD and is available for up to four years.",
+    "applies_to": {
+     "note": "The scholarship provides an annual stipend equal to the program's normal stipend; it is non-repaid award funding.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Taiwan–U of T Scholarship",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-3",
+    "snapshot_id": "www-sgs-utoronto-ca-awards-taiwan-u-of-t-scholarship-811129a2"
+   },
+   {
+    "fact": "round:fall-2026-entry.label",
+    "claim": "label for round:fall-2026-entry",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Receive an offer of admission to a U of T PhD program commencing fall 2026",
+    "applies_to": {
+     "note": "The admission offer must be for a U of T PhD program commencing in fall 2026.",
+     "rounds": [
+      "fall-2026-entry"
+     ],
+     "rate_year": null,
+     "scholarship": "Taiwan–U of T Scholarship",
+     "degree_level": null,
+     "application_route": "Submit an application to MOE",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-4",
+    "snapshot_id": "www-sgs-utoronto-ca-awards-taiwan-u-of-t-scholarship-811129a2"
+   },
+   {
+    "fact": "round:fall-2026-entry.intake",
+    "claim": "intake for round:fall-2026-entry",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Receive an offer of admission to a U of T PhD program commencing fall 2026",
+    "applies_to": {
+     "note": "The relevant intake is fall 2026.",
+     "rounds": [
+      "fall-2026-entry"
+     ],
+     "rate_year": null,
+     "scholarship": "Taiwan–U of T Scholarship",
+     "degree_level": null,
+     "application_route": "Submit an application to MOE",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-4",
+    "snapshot_id": "www-sgs-utoronto-ca-awards-taiwan-u-of-t-scholarship-811129a2"
+   },
+   {
+    "fact": "round:fall-2026-entry.application_route",
+    "claim": "application route for round:fall-2026-entry",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Submit an application to MOE before the deadline stated in the MOE scholarship announcement in the fall;",
+    "applies_to": {
+     "note": "Applicants must submit an application to MOE.",
+     "rounds": [
+      "fall-2026-entry"
+     ],
+     "rate_year": null,
+     "scholarship": "Taiwan–U of T Scholarship",
+     "degree_level": null,
+     "application_route": "Submit an application to MOE",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-5",
+    "snapshot_id": "www-sgs-utoronto-ca-awards-taiwan-u-of-t-scholarship-811129a2"
+   },
+   {
+    "fact": "round:fall-2026-entry.deadline",
+    "claim": "deadline for round:fall-2026-entry",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Submit an application to MOE before the deadline stated in the MOE scholarship announcement in the fall;",
+    "applies_to": {
+     "note": "The MOE application must be submitted before the deadline stated in the MOE scholarship announcement in the fall.",
+     "rounds": [
+      "fall-2026-entry"
+     ],
+     "rate_year": null,
+     "scholarship": "Taiwan–U of T Scholarship",
+     "degree_level": null,
+     "application_route": "Submit an application to MOE",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-5",
+    "snapshot_id": "www-sgs-utoronto-ca-awards-taiwan-u-of-t-scholarship-811129a2"
+   },
+   {
+    "fact": "round:fall-2026-entry.stage",
+    "claim": "stage for round:fall-2026-entry",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Submit an application to MOE before the deadline stated in the MOE scholarship announcement in the fall;",
+    "applies_to": {
+     "note": "The MOE application step is an application for the scholarship itself.",
+     "rounds": [
+      "fall-2026-entry"
+     ],
+     "rate_year": null,
+     "scholarship": "Taiwan–U of T Scholarship",
+     "degree_level": null,
+     "application_route": "Submit an application to MOE",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-5",
+    "snapshot_id": "www-sgs-utoronto-ca-awards-taiwan-u-of-t-scholarship-811129a2"
+   },
+   {
+    "fact": "rule:doctoral-level.eligibility_restriction",
+    "claim": "eligibility restriction for rule:doctoral-level",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Level of Study: Doctoral",
+    "applies_to": {
+     "note": "The award's level of study is doctoral.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Taiwan–U of T Scholarship",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-6",
+    "snapshot_id": "www-sgs-utoronto-ca-awards-taiwan-u-of-t-scholarship-811129a2"
+   },
+   {
+    "fact": "rule:international-legal-status.eligibility_restriction",
+    "claim": "eligibility restriction for rule:international-legal-status",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Required Legal Status: International",
+    "applies_to": {
+     "note": "The required legal status is international.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Taiwan–U of T Scholarship",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-7",
+    "snapshot_id": "www-sgs-utoronto-ca-awards-taiwan-u-of-t-scholarship-811129a2"
+   },
+   {
+    "fact": "rule:taiwanese-citizenship.eligibility_restriction",
+    "claim": "eligibility restriction for rule:taiwanese-citizenship",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Be citizens of the Republic of China (Taiwan) and normally reside in Taiwan, Penghu, Kinmen, or Matsu;",
+    "applies_to": {
+     "note": "Applicants must be citizens of the Republic of China (Taiwan).",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Taiwan–U of T Scholarship",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-8",
+    "snapshot_id": "www-sgs-utoronto-ca-awards-taiwan-u-of-t-scholarship-811129a2"
+   },
+   {
+    "fact": "rule:taiwan-residence.eligibility_restriction",
+    "claim": "eligibility restriction for rule:taiwan-residence",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Be citizens of the Republic of China (Taiwan) and normally reside in Taiwan, Penghu, Kinmen, or Matsu;",
+    "applies_to": {
+     "note": "Applicants must normally reside in Taiwan, Penghu, Kinmen, or Matsu.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Taiwan–U of T Scholarship",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-8",
+    "snapshot_id": "www-sgs-utoronto-ca-awards-taiwan-u-of-t-scholarship-811129a2"
+   },
+   {
+    "fact": "rule:moe-application.eligibility_restriction",
+    "claim": "eligibility restriction for rule:moe-application",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Submit an application to MOE before the deadline stated in the MOE scholarship announcement in the fall;",
+    "applies_to": {
+     "note": "Applicants must submit an application to MOE before the deadline stated in the MOE scholarship announcement in the fall.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Taiwan–U of T Scholarship",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-5",
+    "snapshot_id": "www-sgs-utoronto-ca-awards-taiwan-u-of-t-scholarship-811129a2"
+   },
+   {
+    "fact": "rule:uoft-phd-application.eligibility_restriction",
+    "claim": "eligibility restriction for rule:uoft-phd-application",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Apply for admission to a U of T PhD program in accordance with the University’s standard procedures before the published scholarship application deadline (current U of T PhD students are not eligible);",
+    "applies_to": {
+     "note": "Applicants must apply for admission to a U of T PhD program under the University's standard procedures before the published scholarship application deadline.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Taiwan–U of T Scholarship",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-2",
+    "snapshot_id": "www-sgs-utoronto-ca-awards-taiwan-u-of-t-scholarship-811129a2"
+   },
+   {
+    "fact": "rule:current-uoft-phd-students-excluded.eligibility_restriction",
+    "claim": "eligibility restriction for rule:current-uoft-phd-students-excluded",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Apply for admission to a U of T PhD program in accordance with the University’s standard procedures before the published scholarship application deadline (current U of T PhD students are not eligible);",
+    "applies_to": {
+     "note": "Current U of T PhD students are not eligible.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Taiwan–U of T Scholarship",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-2",
+    "snapshot_id": "www-sgs-utoronto-ca-awards-taiwan-u-of-t-scholarship-811129a2"
+   },
+   {
+    "fact": "rule:admission-offer-fall-2026.eligibility_restriction",
+    "claim": "eligibility restriction for rule:admission-offer-fall-2026",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Receive an offer of admission to a U of T PhD program commencing fall 2026",
+    "applies_to": {
+     "note": "Applicants must receive an offer of admission to a U of T PhD program commencing fall 2026.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Taiwan–U of T Scholarship",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-4",
+    "snapshot_id": "www-sgs-utoronto-ca-awards-taiwan-u-of-t-scholarship-811129a2"
+   },
+   {
+    "fact": "rule:maintain-enrolment.eligibility_restriction",
+    "claim": "eligibility restriction for rule:maintain-enrolment",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Maintain enrollment and good academic standing throughout the period of scholarship support.",
+    "applies_to": {
+     "note": "Recipients must maintain enrollment throughout the period of scholarship support.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Taiwan–U of T Scholarship",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-9",
+    "snapshot_id": "www-sgs-utoronto-ca-awards-taiwan-u-of-t-scholarship-811129a2"
+   },
+   {
+    "fact": "rule:good-academic-standing.eligibility_restriction",
+    "claim": "eligibility restriction for rule:good-academic-standing",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Maintain enrollment and good academic standing throughout the period of scholarship support.",
+    "applies_to": {
+     "note": "Recipients must maintain good academic standing throughout the period of scholarship support.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Taiwan–U of T Scholarship",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-9",
+    "snapshot_id": "www-sgs-utoronto-ca-awards-taiwan-u-of-t-scholarship-811129a2"
+   }
+  ],
+  "omissions": [
+   {
+    "fact": "component:full-tuition-and-mandatory-fees.period",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:full-tuition-and-mandatory-fees.amount",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:full-tuition-and-mandatory-fees.rate_year",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:annual-stipend.amount",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:annual-stipend.rate_year",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   }
+  ],
+  "checked_at": "2026-12-23T04:51:22.916632Z",
+  "facts_hash": "f6498402b7e6b6949eedfa359b915b4edbc88046bb1762c8d5f878f24d84f5f0",
+  "content_hash": "9a4b536c714a00bace4af2e1c00afe73b4911f3159141977f0ebc0490ccd1bd4",
+  "opportunity_id": "utoronto-taiwan-scholarship",
+  "policy_version": "s01.publication.6",
+  "snapshot_hashes": {
+   "www-sgs-utoronto-ca-awards-taiwan-u-of-t-scholarship-811129a2": "53ac16ea52e3c68548113d7a6d374795391ff3ff2b2496cdefc7ab35bebe7cfc"
+  }
+ },
+ "snapshots": [
+  {
+   "id": "www-sgs-utoronto-ca-awards-taiwan-u-of-t-scholarship-811129a2",
+   "url": "https://www.sgs.utoronto.ca/awards/taiwan-u-of-t-scholarship/",
+   "body": "Taiwan-U of T Scholarship\nAward Overview\nAward Category: Admission Awards, Doctoral Awards, International Awards\nLevel of Study: Doctoral\nRequired Legal Status: International\nPurpose\nThe Ministry of Education (MOE), Taiwan and the University of Toronto (U of T) have entered into an agreement to support Taiwanese students pursuing doctoral education at U of T. This collaboration aims to strengthen academic exchange and promote the development of highly qualified professionals while fostering bilateral cooperation between Taiwan and Canada.\nThe Taiwan-U of T Scholarship is a co-funded program in which MOE and U of T share (1:1) the costs of tuition, fees, and stipends (normal funding commitment) for eligible Taiwanese students admitted to a PhD program at U of T. The program is expected to support up to five (5) doctoral students per year for the initial five-year term (2026-27 to 2030-31), with funding for a maximum of four (4) years per student.\nValue & Duration\nThe Taiwan-U of T Scholarship covers the full cost of tuition and mandatory fees (including UHIP) as well as an annual stipend equal to that normally offered by the program. The scholarship is valued at no less than $40,000 per year CAD and is available for up to four years.\nEligibility\nIn order to qualify for the Taiwan-U of T Scholarship, applicants must:\nBe citizens of the Republic of China (Taiwan) and normally reside in Taiwan, Penghu, Kinmen, or Matsu;\nSubmit an application to MOE before the deadline stated in the MOE scholarship announcement in the fall;\nApply for admission to a U of T PhD program in accordance with the University’s standard procedures before the published scholarship application deadline (current U of T PhD students are not eligible);\nReceive an offer of admission to a U of T PhD program commencing fall 2026\nMaintain enrollment and good academic standing throughout the period of scholarship support.\nApplication Process\nPlease visit the Taiwan MOE website for further instructions on the application process.\nFaculty members interested in admitting students applying to the Taiwan-U of T Scholarship are encouraged to connect with the SGS Awards Office with any questions.\nResults\nSpring of each year\nContacts & Resources\nMinistry of Education, R.O.C. (Taiwan)\nFor online application system inquiries: (02) 2920-5589 ext. 55, pa5@jesda.com.tw\nFor other application inquiries: (02) 7736-6710, viviyang@mail.moe.gov.tw\nApplication webpage: https://www.scholarship.moe.gov.tw/top100\nUniversity of Toronto\nFong Di Caterina\nManager, Graduate Awards, School of Graduate Studies\nPhone: 416-978-2150\nStudent Contact: graduate.awards@utoronto.ca\nU of T Administrator Contact: SGS Help Center",
+   "response_status": 200,
+   "retrieved_at": "2026-12-23T04:38:33Z",
+   "parser_version": "html-text/3"
+  }
+ ]
+}

@@ -49,10 +49,9 @@ then retained and held rather than published.
 policy again on each record and its retained pages, and skips records the database
 already has. It does not refresh a source or invent a check date.
 
-**Not ready yet:** `content/catalogue` is empty, so this command currently stops with an
-error and a new deployment has no records. The first three records were approved under
-`s01.publication.3`, which the current policy (`s01.publication.6`) does not accept.
-Extract them again, then run `export-catalogue` and commit the files.
+`content/catalogue` holds 31 records approved under `s01.publication.6`. Loading them into an empty
+database was tested on 23 December 2026. When the policy version changes, older files are refused:
+recheck the records, then run `export-catalogue` again.
 
 For a native deployment, run `npm ci && npm run build` in `frontend`, install
 `backend` from `pyproject.toml`, set `DATABASE_URL`, `APP_ENV=production`,

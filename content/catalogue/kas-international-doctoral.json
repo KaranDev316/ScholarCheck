@@ -1,0 +1,2848 @@
+{
+ "record": {
+  "id": "kas-international-doctoral",
+  "links": {
+   "portal_url": "https://www.kas.de/en/web/begabtenfoerderung-und-kultur/international-talent-development",
+   "summary_url": "https://www.kas.de/en/web/begabtenfoerderung-und-kultur/international-talent-development",
+   "requirements_url": "https://www.kas.de/en/web/begabtenfoerderung-und-kultur/international-talent-development"
+  },
+  "funder": "Konrad-Adenauer-Stiftung",
+  "rounds": [
+   {
+    "id": "domestic-selection",
+    "label": "In-country application (within Germany)",
+    "route": "submit your application through the KAS Campus Portal and upload all required documents there",
+    "intake": "each year"
+   },
+   {
+    "id": "kas-offices-abroad",
+    "label": "Application via KAS offices abroad",
+    "route": "you may apply through your local KAS office",
+    "intake": null
+   },
+   {
+    "id": "regional-selection-interviews-2027",
+    "label": "2027 regional selection interviews",
+    "route": null,
+    "intake": null
+   }
+  ],
+  "summary": "The International Scholarship Program is primarily aimed at international students and doctoral candidates from non-EU countries pursuing a doctoral program at a German university. For doctoral candidates it provides up to €1,400 per month with a standard funding duration of three years, plus allowances available upon request: a health insurance subsidy up to €120 per month, €276 family allowance, €250 child allowance, research travel grants, and partial tuition reimbursement up to €750 per semester in exceptional cases. Enrollment, re-registration, and exmatriculation fees are not covered. The same program also funds Bachelor's, Master's, and postgraduate study, which fall outside this doctoral record.",
+  "evidence": [
+   {
+    "id": "ev-1",
+    "url": "https://www.kas.de/en/web/begabtenfoerderung-und-kultur/international-talent-development",
+    "passage": "For doctoral candidates, the scholarship provides up to €1,400 per month. Applicants must be fully admitted to a doctoral program at a German university. The standard funding duration for doctoral studies is three years.\nAdditional allowances are available upon request. These include a health insurance subsidy of up to €120 per month, a family allowance of €276 if your spouse resides in Germany for more than three months, and a child allowance of €250 per child with proper documentation. Scholars may also apply for research travel grants abroad (excluding conference visits), as well as a partial reimbursement of university tuition fees—up to €750 per semester in exceptional cases.\nPlease note: We do not cover fees related to enrollment, re-registration, or exmatriculation (e.g., semester ticket, student union fees).\nFrequently Asked Questions\nHow do I know whether I should apply to the International Scholarship Program or the General Student Support Program?\nThe International Scholarship Program is primarily aimed at international students and doctoral candidates from non-EU countries who wish to pursue a Bachelor’s, Master’s, postgraduate, or PhD program at a German university. We also support research stays in Germany that last at least four semesters. You may apply for the General Student Support Program if you meet all of the following criteria:",
+    "retrieved_at": "2026-12-23T04:32:01Z"
+   },
+   {
+    "id": "ev-2",
+    "url": "https://www.kas.de/en/web/begabtenfoerderung-und-kultur/international-talent-development",
+    "passage": "For doctoral candidates, the scholarship provides up to €1,400 per month. Applicants must be fully admitted to a doctoral program at a German university. The standard funding duration for doctoral studies is three years.",
+    "retrieved_at": "2026-12-23T04:32:01Z"
+   },
+   {
+    "id": "ev-3",
+    "url": "https://www.kas.de/en/web/begabtenfoerderung-und-kultur/international-talent-development",
+    "passage": "Additional allowances are available upon request. These include a health insurance subsidy of up to €120 per month, a family allowance of €276 if your spouse resides in Germany for more than three months, and a child allowance of €250 per child with proper documentation. Scholars may also apply for research travel grants abroad (excluding conference visits), as well as a partial reimbursement of university tuition fees—up to €750 per semester in exceptional cases.",
+    "retrieved_at": "2026-12-23T04:32:01Z"
+   },
+   {
+    "id": "ev-4",
+    "url": "https://www.kas.de/en/web/begabtenfoerderung-und-kultur/international-talent-development",
+    "passage": "Additional allowances are available upon request. These include a health insurance subsidy of up to €120 per month, a family allowance of €276 if your spouse resides in Germany for more than three months, and a child allowance of €250 per child with proper documentation. Scholars may also apply for research travel grants abroad (excluding conference visits), as well as a partial reimbursement of university tuition fees—up to €750 per semester in exceptional cases.\nPlease note: We do not cover fees related to enrollment, re-registration, or exmatriculation (e.g., semester ticket, student union fees).",
+    "retrieved_at": "2026-12-23T04:32:01Z"
+   },
+   {
+    "id": "ev-5",
+    "url": "https://www.kas.de/en/web/begabtenfoerderung-und-kultur/international-talent-development",
+    "passage": "In-country application (within Germany): If you already live in Germany, you may apply via the domestic selection process. Deadline: July 15 each year at 12:00 noon (CET).",
+    "retrieved_at": "2026-12-23T04:32:01Z"
+   },
+   {
+    "id": "ev-6",
+    "url": "https://www.kas.de/en/web/begabtenfoerderung-und-kultur/international-talent-development",
+    "passage": "If you are applying through our domestic selection procedure and not via one of our international offices, please submit your application through the KAS Campus Portal and upload all required documents there. Further information on the required documents is provided in the linked documents below, which are available in German.",
+    "retrieved_at": "2026-12-23T04:32:01Z"
+   },
+   {
+    "id": "ev-7",
+    "url": "https://www.kas.de/en/web/begabtenfoerderung-und-kultur/international-talent-development",
+    "passage": "The application deadline for the domestic selection procedure is July 15 at 12:00 noon (CET) each year.",
+    "retrieved_at": "2026-12-23T04:32:01Z"
+   },
+   {
+    "id": "ev-8",
+    "url": "https://www.kas.de/en/web/begabtenfoerderung-und-kultur/international-talent-development",
+    "passage": "Application via KAS offices abroad: If you are living in your home country or region, you may apply through your local KAS office.",
+    "retrieved_at": "2026-12-23T04:32:01Z"
+   },
+   {
+    "id": "ev-9",
+    "url": "https://www.kas.de/en/web/begabtenfoerderung-und-kultur/international-talent-development",
+    "passage": "The 2027 regional selection interviews will be held in cooperation with the KAS Country Office Korea and the KAS Country Office Türkiye. Further information will follow shortly.",
+    "retrieved_at": "2026-12-23T04:32:01Z"
+   },
+   {
+    "id": "ev-10",
+    "url": "https://www.kas.de/en/web/begabtenfoerderung-und-kultur/international-talent-development",
+    "passage": "German language proficiency: Minimum B2 level, demonstrated for example by a Goethe-Institut certificate.",
+    "retrieved_at": "2026-12-23T04:32:01Z"
+   },
+   {
+    "id": "ev-11",
+    "url": "https://www.kas.de/en/web/begabtenfoerderung-und-kultur/international-talent-development",
+    "passage": "Do I need to speak German, or are English skills enough?\nSince our non-monetary support (seminars, mentoring, etc.) is conducted in German, we expect applicants to have strong German language skills. Even if your degree program is in English, you should reach B2 level (Common European Framework) by the start of your studies. Most of our scholars pass the DSH exam before enrollment or present a high-level TestDaF score.",
+    "retrieved_at": "2026-12-23T04:32:01Z"
+   },
+   {
+    "id": "ev-12",
+    "url": "https://www.kas.de/en/web/begabtenfoerderung-und-kultur/international-talent-development",
+    "passage": "The International Scholarship Program is primarily aimed at international students and doctoral candidates from non-EU countries who wish to pursue a Bachelor’s, Master’s, postgraduate, or PhD program at a German university. We also support research stays in Germany that last at least four semesters. You may apply for the General Student Support Program if you meet all of the following criteria:",
+    "retrieved_at": "2026-12-23T04:32:01Z"
+   },
+   {
+    "id": "ev-13",
+    "url": "https://www.kas.de/en/web/begabtenfoerderung-und-kultur/international-talent-development",
+    "passage": "No. Our scholarships are exclusively for international students and doctoral candidates. German applicants should refer to our Student or Doctoral Support Departments.",
+    "retrieved_at": "2026-12-23T04:32:01Z"
+   },
+   {
+    "id": "ev-14",
+    "url": "https://www.kas.de/en/web/begabtenfoerderung-und-kultur/international-talent-development",
+    "passage": "Applicants should demonstrate above-average academic performance and possess good German language skills. We also look for individuals who show a strong commitment to democracy and human rights, a genuine interest in political and societal issues, and a well-rounded general education. Volunteer experience in the applicant’s home country is highly encouraged.",
+    "retrieved_at": "2026-12-23T04:32:01Z"
+   },
+   {
+    "id": "ev-15",
+    "url": "https://www.kas.de/en/web/begabtenfoerderung-und-kultur/international-talent-development",
+    "passage": "We are looking for young, driven individuals who demonstrate both academic excellence and social responsibility. You should be actively engaged in your community and committed to democratic values. We especially welcome applicants who:",
+    "retrieved_at": "2026-12-23T04:32:01Z"
+   },
+   {
+    "id": "ev-16",
+    "url": "https://www.kas.de/en/web/begabtenfoerderung-und-kultur/international-talent-development",
+    "passage": "Have strong academic performance\nYou’ve completed your secondary school and university studies with good to excellent grades and show curiosity beyond your own field.",
+    "retrieved_at": "2026-12-23T04:32:01Z"
+   },
+   {
+    "id": "ev-17",
+    "url": "https://www.kas.de/en/web/begabtenfoerderung-und-kultur/international-talent-development",
+    "passage": "Identify with our values\nYou are inspired by the values and ideas of the Konrad Adenauer Foundation. You can reflect critically on social and political topics, and you respect differing perspectives.",
+    "retrieved_at": "2026-12-23T04:32:01Z"
+   },
+   {
+    "id": "ev-18",
+    "url": "https://www.kas.de/en/web/begabtenfoerderung-und-kultur/international-talent-development",
+    "passage": "Volunteer regularly\nYou’re actively involved in your community – whether in politics, social work, church, or culture – and believe in the importance of democracy and human rights.",
+    "retrieved_at": "2026-12-23T04:32:01Z"
+   },
+   {
+    "id": "ev-19",
+    "url": "https://www.kas.de/en/web/begabtenfoerderung-und-kultur/international-talent-development",
+    "passage": "Take initiative\nYou want to contribute to our non-financial support program and play an active role in your local university group. After your studies, you aim to promote lasting ties between your home country and Germany.",
+    "retrieved_at": "2026-12-23T04:32:01Z"
+   },
+   {
+    "id": "ev-20",
+    "url": "https://www.kas.de/en/web/begabtenfoerderung-und-kultur/international-talent-development",
+    "passage": "Show potential and motivation\nYou’re open-minded, goal-oriented, and committed to your academic and personal development.",
+    "retrieved_at": "2026-12-23T04:32:01Z"
+   },
+   {
+    "id": "ev-21",
+    "url": "https://www.kas.de/en/web/begabtenfoerderung-und-kultur/international-talent-development",
+    "passage": "No, there are no general restrictions regarding subjects. Exceptions: We do not fund programs in human medicine, dentistry (leading to a state examination), or medical specialization programs. Programs that last only three semesters (e.g., some LL.M. degrees) are generally not eligible due to our minimum funding period.",
+    "retrieved_at": "2026-12-23T04:32:01Z"
+   },
+   {
+    "id": "ev-22",
+    "url": "https://www.kas.de/en/web/begabtenfoerderung-und-kultur/international-talent-development",
+    "passage": "I currently receive a scholarship that is about to end. Can I apply to KAS now?\nNo. We do not provide follow-up (bridge) funding for existing scholarships. However, if your previous scholarship was for your undergraduate degree, and you're now applying for support for a Master’s, postgraduate, or doctoral program, you are eligible to apply.",
+    "retrieved_at": "2026-12-23T04:32:01Z"
+   },
+   {
+    "id": "ev-23",
+    "url": "https://www.kas.de/en/web/begabtenfoerderung-und-kultur/international-talent-development",
+    "passage": "I’ve already completed a PhD. Can I apply for another research project?\nNo. We do not offer PostDoc scholarships.",
+    "retrieved_at": "2026-12-23T04:32:01Z"
+   },
+   {
+    "id": "ev-24",
+    "url": "https://www.kas.de/en/web/begabtenfoerderung-und-kultur/international-talent-development",
+    "passage": "Research stays abroad are permitted during the funding period. However, they must be well-justified, may not exceed 25% of the total funding duration, and must be supported by a separate recommendation from your academic supervisor.",
+    "retrieved_at": "2026-12-23T04:32:01Z"
+   },
+   {
+    "id": "ev-25",
+    "url": "https://www.kas.de/en/web/begabtenfoerderung-und-kultur/international-talent-development",
+    "passage": "Can I submit my dissertation proposal in English?\nPreferably, you should submit your dissertation proposal in German. However, if your PhD will be written in English, you may submit the proposal in English as an exception.",
+    "retrieved_at": "2026-12-23T04:32:01Z"
+   }
+  ],
+  "programmes": [
+   {
+    "id": "doctoral-study-german-university",
+    "name": "Doctoral study at a German university",
+    "country": "DE",
+    "institution": null,
+    "degree_level": "doctoral",
+    "duration_years": null,
+    "research_component": null
+   }
+  ],
+  "scheme_name": "KAS Scholarship for international doctoral candidates",
+  "destinations": [
+   "DE"
+  ],
+  "eligibility_rules": [
+   {
+    "id": "german-b2-mandatory",
+    "kind": "other",
+    "blocking": true,
+    "requirement": "Minimum German language proficiency of B2, demonstrated for example by a Goethe-Institut certificate.",
+    "evidence_refs": [
+     "ev-10"
+    ]
+   },
+   {
+    "id": "german-b2-by-start",
+    "kind": "other",
+    "blocking": false,
+    "requirement": "Even if the degree program is in English, applicants should reach B2 level by the start of their studies.",
+    "evidence_refs": [
+     "ev-11"
+    ]
+   },
+   {
+    "id": "doctoral-admission",
+    "kind": "enrolment_status",
+    "blocking": true,
+    "requirement": "Applicants must be fully admitted to a doctoral program at a German university.",
+    "evidence_refs": [
+     "ev-2"
+    ]
+   },
+   {
+    "id": "non-eu-target",
+    "kind": "nationality",
+    "blocking": false,
+    "requirement": "The International Scholarship Program is primarily aimed at international students and doctoral candidates from non-EU countries.",
+    "evidence_refs": [
+     "ev-12"
+    ]
+   },
+   {
+    "id": "german-applicants-excluded",
+    "kind": "nationality",
+    "blocking": true,
+    "requirement": "The scholarships are exclusively for international students and doctoral candidates; German applicants should refer to the Student or Doctoral Support Departments.",
+    "evidence_refs": [
+     "ev-13"
+    ]
+   },
+   {
+    "id": "above-average-academic-performance",
+    "kind": "grade",
+    "blocking": false,
+    "requirement": "Applicants should demonstrate above-average academic performance.",
+    "evidence_refs": [
+     "ev-14"
+    ]
+   },
+   {
+    "id": "democratic-and-social-criteria",
+    "kind": "other",
+    "blocking": false,
+    "requirement": "Applicants should show commitment to democracy and human rights, a genuine interest in political and societal issues, and a well-rounded general education; volunteer experience in the home country is highly encouraged.",
+    "evidence_refs": [
+     "ev-14"
+    ]
+   },
+   {
+    "id": "community-and-democratic-values",
+    "kind": "other",
+    "blocking": false,
+    "requirement": "Applicants should be actively engaged in their community and committed to democratic values.",
+    "evidence_refs": [
+     "ev-15"
+    ]
+   },
+   {
+    "id": "academic-performance-preference",
+    "kind": "grade",
+    "blocking": false,
+    "requirement": "The program especially welcomes applicants with strong academic performance, good to excellent grades in secondary school and university studies, and curiosity beyond their own field.",
+    "evidence_refs": [
+     "ev-16"
+    ]
+   },
+   {
+    "id": "kas-values-preference",
+    "kind": "other",
+    "blocking": false,
+    "requirement": "The program especially welcomes applicants who identify with the values of the Konrad Adenauer Foundation, can reflect critically on social and political topics, and respect differing perspectives.",
+    "evidence_refs": [
+     "ev-17"
+    ]
+   },
+   {
+    "id": "volunteer-preference",
+    "kind": "other",
+    "blocking": false,
+    "requirement": "The program especially welcomes applicants who volunteer regularly in their community, whether in politics, social work, church, or culture, and believe in democracy and human rights.",
+    "evidence_refs": [
+     "ev-18"
+    ]
+   },
+   {
+    "id": "initiative-preference",
+    "kind": "other",
+    "blocking": false,
+    "requirement": "The program especially welcomes applicants who want to contribute to the non-financial support program, play an active role in their local university group, and aim after their studies to promote lasting ties between their home country and Germany.",
+    "evidence_refs": [
+     "ev-19"
+    ]
+   },
+   {
+    "id": "potential-and-motivation-preference",
+    "kind": "other",
+    "blocking": false,
+    "requirement": "The program especially welcomes applicants who are open-minded, goal-oriented, and committed to their academic and personal development.",
+    "evidence_refs": [
+     "ev-20"
+    ]
+   },
+   {
+    "id": "medical-fields-excluded",
+    "kind": "other",
+    "blocking": true,
+    "requirement": "The program does not fund human medicine, dentistry (leading to a state examination), or medical specialization programs.",
+    "evidence_refs": [
+     "ev-21"
+    ]
+   },
+   {
+    "id": "three-semester-programs-excluded",
+    "kind": "degree_duration",
+    "blocking": true,
+    "requirement": "Programs that last only three semesters (for example, some LL.M. degrees) are generally not eligible because of the minimum funding period.",
+    "evidence_refs": [
+     "ev-21"
+    ]
+   },
+   {
+    "id": "no-bridge-funding",
+    "kind": "other",
+    "blocking": true,
+    "requirement": "No follow-up (bridge) funding is provided for existing scholarships; an applicant whose previous scholarship was for an undergraduate degree and who is now applying for a doctoral program is eligible.",
+    "evidence_refs": [
+     "ev-22"
+    ]
+   },
+   {
+    "id": "completed-phd-excluded",
+    "kind": "degree_status",
+    "blocking": true,
+    "requirement": "Applicants who have already completed a PhD are not eligible for another research project; no PostDoc scholarships are offered.",
+    "evidence_refs": [
+     "ev-23"
+    ]
+   },
+   {
+    "id": "research-stays-abroad-conditions",
+    "kind": "other",
+    "blocking": false,
+    "requirement": "Research stays abroad during the funding period are permitted only if well-justified, do not exceed 25% of the total funding duration, and are supported by a separate recommendation from the academic supervisor.",
+    "evidence_refs": [
+     "ev-24"
+    ]
+   },
+   {
+    "id": "dissertation-proposal-language",
+    "kind": "other",
+    "blocking": false,
+    "requirement": "The dissertation proposal should preferably be in German, but it may be submitted in English as an exception if the PhD will be written in English.",
+    "evidence_refs": [
+     "ev-25"
+    ]
+   }
+  ],
+  "last_retrieved_at": "2026-12-23T04:32:01Z",
+  "funding_components": [
+   {
+    "id": "doctoral-monthly-scholarship",
+    "kind": "living_support",
+    "amount": null,
+    "period": "per month",
+    "status": "specified",
+    "currency": null,
+    "conditions": [
+     "Applicants must be fully admitted to a doctoral program at a German university.",
+     "The standard funding duration for doctoral studies is three years."
+    ],
+    "description": "Scholarship funding for doctoral candidates of up to €1,400 per month.",
+    "relationship": "grant",
+    "evidence_refs": [
+     "ev-2"
+    ]
+   },
+   {
+    "id": "health-insurance-subsidy",
+    "kind": "insurance",
+    "amount": null,
+    "period": "per month",
+    "status": "specified",
+    "currency": null,
+    "conditions": [
+     "Available upon request."
+    ],
+    "description": "Health insurance subsidy of up to €120 per month.",
+    "relationship": "grant",
+    "evidence_refs": [
+     "ev-3"
+    ]
+   },
+   {
+    "id": "family-allowance",
+    "kind": "living_support",
+    "amount": "276",
+    "period": null,
+    "status": "specified",
+    "currency": "EUR",
+    "conditions": [
+     "Available upon request.",
+     "Spouse resides in Germany for more than three months."
+    ],
+    "description": "Family allowance of €276 if the spouse resides in Germany for more than three months.",
+    "relationship": "grant",
+    "evidence_refs": [
+     "ev-3"
+    ]
+   },
+   {
+    "id": "child-allowance",
+    "kind": "living_support",
+    "amount": "250",
+    "period": null,
+    "status": "specified",
+    "currency": "EUR",
+    "conditions": [
+     "Available upon request.",
+     "Payment requires proper documentation."
+    ],
+    "description": "Child allowance of €250 per child with proper documentation.",
+    "relationship": "grant",
+    "evidence_refs": [
+     "ev-3"
+    ]
+   },
+   {
+    "id": "research-travel-grants",
+    "kind": "travel",
+    "amount": null,
+    "period": null,
+    "status": "unspecified",
+    "currency": null,
+    "conditions": [
+     "Available upon request.",
+     "Conference visits are excluded."
+    ],
+    "description": "Research travel grants abroad, excluding conference visits.",
+    "relationship": "grant",
+    "evidence_refs": [
+     "ev-3"
+    ]
+   },
+   {
+    "id": "partial-tuition-reimbursement",
+    "kind": "tuition",
+    "amount": null,
+    "period": "per semester",
+    "status": "partial",
+    "currency": null,
+    "conditions": [
+     "Available upon request.",
+     "Awarded in exceptional cases.",
+     "Does not cover fees related to enrollment, re-registration, or exmatriculation (e.g., semester ticket, student union fees)."
+    ],
+    "description": "Partial reimbursement of university tuition fees of up to €750 per semester in exceptional cases.",
+    "relationship": "tuition_reduction",
+    "evidence_refs": [
+     "ev-3",
+     "ev-4"
+    ]
+   }
+  ]
+ },
+ "report": {
+  "facts": {
+   "facts": [
+    {
+     "kind": "summary",
+     "state": "stated",
+     "value": "The International Scholarship Program is primarily aimed at international students and doctoral candidates from non-EU countries pursuing a doctoral program at a German university. For doctoral candidates it provides up to €1,400 per month with a standard funding duration of three years, plus allowances available upon request: a health insurance subsidy up to €120 per month, €276 family allowance, €250 child allowance, research travel grants, and partial tuition reimbursement up to €750 per semester in exceptional cases. Enrollment, re-registration, and exmatriculation fees are not covered. The same program also funds Bachelor's, Master's, and postgraduate study, which fall outside this doctoral record.",
+     "reason": null,
+     "subject": "record",
+     "readings": [
+      {
+       "value": "The International Scholarship Program is primarily aimed at international students and doctoral candidates from non-EU countries pursuing a doctoral program at a German university. For doctoral candidates it provides up to €1,400 per month with a standard funding duration of three years, plus allowances available upon request: a health insurance subsidy up to €120 per month, €276 family allowance, €250 child allowance, research travel grants, and partial tuition reimbursement up to €750 per semester in exceptional cases. Enrollment, re-registration, and exmatriculation fees are not covered. The same program also funds Bachelor's, Master's, and postgraduate study, which fall outside this doctoral record.",
+       "excerpt": "For doctoral candidates, the scholarship provides up to €1,400 per month. Applicants must be fully admitted to a doctoral program at a German university. The standard funding duration for doctoral studies is three years.\nAdditional allowances are available upon request. These include a health insurance subsidy of up to €120 per month, a family allowance of €276 if your spouse resides in Germany for more than three months, and a child allowance of €250 per child with proper documentation. Scholars may also apply for research travel grants abroad (excluding conference visits), as well as a partial reimbursement of university tuition fees—up to €750 per semester in exceptional cases.\nPlease note: We do not cover fees related to enrollment, re-registration, or exmatriculation (e.g., semester ticket, student union fees).\nFrequently Asked Questions\nHow do I know whether I should apply to the International Scholarship Program or the General Student Support Program?\nThe International Scholarship Program is primarily aimed at international students and doctoral candidates from non-EU countries who wish to pursue a Bachelor’s, Master’s, postgraduate, or PhD program at a German university. We also support research stays in Germany that last at least four semesters. You may apply for the General Student Support Program if you meet all of the following criteria:",
+       "evidence_id": "ev-1",
+       "snapshot_id": "www-kas-de-international-talent-development-3d816c2a"
+      }
+     ]
+    },
+    {
+     "kind": "programme",
+     "state": "stated",
+     "value": "{\"name\":\"Doctoral study at a German university\",\"degree_level\":\"doctoral\",\"institution\":null,\"country\":\"DE\",\"duration_years\":null,\"research_component\":null}",
+     "reason": null,
+     "subject": "programme:doctoral-study-german-university",
+     "readings": [
+      {
+       "value": "{\"name\":\"Doctoral study at a German university\",\"degree_level\":\"doctoral\",\"institution\":null,\"country\":\"DE\",\"duration_years\":null,\"research_component\":null}",
+       "excerpt": "For doctoral candidates, the scholarship provides up to €1,400 per month. Applicants must be fully admitted to a doctoral program at a German university. The standard funding duration for doctoral studies is three years.",
+       "evidence_id": "ev-2",
+       "snapshot_id": "www-kas-de-international-talent-development-3d816c2a"
+      }
+     ]
+    },
+    {
+     "kind": "description",
+     "state": "stated",
+     "value": "Scholarship funding for doctoral candidates of up to €1,400 per month.",
+     "reason": null,
+     "subject": "component:doctoral-monthly-scholarship",
+     "readings": [
+      {
+       "value": "Scholarship funding for doctoral candidates of up to €1,400 per month.",
+       "excerpt": "For doctoral candidates, the scholarship provides up to €1,400 per month. Applicants must be fully admitted to a doctoral program at a German university. The standard funding duration for doctoral studies is three years.",
+       "evidence_id": "ev-2",
+       "snapshot_id": "www-kas-de-international-talent-development-3d816c2a"
+      }
+     ]
+    },
+    {
+     "kind": "conditions",
+     "state": "stated",
+     "value": "Applicants must be fully admitted to a doctoral program at a German university.\nThe standard funding duration for doctoral studies is three years.",
+     "reason": null,
+     "subject": "component:doctoral-monthly-scholarship",
+     "readings": [
+      {
+       "value": "Applicants must be fully admitted to a doctoral program at a German university.\nThe standard funding duration for doctoral studies is three years.",
+       "excerpt": "For doctoral candidates, the scholarship provides up to €1,400 per month. Applicants must be fully admitted to a doctoral program at a German university. The standard funding duration for doctoral studies is three years.",
+       "evidence_id": "ev-2",
+       "snapshot_id": "www-kas-de-international-talent-development-3d816c2a"
+      }
+     ]
+    },
+    {
+     "kind": "period",
+     "state": "stated",
+     "value": "per month",
+     "reason": null,
+     "subject": "component:doctoral-monthly-scholarship",
+     "readings": [
+      {
+       "value": "per month",
+       "excerpt": "For doctoral candidates, the scholarship provides up to €1,400 per month. Applicants must be fully admitted to a doctoral program at a German university. The standard funding duration for doctoral studies is three years.",
+       "evidence_id": "ev-2",
+       "snapshot_id": "www-kas-de-international-talent-development-3d816c2a"
+      }
+     ]
+    },
+    {
+     "kind": "coverage",
+     "state": "unspecified",
+     "value": null,
+     "reason": "The lines do not call the monthly funding a stipend, living allowance, or living costs.",
+     "subject": "component:doctoral-monthly-scholarship",
+     "readings": []
+    },
+    {
+     "kind": "amount",
+     "state": "unspecified",
+     "value": null,
+     "reason": "The source states 'up to €1,400' rather than an exact amount.",
+     "subject": "component:doctoral-monthly-scholarship",
+     "readings": []
+    },
+    {
+     "kind": "currency",
+     "state": "stated",
+     "value": "EUR",
+     "reason": null,
+     "subject": "component:doctoral-monthly-scholarship",
+     "readings": [
+      {
+       "value": "EUR",
+       "excerpt": "For doctoral candidates, the scholarship provides up to €1,400 per month. Applicants must be fully admitted to a doctoral program at a German university. The standard funding duration for doctoral studies is three years.",
+       "evidence_id": "ev-2",
+       "snapshot_id": "www-kas-de-international-talent-development-3d816c2a"
+      }
+     ]
+    },
+    {
+     "kind": "funding_relationship",
+     "state": "stated",
+     "value": "grant",
+     "reason": null,
+     "subject": "component:doctoral-monthly-scholarship",
+     "readings": [
+      {
+       "value": "grant",
+       "excerpt": "For doctoral candidates, the scholarship provides up to €1,400 per month. Applicants must be fully admitted to a doctoral program at a German university. The standard funding duration for doctoral studies is three years.",
+       "evidence_id": "ev-2",
+       "snapshot_id": "www-kas-de-international-talent-development-3d816c2a"
+      }
+     ]
+    },
+    {
+     "kind": "rate_year",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No rate year is stated for this figure.",
+     "subject": "component:doctoral-monthly-scholarship",
+     "readings": []
+    },
+    {
+     "kind": "description",
+     "state": "stated",
+     "value": "Health insurance subsidy of up to €120 per month.",
+     "reason": null,
+     "subject": "component:health-insurance-subsidy",
+     "readings": [
+      {
+       "value": "Health insurance subsidy of up to €120 per month.",
+       "excerpt": "Additional allowances are available upon request. These include a health insurance subsidy of up to €120 per month, a family allowance of €276 if your spouse resides in Germany for more than three months, and a child allowance of €250 per child with proper documentation. Scholars may also apply for research travel grants abroad (excluding conference visits), as well as a partial reimbursement of university tuition fees—up to €750 per semester in exceptional cases.",
+       "evidence_id": "ev-3",
+       "snapshot_id": "www-kas-de-international-talent-development-3d816c2a"
+      }
+     ]
+    },
+    {
+     "kind": "conditions",
+     "state": "stated",
+     "value": "Available upon request.",
+     "reason": null,
+     "subject": "component:health-insurance-subsidy",
+     "readings": [
+      {
+       "value": "Available upon request.",
+       "excerpt": "Additional allowances are available upon request. These include a health insurance subsidy of up to €120 per month, a family allowance of €276 if your spouse resides in Germany for more than three months, and a child allowance of €250 per child with proper documentation. Scholars may also apply for research travel grants abroad (excluding conference visits), as well as a partial reimbursement of university tuition fees—up to €750 per semester in exceptional cases.",
+       "evidence_id": "ev-3",
+       "snapshot_id": "www-kas-de-international-talent-development-3d816c2a"
+      }
+     ]
+    },
+    {
+     "kind": "period",
+     "state": "stated",
+     "value": "per month",
+     "reason": null,
+     "subject": "component:health-insurance-subsidy",
+     "readings": [
+      {
+       "value": "per month",
+       "excerpt": "Additional allowances are available upon request. These include a health insurance subsidy of up to €120 per month, a family allowance of €276 if your spouse resides in Germany for more than three months, and a child allowance of €250 per child with proper documentation. Scholars may also apply for research travel grants abroad (excluding conference visits), as well as a partial reimbursement of university tuition fees—up to €750 per semester in exceptional cases.",
+       "evidence_id": "ev-3",
+       "snapshot_id": "www-kas-de-international-talent-development-3d816c2a"
+      }
+     ]
+    },
+    {
+     "kind": "coverage",
+     "state": "unspecified",
+     "value": null,
+     "reason": "Not a tuition, living-costs, or travel benefit.",
+     "subject": "component:health-insurance-subsidy",
+     "readings": []
+    },
+    {
+     "kind": "amount",
+     "state": "unspecified",
+     "value": null,
+     "reason": "The source states 'up to €120' rather than an exact amount.",
+     "subject": "component:health-insurance-subsidy",
+     "readings": []
+    },
+    {
+     "kind": "currency",
+     "state": "stated",
+     "value": "EUR",
+     "reason": null,
+     "subject": "component:health-insurance-subsidy",
+     "readings": [
+      {
+       "value": "EUR",
+       "excerpt": "Additional allowances are available upon request. These include a health insurance subsidy of up to €120 per month, a family allowance of €276 if your spouse resides in Germany for more than three months, and a child allowance of €250 per child with proper documentation. Scholars may also apply for research travel grants abroad (excluding conference visits), as well as a partial reimbursement of university tuition fees—up to €750 per semester in exceptional cases.",
+       "evidence_id": "ev-3",
+       "snapshot_id": "www-kas-de-international-talent-development-3d816c2a"
+      }
+     ]
+    },
+    {
+     "kind": "funding_relationship",
+     "state": "stated",
+     "value": "grant",
+     "reason": null,
+     "subject": "component:health-insurance-subsidy",
+     "readings": [
+      {
+       "value": "grant",
+       "excerpt": "Additional allowances are available upon request. These include a health insurance subsidy of up to €120 per month, a family allowance of €276 if your spouse resides in Germany for more than three months, and a child allowance of €250 per child with proper documentation. Scholars may also apply for research travel grants abroad (excluding conference visits), as well as a partial reimbursement of university tuition fees—up to €750 per semester in exceptional cases.",
+       "evidence_id": "ev-3",
+       "snapshot_id": "www-kas-de-international-talent-development-3d816c2a"
+      }
+     ]
+    },
+    {
+     "kind": "rate_year",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No rate year is stated for this figure.",
+     "subject": "component:health-insurance-subsidy",
+     "readings": []
+    },
+    {
+     "kind": "description",
+     "state": "stated",
+     "value": "Family allowance of €276 if the spouse resides in Germany for more than three months.",
+     "reason": null,
+     "subject": "component:family-allowance",
+     "readings": [
+      {
+       "value": "Family allowance of €276 if the spouse resides in Germany for more than three months.",
+       "excerpt": "Additional allowances are available upon request. These include a health insurance subsidy of up to €120 per month, a family allowance of €276 if your spouse resides in Germany for more than three months, and a child allowance of €250 per child with proper documentation. Scholars may also apply for research travel grants abroad (excluding conference visits), as well as a partial reimbursement of university tuition fees—up to €750 per semester in exceptional cases.",
+       "evidence_id": "ev-3",
+       "snapshot_id": "www-kas-de-international-talent-development-3d816c2a"
+      }
+     ]
+    },
+    {
+     "kind": "conditions",
+     "state": "stated",
+     "value": "Available upon request.\nSpouse resides in Germany for more than three months.",
+     "reason": null,
+     "subject": "component:family-allowance",
+     "readings": [
+      {
+       "value": "Available upon request.\nSpouse resides in Germany for more than three months.",
+       "excerpt": "Additional allowances are available upon request. These include a health insurance subsidy of up to €120 per month, a family allowance of €276 if your spouse resides in Germany for more than three months, and a child allowance of €250 per child with proper documentation. Scholars may also apply for research travel grants abroad (excluding conference visits), as well as a partial reimbursement of university tuition fees—up to €750 per semester in exceptional cases.",
+       "evidence_id": "ev-3",
+       "snapshot_id": "www-kas-de-international-talent-development-3d816c2a"
+      }
+     ]
+    },
+    {
+     "kind": "period",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No period is stated for the family allowance.",
+     "subject": "component:family-allowance",
+     "readings": []
+    },
+    {
+     "kind": "coverage",
+     "state": "unspecified",
+     "value": null,
+     "reason": "The source does not describe this as living costs.",
+     "subject": "component:family-allowance",
+     "readings": []
+    },
+    {
+     "kind": "amount",
+     "state": "stated",
+     "value": "276",
+     "reason": null,
+     "subject": "component:family-allowance",
+     "readings": [
+      {
+       "value": "276",
+       "excerpt": "Additional allowances are available upon request. These include a health insurance subsidy of up to €120 per month, a family allowance of €276 if your spouse resides in Germany for more than three months, and a child allowance of €250 per child with proper documentation. Scholars may also apply for research travel grants abroad (excluding conference visits), as well as a partial reimbursement of university tuition fees—up to €750 per semester in exceptional cases.",
+       "evidence_id": "ev-3",
+       "snapshot_id": "www-kas-de-international-talent-development-3d816c2a"
+      }
+     ]
+    },
+    {
+     "kind": "currency",
+     "state": "stated",
+     "value": "EUR",
+     "reason": null,
+     "subject": "component:family-allowance",
+     "readings": [
+      {
+       "value": "EUR",
+       "excerpt": "Additional allowances are available upon request. These include a health insurance subsidy of up to €120 per month, a family allowance of €276 if your spouse resides in Germany for more than three months, and a child allowance of €250 per child with proper documentation. Scholars may also apply for research travel grants abroad (excluding conference visits), as well as a partial reimbursement of university tuition fees—up to €750 per semester in exceptional cases.",
+       "evidence_id": "ev-3",
+       "snapshot_id": "www-kas-de-international-talent-development-3d816c2a"
+      }
+     ]
+    },
+    {
+     "kind": "funding_relationship",
+     "state": "stated",
+     "value": "grant",
+     "reason": null,
+     "subject": "component:family-allowance",
+     "readings": [
+      {
+       "value": "grant",
+       "excerpt": "Additional allowances are available upon request. These include a health insurance subsidy of up to €120 per month, a family allowance of €276 if your spouse resides in Germany for more than three months, and a child allowance of €250 per child with proper documentation. Scholars may also apply for research travel grants abroad (excluding conference visits), as well as a partial reimbursement of university tuition fees—up to €750 per semester in exceptional cases.",
+       "evidence_id": "ev-3",
+       "snapshot_id": "www-kas-de-international-talent-development-3d816c2a"
+      }
+     ]
+    },
+    {
+     "kind": "rate_year",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No rate year is stated for this figure.",
+     "subject": "component:family-allowance",
+     "readings": []
+    },
+    {
+     "kind": "description",
+     "state": "stated",
+     "value": "Child allowance of €250 per child with proper documentation.",
+     "reason": null,
+     "subject": "component:child-allowance",
+     "readings": [
+      {
+       "value": "Child allowance of €250 per child with proper documentation.",
+       "excerpt": "Additional allowances are available upon request. These include a health insurance subsidy of up to €120 per month, a family allowance of €276 if your spouse resides in Germany for more than three months, and a child allowance of €250 per child with proper documentation. Scholars may also apply for research travel grants abroad (excluding conference visits), as well as a partial reimbursement of university tuition fees—up to €750 per semester in exceptional cases.",
+       "evidence_id": "ev-3",
+       "snapshot_id": "www-kas-de-international-talent-development-3d816c2a"
+      }
+     ]
+    },
+    {
+     "kind": "conditions",
+     "state": "stated",
+     "value": "Available upon request.\nPayment requires proper documentation.",
+     "reason": null,
+     "subject": "component:child-allowance",
+     "readings": [
+      {
+       "value": "Available upon request.\nPayment requires proper documentation.",
+       "excerpt": "Additional allowances are available upon request. These include a health insurance subsidy of up to €120 per month, a family allowance of €276 if your spouse resides in Germany for more than three months, and a child allowance of €250 per child with proper documentation. Scholars may also apply for research travel grants abroad (excluding conference visits), as well as a partial reimbursement of university tuition fees—up to €750 per semester in exceptional cases.",
+       "evidence_id": "ev-3",
+       "snapshot_id": "www-kas-de-international-talent-development-3d816c2a"
+      }
+     ]
+    },
+    {
+     "kind": "period",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No period is stated; the amount is per child.",
+     "subject": "component:child-allowance",
+     "readings": []
+    },
+    {
+     "kind": "coverage",
+     "state": "unspecified",
+     "value": null,
+     "reason": "The source does not describe this as living costs.",
+     "subject": "component:child-allowance",
+     "readings": []
+    },
+    {
+     "kind": "amount",
+     "state": "stated",
+     "value": "250",
+     "reason": null,
+     "subject": "component:child-allowance",
+     "readings": [
+      {
+       "value": "250",
+       "excerpt": "Additional allowances are available upon request. These include a health insurance subsidy of up to €120 per month, a family allowance of €276 if your spouse resides in Germany for more than three months, and a child allowance of €250 per child with proper documentation. Scholars may also apply for research travel grants abroad (excluding conference visits), as well as a partial reimbursement of university tuition fees—up to €750 per semester in exceptional cases.",
+       "evidence_id": "ev-3",
+       "snapshot_id": "www-kas-de-international-talent-development-3d816c2a"
+      }
+     ]
+    },
+    {
+     "kind": "currency",
+     "state": "stated",
+     "value": "EUR",
+     "reason": null,
+     "subject": "component:child-allowance",
+     "readings": [
+      {
+       "value": "EUR",
+       "excerpt": "Additional allowances are available upon request. These include a health insurance subsidy of up to €120 per month, a family allowance of €276 if your spouse resides in Germany for more than three months, and a child allowance of €250 per child with proper documentation. Scholars may also apply for research travel grants abroad (excluding conference visits), as well as a partial reimbursement of university tuition fees—up to €750 per semester in exceptional cases.",
+       "evidence_id": "ev-3",
+       "snapshot_id": "www-kas-de-international-talent-development-3d816c2a"
+      }
+     ]
+    },
+    {
+     "kind": "funding_relationship",
+     "state": "stated",
+     "value": "grant",
+     "reason": null,
+     "subject": "component:child-allowance",
+     "readings": [
+      {
+       "value": "grant",
+       "excerpt": "Additional allowances are available upon request. These include a health insurance subsidy of up to €120 per month, a family allowance of €276 if your spouse resides in Germany for more than three months, and a child allowance of €250 per child with proper documentation. Scholars may also apply for research travel grants abroad (excluding conference visits), as well as a partial reimbursement of university tuition fees—up to €750 per semester in exceptional cases.",
+       "evidence_id": "ev-3",
+       "snapshot_id": "www-kas-de-international-talent-development-3d816c2a"
+      }
+     ]
+    },
+    {
+     "kind": "rate_year",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No rate year is stated for this figure.",
+     "subject": "component:child-allowance",
+     "readings": []
+    },
+    {
+     "kind": "description",
+     "state": "stated",
+     "value": "Research travel grants abroad, excluding conference visits.",
+     "reason": null,
+     "subject": "component:research-travel-grants",
+     "readings": [
+      {
+       "value": "Research travel grants abroad, excluding conference visits.",
+       "excerpt": "Additional allowances are available upon request. These include a health insurance subsidy of up to €120 per month, a family allowance of €276 if your spouse resides in Germany for more than three months, and a child allowance of €250 per child with proper documentation. Scholars may also apply for research travel grants abroad (excluding conference visits), as well as a partial reimbursement of university tuition fees—up to €750 per semester in exceptional cases.",
+       "evidence_id": "ev-3",
+       "snapshot_id": "www-kas-de-international-talent-development-3d816c2a"
+      }
+     ]
+    },
+    {
+     "kind": "conditions",
+     "state": "stated",
+     "value": "Available upon request.\nConference visits are excluded.",
+     "reason": null,
+     "subject": "component:research-travel-grants",
+     "readings": [
+      {
+       "value": "Available upon request.\nConference visits are excluded.",
+       "excerpt": "Additional allowances are available upon request. These include a health insurance subsidy of up to €120 per month, a family allowance of €276 if your spouse resides in Germany for more than three months, and a child allowance of €250 per child with proper documentation. Scholars may also apply for research travel grants abroad (excluding conference visits), as well as a partial reimbursement of university tuition fees—up to €750 per semester in exceptional cases.",
+       "evidence_id": "ev-3",
+       "snapshot_id": "www-kas-de-international-talent-development-3d816c2a"
+      }
+     ]
+    },
+    {
+     "kind": "period",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No period is stated for research travel grants.",
+     "subject": "component:research-travel-grants",
+     "readings": []
+    },
+    {
+     "kind": "coverage",
+     "state": "unspecified",
+     "value": null,
+     "reason": "The source refers to research travel grants but does not mention flights.",
+     "subject": "component:research-travel-grants",
+     "readings": []
+    },
+    {
+     "kind": "amount",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No amount is stated for research travel grants.",
+     "subject": "component:research-travel-grants",
+     "readings": []
+    },
+    {
+     "kind": "currency",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No currency is stated for research travel grants.",
+     "subject": "component:research-travel-grants",
+     "readings": []
+    },
+    {
+     "kind": "funding_relationship",
+     "state": "stated",
+     "value": "grant",
+     "reason": null,
+     "subject": "component:research-travel-grants",
+     "readings": [
+      {
+       "value": "grant",
+       "excerpt": "Additional allowances are available upon request. These include a health insurance subsidy of up to €120 per month, a family allowance of €276 if your spouse resides in Germany for more than three months, and a child allowance of €250 per child with proper documentation. Scholars may also apply for research travel grants abroad (excluding conference visits), as well as a partial reimbursement of university tuition fees—up to €750 per semester in exceptional cases.",
+       "evidence_id": "ev-3",
+       "snapshot_id": "www-kas-de-international-talent-development-3d816c2a"
+      }
+     ]
+    },
+    {
+     "kind": "rate_year",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No rate year is stated.",
+     "subject": "component:research-travel-grants",
+     "readings": []
+    },
+    {
+     "kind": "description",
+     "state": "stated",
+     "value": "Partial reimbursement of university tuition fees of up to €750 per semester in exceptional cases.",
+     "reason": null,
+     "subject": "component:partial-tuition-reimbursement",
+     "readings": [
+      {
+       "value": "Partial reimbursement of university tuition fees of up to €750 per semester in exceptional cases.",
+       "excerpt": "Additional allowances are available upon request. These include a health insurance subsidy of up to €120 per month, a family allowance of €276 if your spouse resides in Germany for more than three months, and a child allowance of €250 per child with proper documentation. Scholars may also apply for research travel grants abroad (excluding conference visits), as well as a partial reimbursement of university tuition fees—up to €750 per semester in exceptional cases.",
+       "evidence_id": "ev-3",
+       "snapshot_id": "www-kas-de-international-talent-development-3d816c2a"
+      }
+     ]
+    },
+    {
+     "kind": "conditions",
+     "state": "stated",
+     "value": "Available upon request.\nAwarded in exceptional cases.\nDoes not cover fees related to enrollment, re-registration, or exmatriculation (e.g., semester ticket, student union fees).",
+     "reason": null,
+     "subject": "component:partial-tuition-reimbursement",
+     "readings": [
+      {
+       "value": "Available upon request.\nAwarded in exceptional cases.\nDoes not cover fees related to enrollment, re-registration, or exmatriculation (e.g., semester ticket, student union fees).",
+       "excerpt": "Additional allowances are available upon request. These include a health insurance subsidy of up to €120 per month, a family allowance of €276 if your spouse resides in Germany for more than three months, and a child allowance of €250 per child with proper documentation. Scholars may also apply for research travel grants abroad (excluding conference visits), as well as a partial reimbursement of university tuition fees—up to €750 per semester in exceptional cases.\nPlease note: We do not cover fees related to enrollment, re-registration, or exmatriculation (e.g., semester ticket, student union fees).",
+       "evidence_id": "ev-4",
+       "snapshot_id": "www-kas-de-international-talent-development-3d816c2a"
+      }
+     ]
+    },
+    {
+     "kind": "period",
+     "state": "stated",
+     "value": "per semester",
+     "reason": null,
+     "subject": "component:partial-tuition-reimbursement",
+     "readings": [
+      {
+       "value": "per semester",
+       "excerpt": "Additional allowances are available upon request. These include a health insurance subsidy of up to €120 per month, a family allowance of €276 if your spouse resides in Germany for more than three months, and a child allowance of €250 per child with proper documentation. Scholars may also apply for research travel grants abroad (excluding conference visits), as well as a partial reimbursement of university tuition fees—up to €750 per semester in exceptional cases.",
+       "evidence_id": "ev-3",
+       "snapshot_id": "www-kas-de-international-talent-development-3d816c2a"
+      }
+     ]
+    },
+    {
+     "kind": "coverage",
+     "state": "unspecified",
+     "value": null,
+     "reason": "Only partial reimbursement is stated.",
+     "subject": "component:partial-tuition-reimbursement",
+     "readings": []
+    },
+    {
+     "kind": "amount",
+     "state": "unspecified",
+     "value": null,
+     "reason": "The source states 'up to €750' rather than an exact amount.",
+     "subject": "component:partial-tuition-reimbursement",
+     "readings": []
+    },
+    {
+     "kind": "currency",
+     "state": "stated",
+     "value": "EUR",
+     "reason": null,
+     "subject": "component:partial-tuition-reimbursement",
+     "readings": [
+      {
+       "value": "EUR",
+       "excerpt": "Additional allowances are available upon request. These include a health insurance subsidy of up to €120 per month, a family allowance of €276 if your spouse resides in Germany for more than three months, and a child allowance of €250 per child with proper documentation. Scholars may also apply for research travel grants abroad (excluding conference visits), as well as a partial reimbursement of university tuition fees—up to €750 per semester in exceptional cases.",
+       "evidence_id": "ev-3",
+       "snapshot_id": "www-kas-de-international-talent-development-3d816c2a"
+      }
+     ]
+    },
+    {
+     "kind": "funding_relationship",
+     "state": "stated",
+     "value": "tuition_reduction",
+     "reason": null,
+     "subject": "component:partial-tuition-reimbursement",
+     "readings": [
+      {
+       "value": "tuition_reduction",
+       "excerpt": "Additional allowances are available upon request. These include a health insurance subsidy of up to €120 per month, a family allowance of €276 if your spouse resides in Germany for more than three months, and a child allowance of €250 per child with proper documentation. Scholars may also apply for research travel grants abroad (excluding conference visits), as well as a partial reimbursement of university tuition fees—up to €750 per semester in exceptional cases.",
+       "evidence_id": "ev-3",
+       "snapshot_id": "www-kas-de-international-talent-development-3d816c2a"
+      }
+     ]
+    },
+    {
+     "kind": "rate_year",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No rate year is stated for this figure.",
+     "subject": "component:partial-tuition-reimbursement",
+     "readings": []
+    },
+    {
+     "kind": "label",
+     "state": "stated",
+     "value": "In-country application (within Germany)",
+     "reason": null,
+     "subject": "round:domestic-selection",
+     "readings": [
+      {
+       "value": "In-country application (within Germany)",
+       "excerpt": "In-country application (within Germany): If you already live in Germany, you may apply via the domestic selection process. Deadline: July 15 each year at 12:00 noon (CET).",
+       "evidence_id": "ev-5",
+       "snapshot_id": "www-kas-de-international-talent-development-3d816c2a"
+      }
+     ]
+    },
+    {
+     "kind": "intake",
+     "state": "stated",
+     "value": "each year",
+     "reason": null,
+     "subject": "round:domestic-selection",
+     "readings": [
+      {
+       "value": "each year",
+       "excerpt": "In-country application (within Germany): If you already live in Germany, you may apply via the domestic selection process. Deadline: July 15 each year at 12:00 noon (CET).",
+       "evidence_id": "ev-5",
+       "snapshot_id": "www-kas-de-international-talent-development-3d816c2a"
+      }
+     ]
+    },
+    {
+     "kind": "application_route",
+     "state": "stated",
+     "value": "submit your application through the KAS Campus Portal and upload all required documents there",
+     "reason": null,
+     "subject": "round:domestic-selection",
+     "readings": [
+      {
+       "value": "submit your application through the KAS Campus Portal and upload all required documents there",
+       "excerpt": "If you are applying through our domestic selection procedure and not via one of our international offices, please submit your application through the KAS Campus Portal and upload all required documents there. Further information on the required documents is provided in the linked documents below, which are available in German.",
+       "evidence_id": "ev-6",
+       "snapshot_id": "www-kas-de-international-talent-development-3d816c2a"
+      }
+     ]
+    },
+    {
+     "kind": "deadline",
+     "state": "stated",
+     "value": "July 15 at 12:00 noon (CET)",
+     "reason": null,
+     "subject": "round:domestic-selection",
+     "readings": [
+      {
+       "value": "July 15 at 12:00 noon (CET)",
+       "excerpt": "The application deadline for the domestic selection procedure is July 15 at 12:00 noon (CET) each year.",
+       "evidence_id": "ev-7",
+       "snapshot_id": "www-kas-de-international-talent-development-3d816c2a"
+      }
+     ]
+    },
+    {
+     "kind": "stage",
+     "state": "stated",
+     "value": "scholarship",
+     "reason": null,
+     "subject": "round:domestic-selection",
+     "readings": [
+      {
+       "value": "scholarship",
+       "excerpt": "The application deadline for the domestic selection procedure is July 15 at 12:00 noon (CET) each year.",
+       "evidence_id": "ev-7",
+       "snapshot_id": "www-kas-de-international-talent-development-3d816c2a"
+      }
+     ]
+    },
+    {
+     "kind": "label",
+     "state": "stated",
+     "value": "Application via KAS offices abroad",
+     "reason": null,
+     "subject": "round:kas-offices-abroad",
+     "readings": [
+      {
+       "value": "Application via KAS offices abroad",
+       "excerpt": "Application via KAS offices abroad: If you are living in your home country or region, you may apply through your local KAS office.",
+       "evidence_id": "ev-8",
+       "snapshot_id": "www-kas-de-international-talent-development-3d816c2a"
+      }
+     ]
+    },
+    {
+     "kind": "intake",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No intake or year is stated for this application route.",
+     "subject": "round:kas-offices-abroad",
+     "readings": []
+    },
+    {
+     "kind": "application_route",
+     "state": "stated",
+     "value": "you may apply through your local KAS office",
+     "reason": null,
+     "subject": "round:kas-offices-abroad",
+     "readings": [
+      {
+       "value": "you may apply through your local KAS office",
+       "excerpt": "Application via KAS offices abroad: If you are living in your home country or region, you may apply through your local KAS office.",
+       "evidence_id": "ev-8",
+       "snapshot_id": "www-kas-de-international-talent-development-3d816c2a"
+      }
+     ]
+    },
+    {
+     "kind": "deadline",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No deadline is stated for this application route.",
+     "subject": "round:kas-offices-abroad",
+     "readings": []
+    },
+    {
+     "kind": "stage",
+     "state": "stated",
+     "value": "scholarship",
+     "reason": null,
+     "subject": "round:kas-offices-abroad",
+     "readings": [
+      {
+       "value": "scholarship",
+       "excerpt": "Application via KAS offices abroad: If you are living in your home country or region, you may apply through your local KAS office.",
+       "evidence_id": "ev-8",
+       "snapshot_id": "www-kas-de-international-talent-development-3d816c2a"
+      }
+     ]
+    },
+    {
+     "kind": "label",
+     "state": "stated",
+     "value": "2027 regional selection interviews",
+     "reason": null,
+     "subject": "round:regional-selection-interviews-2027",
+     "readings": [
+      {
+       "value": "2027 regional selection interviews",
+       "excerpt": "The 2027 regional selection interviews will be held in cooperation with the KAS Country Office Korea and the KAS Country Office Türkiye. Further information will follow shortly.",
+       "evidence_id": "ev-9",
+       "snapshot_id": "www-kas-de-international-talent-development-3d816c2a"
+      }
+     ]
+    },
+    {
+     "kind": "intake",
+     "state": "unspecified",
+     "value": null,
+     "reason": "The 2027 date refers to the regional selection interviews, not to an award intake.",
+     "subject": "round:regional-selection-interviews-2027",
+     "readings": []
+    },
+    {
+     "kind": "application_route",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No application route is stated for the regional selection interviews.",
+     "subject": "round:regional-selection-interviews-2027",
+     "readings": []
+    },
+    {
+     "kind": "deadline",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No deadline is stated; only the 2027 regional selection interviews are named.",
+     "subject": "round:regional-selection-interviews-2027",
+     "readings": []
+    },
+    {
+     "kind": "stage",
+     "state": "stated",
+     "value": "scholarship",
+     "reason": null,
+     "subject": "round:regional-selection-interviews-2027",
+     "readings": [
+      {
+       "value": "scholarship",
+       "excerpt": "The 2027 regional selection interviews will be held in cooperation with the KAS Country Office Korea and the KAS Country Office Türkiye. Further information will follow shortly.",
+       "evidence_id": "ev-9",
+       "snapshot_id": "www-kas-de-international-talent-development-3d816c2a"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Minimum German language proficiency of B2, demonstrated for example by a Goethe-Institut certificate.",
+     "reason": null,
+     "subject": "rule:german-b2-mandatory",
+     "readings": [
+      {
+       "value": "Minimum German language proficiency of B2, demonstrated for example by a Goethe-Institut certificate.",
+       "excerpt": "German language proficiency: Minimum B2 level, demonstrated for example by a Goethe-Institut certificate.",
+       "evidence_id": "ev-10",
+       "snapshot_id": "www-kas-de-international-talent-development-3d816c2a"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Even if the degree program is in English, applicants should reach B2 level by the start of their studies.",
+     "reason": null,
+     "subject": "rule:german-b2-by-start",
+     "readings": [
+      {
+       "value": "Even if the degree program is in English, applicants should reach B2 level by the start of their studies.",
+       "excerpt": "Do I need to speak German, or are English skills enough?\nSince our non-monetary support (seminars, mentoring, etc.) is conducted in German, we expect applicants to have strong German language skills. Even if your degree program is in English, you should reach B2 level (Common European Framework) by the start of your studies. Most of our scholars pass the DSH exam before enrollment or present a high-level TestDaF score.",
+       "evidence_id": "ev-11",
+       "snapshot_id": "www-kas-de-international-talent-development-3d816c2a"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Applicants must be fully admitted to a doctoral program at a German university.",
+     "reason": null,
+     "subject": "rule:doctoral-admission",
+     "readings": [
+      {
+       "value": "Applicants must be fully admitted to a doctoral program at a German university.",
+       "excerpt": "For doctoral candidates, the scholarship provides up to €1,400 per month. Applicants must be fully admitted to a doctoral program at a German university. The standard funding duration for doctoral studies is three years.",
+       "evidence_id": "ev-2",
+       "snapshot_id": "www-kas-de-international-talent-development-3d816c2a"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "The International Scholarship Program is primarily aimed at international students and doctoral candidates from non-EU countries.",
+     "reason": null,
+     "subject": "rule:non-eu-target",
+     "readings": [
+      {
+       "value": "The International Scholarship Program is primarily aimed at international students and doctoral candidates from non-EU countries.",
+       "excerpt": "The International Scholarship Program is primarily aimed at international students and doctoral candidates from non-EU countries who wish to pursue a Bachelor’s, Master’s, postgraduate, or PhD program at a German university. We also support research stays in Germany that last at least four semesters. You may apply for the General Student Support Program if you meet all of the following criteria:",
+       "evidence_id": "ev-12",
+       "snapshot_id": "www-kas-de-international-talent-development-3d816c2a"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "The scholarships are exclusively for international students and doctoral candidates; German applicants should refer to the Student or Doctoral Support Departments.",
+     "reason": null,
+     "subject": "rule:german-applicants-excluded",
+     "readings": [
+      {
+       "value": "The scholarships are exclusively for international students and doctoral candidates; German applicants should refer to the Student or Doctoral Support Departments.",
+       "excerpt": "No. Our scholarships are exclusively for international students and doctoral candidates. German applicants should refer to our Student or Doctoral Support Departments.",
+       "evidence_id": "ev-13",
+       "snapshot_id": "www-kas-de-international-talent-development-3d816c2a"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Applicants should demonstrate above-average academic performance.",
+     "reason": null,
+     "subject": "rule:above-average-academic-performance",
+     "readings": [
+      {
+       "value": "Applicants should demonstrate above-average academic performance.",
+       "excerpt": "Applicants should demonstrate above-average academic performance and possess good German language skills. We also look for individuals who show a strong commitment to democracy and human rights, a genuine interest in political and societal issues, and a well-rounded general education. Volunteer experience in the applicant’s home country is highly encouraged.",
+       "evidence_id": "ev-14",
+       "snapshot_id": "www-kas-de-international-talent-development-3d816c2a"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Applicants should show commitment to democracy and human rights, a genuine interest in political and societal issues, and a well-rounded general education; volunteer experience in the home country is highly encouraged.",
+     "reason": null,
+     "subject": "rule:democratic-and-social-criteria",
+     "readings": [
+      {
+       "value": "Applicants should show commitment to democracy and human rights, a genuine interest in political and societal issues, and a well-rounded general education; volunteer experience in the home country is highly encouraged.",
+       "excerpt": "Applicants should demonstrate above-average academic performance and possess good German language skills. We also look for individuals who show a strong commitment to democracy and human rights, a genuine interest in political and societal issues, and a well-rounded general education. Volunteer experience in the applicant’s home country is highly encouraged.",
+       "evidence_id": "ev-14",
+       "snapshot_id": "www-kas-de-international-talent-development-3d816c2a"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Applicants should be actively engaged in their community and committed to democratic values.",
+     "reason": null,
+     "subject": "rule:community-and-democratic-values",
+     "readings": [
+      {
+       "value": "Applicants should be actively engaged in their community and committed to democratic values.",
+       "excerpt": "We are looking for young, driven individuals who demonstrate both academic excellence and social responsibility. You should be actively engaged in your community and committed to democratic values. We especially welcome applicants who:",
+       "evidence_id": "ev-15",
+       "snapshot_id": "www-kas-de-international-talent-development-3d816c2a"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "The program especially welcomes applicants with strong academic performance, good to excellent grades in secondary school and university studies, and curiosity beyond their own field.",
+     "reason": null,
+     "subject": "rule:academic-performance-preference",
+     "readings": [
+      {
+       "value": "The program especially welcomes applicants with strong academic performance, good to excellent grades in secondary school and university studies, and curiosity beyond their own field.",
+       "excerpt": "Have strong academic performance\nYou’ve completed your secondary school and university studies with good to excellent grades and show curiosity beyond your own field.",
+       "evidence_id": "ev-16",
+       "snapshot_id": "www-kas-de-international-talent-development-3d816c2a"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "The program especially welcomes applicants who identify with the values of the Konrad Adenauer Foundation, can reflect critically on social and political topics, and respect differing perspectives.",
+     "reason": null,
+     "subject": "rule:kas-values-preference",
+     "readings": [
+      {
+       "value": "The program especially welcomes applicants who identify with the values of the Konrad Adenauer Foundation, can reflect critically on social and political topics, and respect differing perspectives.",
+       "excerpt": "Identify with our values\nYou are inspired by the values and ideas of the Konrad Adenauer Foundation. You can reflect critically on social and political topics, and you respect differing perspectives.",
+       "evidence_id": "ev-17",
+       "snapshot_id": "www-kas-de-international-talent-development-3d816c2a"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "The program especially welcomes applicants who volunteer regularly in their community, whether in politics, social work, church, or culture, and believe in democracy and human rights.",
+     "reason": null,
+     "subject": "rule:volunteer-preference",
+     "readings": [
+      {
+       "value": "The program especially welcomes applicants who volunteer regularly in their community, whether in politics, social work, church, or culture, and believe in democracy and human rights.",
+       "excerpt": "Volunteer regularly\nYou’re actively involved in your community – whether in politics, social work, church, or culture – and believe in the importance of democracy and human rights.",
+       "evidence_id": "ev-18",
+       "snapshot_id": "www-kas-de-international-talent-development-3d816c2a"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "The program especially welcomes applicants who want to contribute to the non-financial support program, play an active role in their local university group, and aim after their studies to promote lasting ties between their home country and Germany.",
+     "reason": null,
+     "subject": "rule:initiative-preference",
+     "readings": [
+      {
+       "value": "The program especially welcomes applicants who want to contribute to the non-financial support program, play an active role in their local university group, and aim after their studies to promote lasting ties between their home country and Germany.",
+       "excerpt": "Take initiative\nYou want to contribute to our non-financial support program and play an active role in your local university group. After your studies, you aim to promote lasting ties between your home country and Germany.",
+       "evidence_id": "ev-19",
+       "snapshot_id": "www-kas-de-international-talent-development-3d816c2a"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "The program especially welcomes applicants who are open-minded, goal-oriented, and committed to their academic and personal development.",
+     "reason": null,
+     "subject": "rule:potential-and-motivation-preference",
+     "readings": [
+      {
+       "value": "The program especially welcomes applicants who are open-minded, goal-oriented, and committed to their academic and personal development.",
+       "excerpt": "Show potential and motivation\nYou’re open-minded, goal-oriented, and committed to your academic and personal development.",
+       "evidence_id": "ev-20",
+       "snapshot_id": "www-kas-de-international-talent-development-3d816c2a"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "The program does not fund human medicine, dentistry (leading to a state examination), or medical specialization programs.",
+     "reason": null,
+     "subject": "rule:medical-fields-excluded",
+     "readings": [
+      {
+       "value": "The program does not fund human medicine, dentistry (leading to a state examination), or medical specialization programs.",
+       "excerpt": "No, there are no general restrictions regarding subjects. Exceptions: We do not fund programs in human medicine, dentistry (leading to a state examination), or medical specialization programs. Programs that last only three semesters (e.g., some LL.M. degrees) are generally not eligible due to our minimum funding period.",
+       "evidence_id": "ev-21",
+       "snapshot_id": "www-kas-de-international-talent-development-3d816c2a"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Programs that last only three semesters (for example, some LL.M. degrees) are generally not eligible because of the minimum funding period.",
+     "reason": null,
+     "subject": "rule:three-semester-programs-excluded",
+     "readings": [
+      {
+       "value": "Programs that last only three semesters (for example, some LL.M. degrees) are generally not eligible because of the minimum funding period.",
+       "excerpt": "No, there are no general restrictions regarding subjects. Exceptions: We do not fund programs in human medicine, dentistry (leading to a state examination), or medical specialization programs. Programs that last only three semesters (e.g., some LL.M. degrees) are generally not eligible due to our minimum funding period.",
+       "evidence_id": "ev-21",
+       "snapshot_id": "www-kas-de-international-talent-development-3d816c2a"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "No follow-up (bridge) funding is provided for existing scholarships; an applicant whose previous scholarship was for an undergraduate degree and who is now applying for a doctoral program is eligible.",
+     "reason": null,
+     "subject": "rule:no-bridge-funding",
+     "readings": [
+      {
+       "value": "No follow-up (bridge) funding is provided for existing scholarships; an applicant whose previous scholarship was for an undergraduate degree and who is now applying for a doctoral program is eligible.",
+       "excerpt": "I currently receive a scholarship that is about to end. Can I apply to KAS now?\nNo. We do not provide follow-up (bridge) funding for existing scholarships. However, if your previous scholarship was for your undergraduate degree, and you're now applying for support for a Master’s, postgraduate, or doctoral program, you are eligible to apply.",
+       "evidence_id": "ev-22",
+       "snapshot_id": "www-kas-de-international-talent-development-3d816c2a"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Applicants who have already completed a PhD are not eligible for another research project; no PostDoc scholarships are offered.",
+     "reason": null,
+     "subject": "rule:completed-phd-excluded",
+     "readings": [
+      {
+       "value": "Applicants who have already completed a PhD are not eligible for another research project; no PostDoc scholarships are offered.",
+       "excerpt": "I’ve already completed a PhD. Can I apply for another research project?\nNo. We do not offer PostDoc scholarships.",
+       "evidence_id": "ev-23",
+       "snapshot_id": "www-kas-de-international-talent-development-3d816c2a"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Research stays abroad during the funding period are permitted only if well-justified, do not exceed 25% of the total funding duration, and are supported by a separate recommendation from the academic supervisor.",
+     "reason": null,
+     "subject": "rule:research-stays-abroad-conditions",
+     "readings": [
+      {
+       "value": "Research stays abroad during the funding period are permitted only if well-justified, do not exceed 25% of the total funding duration, and are supported by a separate recommendation from the academic supervisor.",
+       "excerpt": "Research stays abroad are permitted during the funding period. However, they must be well-justified, may not exceed 25% of the total funding duration, and must be supported by a separate recommendation from your academic supervisor.",
+       "evidence_id": "ev-24",
+       "snapshot_id": "www-kas-de-international-talent-development-3d816c2a"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "The dissertation proposal should preferably be in German, but it may be submitted in English as an exception if the PhD will be written in English.",
+     "reason": null,
+     "subject": "rule:dissertation-proposal-language",
+     "readings": [
+      {
+       "value": "The dissertation proposal should preferably be in German, but it may be submitted in English as an exception if the PhD will be written in English.",
+       "excerpt": "Can I submit my dissertation proposal in English?\nPreferably, you should submit your dissertation proposal in German. However, if your PhD will be written in English, you may submit the proposal in English as an exception.",
+       "evidence_id": "ev-25",
+       "snapshot_id": "www-kas-de-international-talent-development-3d816c2a"
+      }
+     ]
+    }
+   ]
+  },
+  "checks": [
+   {
+    "fact": "record.summary",
+    "claim": "summary for record",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "For doctoral candidates, the scholarship provides up to €1,400 per month. Applicants must be fully admitted to a doctoral program at a German university. The standard funding duration for doctoral studies is three years.\nAdditional allowances are available upon request. These include a health insurance subsidy of up to €120 per month, a family allowance of €276 if your spouse resides in Germany for more than three months, and a child allowance of €250 per child with proper documentation. Scholars may also apply for research travel grants abroad (excluding conference visits), as well as a partial reimbursement of university tuition fees—up to €750 per semester in exceptional cases.\nPlease note: We do not cover fees related to enrollment, re-registration, or exmatriculation (e.g., semester ticket, student union fees).\nFrequently Asked Questions\nHow do I know whether I should apply to the International Scholarship Program or the General Student Support Program?\nThe International Scholarship Program is primarily aimed at international students and doctoral candidates from non-EU countries who wish to pursue a Bachelor’s, Master’s, postgraduate, or PhD program at a German university. We also support research stays in Germany that last at least four semesters. You may apply for the General Student Support Program if you meet all of the following criteria:",
+    "applies_to": {
+     "note": "The program primarily targets international students and doctoral candidates from non-EU countries for Bachelor's, Master's, postgraduate or doctoral study in Germany, and also supports research stays of at least four semesters. For doctoral candidates it provides up to €1,400 per month for a standard three years, plus allowances on request: a health insurance subsidy up to €120 per month, €276 fa",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "KAS Scholarship for international doctoral candidates",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-1",
+    "snapshot_id": "www-kas-de-international-talent-development-3d816c2a"
+   },
+   {
+    "fact": "programme:doctoral-study-german-university.programme",
+    "claim": "programme for programme:doctoral-study-german-university",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "For doctoral candidates, the scholarship provides up to €1,400 per month. Applicants must be fully admitted to a doctoral program at a German university. The standard funding duration for doctoral studies is three years.",
+    "applies_to": {
+     "note": "The scholarship for doctoral candidates is for study at a German university; applicants must be fully admitted to a doctoral program there, and the standard funding duration is three years.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "KAS Scholarship for international doctoral candidates",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-2",
+    "snapshot_id": "www-kas-de-international-talent-development-3d816c2a"
+   },
+   {
+    "fact": "component:doctoral-monthly-scholarship.description",
+    "claim": "description for component:doctoral-monthly-scholarship",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "For doctoral candidates, the scholarship provides up to €1,400 per month. Applicants must be fully admitted to a doctoral program at a German university. The standard funding duration for doctoral studies is three years.",
+    "applies_to": {
+     "note": "For doctoral candidates, the scholarship provides up to €1,400 per month.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "KAS Scholarship for international doctoral candidates",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-2",
+    "snapshot_id": "www-kas-de-international-talent-development-3d816c2a"
+   },
+   {
+    "fact": "component:doctoral-monthly-scholarship.conditions",
+    "claim": "conditions for component:doctoral-monthly-scholarship",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "For doctoral candidates, the scholarship provides up to €1,400 per month. Applicants must be fully admitted to a doctoral program at a German university. The standard funding duration for doctoral studies is three years.",
+    "applies_to": {
+     "note": "Applicants must be fully admitted to a doctoral program at a German university; the standard funding duration for doctoral studies is three years.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "KAS Scholarship for international doctoral candidates",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-2",
+    "snapshot_id": "www-kas-de-international-talent-development-3d816c2a"
+   },
+   {
+    "fact": "component:doctoral-monthly-scholarship.period",
+    "claim": "period for component:doctoral-monthly-scholarship",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "For doctoral candidates, the scholarship provides up to €1,400 per month. Applicants must be fully admitted to a doctoral program at a German university. The standard funding duration for doctoral studies is three years.",
+    "applies_to": {
+     "note": "The doctoral scholarship amount is stated per month.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "KAS Scholarship for international doctoral candidates",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-2",
+    "snapshot_id": "www-kas-de-international-talent-development-3d816c2a"
+   },
+   {
+    "fact": "component:doctoral-monthly-scholarship.currency",
+    "claim": "currency for component:doctoral-monthly-scholarship",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "For doctoral candidates, the scholarship provides up to €1,400 per month. Applicants must be fully admitted to a doctoral program at a German university. The standard funding duration for doctoral studies is three years.",
+    "applies_to": {
+     "note": "The amount is given with the euro symbol, up to €1,400.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "KAS Scholarship for international doctoral candidates",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-2",
+    "snapshot_id": "www-kas-de-international-talent-development-3d816c2a"
+   },
+   {
+    "fact": "component:doctoral-monthly-scholarship.funding_relationship",
+    "claim": "funding relationship for component:doctoral-monthly-scholarship",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "For doctoral candidates, the scholarship provides up to €1,400 per month. Applicants must be fully admitted to a doctoral program at a German university. The standard funding duration for doctoral studies is three years.",
+    "applies_to": {
+     "note": "The money is provided as a scholarship to doctoral candidates, not described as repayable.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "KAS Scholarship for international doctoral candidates",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-2",
+    "snapshot_id": "www-kas-de-international-talent-development-3d816c2a"
+   },
+   {
+    "fact": "component:health-insurance-subsidy.description",
+    "claim": "description for component:health-insurance-subsidy",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Additional allowances are available upon request. These include a health insurance subsidy of up to €120 per month, a family allowance of €276 if your spouse resides in Germany for more than three months, and a child allowance of €250 per child with proper documentation. Scholars may also apply for research travel grants abroad (excluding conference visits), as well as a partial reimbursement of university tuition fees—up to €750 per semester in exceptional cases.",
+    "applies_to": {
+     "note": "Additional allowances include a health insurance subsidy of up to €120 per month.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "KAS Scholarship for international doctoral candidates",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-3",
+    "snapshot_id": "www-kas-de-international-talent-development-3d816c2a"
+   },
+   {
+    "fact": "component:health-insurance-subsidy.conditions",
+    "claim": "conditions for component:health-insurance-subsidy",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Additional allowances are available upon request. These include a health insurance subsidy of up to €120 per month, a family allowance of €276 if your spouse resides in Germany for more than three months, and a child allowance of €250 per child with proper documentation. Scholars may also apply for research travel grants abroad (excluding conference visits), as well as a partial reimbursement of university tuition fees—up to €750 per semester in exceptional cases.",
+    "applies_to": {
+     "note": "The additional allowances, including the health insurance subsidy, are available upon request.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "KAS Scholarship for international doctoral candidates",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-3",
+    "snapshot_id": "www-kas-de-international-talent-development-3d816c2a"
+   },
+   {
+    "fact": "component:health-insurance-subsidy.period",
+    "claim": "period for component:health-insurance-subsidy",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Additional allowances are available upon request. These include a health insurance subsidy of up to €120 per month, a family allowance of €276 if your spouse resides in Germany for more than three months, and a child allowance of €250 per child with proper documentation. Scholars may also apply for research travel grants abroad (excluding conference visits), as well as a partial reimbursement of university tuition fees—up to €750 per semester in exceptional cases.",
+    "applies_to": {
+     "note": "The health insurance subsidy is stated per month.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "KAS Scholarship for international doctoral candidates",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-3",
+    "snapshot_id": "www-kas-de-international-talent-development-3d816c2a"
+   },
+   {
+    "fact": "component:health-insurance-subsidy.currency",
+    "claim": "currency for component:health-insurance-subsidy",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Additional allowances are available upon request. These include a health insurance subsidy of up to €120 per month, a family allowance of €276 if your spouse resides in Germany for more than three months, and a child allowance of €250 per child with proper documentation. Scholars may also apply for research travel grants abroad (excluding conference visits), as well as a partial reimbursement of university tuition fees—up to €750 per semester in exceptional cases.",
+    "applies_to": {
+     "note": "The health insurance subsidy is given with the euro symbol, up to €120.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "KAS Scholarship for international doctoral candidates",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-3",
+    "snapshot_id": "www-kas-de-international-talent-development-3d816c2a"
+   },
+   {
+    "fact": "component:health-insurance-subsidy.funding_relationship",
+    "claim": "funding relationship for component:health-insurance-subsidy",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Additional allowances are available upon request. These include a health insurance subsidy of up to €120 per month, a family allowance of €276 if your spouse resides in Germany for more than three months, and a child allowance of €250 per child with proper documentation. Scholars may also apply for research travel grants abroad (excluding conference visits), as well as a partial reimbursement of university tuition fees—up to €750 per semester in exceptional cases.",
+    "applies_to": {
+     "note": "The health insurance subsidy is a non-repayable support payment.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "KAS Scholarship for international doctoral candidates",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-3",
+    "snapshot_id": "www-kas-de-international-talent-development-3d816c2a"
+   },
+   {
+    "fact": "component:family-allowance.description",
+    "claim": "description for component:family-allowance",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Additional allowances are available upon request. These include a health insurance subsidy of up to €120 per month, a family allowance of €276 if your spouse resides in Germany for more than three months, and a child allowance of €250 per child with proper documentation. Scholars may also apply for research travel grants abroad (excluding conference visits), as well as a partial reimbursement of university tuition fees—up to €750 per semester in exceptional cases.",
+    "applies_to": {
+     "note": "The family allowance is €276 if the spouse resides in Germany for more than three months.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "KAS Scholarship for international doctoral candidates",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-3",
+    "snapshot_id": "www-kas-de-international-talent-development-3d816c2a"
+   },
+   {
+    "fact": "component:family-allowance.conditions",
+    "claim": "conditions for component:family-allowance",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Additional allowances are available upon request. These include a health insurance subsidy of up to €120 per month, a family allowance of €276 if your spouse resides in Germany for more than three months, and a child allowance of €250 per child with proper documentation. Scholars may also apply for research travel grants abroad (excluding conference visits), as well as a partial reimbursement of university tuition fees—up to €750 per semester in exceptional cases.",
+    "applies_to": {
+     "note": "Additional allowances are available upon request, and the family allowance applies if the spouse resides in Germany for more than three months.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "KAS Scholarship for international doctoral candidates",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-3",
+    "snapshot_id": "www-kas-de-international-talent-development-3d816c2a"
+   },
+   {
+    "fact": "component:family-allowance.amount",
+    "claim": "amount for component:family-allowance",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Additional allowances are available upon request. These include a health insurance subsidy of up to €120 per month, a family allowance of €276 if your spouse resides in Germany for more than three months, and a child allowance of €250 per child with proper documentation. Scholars may also apply for research travel grants abroad (excluding conference visits), as well as a partial reimbursement of university tuition fees—up to €750 per semester in exceptional cases.",
+    "applies_to": {
+     "note": "The family allowance amount is €276, subject to the spouse-residence condition.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "KAS Scholarship for international doctoral candidates",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-3",
+    "snapshot_id": "www-kas-de-international-talent-development-3d816c2a"
+   },
+   {
+    "fact": "component:family-allowance.currency",
+    "claim": "currency for component:family-allowance",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Additional allowances are available upon request. These include a health insurance subsidy of up to €120 per month, a family allowance of €276 if your spouse resides in Germany for more than three months, and a child allowance of €250 per child with proper documentation. Scholars may also apply for research travel grants abroad (excluding conference visits), as well as a partial reimbursement of university tuition fees—up to €750 per semester in exceptional cases.",
+    "applies_to": {
+     "note": "The family allowance is given in euros.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "KAS Scholarship for international doctoral candidates",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-3",
+    "snapshot_id": "www-kas-de-international-talent-development-3d816c2a"
+   },
+   {
+    "fact": "component:family-allowance.funding_relationship",
+    "claim": "funding relationship for component:family-allowance",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Additional allowances are available upon request. These include a health insurance subsidy of up to €120 per month, a family allowance of €276 if your spouse resides in Germany for more than three months, and a child allowance of €250 per child with proper documentation. Scholars may also apply for research travel grants abroad (excluding conference visits), as well as a partial reimbursement of university tuition fees—up to €750 per semester in exceptional cases.",
+    "applies_to": {
+     "note": "The family allowance is non-repayable support.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "KAS Scholarship for international doctoral candidates",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-3",
+    "snapshot_id": "www-kas-de-international-talent-development-3d816c2a"
+   },
+   {
+    "fact": "component:child-allowance.description",
+    "claim": "description for component:child-allowance",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Additional allowances are available upon request. These include a health insurance subsidy of up to €120 per month, a family allowance of €276 if your spouse resides in Germany for more than three months, and a child allowance of €250 per child with proper documentation. Scholars may also apply for research travel grants abroad (excluding conference visits), as well as a partial reimbursement of university tuition fees—up to €750 per semester in exceptional cases.",
+    "applies_to": {
+     "note": "The child allowance is €250 per child with proper documentation.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "KAS Scholarship for international doctoral candidates",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-3",
+    "snapshot_id": "www-kas-de-international-talent-development-3d816c2a"
+   },
+   {
+    "fact": "component:child-allowance.conditions",
+    "claim": "conditions for component:child-allowance",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Additional allowances are available upon request. These include a health insurance subsidy of up to €120 per month, a family allowance of €276 if your spouse resides in Germany for more than three months, and a child allowance of €250 per child with proper documentation. Scholars may also apply for research travel grants abroad (excluding conference visits), as well as a partial reimbursement of university tuition fees—up to €750 per semester in exceptional cases.",
+    "applies_to": {
+     "note": "Additional allowances are available upon request, and the child allowance is paid with proper documentation.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "KAS Scholarship for international doctoral candidates",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-3",
+    "snapshot_id": "www-kas-de-international-talent-development-3d816c2a"
+   },
+   {
+    "fact": "component:child-allowance.amount",
+    "claim": "amount for component:child-allowance",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Additional allowances are available upon request. These include a health insurance subsidy of up to €120 per month, a family allowance of €276 if your spouse resides in Germany for more than three months, and a child allowance of €250 per child with proper documentation. Scholars may also apply for research travel grants abroad (excluding conference visits), as well as a partial reimbursement of university tuition fees—up to €750 per semester in exceptional cases.",
+    "applies_to": {
+     "note": "The child allowance amount is €250 per child.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "KAS Scholarship for international doctoral candidates",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-3",
+    "snapshot_id": "www-kas-de-international-talent-development-3d816c2a"
+   },
+   {
+    "fact": "component:child-allowance.currency",
+    "claim": "currency for component:child-allowance",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Additional allowances are available upon request. These include a health insurance subsidy of up to €120 per month, a family allowance of €276 if your spouse resides in Germany for more than three months, and a child allowance of €250 per child with proper documentation. Scholars may also apply for research travel grants abroad (excluding conference visits), as well as a partial reimbursement of university tuition fees—up to €750 per semester in exceptional cases.",
+    "applies_to": {
+     "note": "The child allowance is given in euros.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "KAS Scholarship for international doctoral candidates",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-3",
+    "snapshot_id": "www-kas-de-international-talent-development-3d816c2a"
+   },
+   {
+    "fact": "component:child-allowance.funding_relationship",
+    "claim": "funding relationship for component:child-allowance",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Additional allowances are available upon request. These include a health insurance subsidy of up to €120 per month, a family allowance of €276 if your spouse resides in Germany for more than three months, and a child allowance of €250 per child with proper documentation. Scholars may also apply for research travel grants abroad (excluding conference visits), as well as a partial reimbursement of university tuition fees—up to €750 per semester in exceptional cases.",
+    "applies_to": {
+     "note": "The child allowance is non-repayable support.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "KAS Scholarship for international doctoral candidates",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-3",
+    "snapshot_id": "www-kas-de-international-talent-development-3d816c2a"
+   },
+   {
+    "fact": "component:research-travel-grants.description",
+    "claim": "description for component:research-travel-grants",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Additional allowances are available upon request. These include a health insurance subsidy of up to €120 per month, a family allowance of €276 if your spouse resides in Germany for more than three months, and a child allowance of €250 per child with proper documentation. Scholars may also apply for research travel grants abroad (excluding conference visits), as well as a partial reimbursement of university tuition fees—up to €750 per semester in exceptional cases.",
+    "applies_to": {
+     "note": "Scholars may apply for research travel grants abroad, excluding conference visits.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "KAS Scholarship for international doctoral candidates",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-3",
+    "snapshot_id": "www-kas-de-international-talent-development-3d816c2a"
+   },
+   {
+    "fact": "component:research-travel-grants.conditions",
+    "claim": "conditions for component:research-travel-grants",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Additional allowances are available upon request. These include a health insurance subsidy of up to €120 per month, a family allowance of €276 if your spouse resides in Germany for more than three months, and a child allowance of €250 per child with proper documentation. Scholars may also apply for research travel grants abroad (excluding conference visits), as well as a partial reimbursement of university tuition fees—up to €750 per semester in exceptional cases.",
+    "applies_to": {
+     "note": "Scholars may apply for research travel grants abroad, and conference visits are excluded; additional allowances are available upon request.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "KAS Scholarship for international doctoral candidates",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-3",
+    "snapshot_id": "www-kas-de-international-talent-development-3d816c2a"
+   },
+   {
+    "fact": "component:research-travel-grants.funding_relationship",
+    "claim": "funding relationship for component:research-travel-grants",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Additional allowances are available upon request. These include a health insurance subsidy of up to €120 per month, a family allowance of €276 if your spouse resides in Germany for more than three months, and a child allowance of €250 per child with proper documentation. Scholars may also apply for research travel grants abroad (excluding conference visits), as well as a partial reimbursement of university tuition fees—up to €750 per semester in exceptional cases.",
+    "applies_to": {
+     "note": "Research travel grants are non-repayable grant support.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "KAS Scholarship for international doctoral candidates",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-3",
+    "snapshot_id": "www-kas-de-international-talent-development-3d816c2a"
+   },
+   {
+    "fact": "component:partial-tuition-reimbursement.description",
+    "claim": "description for component:partial-tuition-reimbursement",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Additional allowances are available upon request. These include a health insurance subsidy of up to €120 per month, a family allowance of €276 if your spouse resides in Germany for more than three months, and a child allowance of €250 per child with proper documentation. Scholars may also apply for research travel grants abroad (excluding conference visits), as well as a partial reimbursement of university tuition fees—up to €750 per semester in exceptional cases.",
+    "applies_to": {
+     "note": "The program offers partial reimbursement of university tuition fees, up to €750 per semester in exceptional cases.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "KAS Scholarship for international doctoral candidates",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-3",
+    "snapshot_id": "www-kas-de-international-talent-development-3d816c2a"
+   },
+   {
+    "fact": "component:partial-tuition-reimbursement.conditions",
+    "claim": "conditions for component:partial-tuition-reimbursement",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Additional allowances are available upon request. These include a health insurance subsidy of up to €120 per month, a family allowance of €276 if your spouse resides in Germany for more than three months, and a child allowance of €250 per child with proper documentation. Scholars may also apply for research travel grants abroad (excluding conference visits), as well as a partial reimbursement of university tuition fees—up to €750 per semester in exceptional cases.\nPlease note: We do not cover fees related to enrollment, re-registration, or exmatriculation (e.g., semester ticket, student union fees).",
+    "applies_to": {
+     "note": "Additional allowances are available upon request; partial tuition reimbursement is available up to €750 per semester in exceptional cases. Enrollment, re-registration and exmatriculation fees are not covered.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "KAS Scholarship for international doctoral candidates",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-4",
+    "snapshot_id": "www-kas-de-international-talent-development-3d816c2a"
+   },
+   {
+    "fact": "component:partial-tuition-reimbursement.period",
+    "claim": "period for component:partial-tuition-reimbursement",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Additional allowances are available upon request. These include a health insurance subsidy of up to €120 per month, a family allowance of €276 if your spouse resides in Germany for more than three months, and a child allowance of €250 per child with proper documentation. Scholars may also apply for research travel grants abroad (excluding conference visits), as well as a partial reimbursement of university tuition fees—up to €750 per semester in exceptional cases.",
+    "applies_to": {
+     "note": "The partial tuition reimbursement amount is stated per semester.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "KAS Scholarship for international doctoral candidates",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-3",
+    "snapshot_id": "www-kas-de-international-talent-development-3d816c2a"
+   },
+   {
+    "fact": "component:partial-tuition-reimbursement.currency",
+    "claim": "currency for component:partial-tuition-reimbursement",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Additional allowances are available upon request. These include a health insurance subsidy of up to €120 per month, a family allowance of €276 if your spouse resides in Germany for more than three months, and a child allowance of €250 per child with proper documentation. Scholars may also apply for research travel grants abroad (excluding conference visits), as well as a partial reimbursement of university tuition fees—up to €750 per semester in exceptional cases.",
+    "applies_to": {
+     "note": "The tuition reimbursement amount is given with the euro symbol, up to €750.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "KAS Scholarship for international doctoral candidates",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-3",
+    "snapshot_id": "www-kas-de-international-talent-development-3d816c2a"
+   },
+   {
+    "fact": "component:partial-tuition-reimbursement.funding_relationship",
+    "claim": "funding relationship for component:partial-tuition-reimbursement",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Additional allowances are available upon request. These include a health insurance subsidy of up to €120 per month, a family allowance of €276 if your spouse resides in Germany for more than three months, and a child allowance of €250 per child with proper documentation. Scholars may also apply for research travel grants abroad (excluding conference visits), as well as a partial reimbursement of university tuition fees—up to €750 per semester in exceptional cases.",
+    "applies_to": {
+     "note": "The program partially reimburses university tuition fees, up to €750 per semester in exceptional cases.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "KAS Scholarship for international doctoral candidates",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-3",
+    "snapshot_id": "www-kas-de-international-talent-development-3d816c2a"
+   },
+   {
+    "fact": "round:domestic-selection.label",
+    "claim": "label for round:domestic-selection",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "In-country application (within Germany): If you already live in Germany, you may apply via the domestic selection process. Deadline: July 15 each year at 12:00 noon (CET).",
+    "applies_to": {
+     "note": "The domestic route is headed 'In-country application (within Germany)' and is for people already living in Germany.",
+     "rounds": [
+      "domestic-selection"
+     ],
+     "rate_year": null,
+     "scholarship": "KAS Scholarship for international doctoral candidates",
+     "degree_level": null,
+     "application_route": "submit your application through the KAS Campus Portal and upload all required documents there",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-5",
+    "snapshot_id": "www-kas-de-international-talent-development-3d816c2a"
+   },
+   {
+    "fact": "round:domestic-selection.intake",
+    "claim": "intake for round:domestic-selection",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "In-country application (within Germany): If you already live in Germany, you may apply via the domestic selection process. Deadline: July 15 each year at 12:00 noon (CET).",
+    "applies_to": {
+     "note": "The domestic application deadline is July 15 each year at 12:00 noon CET.",
+     "rounds": [
+      "domestic-selection"
+     ],
+     "rate_year": null,
+     "scholarship": "KAS Scholarship for international doctoral candidates",
+     "degree_level": null,
+     "application_route": "submit your application through the KAS Campus Portal and upload all required documents there",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-5",
+    "snapshot_id": "www-kas-de-international-talent-development-3d816c2a"
+   },
+   {
+    "fact": "round:domestic-selection.application_route",
+    "claim": "application route for round:domestic-selection",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "If you are applying through our domestic selection procedure and not via one of our international offices, please submit your application through the KAS Campus Portal and upload all required documents there. Further information on the required documents is provided in the linked documents below, which are available in German.",
+    "applies_to": {
+     "note": "Those applying through the domestic selection procedure rather than an international office should submit through the KAS Campus Portal and upload all required documents there.",
+     "rounds": [
+      "domestic-selection"
+     ],
+     "rate_year": null,
+     "scholarship": "KAS Scholarship for international doctoral candidates",
+     "degree_level": null,
+     "application_route": "submit your application through the KAS Campus Portal and upload all required documents there",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-6",
+    "snapshot_id": "www-kas-de-international-talent-development-3d816c2a"
+   },
+   {
+    "fact": "round:domestic-selection.deadline",
+    "claim": "deadline for round:domestic-selection",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "The application deadline for the domestic selection procedure is July 15 at 12:00 noon (CET) each year.",
+    "applies_to": {
+     "note": "The domestic selection application deadline is July 15 at 12:00 noon CET.",
+     "rounds": [
+      "domestic-selection"
+     ],
+     "rate_year": null,
+     "scholarship": "KAS Scholarship for international doctoral candidates",
+     "degree_level": null,
+     "application_route": "submit your application through the KAS Campus Portal and upload all required documents there",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-7",
+    "snapshot_id": "www-kas-de-international-talent-development-3d816c2a"
+   },
+   {
+    "fact": "round:domestic-selection.stage",
+    "claim": "stage for round:domestic-selection",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "The application deadline for the domestic selection procedure is July 15 at 12:00 noon (CET) each year.",
+    "applies_to": {
+     "note": "The domestic procedure is an application route for the scholarship, with a deadline of July 15 at 12:00 noon CET each year.",
+     "rounds": [
+      "domestic-selection"
+     ],
+     "rate_year": null,
+     "scholarship": "KAS Scholarship for international doctoral candidates",
+     "degree_level": null,
+     "application_route": "submit your application through the KAS Campus Portal and upload all required documents there",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-7",
+    "snapshot_id": "www-kas-de-international-talent-development-3d816c2a"
+   },
+   {
+    "fact": "round:kas-offices-abroad.label",
+    "claim": "label for round:kas-offices-abroad",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Application via KAS offices abroad: If you are living in your home country or region, you may apply through your local KAS office.",
+    "applies_to": {
+     "note": "The route for people living in their home country or region is headed 'Application via KAS offices abroad'.",
+     "rounds": [
+      "kas-offices-abroad"
+     ],
+     "rate_year": null,
+     "scholarship": "KAS Scholarship for international doctoral candidates",
+     "degree_level": null,
+     "application_route": "you may apply through your local KAS office",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-8",
+    "snapshot_id": "www-kas-de-international-talent-development-3d816c2a"
+   },
+   {
+    "fact": "round:kas-offices-abroad.application_route",
+    "claim": "application route for round:kas-offices-abroad",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Application via KAS offices abroad: If you are living in your home country or region, you may apply through your local KAS office.",
+    "applies_to": {
+     "note": "If living in the home country or region, you may apply through your local KAS office.",
+     "rounds": [
+      "kas-offices-abroad"
+     ],
+     "rate_year": null,
+     "scholarship": "KAS Scholarship for international doctoral candidates",
+     "degree_level": null,
+     "application_route": "you may apply through your local KAS office",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-8",
+    "snapshot_id": "www-kas-de-international-talent-development-3d816c2a"
+   },
+   {
+    "fact": "round:kas-offices-abroad.stage",
+    "claim": "stage for round:kas-offices-abroad",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Application via KAS offices abroad: If you are living in your home country or region, you may apply through your local KAS office.",
+    "applies_to": {
+     "note": "The local KAS office route is an application route for the scholarship.",
+     "rounds": [
+      "kas-offices-abroad"
+     ],
+     "rate_year": null,
+     "scholarship": "KAS Scholarship for international doctoral candidates",
+     "degree_level": null,
+     "application_route": "you may apply through your local KAS office",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-8",
+    "snapshot_id": "www-kas-de-international-talent-development-3d816c2a"
+   },
+   {
+    "fact": "round:regional-selection-interviews-2027.label",
+    "claim": "label for round:regional-selection-interviews-2027",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "The 2027 regional selection interviews will be held in cooperation with the KAS Country Office Korea and the KAS Country Office Türkiye. Further information will follow shortly.",
+    "applies_to": {
+     "note": "The 2027 regional selection interviews will be held with the KAS Country Office Korea and the KAS Country Office Türkiye.",
+     "rounds": [
+      "regional-selection-interviews-2027"
+     ],
+     "rate_year": null,
+     "scholarship": "KAS Scholarship for international doctoral candidates",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-9",
+    "snapshot_id": "www-kas-de-international-talent-development-3d816c2a"
+   },
+   {
+    "fact": "round:regional-selection-interviews-2027.stage",
+    "claim": "stage for round:regional-selection-interviews-2027",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "The 2027 regional selection interviews will be held in cooperation with the KAS Country Office Korea and the KAS Country Office Türkiye. Further information will follow shortly.",
+    "applies_to": {
+     "note": "The 2027 regional selection interviews are part of the scholarship selection process.",
+     "rounds": [
+      "regional-selection-interviews-2027"
+     ],
+     "rate_year": null,
+     "scholarship": "KAS Scholarship for international doctoral candidates",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-9",
+    "snapshot_id": "www-kas-de-international-talent-development-3d816c2a"
+   },
+   {
+    "fact": "rule:german-b2-mandatory.eligibility_restriction",
+    "claim": "eligibility restriction for rule:german-b2-mandatory",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "German language proficiency: Minimum B2 level, demonstrated for example by a Goethe-Institut certificate.",
+    "applies_to": {
+     "note": "German proficiency of at least B2 is mandatory, demonstrated for example by a Goethe-Institut certificate.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "KAS Scholarship for international doctoral candidates",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-10",
+    "snapshot_id": "www-kas-de-international-talent-development-3d816c2a"
+   },
+   {
+    "fact": "rule:german-b2-by-start.eligibility_restriction",
+    "claim": "eligibility restriction for rule:german-b2-by-start",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Do I need to speak German, or are English skills enough?\nSince our non-monetary support (seminars, mentoring, etc.) is conducted in German, we expect applicants to have strong German language skills. Even if your degree program is in English, you should reach B2 level (Common European Framework) by the start of your studies. Most of our scholars pass the DSH exam before enrollment or present a high-level TestDaF score.",
+    "applies_to": {
+     "note": "Because non-monetary support is in German, strong German skills are expected; even for an English-language degree, applicants should reach B2 by the start of studies.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "KAS Scholarship for international doctoral candidates",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-11",
+    "snapshot_id": "www-kas-de-international-talent-development-3d816c2a"
+   },
+   {
+    "fact": "rule:doctoral-admission.eligibility_restriction",
+    "claim": "eligibility restriction for rule:doctoral-admission",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "For doctoral candidates, the scholarship provides up to €1,400 per month. Applicants must be fully admitted to a doctoral program at a German university. The standard funding duration for doctoral studies is three years.",
+    "applies_to": {
+     "note": "Applicants must be fully admitted to a doctoral program at a German university.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "KAS Scholarship for international doctoral candidates",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-2",
+    "snapshot_id": "www-kas-de-international-talent-development-3d816c2a"
+   },
+   {
+    "fact": "rule:non-eu-target.eligibility_restriction",
+    "claim": "eligibility restriction for rule:non-eu-target",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "The International Scholarship Program is primarily aimed at international students and doctoral candidates from non-EU countries who wish to pursue a Bachelor’s, Master’s, postgraduate, or PhD program at a German university. We also support research stays in Germany that last at least four semesters. You may apply for the General Student Support Program if you meet all of the following criteria:",
+    "applies_to": {
+     "note": "The International Scholarship Program is primarily aimed at international students and doctoral candidates from non-EU countries.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "KAS Scholarship for international doctoral candidates",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-12",
+    "snapshot_id": "www-kas-de-international-talent-development-3d816c2a"
+   },
+   {
+    "fact": "rule:german-applicants-excluded.eligibility_restriction",
+    "claim": "eligibility restriction for rule:german-applicants-excluded",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "No. Our scholarships are exclusively for international students and doctoral candidates. German applicants should refer to our Student or Doctoral Support Departments.",
+    "applies_to": {
+     "note": "The scholarships are exclusively for international students and doctoral candidates; German applicants should refer to the Student or Doctoral Support Departments.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "KAS Scholarship for international doctoral candidates",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-13",
+    "snapshot_id": "www-kas-de-international-talent-development-3d816c2a"
+   },
+   {
+    "fact": "rule:above-average-academic-performance.eligibility_restriction",
+    "claim": "eligibility restriction for rule:above-average-academic-performance",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Applicants should demonstrate above-average academic performance and possess good German language skills. We also look for individuals who show a strong commitment to democracy and human rights, a genuine interest in political and societal issues, and a well-rounded general education. Volunteer experience in the applicant’s home country is highly encouraged.",
+    "applies_to": {
+     "note": "Applicants should demonstrate above-average academic performance.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "KAS Scholarship for international doctoral candidates",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-14",
+    "snapshot_id": "www-kas-de-international-talent-development-3d816c2a"
+   },
+   {
+    "fact": "rule:democratic-and-social-criteria.eligibility_restriction",
+    "claim": "eligibility restriction for rule:democratic-and-social-criteria",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Applicants should demonstrate above-average academic performance and possess good German language skills. We also look for individuals who show a strong commitment to democracy and human rights, a genuine interest in political and societal issues, and a well-rounded general education. Volunteer experience in the applicant’s home country is highly encouraged.",
+    "applies_to": {
+     "note": "Applicants should show commitment to democracy and human rights, interest in political and societal issues, and a well-rounded general education; volunteer experience in the home country is highly encouraged.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "KAS Scholarship for international doctoral candidates",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-14",
+    "snapshot_id": "www-kas-de-international-talent-development-3d816c2a"
+   },
+   {
+    "fact": "rule:community-and-democratic-values.eligibility_restriction",
+    "claim": "eligibility restriction for rule:community-and-democratic-values",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "We are looking for young, driven individuals who demonstrate both academic excellence and social responsibility. You should be actively engaged in your community and committed to democratic values. We especially welcome applicants who:",
+    "applies_to": {
+     "note": "Applicants should be actively engaged in their community and committed to democratic values.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "KAS Scholarship for international doctoral candidates",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-15",
+    "snapshot_id": "www-kas-de-international-talent-development-3d816c2a"
+   },
+   {
+    "fact": "rule:academic-performance-preference.eligibility_restriction",
+    "claim": "eligibility restriction for rule:academic-performance-preference",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Have strong academic performance\nYou’ve completed your secondary school and university studies with good to excellent grades and show curiosity beyond your own field.",
+    "applies_to": {
+     "note": "The program especially welcomes applicants with strong academic performance, good to excellent grades in secondary school and university studies, and curiosity beyond their own field.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "KAS Scholarship for international doctoral candidates",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-16",
+    "snapshot_id": "www-kas-de-international-talent-development-3d816c2a"
+   },
+   {
+    "fact": "rule:kas-values-preference.eligibility_restriction",
+    "claim": "eligibility restriction for rule:kas-values-preference",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Identify with our values\nYou are inspired by the values and ideas of the Konrad Adenauer Foundation. You can reflect critically on social and political topics, and you respect differing perspectives.",
+    "applies_to": {
+     "note": "The program especially welcomes applicants who identify with the Konrad Adenauer Foundation's values, can reflect critically on social and political topics, and respect differing perspectives.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "KAS Scholarship for international doctoral candidates",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-17",
+    "snapshot_id": "www-kas-de-international-talent-development-3d816c2a"
+   },
+   {
+    "fact": "rule:volunteer-preference.eligibility_restriction",
+    "claim": "eligibility restriction for rule:volunteer-preference",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Volunteer regularly\nYou’re actively involved in your community – whether in politics, social work, church, or culture – and believe in the importance of democracy and human rights.",
+    "applies_to": {
+     "note": "The program especially welcomes applicants who volunteer regularly in politics, social work, church or culture and believe in democracy and human rights.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "KAS Scholarship for international doctoral candidates",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-18",
+    "snapshot_id": "www-kas-de-international-talent-development-3d816c2a"
+   },
+   {
+    "fact": "rule:initiative-preference.eligibility_restriction",
+    "claim": "eligibility restriction for rule:initiative-preference",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Take initiative\nYou want to contribute to our non-financial support program and play an active role in your local university group. After your studies, you aim to promote lasting ties between your home country and Germany.",
+    "applies_to": {
+     "note": "The program especially welcomes applicants who want to contribute to the non-financial support program, play an active role in their local university group, and aim to promote lasting home-country–Germany ties after study.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "KAS Scholarship for international doctoral candidates",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-19",
+    "snapshot_id": "www-kas-de-international-talent-development-3d816c2a"
+   },
+   {
+    "fact": "rule:potential-and-motivation-preference.eligibility_restriction",
+    "claim": "eligibility restriction for rule:potential-and-motivation-preference",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Show potential and motivation\nYou’re open-minded, goal-oriented, and committed to your academic and personal development.",
+    "applies_to": {
+     "note": "The program especially welcomes applicants who are open-minded, goal-oriented and committed to their academic and personal development.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "KAS Scholarship for international doctoral candidates",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-20",
+    "snapshot_id": "www-kas-de-international-talent-development-3d816c2a"
+   },
+   {
+    "fact": "rule:medical-fields-excluded.eligibility_restriction",
+    "claim": "eligibility restriction for rule:medical-fields-excluded",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "No, there are no general restrictions regarding subjects. Exceptions: We do not fund programs in human medicine, dentistry (leading to a state examination), or medical specialization programs. Programs that last only three semesters (e.g., some LL.M. degrees) are generally not eligible due to our minimum funding period.",
+    "applies_to": {
+     "note": "The program does not fund human medicine, dentistry leading to a state examination, or medical specialization programs.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "KAS Scholarship for international doctoral candidates",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-21",
+    "snapshot_id": "www-kas-de-international-talent-development-3d816c2a"
+   },
+   {
+    "fact": "rule:three-semester-programs-excluded.eligibility_restriction",
+    "claim": "eligibility restriction for rule:three-semester-programs-excluded",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "No, there are no general restrictions regarding subjects. Exceptions: We do not fund programs in human medicine, dentistry (leading to a state examination), or medical specialization programs. Programs that last only three semesters (e.g., some LL.M. degrees) are generally not eligible due to our minimum funding period.",
+    "applies_to": {
+     "note": "Programs lasting only three semesters, such as some LL.M. degrees, are generally not eligible because of the minimum funding period.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "KAS Scholarship for international doctoral candidates",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-21",
+    "snapshot_id": "www-kas-de-international-talent-development-3d816c2a"
+   },
+   {
+    "fact": "rule:no-bridge-funding.eligibility_restriction",
+    "claim": "eligibility restriction for rule:no-bridge-funding",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "I currently receive a scholarship that is about to end. Can I apply to KAS now?\nNo. We do not provide follow-up (bridge) funding for existing scholarships. However, if your previous scholarship was for your undergraduate degree, and you're now applying for support for a Master’s, postgraduate, or doctoral program, you are eligible to apply.",
+    "applies_to": {
+     "note": "No follow-up or bridge funding is provided for existing scholarships, but someone whose previous scholarship was for an undergraduate degree may apply for a Master's, postgraduate or doctoral program.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "KAS Scholarship for international doctoral candidates",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-22",
+    "snapshot_id": "www-kas-de-international-talent-development-3d816c2a"
+   },
+   {
+    "fact": "rule:completed-phd-excluded.eligibility_restriction",
+    "claim": "eligibility restriction for rule:completed-phd-excluded",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "I’ve already completed a PhD. Can I apply for another research project?\nNo. We do not offer PostDoc scholarships.",
+    "applies_to": {
+     "note": "Someone who has already completed a PhD cannot apply for another research project, and no PostDoc scholarships are offered.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "KAS Scholarship for international doctoral candidates",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-23",
+    "snapshot_id": "www-kas-de-international-talent-development-3d816c2a"
+   },
+   {
+    "fact": "rule:research-stays-abroad-conditions.eligibility_restriction",
+    "claim": "eligibility restriction for rule:research-stays-abroad-conditions",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Research stays abroad are permitted during the funding period. However, they must be well-justified, may not exceed 25% of the total funding duration, and must be supported by a separate recommendation from your academic supervisor.",
+    "applies_to": {
+     "note": "Research stays abroad during funding are permitted, but they must be well-justified, may not exceed 25% of the total funding duration, and must have a separate recommendation from the academic supervisor.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "KAS Scholarship for international doctoral candidates",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-24",
+    "snapshot_id": "www-kas-de-international-talent-development-3d816c2a"
+   },
+   {
+    "fact": "rule:dissertation-proposal-language.eligibility_restriction",
+    "claim": "eligibility restriction for rule:dissertation-proposal-language",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Can I submit my dissertation proposal in English?\nPreferably, you should submit your dissertation proposal in German. However, if your PhD will be written in English, you may submit the proposal in English as an exception.",
+    "applies_to": {
+     "note": "The dissertation proposal should preferably be in German; if the PhD will be written in English, the proposal may be submitted in English as an exception.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "KAS Scholarship for international doctoral candidates",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-25",
+    "snapshot_id": "www-kas-de-international-talent-development-3d816c2a"
+   }
+  ],
+  "omissions": [
+   {
+    "fact": "component:doctoral-monthly-scholarship.coverage",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:doctoral-monthly-scholarship.amount",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:doctoral-monthly-scholarship.rate_year",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:health-insurance-subsidy.coverage",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:health-insurance-subsidy.amount",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:health-insurance-subsidy.rate_year",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:family-allowance.period",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:family-allowance.coverage",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:family-allowance.rate_year",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:child-allowance.period",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:child-allowance.coverage",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:child-allowance.rate_year",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:research-travel-grants.period",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:research-travel-grants.coverage",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:research-travel-grants.amount",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:research-travel-grants.currency",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:research-travel-grants.rate_year",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:partial-tuition-reimbursement.coverage",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:partial-tuition-reimbursement.amount",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:partial-tuition-reimbursement.rate_year",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "round:kas-offices-abroad.intake",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "round:kas-offices-abroad.deadline",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "round:regional-selection-interviews-2027.intake",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "round:regional-selection-interviews-2027.application_route",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "round:regional-selection-interviews-2027.deadline",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   }
+  ],
+  "checked_at": "2026-12-23T04:53:06.429688Z",
+  "facts_hash": "b9a1aad08709bae2139b791dd19c3f36a108a503d52458de8f4e9d3e94a41289",
+  "content_hash": "24442c6b9582247ed0a62c8c44de4e2aacb5919e48380e84585523437d7a45ac",
+  "opportunity_id": "kas-international-doctoral",
+  "policy_version": "s01.publication.6",
+  "snapshot_hashes": {
+   "www-kas-de-international-talent-development-3d816c2a": "85c90936305abaec714ac0f0c533146fc6554bae3fe1481519c2cf2c2235b1f9"
+  }
+ },
+ "snapshots": [
+  {
+   "id": "www-kas-de-international-talent-development-3d816c2a",
+   "url": "https://www.kas.de/en/web/begabtenfoerderung-und-kultur/international-talent-development",
+   "body": "...for international students and doctoral candidates - Scholarship and Culture\nAsset Publisher\nInternational Talent Development\nAsset Publisher\nWatchlist\nPrint\nSend via email\nShare\nShare\nCommitted, well connected, international - our students and doctoral candidates build bridges between Germany and their home countries.\nMandatory Requirements:\nGerman language proficiency: Minimum B2 level, demonstrated for example by a Goethe-Institut certificate.\nMaster’s applicants: Must intend to enroll in a four-semester MA program at a German university.\nBachelor’s applicants: Must have successfully completed at least two semesters of a BA program at a German university.\nPlease do not submit inquiries or applications unless you meet all of the above requirements.\nWhether you're an engineer from Ukraine, a German studies student from Brazil, or a mathematician from Iran – we support talented individuals who aspire to study or conduct research in Germany.\nFunded by the German Federal Foreign Office, we offer scholarships to international students and PhD candidates who plan to begin or continue their studies at a German university. We also support research stays of at least four semesters. Our scholars benefit not just from financial support, but also from: A strong international network, a diverse and engaging seminar program, and personalized mentoring and academic guidance. Doctoral students may also join one of our specialized research colleges, currently focusing on:\nSocial Market Economy\nSecurity and Development in the 21st Century\nDemocracies in Europe – Transformations Since 1990\nThrough this program, we aim to strengthen democracy, the rule of law, and human rights worldwide. That’s why we’re looking for individuals who are not only academically accomplished, but also socially engaged and passionate about making a difference.\nToday, over 3,000 international alumni of the KAS scholarship program are part of our global network.\nThe 2027 regional selection interviews will be held in cooperation with the KAS Country Office Korea and the KAS Country Office Türkiye. Further information will follow shortly.\nWho are we looking for?\nWe are looking for young, driven individuals who demonstrate both academic excellence and social responsibility. You should be actively engaged in your community and committed to democratic values. We especially welcome applicants who:\nHave strong academic performance\nYou’ve completed your secondary school and university studies with good to excellent grades and show curiosity beyond your own field.\nIdentify with our values\nYou are inspired by the values and ideas of the Konrad Adenauer Foundation. You can reflect critically on social and political topics, and you respect differing perspectives.\nVolunteer regularly\nYou’re actively involved in your community – whether in politics, social work, church, or culture – and believe in the importance of democracy and human rights.\nTake initiative\nYou want to contribute to our non-financial support program and play an active role in your local university group. After your studies, you aim to promote lasting ties between your home country and Germany.\nShow potential and motivation\nYou’re open-minded, goal-oriented, and committed to your academic and personal development.\nFor full application details and eligibility criteria, check the “Apply Now” section on our website.\nWhat Does the Scholarship Include?\nAs scholarship holders of the Konrad-Adenauer-Stiftung, you benefit from our individual support, an interdisciplinary seminar program, and an active university group life. In addition, our financial support enables you to focus on your educational goals.\nNon-financial support\nDiverse Seminar Program\nOur seminars explore key political, economic, and cultural developments. You’ll engage with experts, ask meaningful questions, and connect with fellow scholars from around the world.\nPersonal Mentoring\nWe support your academic and personal journey. Our advisors are here to help you clarify your goals, explore new opportunities, and navigate student life in Germany – always with your unique circumstances in mind.\nUniversity Groups\nEnjoy theater visits, group discussions, and new friendships – all part of our local university groups. Each group is guided by a trusted faculty advisor who offers academic support. After your scholarship ends, you can stay connected through our alumni association (ASeV).\nNetwork of International Scholars (NIS)\nThe NIS is your platform for exchanging ideas, asking practical questions, and receiving support from peers. It covers topics such as settling into life at a German university, navigating administrative processes, finding volunteer opportunities, and building social connections. In addition to practical support, the NIS also provides a space to explore global issues from international and interdisciplinary perspectives.\nFinancial Support\nFor Bachelor's, Master's, or Postgraduate programs, recipients can receive up to €992 per month in scholarship funding. The standard duration of support is two years.\nFor doctoral candidates, the scholarship provides up to €1,400 per month. Applicants must be fully admitted to a doctoral program at a German university. The standard funding duration for doctoral studies is three years.\nAdditional allowances are available upon request. These include a health insurance subsidy of up to €120 per month, a family allowance of €276 if your spouse resides in Germany for more than three months, and a child allowance of €250 per child with proper documentation. Scholars may also apply for research travel grants abroad (excluding conference visits), as well as a partial reimbursement of university tuition fees—up to €750 per semester in exceptional cases.\nPlease note: We do not cover fees related to enrollment, re-registration, or exmatriculation (e.g., semester ticket, student union fees).\nFrequently Asked Questions\nHow do I know whether I should apply to the International Scholarship Program or the General Student Support Program?\nThe International Scholarship Program is primarily aimed at international students and doctoral candidates from non-EU countries who wish to pursue a Bachelor’s, Master’s, postgraduate, or PhD program at a German university. We also support research stays in Germany that last at least four semesters. You may apply for the General Student Support Program if you meet all of the following criteria:\nYou are enrolled as a full-time student at a state-recognized university in Germany or another EU country (including Switzerland).\nYou have already started your studies or will begin in the upcoming semester after the application deadline.\nYou fulfill the citizenship requirements according to § 8 BAföG.\nAt the time of application, you have at least four semesters of standard study duration remaining.\nWhat are the requirements for applying to the International Scholarship Program?\nApplicants should demonstrate above-average academic performance and possess good German language skills. We also look for individuals who show a strong commitment to democracy and human rights, a genuine interest in political and societal issues, and a well-rounded general education. Volunteer experience in the applicant’s home country is highly encouraged.\nI haven’t completed my degree in my home country yet. Can I still apply for a Master’s or postgraduate scholarship?\nYes, you can apply before completing your undergraduate degree. Please include your academic transcripts in the application and submit your degree certificate as soon as it becomes available.\nDo you fund degree programs at Universities of Applied Sciences (HAW/FH)?\nYes. We support students enrolled at both universities and Universities of Applied Sciences (HAW/FH) in Germany.\nWhich nationalities are eligible to apply?\nWe currently support around 300 international scholars from over 50 countries across all continents. There are two application routes:\nIn-country application (within Germany): If you already live in Germany, you may apply via the domestic selection process. Deadline: July 15 each year at 12:00 noon (CET).\nApplication via KAS offices abroad: If you are living in your home country or region, you may apply through your local KAS office.\nPlease note: Only selected KAS offices participate each year. Visit our website for an up-to-date list.\nDo you fund study abroad programs or internships for German students?\nNo. Our scholarships are exclusively for international students and doctoral candidates. German applicants should refer to our Student or Doctoral Support Departments.\nDo you also fund Bachelor’s programs?\nYes. You may apply for a KAS International Scholarship after completing your second semester of a Bachelor’s program.\nIs there a minimum duration for the scholarship?\nYes. The minimum funding period is four semesters.\nAre only specific fields of study or research eligible?\nNo, there are no general restrictions regarding subjects. Exceptions: We do not fund programs in human medicine, dentistry (leading to a state examination), or medical specialization programs. Programs that last only three semesters (e.g., some LL.M. degrees) are generally not eligible due to our minimum funding period.\nIs there an age limit for applicants?\nNo. There is no age limit to apply.\nDo I need to speak German, or are English skills enough?\nSince our non-monetary support (seminars, mentoring, etc.) is conducted in German, we expect applicants to have strong German language skills. Even if your degree program is in English, you should reach B2 level (Common European Framework) by the start of your studies. Most of our scholars pass the DSH exam before enrollment or present a high-level TestDaF score.\nCan I receive non-monetary support only, without the financial scholarship?\nNo. The International Scholarship Program does not offer non-monetary support only.\nCan I submit my dissertation proposal in English?\nPreferably, you should submit your dissertation proposal in German. However, if your PhD will be written in English, you may submit the proposal in English as an exception.\nWhat languages are accepted for letters of recommendation?\nRecommendations may be submitted in the original language accompanied by a German translation, or directly in German or English.\nI currently receive a scholarship that is about to end. Can I apply to KAS now?\nNo. We do not provide follow-up (bridge) funding for existing scholarships. However, if your previous scholarship was for your undergraduate degree, and you're now applying for support for a Master’s, postgraduate, or doctoral program, you are eligible to apply.\nMy doctoral research includes extended time outside Germany. Is that allowed?\nResearch stays abroad are permitted during the funding period. However, they must be well-justified, may not exceed 25% of the total funding duration, and must be supported by a separate recommendation from your academic supervisor.\nI’ve already completed a PhD. Can I apply for another research project?\nNo. We do not offer PostDoc scholarships.\nContact for applicants\nBefore reaching out, please review the full eligibility and application details on our website.\nFor further questions, contact: stipendium-if@kas.de (Please be patient as responses may take time.)\nTechnical issues with the online portal? Contact: campus.fachadmin@kas.de\nApply now!\nThe International Scholarship Program supports committed international students and doctoral candidates who wish to pursue a Bachelor’s degree (from the second semester onward), a Master’s degree, or a doctorate at a German university.\nIf you are applying through our domestic selection procedure and not via one of our international offices, please submit your application through the KAS Campus Portal and upload all required documents there. Further information on the required documents is provided in the linked documents below, which are available in German.\nMore detailed information on eligibility requirements, application documents, and the selection process can be found in the document Notes on Applying for the International Scholarship Program (German).\nFor a comprehensive overview of all application regulations, please refer to our Guidelines (German).\nThe application deadline for the domestic selection procedure is July 15 at 12:00 noon (CET) each year.\nAsset Publisher\nAsset Publisher\nTeam\nAsset Publisher\nSusanna Vogt\nHead of International promotion of young talent\nsusanna.vogt@kas.de\n+49 30 26996-3649\nDr. Kerim Kudo\nInternational Talent Development Officer\nkerim.kudo@kas.de\n+49 30 26996-3693\n+49 30 26996-53693\nClemens Hermann Wagner\nPolicy Advisor Cultural Policy and International Talent Development\nclemens.wagner@kas.de\n+ 49 30 26996 3583\nMaike Ender\nAssistant for International Talent Development\nmaike.ender@kas.de\n+49 2241 246-2321\nGiulia Mohamed\nAdministrative assistant for International Talent Development\ngiulia.mohamed@kas.de\n+49 30-26996-3660\n+49 30-26996-53660\nDr. Patrizia John\nPoliticy Advisor for International Youth Development\nPatrizia.John@kas.de\nAsset Publisher\nPublications on this topic\nPulverfass Westbalkan? Zwischen Sicherheitsrisiken und EU-Beitritt\nSeptember 16, 2026\nEvent reports\nRäume öffnen für Frieden: die Vereinten Nationen in Genf\nSeptember 2, 2026\nEvent reports\nDie Zukunft Deutschlands – Herausforderungen und Chancen\nApril 7, 2025\nEvent reports\nAll publications\nAsset Publisher\nAsset Publisher\nSponsor\nSupported with funds from the Federal Foreign Office\n​",
+   "response_status": 200,
+   "retrieved_at": "2026-12-23T04:32:01Z",
+   "parser_version": "html-text/3"
+  }
+ ]
+}

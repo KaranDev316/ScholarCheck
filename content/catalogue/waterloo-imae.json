@@ -1,0 +1,651 @@
+{
+ "record": {
+  "id": "waterloo-imae",
+  "links": {
+   "portal_url": "https://uwaterloo.ca/current-graduate-students/awards-and-funding/international-student-funding",
+   "summary_url": "https://uwaterloo.ca/current-graduate-students/awards-and-funding/international-student-funding",
+   "requirements_url": "https://uwaterloo.ca/current-graduate-students/awards-and-funding/international-student-funding"
+  },
+  "funder": "University of Waterloo",
+  "rounds": [
+   {
+    "id": "faculty-nomination",
+    "label": "Faculties will nominate eligible students",
+    "route": "Faculties will nominate eligible students",
+    "intake": null
+   }
+  ],
+  "summary": "The International Master’s Award of Excellence (IMAE) is awarded to eligible international master’s students normally entering a research-based graduate program at the University of Waterloo. It is valued at $2,500 per term for a maximum of five terms. Faculties nominate eligible students based on their award allocation and select recipients based on academic excellence shown through their application for admission and other criteria identified by the faculties.",
+  "evidence": [
+   {
+    "id": "ev-1",
+    "url": "https://uwaterloo.ca/current-graduate-students/awards-and-funding/international-student-funding",
+    "passage": "The International Master’s Award of Excellence (IMAE) is awarded to eligible international master’s students normally entering a research-based graduate program at the University of Waterloo. The award will be valued at $2,500 per term for a maximum of five terms. Faculties will nominate eligible students based on their award allocation and select recipients based on academic excellence as demonstrated through their application for admission to the graduate program and other criteria as identified by the faculties.",
+    "retrieved_at": "2026-12-23T04:38:39Z"
+   }
+  ],
+  "programmes": [
+   {
+    "id": "research-masters",
+    "name": "Research-based master's study",
+    "country": "CA",
+    "institution": "University of Waterloo",
+    "degree_level": "research_master",
+    "duration_years": null,
+    "research_component": true
+   }
+  ],
+  "scheme_name": "International Master's Award of Excellence (IMAE)",
+  "destinations": [
+   "CA"
+  ],
+  "eligibility_rules": [
+   {
+    "id": "international-student",
+    "kind": "nationality",
+    "blocking": true,
+    "requirement": "Must be an international student.",
+    "evidence_refs": [
+     "ev-1"
+    ]
+   },
+   {
+    "id": "masters-level",
+    "kind": "degree_level",
+    "blocking": true,
+    "requirement": "Must be a master’s student.",
+    "evidence_refs": [
+     "ev-1"
+    ]
+   },
+   {
+    "id": "normally-research-based",
+    "kind": "degree_type",
+    "blocking": false,
+    "requirement": "Normally entering a research-based graduate program at the University of Waterloo.",
+    "evidence_refs": [
+     "ev-1"
+    ]
+   },
+   {
+    "id": "academic-excellence",
+    "kind": "grade",
+    "blocking": true,
+    "requirement": "Selection is based on academic excellence as demonstrated through the application for admission to the graduate program and other criteria identified by the faculties.",
+    "evidence_refs": [
+     "ev-1"
+    ]
+   }
+  ],
+  "last_retrieved_at": "2026-12-23T04:38:39Z",
+  "funding_components": [
+   {
+    "id": "imea-term-award",
+    "kind": "other",
+    "amount": "2500",
+    "period": "per term",
+    "status": "specified",
+    "currency": null,
+    "conditions": [
+     "Maximum of five terms."
+    ],
+    "description": "$2,500 per term for a maximum of five terms.",
+    "relationship": "grant",
+    "evidence_refs": [
+     "ev-1"
+    ]
+   }
+  ]
+ },
+ "report": {
+  "facts": {
+   "facts": [
+    {
+     "kind": "summary",
+     "state": "stated",
+     "value": "The International Master’s Award of Excellence (IMAE) is awarded to eligible international master’s students normally entering a research-based graduate program at the University of Waterloo. It is valued at $2,500 per term for a maximum of five terms. Faculties nominate eligible students based on their award allocation and select recipients based on academic excellence shown through their application for admission and other criteria identified by the faculties.",
+     "reason": null,
+     "subject": "record",
+     "readings": [
+      {
+       "value": "The International Master’s Award of Excellence (IMAE) is awarded to eligible international master’s students normally entering a research-based graduate program at the University of Waterloo. It is valued at $2,500 per term for a maximum of five terms. Faculties nominate eligible students based on their award allocation and select recipients based on academic excellence shown through their application for admission and other criteria identified by the faculties.",
+       "excerpt": "The International Master’s Award of Excellence (IMAE) is awarded to eligible international master’s students normally entering a research-based graduate program at the University of Waterloo. The award will be valued at $2,500 per term for a maximum of five terms. Faculties will nominate eligible students based on their award allocation and select recipients based on academic excellence as demonstrated through their application for admission to the graduate program and other criteria as identified by the faculties.",
+       "evidence_id": "ev-1",
+       "snapshot_id": "uwaterloo-ca-awards-and-funding-international-student-funding-658d3016"
+      }
+     ]
+    },
+    {
+     "kind": "programme",
+     "state": "stated",
+     "value": "{\"name\":\"Research-based master's study\",\"degree_level\":\"research_master\",\"institution\":\"University of Waterloo\",\"country\":\"CA\",\"duration_years\":null,\"research_component\":true}",
+     "reason": null,
+     "subject": "programme:research-masters",
+     "readings": [
+      {
+       "value": "{\"name\":\"Research-based master's study\",\"degree_level\":\"research_master\",\"institution\":\"University of Waterloo\",\"country\":\"CA\",\"duration_years\":null,\"research_component\":true}",
+       "excerpt": "The International Master’s Award of Excellence (IMAE) is awarded to eligible international master’s students normally entering a research-based graduate program at the University of Waterloo. The award will be valued at $2,500 per term for a maximum of five terms. Faculties will nominate eligible students based on their award allocation and select recipients based on academic excellence as demonstrated through their application for admission to the graduate program and other criteria as identified by the faculties.",
+       "evidence_id": "ev-1",
+       "snapshot_id": "uwaterloo-ca-awards-and-funding-international-student-funding-658d3016"
+      }
+     ]
+    },
+    {
+     "kind": "description",
+     "state": "stated",
+     "value": "$2,500 per term for a maximum of five terms.",
+     "reason": null,
+     "subject": "component:imea-term-award",
+     "readings": [
+      {
+       "value": "$2,500 per term for a maximum of five terms.",
+       "excerpt": "The International Master’s Award of Excellence (IMAE) is awarded to eligible international master’s students normally entering a research-based graduate program at the University of Waterloo. The award will be valued at $2,500 per term for a maximum of five terms. Faculties will nominate eligible students based on their award allocation and select recipients based on academic excellence as demonstrated through their application for admission to the graduate program and other criteria as identified by the faculties.",
+       "evidence_id": "ev-1",
+       "snapshot_id": "uwaterloo-ca-awards-and-funding-international-student-funding-658d3016"
+      }
+     ]
+    },
+    {
+     "kind": "conditions",
+     "state": "stated",
+     "value": "Maximum of five terms.",
+     "reason": null,
+     "subject": "component:imea-term-award",
+     "readings": [
+      {
+       "value": "Maximum of five terms.",
+       "excerpt": "The International Master’s Award of Excellence (IMAE) is awarded to eligible international master’s students normally entering a research-based graduate program at the University of Waterloo. The award will be valued at $2,500 per term for a maximum of five terms. Faculties will nominate eligible students based on their award allocation and select recipients based on academic excellence as demonstrated through their application for admission to the graduate program and other criteria as identified by the faculties.",
+       "evidence_id": "ev-1",
+       "snapshot_id": "uwaterloo-ca-awards-and-funding-international-student-funding-658d3016"
+      }
+     ]
+    },
+    {
+     "kind": "period",
+     "state": "stated",
+     "value": "per term",
+     "reason": null,
+     "subject": "component:imea-term-award",
+     "readings": [
+      {
+       "value": "per term",
+       "excerpt": "The International Master’s Award of Excellence (IMAE) is awarded to eligible international master’s students normally entering a research-based graduate program at the University of Waterloo. The award will be valued at $2,500 per term for a maximum of five terms. Faculties will nominate eligible students based on their award allocation and select recipients based on academic excellence as demonstrated through their application for admission to the graduate program and other criteria as identified by the faculties.",
+       "evidence_id": "ev-1",
+       "snapshot_id": "uwaterloo-ca-awards-and-funding-international-student-funding-658d3016"
+      }
+     ]
+    },
+    {
+     "kind": "coverage",
+     "state": "unspecified",
+     "value": null,
+     "reason": "The award is not described as covering tuition, living costs, or flights.",
+     "subject": "component:imea-term-award",
+     "readings": []
+    },
+    {
+     "kind": "amount",
+     "state": "stated",
+     "value": "2500",
+     "reason": null,
+     "subject": "component:imea-term-award",
+     "readings": [
+      {
+       "value": "2500",
+       "excerpt": "The International Master’s Award of Excellence (IMAE) is awarded to eligible international master’s students normally entering a research-based graduate program at the University of Waterloo. The award will be valued at $2,500 per term for a maximum of five terms. Faculties will nominate eligible students based on their award allocation and select recipients based on academic excellence as demonstrated through their application for admission to the graduate program and other criteria as identified by the faculties.",
+       "evidence_id": "ev-1",
+       "snapshot_id": "uwaterloo-ca-awards-and-funding-international-student-funding-658d3016"
+      }
+     ]
+    },
+    {
+     "kind": "currency",
+     "state": "unspecified",
+     "value": null,
+     "reason": "The source prints a bare $ sign without naming the currency.",
+     "subject": "component:imea-term-award",
+     "readings": []
+    },
+    {
+     "kind": "funding_relationship",
+     "state": "stated",
+     "value": "grant",
+     "reason": null,
+     "subject": "component:imea-term-award",
+     "readings": [
+      {
+       "value": "grant",
+       "excerpt": "The International Master’s Award of Excellence (IMAE) is awarded to eligible international master’s students normally entering a research-based graduate program at the University of Waterloo. The award will be valued at $2,500 per term for a maximum of five terms. Faculties will nominate eligible students based on their award allocation and select recipients based on academic excellence as demonstrated through their application for admission to the graduate program and other criteria as identified by the faculties.",
+       "evidence_id": "ev-1",
+       "snapshot_id": "uwaterloo-ca-awards-and-funding-international-student-funding-658d3016"
+      }
+     ]
+    },
+    {
+     "kind": "rate_year",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No year is stated for the award amount.",
+     "subject": "component:imea-term-award",
+     "readings": []
+    },
+    {
+     "kind": "label",
+     "state": "stated",
+     "value": "Faculties will nominate eligible students",
+     "reason": null,
+     "subject": "round:faculty-nomination",
+     "readings": [
+      {
+       "value": "Faculties will nominate eligible students",
+       "excerpt": "The International Master’s Award of Excellence (IMAE) is awarded to eligible international master’s students normally entering a research-based graduate program at the University of Waterloo. The award will be valued at $2,500 per term for a maximum of five terms. Faculties will nominate eligible students based on their award allocation and select recipients based on academic excellence as demonstrated through their application for admission to the graduate program and other criteria as identified by the faculties.",
+       "evidence_id": "ev-1",
+       "snapshot_id": "uwaterloo-ca-awards-and-funding-international-student-funding-658d3016"
+      }
+     ]
+    },
+    {
+     "kind": "intake",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No intake is stated.",
+     "subject": "round:faculty-nomination",
+     "readings": []
+    },
+    {
+     "kind": "application_route",
+     "state": "stated",
+     "value": "Faculties will nominate eligible students",
+     "reason": null,
+     "subject": "round:faculty-nomination",
+     "readings": [
+      {
+       "value": "Faculties will nominate eligible students",
+       "excerpt": "The International Master’s Award of Excellence (IMAE) is awarded to eligible international master’s students normally entering a research-based graduate program at the University of Waterloo. The award will be valued at $2,500 per term for a maximum of five terms. Faculties will nominate eligible students based on their award allocation and select recipients based on academic excellence as demonstrated through their application for admission to the graduate program and other criteria as identified by the faculties.",
+       "evidence_id": "ev-1",
+       "snapshot_id": "uwaterloo-ca-awards-and-funding-international-student-funding-658d3016"
+      }
+     ]
+    },
+    {
+     "kind": "deadline",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No deadline is stated.",
+     "subject": "round:faculty-nomination",
+     "readings": []
+    },
+    {
+     "kind": "stage",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No deadline is stated, so no deadline stage applies.",
+     "subject": "round:faculty-nomination",
+     "readings": []
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Must be an international student.",
+     "reason": null,
+     "subject": "rule:international-student",
+     "readings": [
+      {
+       "value": "Must be an international student.",
+       "excerpt": "The International Master’s Award of Excellence (IMAE) is awarded to eligible international master’s students normally entering a research-based graduate program at the University of Waterloo. The award will be valued at $2,500 per term for a maximum of five terms. Faculties will nominate eligible students based on their award allocation and select recipients based on academic excellence as demonstrated through their application for admission to the graduate program and other criteria as identified by the faculties.",
+       "evidence_id": "ev-1",
+       "snapshot_id": "uwaterloo-ca-awards-and-funding-international-student-funding-658d3016"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Must be a master’s student.",
+     "reason": null,
+     "subject": "rule:masters-level",
+     "readings": [
+      {
+       "value": "Must be a master’s student.",
+       "excerpt": "The International Master’s Award of Excellence (IMAE) is awarded to eligible international master’s students normally entering a research-based graduate program at the University of Waterloo. The award will be valued at $2,500 per term for a maximum of five terms. Faculties will nominate eligible students based on their award allocation and select recipients based on academic excellence as demonstrated through their application for admission to the graduate program and other criteria as identified by the faculties.",
+       "evidence_id": "ev-1",
+       "snapshot_id": "uwaterloo-ca-awards-and-funding-international-student-funding-658d3016"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Normally entering a research-based graduate program at the University of Waterloo.",
+     "reason": null,
+     "subject": "rule:normally-research-based",
+     "readings": [
+      {
+       "value": "Normally entering a research-based graduate program at the University of Waterloo.",
+       "excerpt": "The International Master’s Award of Excellence (IMAE) is awarded to eligible international master’s students normally entering a research-based graduate program at the University of Waterloo. The award will be valued at $2,500 per term for a maximum of five terms. Faculties will nominate eligible students based on their award allocation and select recipients based on academic excellence as demonstrated through their application for admission to the graduate program and other criteria as identified by the faculties.",
+       "evidence_id": "ev-1",
+       "snapshot_id": "uwaterloo-ca-awards-and-funding-international-student-funding-658d3016"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Selection is based on academic excellence as demonstrated through the application for admission to the graduate program and other criteria identified by the faculties.",
+     "reason": null,
+     "subject": "rule:academic-excellence",
+     "readings": [
+      {
+       "value": "Selection is based on academic excellence as demonstrated through the application for admission to the graduate program and other criteria identified by the faculties.",
+       "excerpt": "The International Master’s Award of Excellence (IMAE) is awarded to eligible international master’s students normally entering a research-based graduate program at the University of Waterloo. The award will be valued at $2,500 per term for a maximum of five terms. Faculties will nominate eligible students based on their award allocation and select recipients based on academic excellence as demonstrated through their application for admission to the graduate program and other criteria as identified by the faculties.",
+       "evidence_id": "ev-1",
+       "snapshot_id": "uwaterloo-ca-awards-and-funding-international-student-funding-658d3016"
+      }
+     ]
+    }
+   ]
+  },
+  "checks": [
+   {
+    "fact": "record.summary",
+    "claim": "summary for record",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "The International Master’s Award of Excellence (IMAE) is awarded to eligible international master’s students normally entering a research-based graduate program at the University of Waterloo. The award will be valued at $2,500 per term for a maximum of five terms. Faculties will nominate eligible students based on their award allocation and select recipients based on academic excellence as demonstrated through their application for admission to the graduate program and other criteria as identified by the faculties.",
+    "applies_to": {
+     "note": "The IMAE is awarded to eligible international master’s students normally entering a research-based graduate program at the University of Waterloo. It will be worth $2,500 per term for a maximum of five terms. Faculties will nominate eligible students according to their award allocation and select recipients based on academic excellence demonstrated through their application for admission and other",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "International Master's Award of Excellence (IMAE)",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-1",
+    "snapshot_id": "uwaterloo-ca-awards-and-funding-international-student-funding-658d3016"
+   },
+   {
+    "fact": "programme:research-masters.programme",
+    "claim": "programme for programme:research-masters",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "The International Master’s Award of Excellence (IMAE) is awarded to eligible international master’s students normally entering a research-based graduate program at the University of Waterloo. The award will be valued at $2,500 per term for a maximum of five terms. Faculties will nominate eligible students based on their award allocation and select recipients based on academic excellence as demonstrated through their application for admission to the graduate program and other criteria as identified by the faculties.",
+    "applies_to": {
+     "note": "The award is for eligible international master’s students normally entering a research-based graduate program at the University of Waterloo.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "International Master's Award of Excellence (IMAE)",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-1",
+    "snapshot_id": "uwaterloo-ca-awards-and-funding-international-student-funding-658d3016"
+   },
+   {
+    "fact": "component:imea-term-award.description",
+    "claim": "description for component:imea-term-award",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "The International Master’s Award of Excellence (IMAE) is awarded to eligible international master’s students normally entering a research-based graduate program at the University of Waterloo. The award will be valued at $2,500 per term for a maximum of five terms. Faculties will nominate eligible students based on their award allocation and select recipients based on academic excellence as demonstrated through their application for admission to the graduate program and other criteria as identified by the faculties.",
+    "applies_to": {
+     "note": "The award will be valued at $2,500 per term for a maximum of five terms.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "International Master's Award of Excellence (IMAE)",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-1",
+    "snapshot_id": "uwaterloo-ca-awards-and-funding-international-student-funding-658d3016"
+   },
+   {
+    "fact": "component:imea-term-award.conditions",
+    "claim": "conditions for component:imea-term-award",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "The International Master’s Award of Excellence (IMAE) is awarded to eligible international master’s students normally entering a research-based graduate program at the University of Waterloo. The award will be valued at $2,500 per term for a maximum of five terms. Faculties will nominate eligible students based on their award allocation and select recipients based on academic excellence as demonstrated through their application for admission to the graduate program and other criteria as identified by the faculties.",
+    "applies_to": {
+     "note": "The award is provided for a maximum of five terms.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "International Master's Award of Excellence (IMAE)",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-1",
+    "snapshot_id": "uwaterloo-ca-awards-and-funding-international-student-funding-658d3016"
+   },
+   {
+    "fact": "component:imea-term-award.period",
+    "claim": "period for component:imea-term-award",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "The International Master’s Award of Excellence (IMAE) is awarded to eligible international master’s students normally entering a research-based graduate program at the University of Waterloo. The award will be valued at $2,500 per term for a maximum of five terms. Faculties will nominate eligible students based on their award allocation and select recipients based on academic excellence as demonstrated through their application for admission to the graduate program and other criteria as identified by the faculties.",
+    "applies_to": {
+     "note": "The award amount is stated per term.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "International Master's Award of Excellence (IMAE)",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-1",
+    "snapshot_id": "uwaterloo-ca-awards-and-funding-international-student-funding-658d3016"
+   },
+   {
+    "fact": "component:imea-term-award.amount",
+    "claim": "amount for component:imea-term-award",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "The International Master’s Award of Excellence (IMAE) is awarded to eligible international master’s students normally entering a research-based graduate program at the University of Waterloo. The award will be valued at $2,500 per term for a maximum of five terms. Faculties will nominate eligible students based on their award allocation and select recipients based on academic excellence as demonstrated through their application for admission to the graduate program and other criteria as identified by the faculties.",
+    "applies_to": {
+     "note": "The award will be valued at $2,500 per term.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "International Master's Award of Excellence (IMAE)",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-1",
+    "snapshot_id": "uwaterloo-ca-awards-and-funding-international-student-funding-658d3016"
+   },
+   {
+    "fact": "component:imea-term-award.funding_relationship",
+    "claim": "funding relationship for component:imea-term-award",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "The International Master’s Award of Excellence (IMAE) is awarded to eligible international master’s students normally entering a research-based graduate program at the University of Waterloo. The award will be valued at $2,500 per term for a maximum of five terms. Faculties will nominate eligible students based on their award allocation and select recipients based on academic excellence as demonstrated through their application for admission to the graduate program and other criteria as identified by the faculties.",
+    "applies_to": {
+     "note": "The source describes a monetary award of $2,500 per term for up to five terms; it does not mention repayment.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "International Master's Award of Excellence (IMAE)",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-1",
+    "snapshot_id": "uwaterloo-ca-awards-and-funding-international-student-funding-658d3016"
+   },
+   {
+    "fact": "round:faculty-nomination.label",
+    "claim": "label for round:faculty-nomination",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "The International Master’s Award of Excellence (IMAE) is awarded to eligible international master’s students normally entering a research-based graduate program at the University of Waterloo. The award will be valued at $2,500 per term for a maximum of five terms. Faculties will nominate eligible students based on their award allocation and select recipients based on academic excellence as demonstrated through their application for admission to the graduate program and other criteria as identified by the faculties.",
+    "applies_to": {
+     "note": "Faculties will nominate eligible students based on their award allocation.",
+     "rounds": [
+      "faculty-nomination"
+     ],
+     "rate_year": null,
+     "scholarship": "International Master's Award of Excellence (IMAE)",
+     "degree_level": null,
+     "application_route": "Faculties will nominate eligible students",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-1",
+    "snapshot_id": "uwaterloo-ca-awards-and-funding-international-student-funding-658d3016"
+   },
+   {
+    "fact": "round:faculty-nomination.application_route",
+    "claim": "application route for round:faculty-nomination",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "The International Master’s Award of Excellence (IMAE) is awarded to eligible international master’s students normally entering a research-based graduate program at the University of Waterloo. The award will be valued at $2,500 per term for a maximum of five terms. Faculties will nominate eligible students based on their award allocation and select recipients based on academic excellence as demonstrated through their application for admission to the graduate program and other criteria as identified by the faculties.",
+    "applies_to": {
+     "note": "Faculties will nominate eligible students based on their award allocation.",
+     "rounds": [
+      "faculty-nomination"
+     ],
+     "rate_year": null,
+     "scholarship": "International Master's Award of Excellence (IMAE)",
+     "degree_level": null,
+     "application_route": "Faculties will nominate eligible students",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-1",
+    "snapshot_id": "uwaterloo-ca-awards-and-funding-international-student-funding-658d3016"
+   },
+   {
+    "fact": "rule:international-student.eligibility_restriction",
+    "claim": "eligibility restriction for rule:international-student",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "The International Master’s Award of Excellence (IMAE) is awarded to eligible international master’s students normally entering a research-based graduate program at the University of Waterloo. The award will be valued at $2,500 per term for a maximum of five terms. Faculties will nominate eligible students based on their award allocation and select recipients based on academic excellence as demonstrated through their application for admission to the graduate program and other criteria as identified by the faculties.",
+    "applies_to": {
+     "note": "The award is for eligible international master’s students.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "International Master's Award of Excellence (IMAE)",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-1",
+    "snapshot_id": "uwaterloo-ca-awards-and-funding-international-student-funding-658d3016"
+   },
+   {
+    "fact": "rule:masters-level.eligibility_restriction",
+    "claim": "eligibility restriction for rule:masters-level",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "The International Master’s Award of Excellence (IMAE) is awarded to eligible international master’s students normally entering a research-based graduate program at the University of Waterloo. The award will be valued at $2,500 per term for a maximum of five terms. Faculties will nominate eligible students based on their award allocation and select recipients based on academic excellence as demonstrated through their application for admission to the graduate program and other criteria as identified by the faculties.",
+    "applies_to": {
+     "note": "The award is for master’s students.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "International Master's Award of Excellence (IMAE)",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-1",
+    "snapshot_id": "uwaterloo-ca-awards-and-funding-international-student-funding-658d3016"
+   },
+   {
+    "fact": "rule:normally-research-based.eligibility_restriction",
+    "claim": "eligibility restriction for rule:normally-research-based",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "The International Master’s Award of Excellence (IMAE) is awarded to eligible international master’s students normally entering a research-based graduate program at the University of Waterloo. The award will be valued at $2,500 per term for a maximum of five terms. Faculties will nominate eligible students based on their award allocation and select recipients based on academic excellence as demonstrated through their application for admission to the graduate program and other criteria as identified by the faculties.",
+    "applies_to": {
+     "note": "The award is for students normally entering a research-based graduate program at the University of Waterloo.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "International Master's Award of Excellence (IMAE)",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-1",
+    "snapshot_id": "uwaterloo-ca-awards-and-funding-international-student-funding-658d3016"
+   },
+   {
+    "fact": "rule:academic-excellence.eligibility_restriction",
+    "claim": "eligibility restriction for rule:academic-excellence",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "The International Master’s Award of Excellence (IMAE) is awarded to eligible international master’s students normally entering a research-based graduate program at the University of Waterloo. The award will be valued at $2,500 per term for a maximum of five terms. Faculties will nominate eligible students based on their award allocation and select recipients based on academic excellence as demonstrated through their application for admission to the graduate program and other criteria as identified by the faculties.",
+    "applies_to": {
+     "note": "Faculties select recipients based on academic excellence demonstrated through the application for admission to the graduate program and other criteria identified by the faculties.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "International Master's Award of Excellence (IMAE)",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-1",
+    "snapshot_id": "uwaterloo-ca-awards-and-funding-international-student-funding-658d3016"
+   }
+  ],
+  "omissions": [
+   {
+    "fact": "component:imea-term-award.coverage",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:imea-term-award.currency",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:imea-term-award.rate_year",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "round:faculty-nomination.intake",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "round:faculty-nomination.deadline",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "round:faculty-nomination.stage",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   }
+  ],
+  "checked_at": "2026-12-23T04:53:44.750230Z",
+  "facts_hash": "995e1d415c63fbccca46dff8829155f27ad42d1289f455cca9dcdad510907f45",
+  "content_hash": "babb2189706b538d4c66887bce553e2e4e1ce70116025c00c39c62b93da86b50",
+  "opportunity_id": "waterloo-imae",
+  "policy_version": "s01.publication.6",
+  "snapshot_hashes": {
+   "uwaterloo-ca-awards-and-funding-international-student-funding-658d3016": "5d67e013b9b54f51ca5014f0e6ff3b19db5d3ec5f3e9243c2f31fc3f034da918"
+  }
+ },
+ "snapshots": [
+  {
+   "id": "uwaterloo-ca-awards-and-funding-international-student-funding-658d3016",
+   "url": "https://uwaterloo.ca/current-graduate-students/awards-and-funding/international-student-funding",
+   "body": "International student funding\nWe have a variety of great funding opportunities available to our international students.\nInternational student funding opportunities include both those that are included in your funding package and listed in your offer letter, as well as external awards that you are encouraged to apply for.\nJump to: International Doctoral Student Award | International Master's Award of Excellence | Canada Graduate Research Scholarships - Doctoral (CIHR, NSERC, SSHRC) | Ontario Graduate Scholarship | Bursaries\nInternational Doctoral Student Award (IDSA)\nAn IDSA will be provided automatically to eligible international students registered full-time in a doctoral program at the University of Waterloo. Students must meet the eligibility requirements as outlined in the IDSA award details.\nInternational Master’s Award of Excellence (IMAE)\nThe International Master’s Award of Excellence (IMAE) is awarded to eligible international master’s students normally entering a research-based graduate program at the University of Waterloo. The award will be valued at $2,500 per term for a maximum of five terms. Faculties will nominate eligible students based on their award allocation and select recipients based on academic excellence as demonstrated through their application for admission to the graduate program and other criteria as identified by the faculties.\nRefer to the IMAE award details for detailed eligibility criteria.\nCanada Graduate Research Scholarship - Doctoral (CIHR, NSERC, SSHRC)\nThe Canada Graduate Research Scholarship - Doctoral (CGRSD) program recognizes and supports the next generation of outstanding innovators, knowledge workers, creative thinkers and researchers. Funded by the three federal granting agencies (CIHR, NSERC, SSHRC), this scholarship supports domestic and international doctoral students with up to $40,000 per year for three years.\nOntario Graduate Scholarship (OGS)\nThe OGS program is funded by the provincial government to encourage excellence in graduate studies at the master’s and doctoral levels. It is a merit-based scholarship and awards are available to students in all disciplines of academic study. A small number of these awards are available to international students. Interested students can refer to our OGS web page for eligibility criteria and Waterloo’s internal application process.\nTrudeau Foundation Scholarships\nThe Trudeau Scholars Program grants up to fifteen new scholarships every year to outstanding doctoral candidates in the social sciences and humanities. The Foundation supports doctoral candidates pursuing research of compelling present-day concern, touching upon one or more of the four themes of the Foundation: human rights and dignity, responsible citizenship, Canada in the world, and people and their natural environment. Trudeau Scholars are actively engaged in their fields, in which they are expected to become leading national and international figures.\nTrudeau Scholars are selected through a process that involves nomination by a university, an application supported by references and transcripts, internal and external review and selection panels, an interview, and the formal approval of the Board of Directors.\nInterested students can refer to the Pierre Elliott Trudeau Scholarship website for more information.\nBursaries\nFor additional scholarship resources, please visit our financial need funding web page.",
+   "response_status": 200,
+   "retrieved_at": "2026-12-23T04:38:39Z",
+   "parser_version": "html-text/3"
+  }
+ ]
+}

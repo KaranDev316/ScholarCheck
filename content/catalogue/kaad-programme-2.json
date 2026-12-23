@@ -1,0 +1,1147 @@
+{
+ "record": {
+  "id": "kaad-programme-2",
+  "links": {
+   "portal_url": "https://www.kaad.de/en/stipendien/stipendienprogramm-2",
+   "summary_url": "https://www.kaad.de/en/stipendien/stipendienprogramm-2",
+   "requirements_url": "https://www.kaad.de/en/stipendien/stipendienprogramm-2"
+  },
+  "funder": "Catholic Academic Exchange Service (KAAD)",
+  "rounds": [
+   {
+    "id": "khg-ksg-round",
+    "label": "Twice-yearly selection round",
+    "route": "Applications for scholarships must be submitted exclusively through the Catholic University Community (KHG) or the Catholic Student Community (KSG) at your university.",
+    "intake": "twice a year"
+   }
+  ],
+  "summary": "KAAD Scholarship Programme 2 is for applicants already studying in Germany who come from Africa, Asia, the Near and Middle East or Latin America, have been in Germany for no more than 15 months, hold a study-purpose residence permit and have at least six months left in their programme. It supports master's, Diplom or Magister degree programmes and doctoral degrees at a German university. Applicants must have above-average academic or research potential, commitment to church and social causes or willingness to engage in interfaith dialogue, and sufficient conversational German; they must belong to the Catholic Church or another Christian denomination, or belong to another religion and be nominated by Catholic partners. The source gives no amount or specific benefit; it says that without a focus on long-term reintegration into the home region, the scholarship is considered a loan.",
+  "evidence": [
+   {
+    "id": "ev-1",
+    "url": "https://www.kaad.de/en/stipendien/stipendienprogramm-2",
+    "passage": "come from a country in Africa, Asia, the Near and Middle East, or Latin America,\nhave not been in Germany for more than 15 months\nhold a residence permit for study purposes\nare already studying in Germany and have at least six months remaining in your program,\nwish to pursue a master’s degree program (applications for which are possible during the final semesters of a bachelor’s degree), a Diplom or Magister degree program (applications may be submitted no earlier than after the intermediate examination or preliminary diploma), or a doctoral degree at a German university, and\nbelong to the Catholic Church or another Christian denomination, or\nbelong to another religion and are nominated by Catholic partners based on your demonstrable willingness to engage in interreligious dialogue\nand have sufficient knowledge of the German language (at least at a conversational level).\nAbove-average academic or research potential,\na focus of the studies or research on long-term reintegration into the respective home region (otherwise, the scholarship is considered a loan),\ncommitment to the church and social causes, or a willingness to engage in interfaith dialogue\nProficiency in German at a conversational level sufficient to participate in our mandatory educational program.",
+    "retrieved_at": "2026-12-23T04:31:59Z"
+   },
+   {
+    "id": "ev-2",
+    "url": "https://www.kaad.de/en/stipendien/stipendienprogramm-2",
+    "passage": "wish to pursue a master’s degree program (applications for which are possible during the final semesters of a bachelor’s degree), a Diplom or Magister degree program (applications may be submitted no earlier than after the intermediate examination or preliminary diploma), or a doctoral degree at a German university, and",
+    "retrieved_at": "2026-12-23T04:31:59Z"
+   },
+   {
+    "id": "ev-3",
+    "url": "https://www.kaad.de/en/stipendien/stipendienprogramm-2",
+    "passage": "a focus of the studies or research on long-term reintegration into the respective home region (otherwise, the scholarship is considered a loan),",
+    "retrieved_at": "2026-12-23T04:31:59Z"
+   },
+   {
+    "id": "ev-4",
+    "url": "https://www.kaad.de/en/stipendien/stipendienprogramm-2",
+    "passage": "The selection committee meets twice a year. Please contact your KHG/KSG for the exact application deadlines.",
+    "retrieved_at": "2026-12-23T04:31:59Z"
+   },
+   {
+    "id": "ev-5",
+    "url": "https://www.kaad.de/en/stipendien/stipendienprogramm-2",
+    "passage": "Applications for scholarships must be submitted exclusively through the Catholic University Community (KHG) or the Catholic Student Community (KSG) at your university.",
+    "retrieved_at": "2026-12-23T04:31:59Z"
+   },
+   {
+    "id": "ev-6",
+    "url": "https://www.kaad.de/en/stipendien/stipendienprogramm-2",
+    "passage": "come from a country in Africa, Asia, the Near and Middle East, or Latin America,",
+    "retrieved_at": "2026-12-23T04:31:59Z"
+   },
+   {
+    "id": "ev-7",
+    "url": "https://www.kaad.de/en/stipendien/stipendienprogramm-2",
+    "passage": "have not been in Germany for more than 15 months",
+    "retrieved_at": "2026-12-23T04:31:59Z"
+   },
+   {
+    "id": "ev-8",
+    "url": "https://www.kaad.de/en/stipendien/stipendienprogramm-2",
+    "passage": "hold a residence permit for study purposes",
+    "retrieved_at": "2026-12-23T04:31:59Z"
+   },
+   {
+    "id": "ev-9",
+    "url": "https://www.kaad.de/en/stipendien/stipendienprogramm-2",
+    "passage": "are already studying in Germany and have at least six months remaining in your program,",
+    "retrieved_at": "2026-12-23T04:31:59Z"
+   },
+   {
+    "id": "ev-10",
+    "url": "https://www.kaad.de/en/stipendien/stipendienprogramm-2",
+    "passage": "belong to the Catholic Church or another Christian denomination, or\nbelong to another religion and are nominated by Catholic partners based on your demonstrable willingness to engage in interreligious dialogue",
+    "retrieved_at": "2026-12-23T04:31:59Z"
+   },
+   {
+    "id": "ev-11",
+    "url": "https://www.kaad.de/en/stipendien/stipendienprogramm-2",
+    "passage": "and have sufficient knowledge of the German language (at least at a conversational level).\nAbove-average academic or research potential,\na focus of the studies or research on long-term reintegration into the respective home region (otherwise, the scholarship is considered a loan),\ncommitment to the church and social causes, or a willingness to engage in interfaith dialogue\nProficiency in German at a conversational level sufficient to participate in our mandatory educational program.",
+    "retrieved_at": "2026-12-23T04:31:59Z"
+   },
+   {
+    "id": "ev-12",
+    "url": "https://www.kaad.de/en/stipendien/stipendienprogramm-2",
+    "passage": "Above-average academic or research potential,",
+    "retrieved_at": "2026-12-23T04:31:59Z"
+   },
+   {
+    "id": "ev-13",
+    "url": "https://www.kaad.de/en/stipendien/stipendienprogramm-2",
+    "passage": "commitment to the church and social causes, or a willingness to engage in interfaith dialogue",
+    "retrieved_at": "2026-12-23T04:31:59Z"
+   }
+  ],
+  "programmes": [
+   {
+    "id": "taught-master",
+    "name": "Master's, Diplom or Magister degree programme",
+    "country": "DE",
+    "institution": null,
+    "degree_level": "taught_master",
+    "duration_years": null,
+    "research_component": null
+   },
+   {
+    "id": "doctoral",
+    "name": "Doctoral study",
+    "country": "DE",
+    "institution": null,
+    "degree_level": "doctoral",
+    "duration_years": null,
+    "research_component": null
+   }
+  ],
+  "scheme_name": "KAAD Scholarship Programme 2 (students already in Germany)",
+  "destinations": [
+   "DE"
+  ],
+  "eligibility_rules": [
+   {
+    "id": "origin-country",
+    "kind": "nationality",
+    "blocking": true,
+    "requirement": "Come from a country in Africa, Asia, the Near and Middle East, or Latin America.",
+    "evidence_refs": [
+     "ev-6"
+    ]
+   },
+   {
+    "id": "time-in-germany",
+    "kind": "residence",
+    "blocking": true,
+    "requirement": "Have not been in Germany for more than 15 months.",
+    "evidence_refs": [
+     "ev-7"
+    ]
+   },
+   {
+    "id": "residence-permit",
+    "kind": "residence",
+    "blocking": true,
+    "requirement": "Hold a residence permit for study purposes.",
+    "evidence_refs": [
+     "ev-8"
+    ]
+   },
+   {
+    "id": "already-studying",
+    "kind": "enrolment_status",
+    "blocking": true,
+    "requirement": "Already be studying in Germany.",
+    "evidence_refs": [
+     "ev-9"
+    ]
+   },
+   {
+    "id": "six-months-remaining",
+    "kind": "degree_status",
+    "blocking": true,
+    "requirement": "Have at least six months remaining in your programme.",
+    "evidence_refs": [
+     "ev-9"
+    ]
+   },
+   {
+    "id": "degree-level",
+    "kind": "degree_level",
+    "blocking": true,
+    "requirement": "Wish to pursue a master's degree programme, a Diplom or Magister degree programme, or a doctoral degree at a German university.",
+    "evidence_refs": [
+     "ev-2"
+    ]
+   },
+   {
+    "id": "masters-application-during-bachelors",
+    "kind": "degree_status",
+    "blocking": false,
+    "requirement": "Applications for a master's degree programme are possible during the final semesters of a bachelor's degree.",
+    "evidence_refs": [
+     "ev-2"
+    ]
+   },
+   {
+    "id": "diplom-magister-application-timing",
+    "kind": "degree_status",
+    "blocking": true,
+    "requirement": "Applications for a Diplom or Magister degree programme may be submitted no earlier than after the intermediate examination or preliminary diploma.",
+    "evidence_refs": [
+     "ev-2"
+    ]
+   },
+   {
+    "id": "religious-affiliation-or-nomination",
+    "kind": "other",
+    "blocking": true,
+    "requirement": "Belong to the Catholic Church or another Christian denomination, or belong to another religion and be nominated by Catholic partners based on demonstrable willingness to engage in interreligious dialogue.",
+    "evidence_refs": [
+     "ev-10"
+    ]
+   },
+   {
+    "id": "german-language",
+    "kind": "other",
+    "blocking": true,
+    "requirement": "Have sufficient knowledge of German (at least at a conversational level), with proficiency sufficient to participate in the mandatory educational programme.",
+    "evidence_refs": [
+     "ev-11"
+    ]
+   },
+   {
+    "id": "academic-potential",
+    "kind": "other",
+    "blocking": true,
+    "requirement": "Show above-average academic or research potential.",
+    "evidence_refs": [
+     "ev-12"
+    ]
+   },
+   {
+    "id": "home-region-focus",
+    "kind": "other",
+    "blocking": false,
+    "requirement": "Focus the studies or research on long-term reintegration into the respective home region; otherwise the scholarship is considered a loan.",
+    "evidence_refs": [
+     "ev-3"
+    ]
+   },
+   {
+    "id": "church-and-social-commitment",
+    "kind": "other",
+    "blocking": true,
+    "requirement": "Show commitment to the church and social causes, or a willingness to engage in interfaith dialogue.",
+    "evidence_refs": [
+     "ev-13"
+    ]
+   }
+  ],
+  "last_retrieved_at": "2026-12-23T04:31:59Z",
+  "funding_components": [
+   {
+    "id": "scholarship",
+    "kind": "other",
+    "amount": null,
+    "period": null,
+    "status": "unspecified",
+    "currency": null,
+    "conditions": [
+     "If the studies or research are not focused on long-term reintegration into the respective home region, the scholarship is considered a loan."
+    ],
+    "description": "Scholarship support; the source does not state an amount or covered benefits.",
+    "relationship": "grant",
+    "evidence_refs": [
+     "ev-3"
+    ]
+   }
+  ]
+ },
+ "report": {
+  "facts": {
+   "facts": [
+    {
+     "kind": "summary",
+     "state": "stated",
+     "value": "KAAD Scholarship Programme 2 is for applicants already studying in Germany who come from Africa, Asia, the Near and Middle East or Latin America, have been in Germany for no more than 15 months, hold a study-purpose residence permit and have at least six months left in their programme. It supports master's, Diplom or Magister degree programmes and doctoral degrees at a German university. Applicants must have above-average academic or research potential, commitment to church and social causes or willingness to engage in interfaith dialogue, and sufficient conversational German; they must belong to the Catholic Church or another Christian denomination, or belong to another religion and be nominated by Catholic partners. The source gives no amount or specific benefit; it says that without a focus on long-term reintegration into the home region, the scholarship is considered a loan.",
+     "reason": null,
+     "subject": "record",
+     "readings": [
+      {
+       "value": "KAAD Scholarship Programme 2 is for applicants already studying in Germany who come from Africa, Asia, the Near and Middle East or Latin America, have been in Germany for no more than 15 months, hold a study-purpose residence permit and have at least six months left in their programme. It supports master's, Diplom or Magister degree programmes and doctoral degrees at a German university. Applicants must have above-average academic or research potential, commitment to church and social causes or willingness to engage in interfaith dialogue, and sufficient conversational German; they must belong to the Catholic Church or another Christian denomination, or belong to another religion and be nominated by Catholic partners. The source gives no amount or specific benefit; it says that without a focus on long-term reintegration into the home region, the scholarship is considered a loan.",
+       "excerpt": "come from a country in Africa, Asia, the Near and Middle East, or Latin America,\nhave not been in Germany for more than 15 months\nhold a residence permit for study purposes\nare already studying in Germany and have at least six months remaining in your program,\nwish to pursue a master’s degree program (applications for which are possible during the final semesters of a bachelor’s degree), a Diplom or Magister degree program (applications may be submitted no earlier than after the intermediate examination or preliminary diploma), or a doctoral degree at a German university, and\nbelong to the Catholic Church or another Christian denomination, or\nbelong to another religion and are nominated by Catholic partners based on your demonstrable willingness to engage in interreligious dialogue\nand have sufficient knowledge of the German language (at least at a conversational level).\nAbove-average academic or research potential,\na focus of the studies or research on long-term reintegration into the respective home region (otherwise, the scholarship is considered a loan),\ncommitment to the church and social causes, or a willingness to engage in interfaith dialogue\nProficiency in German at a conversational level sufficient to participate in our mandatory educational program.",
+       "evidence_id": "ev-1",
+       "snapshot_id": "www-kaad-de-en-stipendien-stipendienprogramm-2-91a042f9"
+      }
+     ]
+    },
+    {
+     "kind": "programme",
+     "state": "stated",
+     "value": "{\"name\":\"Master's, Diplom or Magister degree programme\",\"degree_level\":\"taught_master\",\"institution\":null,\"country\":\"DE\",\"duration_years\":null,\"research_component\":null}",
+     "reason": null,
+     "subject": "programme:taught-master",
+     "readings": [
+      {
+       "value": "{\"name\":\"Master's, Diplom or Magister degree programme\",\"degree_level\":\"taught_master\",\"institution\":null,\"country\":\"DE\",\"duration_years\":null,\"research_component\":null}",
+       "excerpt": "wish to pursue a master’s degree program (applications for which are possible during the final semesters of a bachelor’s degree), a Diplom or Magister degree program (applications may be submitted no earlier than after the intermediate examination or preliminary diploma), or a doctoral degree at a German university, and",
+       "evidence_id": "ev-2",
+       "snapshot_id": "www-kaad-de-en-stipendien-stipendienprogramm-2-91a042f9"
+      }
+     ]
+    },
+    {
+     "kind": "programme",
+     "state": "stated",
+     "value": "{\"name\":\"Doctoral study\",\"degree_level\":\"doctoral\",\"institution\":null,\"country\":\"DE\",\"duration_years\":null,\"research_component\":null}",
+     "reason": null,
+     "subject": "programme:doctoral",
+     "readings": [
+      {
+       "value": "{\"name\":\"Doctoral study\",\"degree_level\":\"doctoral\",\"institution\":null,\"country\":\"DE\",\"duration_years\":null,\"research_component\":null}",
+       "excerpt": "wish to pursue a master’s degree program (applications for which are possible during the final semesters of a bachelor’s degree), a Diplom or Magister degree program (applications may be submitted no earlier than after the intermediate examination or preliminary diploma), or a doctoral degree at a German university, and",
+       "evidence_id": "ev-2",
+       "snapshot_id": "www-kaad-de-en-stipendien-stipendienprogramm-2-91a042f9"
+      }
+     ]
+    },
+    {
+     "kind": "description",
+     "state": "stated",
+     "value": "Scholarship support; the source does not state an amount or covered benefits.",
+     "reason": null,
+     "subject": "component:scholarship",
+     "readings": [
+      {
+       "value": "Scholarship support; the source does not state an amount or covered benefits.",
+       "excerpt": "a focus of the studies or research on long-term reintegration into the respective home region (otherwise, the scholarship is considered a loan),",
+       "evidence_id": "ev-3",
+       "snapshot_id": "www-kaad-de-en-stipendien-stipendienprogramm-2-91a042f9"
+      }
+     ]
+    },
+    {
+     "kind": "conditions",
+     "state": "stated",
+     "value": "If the studies or research are not focused on long-term reintegration into the respective home region, the scholarship is considered a loan.",
+     "reason": null,
+     "subject": "component:scholarship",
+     "readings": [
+      {
+       "value": "If the studies or research are not focused on long-term reintegration into the respective home region, the scholarship is considered a loan.",
+       "excerpt": "a focus of the studies or research on long-term reintegration into the respective home region (otherwise, the scholarship is considered a loan),",
+       "evidence_id": "ev-3",
+       "snapshot_id": "www-kaad-de-en-stipendien-stipendienprogramm-2-91a042f9"
+      }
+     ]
+    },
+    {
+     "kind": "period",
+     "state": "unspecified",
+     "value": null,
+     "reason": "The source states no payment period or frequency.",
+     "subject": "component:scholarship",
+     "readings": []
+    },
+    {
+     "kind": "coverage",
+     "state": "unspecified",
+     "value": null,
+     "reason": "The source states no tuition, living-cost or travel coverage.",
+     "subject": "component:scholarship",
+     "readings": []
+    },
+    {
+     "kind": "amount",
+     "state": "unspecified",
+     "value": null,
+     "reason": "The source does not state any amount.",
+     "subject": "component:scholarship",
+     "readings": []
+    },
+    {
+     "kind": "currency",
+     "state": "unspecified",
+     "value": null,
+     "reason": "The source states no currency.",
+     "subject": "component:scholarship",
+     "readings": []
+    },
+    {
+     "kind": "funding_relationship",
+     "state": "stated",
+     "value": "grant",
+     "reason": null,
+     "subject": "component:scholarship",
+     "readings": [
+      {
+       "value": "grant",
+       "excerpt": "a focus of the studies or research on long-term reintegration into the respective home region (otherwise, the scholarship is considered a loan),",
+       "evidence_id": "ev-3",
+       "snapshot_id": "www-kaad-de-en-stipendien-stipendienprogramm-2-91a042f9"
+      }
+     ]
+    },
+    {
+     "kind": "rate_year",
+     "state": "unspecified",
+     "value": null,
+     "reason": "The source gives no applicable rate year.",
+     "subject": "component:scholarship",
+     "readings": []
+    },
+    {
+     "kind": "label",
+     "state": "stated",
+     "value": "Twice-yearly selection round",
+     "reason": null,
+     "subject": "round:khg-ksg-round",
+     "readings": [
+      {
+       "value": "Twice-yearly selection round",
+       "excerpt": "The selection committee meets twice a year. Please contact your KHG/KSG for the exact application deadlines.",
+       "evidence_id": "ev-4",
+       "snapshot_id": "www-kaad-de-en-stipendien-stipendienprogramm-2-91a042f9"
+      }
+     ]
+    },
+    {
+     "kind": "intake",
+     "state": "stated",
+     "value": "twice a year",
+     "reason": null,
+     "subject": "round:khg-ksg-round",
+     "readings": [
+      {
+       "value": "twice a year",
+       "excerpt": "The selection committee meets twice a year. Please contact your KHG/KSG for the exact application deadlines.",
+       "evidence_id": "ev-4",
+       "snapshot_id": "www-kaad-de-en-stipendien-stipendienprogramm-2-91a042f9"
+      }
+     ]
+    },
+    {
+     "kind": "application_route",
+     "state": "stated",
+     "value": "Applications for scholarships must be submitted exclusively through the Catholic University Community (KHG) or the Catholic Student Community (KSG) at your university.",
+     "reason": null,
+     "subject": "round:khg-ksg-round",
+     "readings": [
+      {
+       "value": "Applications for scholarships must be submitted exclusively through the Catholic University Community (KHG) or the Catholic Student Community (KSG) at your university.",
+       "excerpt": "Applications for scholarships must be submitted exclusively through the Catholic University Community (KHG) or the Catholic Student Community (KSG) at your university.",
+       "evidence_id": "ev-5",
+       "snapshot_id": "www-kaad-de-en-stipendien-stipendienprogramm-2-91a042f9"
+      }
+     ]
+    },
+    {
+     "kind": "deadline",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No exact deadline is given; applicants are told to contact their KHG/KSG for the exact application deadlines.",
+     "subject": "round:khg-ksg-round",
+     "readings": []
+    },
+    {
+     "kind": "stage",
+     "state": "stated",
+     "value": "scholarship",
+     "reason": null,
+     "subject": "round:khg-ksg-round",
+     "readings": [
+      {
+       "value": "scholarship",
+       "excerpt": "The selection committee meets twice a year. Please contact your KHG/KSG for the exact application deadlines.",
+       "evidence_id": "ev-4",
+       "snapshot_id": "www-kaad-de-en-stipendien-stipendienprogramm-2-91a042f9"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Come from a country in Africa, Asia, the Near and Middle East, or Latin America.",
+     "reason": null,
+     "subject": "rule:origin-country",
+     "readings": [
+      {
+       "value": "Come from a country in Africa, Asia, the Near and Middle East, or Latin America.",
+       "excerpt": "come from a country in Africa, Asia, the Near and Middle East, or Latin America,",
+       "evidence_id": "ev-6",
+       "snapshot_id": "www-kaad-de-en-stipendien-stipendienprogramm-2-91a042f9"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Have not been in Germany for more than 15 months.",
+     "reason": null,
+     "subject": "rule:time-in-germany",
+     "readings": [
+      {
+       "value": "Have not been in Germany for more than 15 months.",
+       "excerpt": "have not been in Germany for more than 15 months",
+       "evidence_id": "ev-7",
+       "snapshot_id": "www-kaad-de-en-stipendien-stipendienprogramm-2-91a042f9"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Hold a residence permit for study purposes.",
+     "reason": null,
+     "subject": "rule:residence-permit",
+     "readings": [
+      {
+       "value": "Hold a residence permit for study purposes.",
+       "excerpt": "hold a residence permit for study purposes",
+       "evidence_id": "ev-8",
+       "snapshot_id": "www-kaad-de-en-stipendien-stipendienprogramm-2-91a042f9"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Already be studying in Germany.",
+     "reason": null,
+     "subject": "rule:already-studying",
+     "readings": [
+      {
+       "value": "Already be studying in Germany.",
+       "excerpt": "are already studying in Germany and have at least six months remaining in your program,",
+       "evidence_id": "ev-9",
+       "snapshot_id": "www-kaad-de-en-stipendien-stipendienprogramm-2-91a042f9"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Have at least six months remaining in your programme.",
+     "reason": null,
+     "subject": "rule:six-months-remaining",
+     "readings": [
+      {
+       "value": "Have at least six months remaining in your programme.",
+       "excerpt": "are already studying in Germany and have at least six months remaining in your program,",
+       "evidence_id": "ev-9",
+       "snapshot_id": "www-kaad-de-en-stipendien-stipendienprogramm-2-91a042f9"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Wish to pursue a master's degree programme, a Diplom or Magister degree programme, or a doctoral degree at a German university.",
+     "reason": null,
+     "subject": "rule:degree-level",
+     "readings": [
+      {
+       "value": "Wish to pursue a master's degree programme, a Diplom or Magister degree programme, or a doctoral degree at a German university.",
+       "excerpt": "wish to pursue a master’s degree program (applications for which are possible during the final semesters of a bachelor’s degree), a Diplom or Magister degree program (applications may be submitted no earlier than after the intermediate examination or preliminary diploma), or a doctoral degree at a German university, and",
+       "evidence_id": "ev-2",
+       "snapshot_id": "www-kaad-de-en-stipendien-stipendienprogramm-2-91a042f9"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Applications for a master's degree programme are possible during the final semesters of a bachelor's degree.",
+     "reason": null,
+     "subject": "rule:masters-application-during-bachelors",
+     "readings": [
+      {
+       "value": "Applications for a master's degree programme are possible during the final semesters of a bachelor's degree.",
+       "excerpt": "wish to pursue a master’s degree program (applications for which are possible during the final semesters of a bachelor’s degree), a Diplom or Magister degree program (applications may be submitted no earlier than after the intermediate examination or preliminary diploma), or a doctoral degree at a German university, and",
+       "evidence_id": "ev-2",
+       "snapshot_id": "www-kaad-de-en-stipendien-stipendienprogramm-2-91a042f9"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Applications for a Diplom or Magister degree programme may be submitted no earlier than after the intermediate examination or preliminary diploma.",
+     "reason": null,
+     "subject": "rule:diplom-magister-application-timing",
+     "readings": [
+      {
+       "value": "Applications for a Diplom or Magister degree programme may be submitted no earlier than after the intermediate examination or preliminary diploma.",
+       "excerpt": "wish to pursue a master’s degree program (applications for which are possible during the final semesters of a bachelor’s degree), a Diplom or Magister degree program (applications may be submitted no earlier than after the intermediate examination or preliminary diploma), or a doctoral degree at a German university, and",
+       "evidence_id": "ev-2",
+       "snapshot_id": "www-kaad-de-en-stipendien-stipendienprogramm-2-91a042f9"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Belong to the Catholic Church or another Christian denomination, or belong to another religion and be nominated by Catholic partners based on demonstrable willingness to engage in interreligious dialogue.",
+     "reason": null,
+     "subject": "rule:religious-affiliation-or-nomination",
+     "readings": [
+      {
+       "value": "Belong to the Catholic Church or another Christian denomination, or belong to another religion and be nominated by Catholic partners based on demonstrable willingness to engage in interreligious dialogue.",
+       "excerpt": "belong to the Catholic Church or another Christian denomination, or\nbelong to another religion and are nominated by Catholic partners based on your demonstrable willingness to engage in interreligious dialogue",
+       "evidence_id": "ev-10",
+       "snapshot_id": "www-kaad-de-en-stipendien-stipendienprogramm-2-91a042f9"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Have sufficient knowledge of German (at least at a conversational level), with proficiency sufficient to participate in the mandatory educational programme.",
+     "reason": null,
+     "subject": "rule:german-language",
+     "readings": [
+      {
+       "value": "Have sufficient knowledge of German (at least at a conversational level), with proficiency sufficient to participate in the mandatory educational programme.",
+       "excerpt": "and have sufficient knowledge of the German language (at least at a conversational level).\nAbove-average academic or research potential,\na focus of the studies or research on long-term reintegration into the respective home region (otherwise, the scholarship is considered a loan),\ncommitment to the church and social causes, or a willingness to engage in interfaith dialogue\nProficiency in German at a conversational level sufficient to participate in our mandatory educational program.",
+       "evidence_id": "ev-11",
+       "snapshot_id": "www-kaad-de-en-stipendien-stipendienprogramm-2-91a042f9"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Show above-average academic or research potential.",
+     "reason": null,
+     "subject": "rule:academic-potential",
+     "readings": [
+      {
+       "value": "Show above-average academic or research potential.",
+       "excerpt": "Above-average academic or research potential,",
+       "evidence_id": "ev-12",
+       "snapshot_id": "www-kaad-de-en-stipendien-stipendienprogramm-2-91a042f9"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Focus the studies or research on long-term reintegration into the respective home region; otherwise the scholarship is considered a loan.",
+     "reason": null,
+     "subject": "rule:home-region-focus",
+     "readings": [
+      {
+       "value": "Focus the studies or research on long-term reintegration into the respective home region; otherwise the scholarship is considered a loan.",
+       "excerpt": "a focus of the studies or research on long-term reintegration into the respective home region (otherwise, the scholarship is considered a loan),",
+       "evidence_id": "ev-3",
+       "snapshot_id": "www-kaad-de-en-stipendien-stipendienprogramm-2-91a042f9"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Show commitment to the church and social causes, or a willingness to engage in interfaith dialogue.",
+     "reason": null,
+     "subject": "rule:church-and-social-commitment",
+     "readings": [
+      {
+       "value": "Show commitment to the church and social causes, or a willingness to engage in interfaith dialogue.",
+       "excerpt": "commitment to the church and social causes, or a willingness to engage in interfaith dialogue",
+       "evidence_id": "ev-13",
+       "snapshot_id": "www-kaad-de-en-stipendien-stipendienprogramm-2-91a042f9"
+      }
+     ]
+    }
+   ]
+  },
+  "checks": [
+   {
+    "fact": "record.summary",
+    "claim": "summary for record",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "come from a country in Africa, Asia, the Near and Middle East, or Latin America,\nhave not been in Germany for more than 15 months\nhold a residence permit for study purposes\nare already studying in Germany and have at least six months remaining in your program,\nwish to pursue a master’s degree program (applications for which are possible during the final semesters of a bachelor’s degree), a Diplom or Magister degree program (applications may be submitted no earlier than after the intermediate examination or preliminary diploma), or a doctoral degree at a German university, and\nbelong to the Catholic Church or another Christian denomination, or\nbelong to another religion and are nominated by Catholic partners based on your demonstrable willingness to engage in interreligious dialogue\nand have sufficient knowledge of the German language (at least at a conversational level).\nAbove-average academic or research potential,\na focus of the studies or research on long-term reintegration into the respective home region (otherwise, the scholarship is considered a loan),\ncommitment to the church and social causes, or a willingness to engage in interfaith dialogue\nProficiency in German at a conversational level sufficient to participate in our mandatory educational program.",
+    "applies_to": {
+     "note": "The source lists applicants from Africa, Asia, the Near and Middle East or Latin America who have been in Germany no more than 15 months, hold a study-purpose residence permit, are already studying in Germany with at least six months remaining, and wish to pursue a master's, Diplom/Magister or doctoral programme at a German university. It also lists religious affiliation or nomination, conversatio",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "KAAD Scholarship Programme 2 (students already in Germany)",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-1",
+    "snapshot_id": "www-kaad-de-en-stipendien-stipendienprogramm-2-91a042f9"
+   },
+   {
+    "fact": "programme:taught-master.programme",
+    "claim": "programme for programme:taught-master",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "wish to pursue a master’s degree program (applications for which are possible during the final semesters of a bachelor’s degree), a Diplom or Magister degree program (applications may be submitted no earlier than after the intermediate examination or preliminary diploma), or a doctoral degree at a German university, and",
+    "applies_to": {
+     "note": "Applicants may wish to pursue a master's degree programme, including applications during the final semesters of a bachelor's, a Diplom or Magister programme, or a doctoral degree at a German university.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "KAAD Scholarship Programme 2 (students already in Germany)",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-2",
+    "snapshot_id": "www-kaad-de-en-stipendien-stipendienprogramm-2-91a042f9"
+   },
+   {
+    "fact": "programme:doctoral.programme",
+    "claim": "programme for programme:doctoral",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "wish to pursue a master’s degree program (applications for which are possible during the final semesters of a bachelor’s degree), a Diplom or Magister degree program (applications may be submitted no earlier than after the intermediate examination or preliminary diploma), or a doctoral degree at a German university, and",
+    "applies_to": {
+     "note": "A doctoral degree at a German university is among the eligible programmes.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "KAAD Scholarship Programme 2 (students already in Germany)",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-2",
+    "snapshot_id": "www-kaad-de-en-stipendien-stipendienprogramm-2-91a042f9"
+   },
+   {
+    "fact": "component:scholarship.description",
+    "claim": "description for component:scholarship",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "a focus of the studies or research on long-term reintegration into the respective home region (otherwise, the scholarship is considered a loan),",
+    "applies_to": {
+     "note": "The source refers to a scholarship and says that without a home-region focus it is considered a loan; it states no amount or covered benefits.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "KAAD Scholarship Programme 2 (students already in Germany)",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-3",
+    "snapshot_id": "www-kaad-de-en-stipendien-stipendienprogramm-2-91a042f9"
+   },
+   {
+    "fact": "component:scholarship.conditions",
+    "claim": "conditions for component:scholarship",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "a focus of the studies or research on long-term reintegration into the respective home region (otherwise, the scholarship is considered a loan),",
+    "applies_to": {
+     "note": "If the studies or research do not focus on long-term reintegration into the home region, the scholarship is considered a loan.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "KAAD Scholarship Programme 2 (students already in Germany)",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-3",
+    "snapshot_id": "www-kaad-de-en-stipendien-stipendienprogramm-2-91a042f9"
+   },
+   {
+    "fact": "component:scholarship.funding_relationship",
+    "claim": "funding relationship for component:scholarship",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "a focus of the studies or research on long-term reintegration into the respective home region (otherwise, the scholarship is considered a loan),",
+    "applies_to": {
+     "note": "The scholarship is normally a non-repayable grant, but it is considered a loan if the studies or research lack the stated home-region focus.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "KAAD Scholarship Programme 2 (students already in Germany)",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-3",
+    "snapshot_id": "www-kaad-de-en-stipendien-stipendienprogramm-2-91a042f9"
+   },
+   {
+    "fact": "round:khg-ksg-round.label",
+    "claim": "label for round:khg-ksg-round",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "The selection committee meets twice a year. Please contact your KHG/KSG for the exact application deadlines.",
+    "applies_to": {
+     "note": "The selection committee meets twice a year, and applicants should contact their KHG/KSG for exact deadlines.",
+     "rounds": [
+      "khg-ksg-round"
+     ],
+     "rate_year": null,
+     "scholarship": "KAAD Scholarship Programme 2 (students already in Germany)",
+     "degree_level": null,
+     "application_route": "Applications for scholarships must be submitted exclusively through the Catholic University Community (KHG) or the Catholic Student Community (KSG) at your university.",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-4",
+    "snapshot_id": "www-kaad-de-en-stipendien-stipendienprogramm-2-91a042f9"
+   },
+   {
+    "fact": "round:khg-ksg-round.intake",
+    "claim": "intake for round:khg-ksg-round",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "The selection committee meets twice a year. Please contact your KHG/KSG for the exact application deadlines.",
+    "applies_to": {
+     "note": "The selection committee meets twice a year.",
+     "rounds": [
+      "khg-ksg-round"
+     ],
+     "rate_year": null,
+     "scholarship": "KAAD Scholarship Programme 2 (students already in Germany)",
+     "degree_level": null,
+     "application_route": "Applications for scholarships must be submitted exclusively through the Catholic University Community (KHG) or the Catholic Student Community (KSG) at your university.",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-4",
+    "snapshot_id": "www-kaad-de-en-stipendien-stipendienprogramm-2-91a042f9"
+   },
+   {
+    "fact": "round:khg-ksg-round.application_route",
+    "claim": "application route for round:khg-ksg-round",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Applications for scholarships must be submitted exclusively through the Catholic University Community (KHG) or the Catholic Student Community (KSG) at your university.",
+    "applies_to": {
+     "note": "Scholarship applications must be submitted exclusively through the KHG or KSG at the applicant's university.",
+     "rounds": [
+      "khg-ksg-round"
+     ],
+     "rate_year": null,
+     "scholarship": "KAAD Scholarship Programme 2 (students already in Germany)",
+     "degree_level": null,
+     "application_route": "Applications for scholarships must be submitted exclusively through the Catholic University Community (KHG) or the Catholic Student Community (KSG) at your university.",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-5",
+    "snapshot_id": "www-kaad-de-en-stipendien-stipendienprogramm-2-91a042f9"
+   },
+   {
+    "fact": "round:khg-ksg-round.stage",
+    "claim": "stage for round:khg-ksg-round",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "The selection committee meets twice a year. Please contact your KHG/KSG for the exact application deadlines.",
+    "applies_to": {
+     "note": "The scholarship selection committee meets twice a year, so the round concerns applying for the scholarship itself.",
+     "rounds": [
+      "khg-ksg-round"
+     ],
+     "rate_year": null,
+     "scholarship": "KAAD Scholarship Programme 2 (students already in Germany)",
+     "degree_level": null,
+     "application_route": "Applications for scholarships must be submitted exclusively through the Catholic University Community (KHG) or the Catholic Student Community (KSG) at your university.",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-4",
+    "snapshot_id": "www-kaad-de-en-stipendien-stipendienprogramm-2-91a042f9"
+   },
+   {
+    "fact": "rule:origin-country.eligibility_restriction",
+    "claim": "eligibility restriction for rule:origin-country",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "come from a country in Africa, Asia, the Near and Middle East, or Latin America,",
+    "applies_to": {
+     "note": "Applicants must come from a country in Africa, Asia, the Near and Middle East, or Latin America.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "KAAD Scholarship Programme 2 (students already in Germany)",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-6",
+    "snapshot_id": "www-kaad-de-en-stipendien-stipendienprogramm-2-91a042f9"
+   },
+   {
+    "fact": "rule:time-in-germany.eligibility_restriction",
+    "claim": "eligibility restriction for rule:time-in-germany",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "have not been in Germany for more than 15 months",
+    "applies_to": {
+     "note": "Applicants must not have been in Germany for more than 15 months.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "KAAD Scholarship Programme 2 (students already in Germany)",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-7",
+    "snapshot_id": "www-kaad-de-en-stipendien-stipendienprogramm-2-91a042f9"
+   },
+   {
+    "fact": "rule:residence-permit.eligibility_restriction",
+    "claim": "eligibility restriction for rule:residence-permit",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "hold a residence permit for study purposes",
+    "applies_to": {
+     "note": "Applicants must hold a residence permit for study purposes.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "KAAD Scholarship Programme 2 (students already in Germany)",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-8",
+    "snapshot_id": "www-kaad-de-en-stipendien-stipendienprogramm-2-91a042f9"
+   },
+   {
+    "fact": "rule:already-studying.eligibility_restriction",
+    "claim": "eligibility restriction for rule:already-studying",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "are already studying in Germany and have at least six months remaining in your program,",
+    "applies_to": {
+     "note": "Applicants must already be studying in Germany.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "KAAD Scholarship Programme 2 (students already in Germany)",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-9",
+    "snapshot_id": "www-kaad-de-en-stipendien-stipendienprogramm-2-91a042f9"
+   },
+   {
+    "fact": "rule:six-months-remaining.eligibility_restriction",
+    "claim": "eligibility restriction for rule:six-months-remaining",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "are already studying in Germany and have at least six months remaining in your program,",
+    "applies_to": {
+     "note": "Applicants must have at least six months remaining in their programme.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "KAAD Scholarship Programme 2 (students already in Germany)",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-9",
+    "snapshot_id": "www-kaad-de-en-stipendien-stipendienprogramm-2-91a042f9"
+   },
+   {
+    "fact": "rule:degree-level.eligibility_restriction",
+    "claim": "eligibility restriction for rule:degree-level",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "wish to pursue a master’s degree program (applications for which are possible during the final semesters of a bachelor’s degree), a Diplom or Magister degree program (applications may be submitted no earlier than after the intermediate examination or preliminary diploma), or a doctoral degree at a German university, and",
+    "applies_to": {
+     "note": "Applicants must wish to pursue a master's, Diplom/Magister or doctoral programme at a German university.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "KAAD Scholarship Programme 2 (students already in Germany)",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-2",
+    "snapshot_id": "www-kaad-de-en-stipendien-stipendienprogramm-2-91a042f9"
+   },
+   {
+    "fact": "rule:masters-application-during-bachelors.eligibility_restriction",
+    "claim": "eligibility restriction for rule:masters-application-during-bachelors",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "wish to pursue a master’s degree program (applications for which are possible during the final semesters of a bachelor’s degree), a Diplom or Magister degree program (applications may be submitted no earlier than after the intermediate examination or preliminary diploma), or a doctoral degree at a German university, and",
+    "applies_to": {
+     "note": "Applications for a master's programme are possible during the final semesters of a bachelor's degree.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "KAAD Scholarship Programme 2 (students already in Germany)",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-2",
+    "snapshot_id": "www-kaad-de-en-stipendien-stipendienprogramm-2-91a042f9"
+   },
+   {
+    "fact": "rule:diplom-magister-application-timing.eligibility_restriction",
+    "claim": "eligibility restriction for rule:diplom-magister-application-timing",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "wish to pursue a master’s degree program (applications for which are possible during the final semesters of a bachelor’s degree), a Diplom or Magister degree program (applications may be submitted no earlier than after the intermediate examination or preliminary diploma), or a doctoral degree at a German university, and",
+    "applies_to": {
+     "note": "Applications for a Diplom or Magister programme may be submitted no earlier than after the intermediate examination or preliminary diploma.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "KAAD Scholarship Programme 2 (students already in Germany)",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-2",
+    "snapshot_id": "www-kaad-de-en-stipendien-stipendienprogramm-2-91a042f9"
+   },
+   {
+    "fact": "rule:religious-affiliation-or-nomination.eligibility_restriction",
+    "claim": "eligibility restriction for rule:religious-affiliation-or-nomination",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "belong to the Catholic Church or another Christian denomination, or\nbelong to another religion and are nominated by Catholic partners based on your demonstrable willingness to engage in interreligious dialogue",
+    "applies_to": {
+     "note": "Applicants must belong to the Catholic Church or another Christian denomination, or belong to another religion and be nominated by Catholic partners based on demonstrable willingness to engage in interreligious dialogue.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "KAAD Scholarship Programme 2 (students already in Germany)",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-10",
+    "snapshot_id": "www-kaad-de-en-stipendien-stipendienprogramm-2-91a042f9"
+   },
+   {
+    "fact": "rule:german-language.eligibility_restriction",
+    "claim": "eligibility restriction for rule:german-language",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "and have sufficient knowledge of the German language (at least at a conversational level).\nAbove-average academic or research potential,\na focus of the studies or research on long-term reintegration into the respective home region (otherwise, the scholarship is considered a loan),\ncommitment to the church and social causes, or a willingness to engage in interfaith dialogue\nProficiency in German at a conversational level sufficient to participate in our mandatory educational program.",
+    "applies_to": {
+     "note": "Applicants must have sufficient German knowledge, at least at conversational level, sufficient to participate in the mandatory educational programme.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "KAAD Scholarship Programme 2 (students already in Germany)",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-11",
+    "snapshot_id": "www-kaad-de-en-stipendien-stipendienprogramm-2-91a042f9"
+   },
+   {
+    "fact": "rule:academic-potential.eligibility_restriction",
+    "claim": "eligibility restriction for rule:academic-potential",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Above-average academic or research potential,",
+    "applies_to": {
+     "note": "Applicants must show above-average academic or research potential.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "KAAD Scholarship Programme 2 (students already in Germany)",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-12",
+    "snapshot_id": "www-kaad-de-en-stipendien-stipendienprogramm-2-91a042f9"
+   },
+   {
+    "fact": "rule:home-region-focus.eligibility_restriction",
+    "claim": "eligibility restriction for rule:home-region-focus",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "a focus of the studies or research on long-term reintegration into the respective home region (otherwise, the scholarship is considered a loan),",
+    "applies_to": {
+     "note": "The studies or research should focus on long-term reintegration into the home region; otherwise the scholarship is considered a loan, so failure does not necessarily exclude the applicant.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "KAAD Scholarship Programme 2 (students already in Germany)",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-3",
+    "snapshot_id": "www-kaad-de-en-stipendien-stipendienprogramm-2-91a042f9"
+   },
+   {
+    "fact": "rule:church-and-social-commitment.eligibility_restriction",
+    "claim": "eligibility restriction for rule:church-and-social-commitment",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "commitment to the church and social causes, or a willingness to engage in interfaith dialogue",
+    "applies_to": {
+     "note": "Applicants must show commitment to the church and social causes, or willingness to engage in interfaith dialogue.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "KAAD Scholarship Programme 2 (students already in Germany)",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-13",
+    "snapshot_id": "www-kaad-de-en-stipendien-stipendienprogramm-2-91a042f9"
+   }
+  ],
+  "omissions": [
+   {
+    "fact": "component:scholarship.period",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:scholarship.coverage",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:scholarship.amount",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:scholarship.currency",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:scholarship.rate_year",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "round:khg-ksg-round.deadline",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   }
+  ],
+  "checked_at": "2026-12-23T04:50:22.124859Z",
+  "facts_hash": "5ab2c5e356889ae4113d282081f5924e32cbc67f196b142746afb4403e9714b4",
+  "content_hash": "727d0e615e6a8133c9a9d0888557e54063657af9263807e32a56725461ca361f",
+  "opportunity_id": "kaad-programme-2",
+  "policy_version": "s01.publication.6",
+  "snapshot_hashes": {
+   "www-kaad-de-en-stipendien-stipendienprogramm-2-91a042f9": "4eccf1ba3e188bbdb5f35c64fce20347953296537fc30693896110daa2bf26ca"
+  }
+ },
+ "snapshots": [
+  {
+   "id": "www-kaad-de-en-stipendien-stipendienprogramm-2-91a042f9",
+   "url": "https://www.kaad.de/en/stipendien/stipendienprogramm-2",
+   "body": "Applications for scholarships must be submitted exclusively through the Catholic University Community (KHG) or the Catholic Student Community (KSG) at your university.\nIt is not possible to apply directly to the KAAD.\ncome from a country in Africa, Asia, the Near and Middle East, or Latin America,\nhave not been in Germany for more than 15 months\nhold a residence permit for study purposes\nare already studying in Germany and have at least six months remaining in your program,\nwish to pursue a master’s degree program (applications for which are possible during the final semesters of a bachelor’s degree), a Diplom or Magister degree program (applications may be submitted no earlier than after the intermediate examination or preliminary diploma), or a doctoral degree at a German university, and\nbelong to the Catholic Church or another Christian denomination, or\nbelong to another religion and are nominated by Catholic partners based on your demonstrable willingness to engage in interreligious dialogue\nand have sufficient knowledge of the German language (at least at a conversational level).\nAbove-average academic or research potential,\na focus of the studies or research on long-term reintegration into the respective home region (otherwise, the scholarship is considered a loan),\ncommitment to the church and social causes, or a willingness to engage in interfaith dialogue\nProficiency in German at a conversational level sufficient to participate in our mandatory educational program.\nThe selection committee meets twice a year. Please contact your KHG/KSG for the exact application deadlines.\nIf you are interested, please contact the relevant KHG/KSG at your university:\nThe Catholic University Communities\nFunded by",
+   "response_status": 200,
+   "retrieved_at": "2026-12-23T04:31:59Z",
+   "parser_version": "html-text/3"
+  }
+ ]
+}

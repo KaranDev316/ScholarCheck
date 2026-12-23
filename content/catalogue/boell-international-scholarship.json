@@ -1,0 +1,895 @@
+{
+ "record": {
+  "id": "boell-international-scholarship",
+  "links": {
+   "portal_url": "https://www.boell.de/en/application",
+   "summary_url": "https://www.boell.de/en/application",
+   "requirements_url": "https://www.boell.de/en/application"
+  },
+  "funder": "Heinrich-Böll-Stiftung",
+  "rounds": [
+   {
+    "id": "march-round",
+    "label": "March 1 deadline",
+    "route": "We only accept online applications. The application portal will be opened about 6 weeks before the application deadline.",
+    "intake": null
+   },
+   {
+    "id": "september-round",
+    "label": "September 1 deadline",
+    "route": "We only accept online applications. The application portal will be opened about 6 weeks before the application deadline.",
+    "intake": null
+   }
+  ],
+  "summary": "The Heinrich Böll Foundation's scholarship program awards study and doctoral scholarships to graduates and doctoral candidates from outside Germany; an application for an undergraduate scholarship is not possible. Applications are accepted twice a year, with deadlines of March 1 and September 1, and only online applications are accepted. International applicants must prove good or very good knowledge of German, at least B2 level or DSH1. The source does not state the amount of the scholarship or the benefits it covers.",
+  "evidence": [
+   {
+    "id": "ev-1",
+    "url": "https://www.boell.de/en/application",
+    "passage": "The Heinrich Böll Foundation's scholarship program awards study and doctoral scholarships to German and international students and doctoral candidates.\nApplications are accepted twice a year.\nThe application deadlines are March 1 and September 1.\nThe scholarship department of the Heinrich Böll Foundation grants scholarships to graduates, and doctoral students from outside Germany. An application for a scholarship for an undergraduate degree is not possible.\nThe application deadline is March 1st and September 1st. Please note: We only accept online applications. The application portal will be opened about 6 weeks before the application deadline.\nInternational applicants have to prove their proficiency in German. Good or very good knowledge of the German language is required (at least B2 Level or DSH1).",
+    "retrieved_at": "2026-12-23T04:32:00Z"
+   },
+   {
+    "id": "ev-2",
+    "url": "https://www.boell.de/en/application",
+    "passage": "The scholarship department of the Heinrich Böll Foundation grants scholarships to graduates, and doctoral students from outside Germany. An application for a scholarship for an undergraduate degree is not possible.",
+    "retrieved_at": "2026-12-23T04:32:00Z"
+   },
+   {
+    "id": "ev-3",
+    "url": "https://www.boell.de/en/application",
+    "passage": "The Heinrich Böll Foundation's scholarship program awards study and doctoral scholarships to German and international students and doctoral candidates.\nApplications are accepted twice a year.\nThe application deadlines are March 1 and September 1.\nThe scholarship department of the Heinrich Böll Foundation grants scholarships to graduates, and doctoral students from outside Germany. An application for a scholarship for an undergraduate degree is not possible.",
+    "retrieved_at": "2026-12-23T04:32:00Z"
+   },
+   {
+    "id": "ev-4",
+    "url": "https://www.boell.de/en/application",
+    "passage": "We promote those studying and graduating who have a positive attitude towards the goals of the Green project, share the fundamental ideals of the Heinrich Böll Foundation – democracy, ecology, solidarity and non-violence – and who take an active socio-political role.",
+    "retrieved_at": "2026-12-23T04:32:00Z"
+   },
+   {
+    "id": "ev-5",
+    "url": "https://www.boell.de/en/application",
+    "passage": "The application deadline is March 1st and September 1st. Please note: We only accept online applications. The application portal will be opened about 6 weeks before the application deadline.",
+    "retrieved_at": "2026-12-23T04:32:00Z"
+   },
+   {
+    "id": "ev-6",
+    "url": "https://www.boell.de/en/application",
+    "passage": "Applications are accepted twice a year.\nThe application deadlines are March 1 and September 1.\nThe scholarship department of the Heinrich Böll Foundation grants scholarships to graduates, and doctoral students from outside Germany. An application for a scholarship for an undergraduate degree is not possible.\nThe application deadline is March 1st and September 1st. Please note: We only accept online applications. The application portal will be opened about 6 weeks before the application deadline.",
+    "retrieved_at": "2026-12-23T04:32:00Z"
+   },
+   {
+    "id": "ev-7",
+    "url": "https://www.boell.de/en/application",
+    "passage": "International applicants have to prove their proficiency in German. Good or very good knowledge of the German language is required (at least B2 Level or DSH1).",
+    "retrieved_at": "2026-12-23T04:32:00Z"
+   }
+  ],
+  "programmes": [
+   {
+    "id": "master-study-scholarship",
+    "name": "Scholarship for graduate (master's) study",
+    "country": "DE",
+    "institution": null,
+    "degree_level": "taught_master",
+    "duration_years": null,
+    "research_component": null
+   },
+   {
+    "id": "doctoral-scholarship",
+    "name": "Doctoral scholarship",
+    "country": "DE",
+    "institution": null,
+    "degree_level": "doctoral",
+    "duration_years": null,
+    "research_component": null
+   }
+  ],
+  "scheme_name": "Heinrich Böll Foundation scholarships for international graduates and doctoral students",
+  "destinations": [
+   "DE"
+  ],
+  "eligibility_rules": [
+   {
+    "id": "from-outside-germany",
+    "kind": "nationality",
+    "blocking": true,
+    "requirement": "Applicants must be graduates or doctoral students from outside Germany (international applicants).",
+    "evidence_refs": [
+     "ev-2"
+    ]
+   },
+   {
+    "id": "no-undergraduate-application",
+    "kind": "degree_level",
+    "blocking": true,
+    "requirement": "An application for a scholarship for an undergraduate degree is not possible.",
+    "evidence_refs": [
+     "ev-2"
+    ]
+   },
+   {
+    "id": "german-language-proficiency",
+    "kind": "other",
+    "blocking": true,
+    "requirement": "International applicants have to prove proficiency in German; good or very good knowledge of German is required (at least B2 level or DSH1).",
+    "evidence_refs": [
+     "ev-7"
+    ]
+   },
+   {
+    "id": "green-project-ideals",
+    "kind": "other",
+    "blocking": false,
+    "requirement": "The Foundation promotes students and graduates who have a positive attitude towards the goals of the Green project, share the Foundation's ideals of democracy, ecology, solidarity and non-violence and take an active socio-political role.",
+    "evidence_refs": [
+     "ev-4"
+    ]
+   }
+  ],
+  "last_retrieved_at": "2026-12-23T04:32:00Z",
+  "funding_components": [
+   {
+    "id": "scholarship-award",
+    "kind": "other",
+    "amount": null,
+    "period": null,
+    "status": "unspecified",
+    "currency": null,
+    "conditions": [
+     "The Foundation promotes students and graduates who have a positive attitude towards the goals of the Green project, share the Foundation's ideals of democracy, ecology, solidarity and non-violence and take an active socio-political role."
+    ],
+    "description": "Study and doctoral scholarships for graduates and doctoral candidates from outside Germany; the source does not state what the scholarship covers or how much it pays.",
+    "relationship": "grant",
+    "evidence_refs": [
+     "ev-3",
+     "ev-4"
+    ]
+   }
+  ]
+ },
+ "report": {
+  "facts": {
+   "facts": [
+    {
+     "kind": "summary",
+     "state": "stated",
+     "value": "The Heinrich Böll Foundation's scholarship program awards study and doctoral scholarships to graduates and doctoral candidates from outside Germany; an application for an undergraduate scholarship is not possible. Applications are accepted twice a year, with deadlines of March 1 and September 1, and only online applications are accepted. International applicants must prove good or very good knowledge of German, at least B2 level or DSH1. The source does not state the amount of the scholarship or the benefits it covers.",
+     "reason": null,
+     "subject": "record",
+     "readings": [
+      {
+       "value": "The Heinrich Böll Foundation's scholarship program awards study and doctoral scholarships to graduates and doctoral candidates from outside Germany; an application for an undergraduate scholarship is not possible. Applications are accepted twice a year, with deadlines of March 1 and September 1, and only online applications are accepted. International applicants must prove good or very good knowledge of German, at least B2 level or DSH1. The source does not state the amount of the scholarship or the benefits it covers.",
+       "excerpt": "The Heinrich Böll Foundation's scholarship program awards study and doctoral scholarships to German and international students and doctoral candidates.\nApplications are accepted twice a year.\nThe application deadlines are March 1 and September 1.\nThe scholarship department of the Heinrich Böll Foundation grants scholarships to graduates, and doctoral students from outside Germany. An application for a scholarship for an undergraduate degree is not possible.\nThe application deadline is March 1st and September 1st. Please note: We only accept online applications. The application portal will be opened about 6 weeks before the application deadline.\nInternational applicants have to prove their proficiency in German. Good or very good knowledge of the German language is required (at least B2 Level or DSH1).",
+       "evidence_id": "ev-1",
+       "snapshot_id": "www-boell-de-en-application-3e8717dc"
+      }
+     ]
+    },
+    {
+     "kind": "programme",
+     "state": "stated",
+     "value": "{\"name\":\"Scholarship for graduate (master's) study\",\"degree_level\":\"taught_master\",\"institution\":null,\"country\":\"DE\",\"duration_years\":null,\"research_component\":null}",
+     "reason": null,
+     "subject": "programme:master-study-scholarship",
+     "readings": [
+      {
+       "value": "{\"name\":\"Scholarship for graduate (master's) study\",\"degree_level\":\"taught_master\",\"institution\":null,\"country\":\"DE\",\"duration_years\":null,\"research_component\":null}",
+       "excerpt": "The scholarship department of the Heinrich Böll Foundation grants scholarships to graduates, and doctoral students from outside Germany. An application for a scholarship for an undergraduate degree is not possible.",
+       "evidence_id": "ev-2",
+       "snapshot_id": "www-boell-de-en-application-3e8717dc"
+      }
+     ]
+    },
+    {
+     "kind": "programme",
+     "state": "stated",
+     "value": "{\"name\":\"Doctoral scholarship\",\"degree_level\":\"doctoral\",\"institution\":null,\"country\":\"DE\",\"duration_years\":null,\"research_component\":null}",
+     "reason": null,
+     "subject": "programme:doctoral-scholarship",
+     "readings": [
+      {
+       "value": "{\"name\":\"Doctoral scholarship\",\"degree_level\":\"doctoral\",\"institution\":null,\"country\":\"DE\",\"duration_years\":null,\"research_component\":null}",
+       "excerpt": "The scholarship department of the Heinrich Böll Foundation grants scholarships to graduates, and doctoral students from outside Germany. An application for a scholarship for an undergraduate degree is not possible.",
+       "evidence_id": "ev-2",
+       "snapshot_id": "www-boell-de-en-application-3e8717dc"
+      }
+     ]
+    },
+    {
+     "kind": "description",
+     "state": "stated",
+     "value": "Study and doctoral scholarships for graduates and doctoral candidates from outside Germany; the source does not state what the scholarship covers or how much it pays.",
+     "reason": null,
+     "subject": "component:scholarship-award",
+     "readings": [
+      {
+       "value": "Study and doctoral scholarships for graduates and doctoral candidates from outside Germany; the source does not state what the scholarship covers or how much it pays.",
+       "excerpt": "The Heinrich Böll Foundation's scholarship program awards study and doctoral scholarships to German and international students and doctoral candidates.\nApplications are accepted twice a year.\nThe application deadlines are March 1 and September 1.\nThe scholarship department of the Heinrich Böll Foundation grants scholarships to graduates, and doctoral students from outside Germany. An application for a scholarship for an undergraduate degree is not possible.",
+       "evidence_id": "ev-3",
+       "snapshot_id": "www-boell-de-en-application-3e8717dc"
+      }
+     ]
+    },
+    {
+     "kind": "conditions",
+     "state": "stated",
+     "value": "The Foundation promotes students and graduates who have a positive attitude towards the goals of the Green project, share the Foundation's ideals of democracy, ecology, solidarity and non-violence and take an active socio-political role.",
+     "reason": null,
+     "subject": "component:scholarship-award",
+     "readings": [
+      {
+       "value": "The Foundation promotes students and graduates who have a positive attitude towards the goals of the Green project, share the Foundation's ideals of democracy, ecology, solidarity and non-violence and take an active socio-political role.",
+       "excerpt": "We promote those studying and graduating who have a positive attitude towards the goals of the Green project, share the fundamental ideals of the Heinrich Böll Foundation – democracy, ecology, solidarity and non-violence – and who take an active socio-political role.",
+       "evidence_id": "ev-4",
+       "snapshot_id": "www-boell-de-en-application-3e8717dc"
+      }
+     ]
+    },
+    {
+     "kind": "period",
+     "state": "unspecified",
+     "value": null,
+     "reason": "The source does not state a payment period.",
+     "subject": "component:scholarship-award",
+     "readings": []
+    },
+    {
+     "kind": "coverage",
+     "state": "unspecified",
+     "value": null,
+     "reason": "The source does not state that tuition, living costs or flights are covered.",
+     "subject": "component:scholarship-award",
+     "readings": []
+    },
+    {
+     "kind": "amount",
+     "state": "unspecified",
+     "value": null,
+     "reason": "The source does not state an amount.",
+     "subject": "component:scholarship-award",
+     "readings": []
+    },
+    {
+     "kind": "currency",
+     "state": "unspecified",
+     "value": null,
+     "reason": "The source does not state a currency for the award.",
+     "subject": "component:scholarship-award",
+     "readings": []
+    },
+    {
+     "kind": "funding_relationship",
+     "state": "stated",
+     "value": "grant",
+     "reason": null,
+     "subject": "component:scholarship-award",
+     "readings": [
+      {
+       "value": "grant",
+       "excerpt": "The Heinrich Böll Foundation's scholarship program awards study and doctoral scholarships to German and international students and doctoral candidates.\nApplications are accepted twice a year.\nThe application deadlines are March 1 and September 1.\nThe scholarship department of the Heinrich Böll Foundation grants scholarships to graduates, and doctoral students from outside Germany. An application for a scholarship for an undergraduate degree is not possible.",
+       "evidence_id": "ev-3",
+       "snapshot_id": "www-boell-de-en-application-3e8717dc"
+      }
+     ]
+    },
+    {
+     "kind": "rate_year",
+     "state": "unspecified",
+     "value": null,
+     "reason": "The source does not state a rate year.",
+     "subject": "component:scholarship-award",
+     "readings": []
+    },
+    {
+     "kind": "label",
+     "state": "stated",
+     "value": "March 1 deadline",
+     "reason": null,
+     "subject": "round:march-round",
+     "readings": [
+      {
+       "value": "March 1 deadline",
+       "excerpt": "The application deadline is March 1st and September 1st. Please note: We only accept online applications. The application portal will be opened about 6 weeks before the application deadline.",
+       "evidence_id": "ev-5",
+       "snapshot_id": "www-boell-de-en-application-3e8717dc"
+      }
+     ]
+    },
+    {
+     "kind": "intake",
+     "state": "unspecified",
+     "value": null,
+     "reason": "The source does not state an intake or start term.",
+     "subject": "round:march-round",
+     "readings": []
+    },
+    {
+     "kind": "application_route",
+     "state": "stated",
+     "value": "We only accept online applications. The application portal will be opened about 6 weeks before the application deadline.",
+     "reason": null,
+     "subject": "round:march-round",
+     "readings": [
+      {
+       "value": "We only accept online applications. The application portal will be opened about 6 weeks before the application deadline.",
+       "excerpt": "The application deadline is March 1st and September 1st. Please note: We only accept online applications. The application portal will be opened about 6 weeks before the application deadline.",
+       "evidence_id": "ev-5",
+       "snapshot_id": "www-boell-de-en-application-3e8717dc"
+      }
+     ]
+    },
+    {
+     "kind": "deadline",
+     "state": "stated",
+     "value": "March 1st",
+     "reason": null,
+     "subject": "round:march-round",
+     "readings": [
+      {
+       "value": "March 1st",
+       "excerpt": "The application deadline is March 1st and September 1st. Please note: We only accept online applications. The application portal will be opened about 6 weeks before the application deadline.",
+       "evidence_id": "ev-5",
+       "snapshot_id": "www-boell-de-en-application-3e8717dc"
+      }
+     ]
+    },
+    {
+     "kind": "stage",
+     "state": "stated",
+     "value": "scholarship",
+     "reason": null,
+     "subject": "round:march-round",
+     "readings": [
+      {
+       "value": "scholarship",
+       "excerpt": "Applications are accepted twice a year.\nThe application deadlines are March 1 and September 1.\nThe scholarship department of the Heinrich Böll Foundation grants scholarships to graduates, and doctoral students from outside Germany. An application for a scholarship for an undergraduate degree is not possible.\nThe application deadline is March 1st and September 1st. Please note: We only accept online applications. The application portal will be opened about 6 weeks before the application deadline.",
+       "evidence_id": "ev-6",
+       "snapshot_id": "www-boell-de-en-application-3e8717dc"
+      }
+     ]
+    },
+    {
+     "kind": "label",
+     "state": "stated",
+     "value": "September 1 deadline",
+     "reason": null,
+     "subject": "round:september-round",
+     "readings": [
+      {
+       "value": "September 1 deadline",
+       "excerpt": "The application deadline is March 1st and September 1st. Please note: We only accept online applications. The application portal will be opened about 6 weeks before the application deadline.",
+       "evidence_id": "ev-5",
+       "snapshot_id": "www-boell-de-en-application-3e8717dc"
+      }
+     ]
+    },
+    {
+     "kind": "intake",
+     "state": "unspecified",
+     "value": null,
+     "reason": "The source does not state an intake or start term.",
+     "subject": "round:september-round",
+     "readings": []
+    },
+    {
+     "kind": "application_route",
+     "state": "stated",
+     "value": "We only accept online applications. The application portal will be opened about 6 weeks before the application deadline.",
+     "reason": null,
+     "subject": "round:september-round",
+     "readings": [
+      {
+       "value": "We only accept online applications. The application portal will be opened about 6 weeks before the application deadline.",
+       "excerpt": "The application deadline is March 1st and September 1st. Please note: We only accept online applications. The application portal will be opened about 6 weeks before the application deadline.",
+       "evidence_id": "ev-5",
+       "snapshot_id": "www-boell-de-en-application-3e8717dc"
+      }
+     ]
+    },
+    {
+     "kind": "deadline",
+     "state": "stated",
+     "value": "September 1st",
+     "reason": null,
+     "subject": "round:september-round",
+     "readings": [
+      {
+       "value": "September 1st",
+       "excerpt": "The application deadline is March 1st and September 1st. Please note: We only accept online applications. The application portal will be opened about 6 weeks before the application deadline.",
+       "evidence_id": "ev-5",
+       "snapshot_id": "www-boell-de-en-application-3e8717dc"
+      }
+     ]
+    },
+    {
+     "kind": "stage",
+     "state": "stated",
+     "value": "scholarship",
+     "reason": null,
+     "subject": "round:september-round",
+     "readings": [
+      {
+       "value": "scholarship",
+       "excerpt": "Applications are accepted twice a year.\nThe application deadlines are March 1 and September 1.\nThe scholarship department of the Heinrich Böll Foundation grants scholarships to graduates, and doctoral students from outside Germany. An application for a scholarship for an undergraduate degree is not possible.\nThe application deadline is March 1st and September 1st. Please note: We only accept online applications. The application portal will be opened about 6 weeks before the application deadline.",
+       "evidence_id": "ev-6",
+       "snapshot_id": "www-boell-de-en-application-3e8717dc"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Applicants must be graduates or doctoral students from outside Germany (international applicants).",
+     "reason": null,
+     "subject": "rule:from-outside-germany",
+     "readings": [
+      {
+       "value": "Applicants must be graduates or doctoral students from outside Germany (international applicants).",
+       "excerpt": "The scholarship department of the Heinrich Böll Foundation grants scholarships to graduates, and doctoral students from outside Germany. An application for a scholarship for an undergraduate degree is not possible.",
+       "evidence_id": "ev-2",
+       "snapshot_id": "www-boell-de-en-application-3e8717dc"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "An application for a scholarship for an undergraduate degree is not possible.",
+     "reason": null,
+     "subject": "rule:no-undergraduate-application",
+     "readings": [
+      {
+       "value": "An application for a scholarship for an undergraduate degree is not possible.",
+       "excerpt": "The scholarship department of the Heinrich Böll Foundation grants scholarships to graduates, and doctoral students from outside Germany. An application for a scholarship for an undergraduate degree is not possible.",
+       "evidence_id": "ev-2",
+       "snapshot_id": "www-boell-de-en-application-3e8717dc"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "International applicants have to prove proficiency in German; good or very good knowledge of German is required (at least B2 level or DSH1).",
+     "reason": null,
+     "subject": "rule:german-language-proficiency",
+     "readings": [
+      {
+       "value": "International applicants have to prove proficiency in German; good or very good knowledge of German is required (at least B2 level or DSH1).",
+       "excerpt": "International applicants have to prove their proficiency in German. Good or very good knowledge of the German language is required (at least B2 Level or DSH1).",
+       "evidence_id": "ev-7",
+       "snapshot_id": "www-boell-de-en-application-3e8717dc"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "The Foundation promotes students and graduates who have a positive attitude towards the goals of the Green project, share the Foundation's ideals of democracy, ecology, solidarity and non-violence and take an active socio-political role.",
+     "reason": null,
+     "subject": "rule:green-project-ideals",
+     "readings": [
+      {
+       "value": "The Foundation promotes students and graduates who have a positive attitude towards the goals of the Green project, share the Foundation's ideals of democracy, ecology, solidarity and non-violence and take an active socio-political role.",
+       "excerpt": "We promote those studying and graduating who have a positive attitude towards the goals of the Green project, share the fundamental ideals of the Heinrich Böll Foundation – democracy, ecology, solidarity and non-violence – and who take an active socio-political role.",
+       "evidence_id": "ev-4",
+       "snapshot_id": "www-boell-de-en-application-3e8717dc"
+      }
+     ]
+    }
+   ]
+  },
+  "checks": [
+   {
+    "fact": "record.summary",
+    "claim": "summary for record",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "The Heinrich Böll Foundation's scholarship program awards study and doctoral scholarships to German and international students and doctoral candidates.\nApplications are accepted twice a year.\nThe application deadlines are March 1 and September 1.\nThe scholarship department of the Heinrich Böll Foundation grants scholarships to graduates, and doctoral students from outside Germany. An application for a scholarship for an undergraduate degree is not possible.\nThe application deadline is March 1st and September 1st. Please note: We only accept online applications. The application portal will be opened about 6 weeks before the application deadline.\nInternational applicants have to prove their proficiency in German. Good or very good knowledge of the German language is required (at least B2 Level or DSH1).",
+    "applies_to": {
+     "note": "The source says the foundation's scholarship program awards study and doctoral scholarships, and its scholarship department grants scholarships to graduates and doctoral students from outside Germany; undergraduate scholarship applications are not possible. Applications are accepted twice a year, with deadlines of March 1 and September 1, and only online applications are accepted. The portal opens",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Heinrich Böll Foundation scholarships for international graduates and doctoral students",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-1",
+    "snapshot_id": "www-boell-de-en-application-3e8717dc"
+   },
+   {
+    "fact": "programme:master-study-scholarship.programme",
+    "claim": "programme for programme:master-study-scholarship",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "The scholarship department of the Heinrich Böll Foundation grants scholarships to graduates, and doctoral students from outside Germany. An application for a scholarship for an undergraduate degree is not possible.",
+    "applies_to": {
+     "note": "The foundation's scholarship department grants scholarships to graduates, and undergraduate scholarship applications are not possible.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Heinrich Böll Foundation scholarships for international graduates and doctoral students",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-2",
+    "snapshot_id": "www-boell-de-en-application-3e8717dc"
+   },
+   {
+    "fact": "programme:doctoral-scholarship.programme",
+    "claim": "programme for programme:doctoral-scholarship",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "The scholarship department of the Heinrich Böll Foundation grants scholarships to graduates, and doctoral students from outside Germany. An application for a scholarship for an undergraduate degree is not possible.",
+    "applies_to": {
+     "note": "The foundation's scholarship department grants scholarships to doctoral students, and undergraduate scholarship applications are not possible.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Heinrich Böll Foundation scholarships for international graduates and doctoral students",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-2",
+    "snapshot_id": "www-boell-de-en-application-3e8717dc"
+   },
+   {
+    "fact": "component:scholarship-award.description",
+    "claim": "description for component:scholarship-award",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "The Heinrich Böll Foundation's scholarship program awards study and doctoral scholarships to German and international students and doctoral candidates.\nApplications are accepted twice a year.\nThe application deadlines are March 1 and September 1.\nThe scholarship department of the Heinrich Böll Foundation grants scholarships to graduates, and doctoral students from outside Germany. An application for a scholarship for an undergraduate degree is not possible.",
+    "applies_to": {
+     "note": "The program awards study and doctoral scholarships to graduates and doctoral candidates from outside Germany; no amount or coverage is stated.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Heinrich Böll Foundation scholarships for international graduates and doctoral students",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-3",
+    "snapshot_id": "www-boell-de-en-application-3e8717dc"
+   },
+   {
+    "fact": "component:scholarship-award.conditions",
+    "claim": "conditions for component:scholarship-award",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "We promote those studying and graduating who have a positive attitude towards the goals of the Green project, share the fundamental ideals of the Heinrich Böll Foundation – democracy, ecology, solidarity and non-violence – and who take an active socio-political role.",
+    "applies_to": {
+     "note": "The foundation promotes students and graduates who view the Green project's goals positively, share the foundation's ideals of democracy, ecology, solidarity and non-violence, and take an active socio-political role.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Heinrich Böll Foundation scholarships for international graduates and doctoral students",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-4",
+    "snapshot_id": "www-boell-de-en-application-3e8717dc"
+   },
+   {
+    "fact": "component:scholarship-award.funding_relationship",
+    "claim": "funding relationship for component:scholarship-award",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "The Heinrich Böll Foundation's scholarship program awards study and doctoral scholarships to German and international students and doctoral candidates.\nApplications are accepted twice a year.\nThe application deadlines are March 1 and September 1.\nThe scholarship department of the Heinrich Böll Foundation grants scholarships to graduates, and doctoral students from outside Germany. An application for a scholarship for an undergraduate degree is not possible.",
+    "applies_to": {
+     "note": "The foundation's scholarship program and scholarship department award scholarships or grants to students, graduates and doctoral candidates.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Heinrich Böll Foundation scholarships for international graduates and doctoral students",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-3",
+    "snapshot_id": "www-boell-de-en-application-3e8717dc"
+   },
+   {
+    "fact": "round:march-round.label",
+    "claim": "label for round:march-round",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "The application deadline is March 1st and September 1st. Please note: We only accept online applications. The application portal will be opened about 6 weeks before the application deadline.",
+    "applies_to": {
+     "note": "One stated application deadline is March 1st.",
+     "rounds": [
+      "march-round"
+     ],
+     "rate_year": null,
+     "scholarship": "Heinrich Böll Foundation scholarships for international graduates and doctoral students",
+     "degree_level": null,
+     "application_route": "We only accept online applications. The application portal will be opened about 6 weeks before the application deadline.",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-5",
+    "snapshot_id": "www-boell-de-en-application-3e8717dc"
+   },
+   {
+    "fact": "round:march-round.application_route",
+    "claim": "application route for round:march-round",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "The application deadline is March 1st and September 1st. Please note: We only accept online applications. The application portal will be opened about 6 weeks before the application deadline.",
+    "applies_to": {
+     "note": "Only online applications are accepted, and the application portal opens about six weeks before the application deadline.",
+     "rounds": [
+      "march-round"
+     ],
+     "rate_year": null,
+     "scholarship": "Heinrich Böll Foundation scholarships for international graduates and doctoral students",
+     "degree_level": null,
+     "application_route": "We only accept online applications. The application portal will be opened about 6 weeks before the application deadline.",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-5",
+    "snapshot_id": "www-boell-de-en-application-3e8717dc"
+   },
+   {
+    "fact": "round:march-round.deadline",
+    "claim": "deadline for round:march-round",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "The application deadline is March 1st and September 1st. Please note: We only accept online applications. The application portal will be opened about 6 weeks before the application deadline.",
+    "applies_to": {
+     "note": "The stated application deadlines are March 1st and September 1st.",
+     "rounds": [
+      "march-round"
+     ],
+     "rate_year": null,
+     "scholarship": "Heinrich Böll Foundation scholarships for international graduates and doctoral students",
+     "degree_level": null,
+     "application_route": "We only accept online applications. The application portal will be opened about 6 weeks before the application deadline.",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-5",
+    "snapshot_id": "www-boell-de-en-application-3e8717dc"
+   },
+   {
+    "fact": "round:march-round.stage",
+    "claim": "stage for round:march-round",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Applications are accepted twice a year.\nThe application deadlines are March 1 and September 1.\nThe scholarship department of the Heinrich Böll Foundation grants scholarships to graduates, and doctoral students from outside Germany. An application for a scholarship for an undergraduate degree is not possible.\nThe application deadline is March 1st and September 1st. Please note: We only accept online applications. The application portal will be opened about 6 weeks before the application deadline.",
+    "applies_to": {
+     "note": "The deadlines apply to applications for scholarships, and applications are made for a scholarship.",
+     "rounds": [
+      "march-round"
+     ],
+     "rate_year": null,
+     "scholarship": "Heinrich Böll Foundation scholarships for international graduates and doctoral students",
+     "degree_level": null,
+     "application_route": "We only accept online applications. The application portal will be opened about 6 weeks before the application deadline.",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-6",
+    "snapshot_id": "www-boell-de-en-application-3e8717dc"
+   },
+   {
+    "fact": "round:september-round.label",
+    "claim": "label for round:september-round",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "The application deadline is March 1st and September 1st. Please note: We only accept online applications. The application portal will be opened about 6 weeks before the application deadline.",
+    "applies_to": {
+     "note": "One stated application deadline is September 1st.",
+     "rounds": [
+      "september-round"
+     ],
+     "rate_year": null,
+     "scholarship": "Heinrich Böll Foundation scholarships for international graduates and doctoral students",
+     "degree_level": null,
+     "application_route": "We only accept online applications. The application portal will be opened about 6 weeks before the application deadline.",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-5",
+    "snapshot_id": "www-boell-de-en-application-3e8717dc"
+   },
+   {
+    "fact": "round:september-round.application_route",
+    "claim": "application route for round:september-round",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "The application deadline is March 1st and September 1st. Please note: We only accept online applications. The application portal will be opened about 6 weeks before the application deadline.",
+    "applies_to": {
+     "note": "Only online applications are accepted, and the application portal opens about six weeks before the application deadline.",
+     "rounds": [
+      "september-round"
+     ],
+     "rate_year": null,
+     "scholarship": "Heinrich Böll Foundation scholarships for international graduates and doctoral students",
+     "degree_level": null,
+     "application_route": "We only accept online applications. The application portal will be opened about 6 weeks before the application deadline.",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-5",
+    "snapshot_id": "www-boell-de-en-application-3e8717dc"
+   },
+   {
+    "fact": "round:september-round.deadline",
+    "claim": "deadline for round:september-round",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "The application deadline is March 1st and September 1st. Please note: We only accept online applications. The application portal will be opened about 6 weeks before the application deadline.",
+    "applies_to": {
+     "note": "The stated application deadlines are March 1st and September 1st.",
+     "rounds": [
+      "september-round"
+     ],
+     "rate_year": null,
+     "scholarship": "Heinrich Böll Foundation scholarships for international graduates and doctoral students",
+     "degree_level": null,
+     "application_route": "We only accept online applications. The application portal will be opened about 6 weeks before the application deadline.",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-5",
+    "snapshot_id": "www-boell-de-en-application-3e8717dc"
+   },
+   {
+    "fact": "round:september-round.stage",
+    "claim": "stage for round:september-round",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Applications are accepted twice a year.\nThe application deadlines are March 1 and September 1.\nThe scholarship department of the Heinrich Böll Foundation grants scholarships to graduates, and doctoral students from outside Germany. An application for a scholarship for an undergraduate degree is not possible.\nThe application deadline is March 1st and September 1st. Please note: We only accept online applications. The application portal will be opened about 6 weeks before the application deadline.",
+    "applies_to": {
+     "note": "The deadlines apply to applications for scholarships, and applications are made for a scholarship.",
+     "rounds": [
+      "september-round"
+     ],
+     "rate_year": null,
+     "scholarship": "Heinrich Böll Foundation scholarships for international graduates and doctoral students",
+     "degree_level": null,
+     "application_route": "We only accept online applications. The application portal will be opened about 6 weeks before the application deadline.",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-6",
+    "snapshot_id": "www-boell-de-en-application-3e8717dc"
+   },
+   {
+    "fact": "rule:from-outside-germany.eligibility_restriction",
+    "claim": "eligibility restriction for rule:from-outside-germany",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "The scholarship department of the Heinrich Böll Foundation grants scholarships to graduates, and doctoral students from outside Germany. An application for a scholarship for an undergraduate degree is not possible.",
+    "applies_to": {
+     "note": "The scholarship department grants scholarships to graduates and doctoral students from outside Germany.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Heinrich Böll Foundation scholarships for international graduates and doctoral students",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-2",
+    "snapshot_id": "www-boell-de-en-application-3e8717dc"
+   },
+   {
+    "fact": "rule:no-undergraduate-application.eligibility_restriction",
+    "claim": "eligibility restriction for rule:no-undergraduate-application",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "The scholarship department of the Heinrich Böll Foundation grants scholarships to graduates, and doctoral students from outside Germany. An application for a scholarship for an undergraduate degree is not possible.",
+    "applies_to": {
+     "note": "An application for a scholarship for an undergraduate degree is not possible.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Heinrich Böll Foundation scholarships for international graduates and doctoral students",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-2",
+    "snapshot_id": "www-boell-de-en-application-3e8717dc"
+   },
+   {
+    "fact": "rule:german-language-proficiency.eligibility_restriction",
+    "claim": "eligibility restriction for rule:german-language-proficiency",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "International applicants have to prove their proficiency in German. Good or very good knowledge of the German language is required (at least B2 Level or DSH1).",
+    "applies_to": {
+     "note": "International applicants must prove proficiency in German; good or very good knowledge is required, at least B2 level or DSH1.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Heinrich Böll Foundation scholarships for international graduates and doctoral students",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-7",
+    "snapshot_id": "www-boell-de-en-application-3e8717dc"
+   },
+   {
+    "fact": "rule:green-project-ideals.eligibility_restriction",
+    "claim": "eligibility restriction for rule:green-project-ideals",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "We promote those studying and graduating who have a positive attitude towards the goals of the Green project, share the fundamental ideals of the Heinrich Böll Foundation – democracy, ecology, solidarity and non-violence – and who take an active socio-political role.",
+    "applies_to": {
+     "note": "The foundation promotes students and graduates who have a positive attitude toward the Green project's goals, share its ideals of democracy, ecology, solidarity and non-violence, and take an active socio-political role.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Heinrich Böll Foundation scholarships for international graduates and doctoral students",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-4",
+    "snapshot_id": "www-boell-de-en-application-3e8717dc"
+   }
+  ],
+  "omissions": [
+   {
+    "fact": "component:scholarship-award.period",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:scholarship-award.coverage",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:scholarship-award.amount",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:scholarship-award.currency",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:scholarship-award.rate_year",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "round:march-round.intake",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "round:september-round.intake",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   }
+  ],
+  "checked_at": "2026-12-23T04:49:20.784211Z",
+  "facts_hash": "5ebc63f01f53ae027f79610944e943b08309341e73854637ddcfc9a9a56256b1",
+  "content_hash": "2aa68ae89b151a4ab7c5ace5abd92857072c4c642eced471c302d900dc4c31e1",
+  "opportunity_id": "boell-international-scholarship",
+  "policy_version": "s01.publication.6",
+  "snapshot_hashes": {
+   "www-boell-de-en-application-3e8717dc": "0b2191c01322b0bd68f799003660448443c94ae2a800e61ef94c41b43eee9f09"
+  }
+ },
+ "snapshots": [
+  {
+   "id": "www-boell-de-en-application-3e8717dc",
+   "url": "https://www.boell.de/en/application",
+   "body": "Scholarship application\nThe Heinrich Böll Foundation's scholarship program awards study and doctoral scholarships to German and international students and doctoral candidates.\nApplications are accepted twice a year.\nThe application deadlines are March 1 and September 1.\nThe scholarship department of the Heinrich Böll Foundation grants scholarships to graduates, and doctoral students from outside Germany. An application for a scholarship for an undergraduate degree is not possible.\nThe application deadline is March 1st and September 1st. Please note: We only accept online applications. The application portal will be opened about 6 weeks before the application deadline.\nInternational applicants have to prove their proficiency in German. Good or very good knowledge of the German language is required (at least B2 Level or DSH1).\nYou can find all the information sheets for download below.\nFor a step-by-step guide, visit our german website\nContact\nStudienwerk der Heinrich-Böll-Stiftung\nFon: +49 - 30 - 28 534 - 400\noffice hours: Mo, Tu, Thu, Fr 10-13 Uhr\nE-Mail: studienwerk@boell.de\n» Info-Flyer\nFunded by the Federal Ministry of Education and Research and the Federal Foreign Office\nApplication Process\nPlease note: We accept only online applications\n1. Gather information on the application process and the requested documents\n2. Register for the online application portal\n3. Provide the requested information in the Online Application Portal\n4. After uploading all of your documents, submit your application before the end of the application deadline\nMission Statement: Fostering Young Talent\nWe promote those studying and graduating who have a positive attitude towards the goals of the Green project, share the fundamental ideals of the Heinrich Böll Foundation – democracy, ecology, solidarity and non-violence – and who take an active socio-political role.\nInformation Sheets\nStudent scholarship\nInfo Sheet A1-1b (PDF)\nApplication Form A1-2 (in German, PDF)\nForm Expert report A1-3b (PDF)\nForm Reference on Social Commitment A1-4b (Ref)\nPlease use Adobe Acrobat Reader to fill in the form\nDoctoral scholarship\nInfo Sheet A2-1b (PDF)\nApplication Form A2-2 (in German, PDF)\nForm Expert Report A2-3b(PDF)\nForm Reference on Social Commitment A1-4b (Ref)\nPlease use Adobe Acrobat Reader to fill in the form\nSuccessfully added to cart!\nContinue shoppingGo to cart\n© Heinrich-Böll-Stiftung e.V.\nSchumannstraße 8\n10117 Berlin\nT +49 (30) 285 34-0\nF +49 (30) 285 34-109\nwww.boell.de\ninfo@boell.de",
+   "response_status": 200,
+   "retrieved_at": "2026-12-23T04:32:00Z",
+   "parser_version": "html-text/3"
+  }
+ ]
+}

@@ -1,0 +1,2063 @@
+{
+ "record": {
+  "id": "monash-rtp-stipend",
+  "links": {
+   "portal_url": "https://www.monash.edu/study/fees-scholarships/scholarships/find-a-scholarship/research-training-program-scholarship",
+   "summary_url": "https://www.monash.edu/study/fees-scholarships/scholarships/find-a-scholarship/research-training-program-scholarship",
+   "requirements_url": "https://www.monash.edu/study/fees-scholarships/scholarships/find-a-scholarship/research-training-program-scholarship"
+  },
+  "funder": "Monash University",
+  "rounds": [
+   {
+    "id": "international-round-1",
+    "label": "INTERNATIONAL (Round 1)",
+    "route": "Graduate research scholarships applications are submitted at the same time as your course application, unless you are already enrolled.",
+    "intake": null
+   },
+   {
+    "id": "domestic-round-2",
+    "label": "DOMESTIC (Round 2)",
+    "route": "Graduate research scholarships applications are submitted at the same time as your course application, unless you are already enrolled.",
+    "intake": null
+   },
+   {
+    "id": "international-round-3",
+    "label": "INTERNATIONAL (Round 3)",
+    "route": "Graduate research scholarships applications are submitted at the same time as your course application, unless you are already enrolled.",
+    "intake": null
+   },
+   {
+    "id": "domestic-round-4",
+    "label": "DOMESTIC (Round 4)",
+    "route": "Graduate research scholarships applications are submitted at the same time as your course application, unless you are already enrolled.",
+    "intake": null
+   }
+  ],
+  "summary": "The Research Training Program (RTP) Stipend, funded by the Australian Government, supports domestic and international students undertaking Research Doctorate and Research Masters degrees at Australian universities. At Monash it is a living allowance (stipend) to help support students with living costs whilst studying at a Monash Australia campus. The total scholarship value is $41,100 p.a (2027 rate), and there are four rounds per year.",
+  "evidence": [
+   {
+    "id": "ev-1",
+    "url": "https://www.monash.edu/study/fees-scholarships/scholarships/find-a-scholarship/research-training-program-scholarship",
+    "passage": "Research Training Program (RTP) Scholarships, funded by the Australian Government, support both domestic and international students undertaking Research Doctorate and Research Masters degrees at Australian universities.\nAs part of this program, a RTP Stipend (living allowance) is available to help support students with living costs whilst studying at a Monash Australia campus.\nAdditionally, the RTP Stipend – Indigenous is specifically available to support Indigenous Australian students. For more details, refer to Monash Indigenous Research Scholarships.\nApplications\nFour rounds per year\nTotal scholarship value\n$41,100 p.a (2027 rate)",
+    "retrieved_at": "2026-12-23T04:21:40Z"
+   },
+   {
+    "id": "ev-2",
+    "url": "https://www.monash.edu/study/fees-scholarships/scholarships/find-a-scholarship/research-training-program-scholarship",
+    "passage": "Research Training Program (RTP) Scholarships, funded by the Australian Government, support both domestic and international students undertaking Research Doctorate and Research Masters degrees at Australian universities.\nAs part of this program, a RTP Stipend (living allowance) is available to help support students with living costs whilst studying at a Monash Australia campus.",
+    "retrieved_at": "2026-12-23T04:21:40Z"
+   },
+   {
+    "id": "ev-3",
+    "url": "https://www.monash.edu/study/fees-scholarships/scholarships/find-a-scholarship/research-training-program-scholarship",
+    "passage": "As part of this program, a RTP Stipend (living allowance) is available to help support students with living costs whilst studying at a Monash Australia campus.",
+    "retrieved_at": "2026-12-23T04:21:40Z"
+   },
+   {
+    "id": "ev-4",
+    "url": "https://www.monash.edu/study/fees-scholarships/scholarships/find-a-scholarship/research-training-program-scholarship",
+    "passage": "$41,100 p.a (2027 rate)",
+    "retrieved_at": "2026-12-23T04:21:40Z"
+   },
+   {
+    "id": "ev-5",
+    "url": "https://www.monash.edu/study/fees-scholarships/scholarships/find-a-scholarship/research-training-program-scholarship",
+    "passage": "a living allowance (stipend), and",
+    "retrieved_at": "2026-12-23T04:21:40Z"
+   },
+   {
+    "id": "ev-6",
+    "url": "https://www.monash.edu/study/fees-scholarships/scholarships/find-a-scholarship/research-training-program-scholarship",
+    "passage": "a relocation allowance, if eligible.",
+    "retrieved_at": "2026-12-23T04:21:40Z"
+   },
+   {
+    "id": "ev-7",
+    "url": "https://www.monash.edu/study/fees-scholarships/scholarships/find-a-scholarship/research-training-program-scholarship",
+    "passage": "There are a number of tuition scholarships available for our international students that can be packaged with this stipend.",
+    "retrieved_at": "2026-12-23T04:21:40Z"
+   },
+   {
+    "id": "ev-8",
+    "url": "https://www.monash.edu/study/fees-scholarships/scholarships/find-a-scholarship/research-training-program-scholarship",
+    "passage": "Domestic students will automatically be provided with a RTP Fees Offset.",
+    "retrieved_at": "2026-12-23T04:21:40Z"
+   },
+   {
+    "id": "ev-9",
+    "url": "https://www.monash.edu/study/fees-scholarships/scholarships/find-a-scholarship/research-training-program-scholarship",
+    "passage": "INTERNATIONAL (Round 1)",
+    "retrieved_at": "2026-12-23T04:21:40Z"
+   },
+   {
+    "id": "ev-10",
+    "url": "https://www.monash.edu/study/fees-scholarships/scholarships/find-a-scholarship/research-training-program-scholarship",
+    "passage": "Graduate research scholarships applications are submitted at the same time as your course application, unless you are already enrolled. Whether you are a new applicant or a current student, the myApp Portal is used for both course admission and scholarship applications. You do not need to select specific scholarships, eligible applicants are automatically considered for all available graduate research scholarships.",
+    "retrieved_at": "2026-12-23T04:21:40Z"
+   },
+   {
+    "id": "ev-11",
+    "url": "https://www.monash.edu/study/fees-scholarships/scholarships/find-a-scholarship/research-training-program-scholarship",
+    "passage": "closes 28 February (Note: R1 Closing date for 2027 has been brought forward).",
+    "retrieved_at": "2026-12-23T04:21:40Z"
+   },
+   {
+    "id": "ev-12",
+    "url": "https://www.monash.edu/study/fees-scholarships/scholarships/find-a-scholarship/research-training-program-scholarship",
+    "passage": "DOMESTIC (Round 2)",
+    "retrieved_at": "2026-12-23T04:21:40Z"
+   },
+   {
+    "id": "ev-13",
+    "url": "https://www.monash.edu/study/fees-scholarships/scholarships/find-a-scholarship/research-training-program-scholarship",
+    "passage": "closes 31 May",
+    "retrieved_at": "2026-12-23T04:21:40Z"
+   },
+   {
+    "id": "ev-14",
+    "url": "https://www.monash.edu/study/fees-scholarships/scholarships/find-a-scholarship/research-training-program-scholarship",
+    "passage": "INTERNATIONAL (Round 3)",
+    "retrieved_at": "2026-12-23T04:21:40Z"
+   },
+   {
+    "id": "ev-15",
+    "url": "https://www.monash.edu/study/fees-scholarships/scholarships/find-a-scholarship/research-training-program-scholarship",
+    "passage": "closes 31 August",
+    "retrieved_at": "2026-12-23T04:21:40Z"
+   },
+   {
+    "id": "ev-16",
+    "url": "https://www.monash.edu/study/fees-scholarships/scholarships/find-a-scholarship/research-training-program-scholarship",
+    "passage": "DOMESTIC (Round 4)",
+    "retrieved_at": "2026-12-23T04:21:40Z"
+   },
+   {
+    "id": "ev-17",
+    "url": "https://www.monash.edu/study/fees-scholarships/scholarships/find-a-scholarship/research-training-program-scholarship",
+    "passage": "closes 31 October",
+    "retrieved_at": "2026-12-23T04:21:40Z"
+   },
+   {
+    "id": "ev-18",
+    "url": "https://www.monash.edu/study/fees-scholarships/scholarships/find-a-scholarship/research-training-program-scholarship",
+    "passage": "You must be one of the following:\nAn Australian citizen\nA New Zealand citizen\nAustralian permanent resident\nAustralian humanitarian visa holder\nAn International student",
+    "retrieved_at": "2026-12-23T04:21:40Z"
+   },
+   {
+    "id": "ev-19",
+    "url": "https://www.monash.edu/study/fees-scholarships/scholarships/find-a-scholarship/research-training-program-scholarship",
+    "passage": "Research Training Program (RTP) Scholarships, funded by the Australian Government, support both domestic and international students undertaking Research Doctorate and Research Masters degrees at Australian universities.",
+    "retrieved_at": "2026-12-23T04:21:40Z"
+   },
+   {
+    "id": "ev-20",
+    "url": "https://www.monash.edu/study/fees-scholarships/scholarships/find-a-scholarship/research-training-program-scholarship",
+    "passage": "You must meet the following criteria:\nmeet Monash's competitive scholarship selection process requirements; and",
+    "retrieved_at": "2026-12-23T04:21:40Z"
+   },
+   {
+    "id": "ev-21",
+    "url": "https://www.monash.edu/study/fees-scholarships/scholarships/find-a-scholarship/research-training-program-scholarship",
+    "passage": "You must meet the following criteria:\nmeet Monash's competitive scholarship selection process requirements; and\nmeet Monash English language proficiency requirements.",
+    "retrieved_at": "2026-12-23T04:21:40Z"
+   },
+   {
+    "id": "ev-22",
+    "url": "https://www.monash.edu/study/fees-scholarships/scholarships/find-a-scholarship/research-training-program-scholarship",
+    "passage": "This scholarship is also available to students undertaking Joint Research Awards when Monash University is the home institution.",
+    "retrieved_at": "2026-12-23T04:21:40Z"
+   },
+   {
+    "id": "ev-23",
+    "url": "https://www.monash.edu/study/fees-scholarships/scholarships/find-a-scholarship/research-training-program-scholarship",
+    "passage": "Monash scholarships are highly competitive and are awarded based on academic excellence, research outputs and prior research experience.",
+    "retrieved_at": "2026-12-23T04:21:40Z"
+   }
+  ],
+  "programmes": [
+   {
+    "id": "doctoral-research",
+    "name": "Research Doctorate",
+    "country": "AU",
+    "institution": "Monash University",
+    "degree_level": "doctoral",
+    "duration_years": null,
+    "research_component": true
+   },
+   {
+    "id": "research-masters",
+    "name": "Research Masters",
+    "country": "AU",
+    "institution": "Monash University",
+    "degree_level": "research_master",
+    "duration_years": null,
+    "research_component": true
+   }
+  ],
+  "scheme_name": "Research Training Program (RTP) Stipend – Monash",
+  "destinations": [
+   "AU"
+  ],
+  "eligibility_rules": [
+   {
+    "id": "citizenship-or-visa-status",
+    "kind": "nationality",
+    "blocking": true,
+    "requirement": "You must be an Australian citizen, a New Zealand citizen, an Australian permanent resident, an Australian humanitarian visa holder, or an International student.",
+    "evidence_refs": [
+     "ev-18"
+    ]
+   },
+   {
+    "id": "research-degree-enrolment",
+    "kind": "degree_level",
+    "blocking": true,
+    "requirement": "You must be undertaking a Research Doctorate or Research Masters degree at an Australian university.",
+    "evidence_refs": [
+     "ev-19"
+    ]
+   },
+   {
+    "id": "monash-selection-process",
+    "kind": "other",
+    "blocking": true,
+    "requirement": "You must meet Monash's competitive scholarship selection process requirements.",
+    "evidence_refs": [
+     "ev-20"
+    ]
+   },
+   {
+    "id": "english-language-proficiency",
+    "kind": "other",
+    "blocking": true,
+    "requirement": "You must meet Monash English language proficiency requirements.",
+    "evidence_refs": [
+     "ev-21"
+    ]
+   },
+   {
+    "id": "monash-australia-campus",
+    "kind": "other",
+    "blocking": true,
+    "requirement": "The RTP Stipend supports students studying at a Monash Australia campus.",
+    "evidence_refs": [
+     "ev-3"
+    ]
+   },
+   {
+    "id": "joint-research-awards",
+    "kind": "other",
+    "blocking": false,
+    "requirement": "The scholarship is also available to students undertaking Joint Research Awards when Monash University is the home institution.",
+    "evidence_refs": [
+     "ev-22"
+    ]
+   },
+   {
+    "id": "competitive-selection-criteria",
+    "kind": "other",
+    "blocking": false,
+    "requirement": "Monash scholarships are highly competitive and are awarded based on academic excellence, research outputs and prior research experience.",
+    "evidence_refs": [
+     "ev-23"
+    ]
+   }
+  ],
+  "last_retrieved_at": "2026-12-23T04:21:40Z",
+  "funding_components": [
+   {
+    "id": "living-allowance-stipend",
+    "kind": "living_support",
+    "amount": "41100",
+    "period": "p.a",
+    "status": "specified",
+    "currency": null,
+    "conditions": [],
+    "description": "A living allowance (stipend) to help support students with living costs whilst studying at a Monash Australia campus.",
+    "relationship": "grant",
+    "evidence_refs": [
+     "ev-3",
+     "ev-4",
+     "ev-5"
+    ]
+   },
+   {
+    "id": "relocation-allowance",
+    "kind": "travel",
+    "amount": null,
+    "period": null,
+    "status": "unspecified",
+    "currency": null,
+    "conditions": [
+     "If eligible."
+    ],
+    "description": "A relocation allowance, if eligible.",
+    "relationship": "grant",
+    "evidence_refs": [
+     "ev-6"
+    ]
+   },
+   {
+    "id": "international-tuition-scholarships",
+    "kind": "tuition",
+    "amount": null,
+    "period": null,
+    "status": "unspecified",
+    "currency": null,
+    "conditions": [
+     "Available to international students.",
+     "Can be packaged with this stipend."
+    ],
+    "description": "There are a number of tuition scholarships available for our international students that can be packaged with this stipend.",
+    "relationship": "tuition_reduction",
+    "evidence_refs": [
+     "ev-7"
+    ]
+   },
+   {
+    "id": "rtp-fees-offset-domestic",
+    "kind": "tuition",
+    "amount": null,
+    "period": null,
+    "status": "unspecified",
+    "currency": null,
+    "conditions": [
+     "Automatically provided to domestic students."
+    ],
+    "description": "Domestic students will automatically be provided with a RTP Fees Offset.",
+    "relationship": "tuition_reduction",
+    "evidence_refs": [
+     "ev-8"
+    ]
+   }
+  ]
+ },
+ "report": {
+  "facts": {
+   "facts": [
+    {
+     "kind": "summary",
+     "state": "stated",
+     "value": "The Research Training Program (RTP) Stipend, funded by the Australian Government, supports domestic and international students undertaking Research Doctorate and Research Masters degrees at Australian universities. At Monash it is a living allowance (stipend) to help support students with living costs whilst studying at a Monash Australia campus. The total scholarship value is $41,100 p.a (2027 rate), and there are four rounds per year.",
+     "reason": null,
+     "subject": "record",
+     "readings": [
+      {
+       "value": "The Research Training Program (RTP) Stipend, funded by the Australian Government, supports domestic and international students undertaking Research Doctorate and Research Masters degrees at Australian universities. At Monash it is a living allowance (stipend) to help support students with living costs whilst studying at a Monash Australia campus. The total scholarship value is $41,100 p.a (2027 rate), and there are four rounds per year.",
+       "excerpt": "Research Training Program (RTP) Scholarships, funded by the Australian Government, support both domestic and international students undertaking Research Doctorate and Research Masters degrees at Australian universities.\nAs part of this program, a RTP Stipend (living allowance) is available to help support students with living costs whilst studying at a Monash Australia campus.\nAdditionally, the RTP Stipend – Indigenous is specifically available to support Indigenous Australian students. For more details, refer to Monash Indigenous Research Scholarships.\nApplications\nFour rounds per year\nTotal scholarship value\n$41,100 p.a (2027 rate)",
+       "evidence_id": "ev-1",
+       "snapshot_id": "www-monash-edu-research-training-program-scholarship-d1473f3c"
+      }
+     ]
+    },
+    {
+     "kind": "programme",
+     "state": "stated",
+     "value": "{\"name\":\"Research Doctorate\",\"degree_level\":\"doctoral\",\"institution\":\"Monash University\",\"country\":\"AU\",\"duration_years\":null,\"research_component\":true}",
+     "reason": null,
+     "subject": "programme:doctoral-research",
+     "readings": [
+      {
+       "value": "{\"name\":\"Research Doctorate\",\"degree_level\":\"doctoral\",\"institution\":\"Monash University\",\"country\":\"AU\",\"duration_years\":null,\"research_component\":true}",
+       "excerpt": "Research Training Program (RTP) Scholarships, funded by the Australian Government, support both domestic and international students undertaking Research Doctorate and Research Masters degrees at Australian universities.\nAs part of this program, a RTP Stipend (living allowance) is available to help support students with living costs whilst studying at a Monash Australia campus.",
+       "evidence_id": "ev-2",
+       "snapshot_id": "www-monash-edu-research-training-program-scholarship-d1473f3c"
+      }
+     ]
+    },
+    {
+     "kind": "programme",
+     "state": "stated",
+     "value": "{\"name\":\"Research Masters\",\"degree_level\":\"research_master\",\"institution\":\"Monash University\",\"country\":\"AU\",\"duration_years\":null,\"research_component\":true}",
+     "reason": null,
+     "subject": "programme:research-masters",
+     "readings": [
+      {
+       "value": "{\"name\":\"Research Masters\",\"degree_level\":\"research_master\",\"institution\":\"Monash University\",\"country\":\"AU\",\"duration_years\":null,\"research_component\":true}",
+       "excerpt": "Research Training Program (RTP) Scholarships, funded by the Australian Government, support both domestic and international students undertaking Research Doctorate and Research Masters degrees at Australian universities.\nAs part of this program, a RTP Stipend (living allowance) is available to help support students with living costs whilst studying at a Monash Australia campus.",
+       "evidence_id": "ev-2",
+       "snapshot_id": "www-monash-edu-research-training-program-scholarship-d1473f3c"
+      }
+     ]
+    },
+    {
+     "kind": "description",
+     "state": "stated",
+     "value": "A living allowance (stipend) to help support students with living costs whilst studying at a Monash Australia campus.",
+     "reason": null,
+     "subject": "component:living-allowance-stipend",
+     "readings": [
+      {
+       "value": "A living allowance (stipend) to help support students with living costs whilst studying at a Monash Australia campus.",
+       "excerpt": "As part of this program, a RTP Stipend (living allowance) is available to help support students with living costs whilst studying at a Monash Australia campus.",
+       "evidence_id": "ev-3",
+       "snapshot_id": "www-monash-edu-research-training-program-scholarship-d1473f3c"
+      }
+     ]
+    },
+    {
+     "kind": "conditions",
+     "state": "unspecified",
+     "value": null,
+     "reason": "The source does not state duration, renewal, payment or loss conditions for the stipend.",
+     "subject": "component:living-allowance-stipend",
+     "readings": []
+    },
+    {
+     "kind": "period",
+     "state": "stated",
+     "value": "p.a",
+     "reason": null,
+     "subject": "component:living-allowance-stipend",
+     "readings": [
+      {
+       "value": "p.a",
+       "excerpt": "$41,100 p.a (2027 rate)",
+       "evidence_id": "ev-4",
+       "snapshot_id": "www-monash-edu-research-training-program-scholarship-d1473f3c"
+      }
+     ]
+    },
+    {
+     "kind": "coverage",
+     "state": "stated",
+     "value": "living costs",
+     "reason": null,
+     "subject": "component:living-allowance-stipend",
+     "readings": [
+      {
+       "value": "living costs",
+       "excerpt": "As part of this program, a RTP Stipend (living allowance) is available to help support students with living costs whilst studying at a Monash Australia campus.",
+       "evidence_id": "ev-3",
+       "snapshot_id": "www-monash-edu-research-training-program-scholarship-d1473f3c"
+      }
+     ]
+    },
+    {
+     "kind": "amount",
+     "state": "stated",
+     "value": "41100",
+     "reason": null,
+     "subject": "component:living-allowance-stipend",
+     "readings": [
+      {
+       "value": "41100",
+       "excerpt": "$41,100 p.a (2027 rate)",
+       "evidence_id": "ev-4",
+       "snapshot_id": "www-monash-edu-research-training-program-scholarship-d1473f3c"
+      }
+     ]
+    },
+    {
+     "kind": "currency",
+     "state": "unspecified",
+     "value": null,
+     "reason": "The amount is shown with a bare '$' and no currency code or name.",
+     "subject": "component:living-allowance-stipend",
+     "readings": []
+    },
+    {
+     "kind": "funding_relationship",
+     "state": "stated",
+     "value": "grant",
+     "reason": null,
+     "subject": "component:living-allowance-stipend",
+     "readings": [
+      {
+       "value": "grant",
+       "excerpt": "a living allowance (stipend), and",
+       "evidence_id": "ev-5",
+       "snapshot_id": "www-monash-edu-research-training-program-scholarship-d1473f3c"
+      }
+     ]
+    },
+    {
+     "kind": "rate_year",
+     "state": "stated",
+     "value": "2027",
+     "reason": null,
+     "subject": "component:living-allowance-stipend",
+     "readings": [
+      {
+       "value": "2027",
+       "excerpt": "$41,100 p.a (2027 rate)",
+       "evidence_id": "ev-4",
+       "snapshot_id": "www-monash-edu-research-training-program-scholarship-d1473f3c"
+      }
+     ]
+    },
+    {
+     "kind": "description",
+     "state": "stated",
+     "value": "A relocation allowance, if eligible.",
+     "reason": null,
+     "subject": "component:relocation-allowance",
+     "readings": [
+      {
+       "value": "A relocation allowance, if eligible.",
+       "excerpt": "a relocation allowance, if eligible.",
+       "evidence_id": "ev-6",
+       "snapshot_id": "www-monash-edu-research-training-program-scholarship-d1473f3c"
+      }
+     ]
+    },
+    {
+     "kind": "conditions",
+     "state": "stated",
+     "value": "If eligible.",
+     "reason": null,
+     "subject": "component:relocation-allowance",
+     "readings": [
+      {
+       "value": "If eligible.",
+       "excerpt": "a relocation allowance, if eligible.",
+       "evidence_id": "ev-6",
+       "snapshot_id": "www-monash-edu-research-training-program-scholarship-d1473f3c"
+      }
+     ]
+    },
+    {
+     "kind": "period",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No payment period is stated for the relocation allowance.",
+     "subject": "component:relocation-allowance",
+     "readings": []
+    },
+    {
+     "kind": "coverage",
+     "state": "unspecified",
+     "value": null,
+     "reason": "The source does not state that the relocation allowance covers flights.",
+     "subject": "component:relocation-allowance",
+     "readings": []
+    },
+    {
+     "kind": "amount",
+     "state": "unspecified",
+     "value": null,
+     "reason": "The source does not state an amount for the relocation allowance.",
+     "subject": "component:relocation-allowance",
+     "readings": []
+    },
+    {
+     "kind": "currency",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No currency is stated for the relocation allowance.",
+     "subject": "component:relocation-allowance",
+     "readings": []
+    },
+    {
+     "kind": "funding_relationship",
+     "state": "stated",
+     "value": "grant",
+     "reason": null,
+     "subject": "component:relocation-allowance",
+     "readings": [
+      {
+       "value": "grant",
+       "excerpt": "a relocation allowance, if eligible.",
+       "evidence_id": "ev-6",
+       "snapshot_id": "www-monash-edu-research-training-program-scholarship-d1473f3c"
+      }
+     ]
+    },
+    {
+     "kind": "rate_year",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No rate year is stated for the relocation allowance.",
+     "subject": "component:relocation-allowance",
+     "readings": []
+    },
+    {
+     "kind": "description",
+     "state": "stated",
+     "value": "There are a number of tuition scholarships available for our international students that can be packaged with this stipend.",
+     "reason": null,
+     "subject": "component:international-tuition-scholarships",
+     "readings": [
+      {
+       "value": "There are a number of tuition scholarships available for our international students that can be packaged with this stipend.",
+       "excerpt": "There are a number of tuition scholarships available for our international students that can be packaged with this stipend.",
+       "evidence_id": "ev-7",
+       "snapshot_id": "www-monash-edu-research-training-program-scholarship-d1473f3c"
+      }
+     ]
+    },
+    {
+     "kind": "conditions",
+     "state": "stated",
+     "value": "Available to international students.\nCan be packaged with this stipend.",
+     "reason": null,
+     "subject": "component:international-tuition-scholarships",
+     "readings": [
+      {
+       "value": "Available to international students.\nCan be packaged with this stipend.",
+       "excerpt": "There are a number of tuition scholarships available for our international students that can be packaged with this stipend.",
+       "evidence_id": "ev-7",
+       "snapshot_id": "www-monash-edu-research-training-program-scholarship-d1473f3c"
+      }
+     ]
+    },
+    {
+     "kind": "period",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No payment period is stated for these tuition scholarships.",
+     "subject": "component:international-tuition-scholarships",
+     "readings": []
+    },
+    {
+     "kind": "coverage",
+     "state": "unspecified",
+     "value": null,
+     "reason": "The source does not state that these scholarships cover full tuition.",
+     "subject": "component:international-tuition-scholarships",
+     "readings": []
+    },
+    {
+     "kind": "amount",
+     "state": "unspecified",
+     "value": null,
+     "reason": "The source does not state an amount for these tuition scholarships.",
+     "subject": "component:international-tuition-scholarships",
+     "readings": []
+    },
+    {
+     "kind": "currency",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No currency is stated for these tuition scholarships.",
+     "subject": "component:international-tuition-scholarships",
+     "readings": []
+    },
+    {
+     "kind": "funding_relationship",
+     "state": "stated",
+     "value": "tuition_reduction",
+     "reason": null,
+     "subject": "component:international-tuition-scholarships",
+     "readings": [
+      {
+       "value": "tuition_reduction",
+       "excerpt": "There are a number of tuition scholarships available for our international students that can be packaged with this stipend.",
+       "evidence_id": "ev-7",
+       "snapshot_id": "www-monash-edu-research-training-program-scholarship-d1473f3c"
+      }
+     ]
+    },
+    {
+     "kind": "rate_year",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No rate year is stated for these tuition scholarships.",
+     "subject": "component:international-tuition-scholarships",
+     "readings": []
+    },
+    {
+     "kind": "description",
+     "state": "stated",
+     "value": "Domestic students will automatically be provided with a RTP Fees Offset.",
+     "reason": null,
+     "subject": "component:rtp-fees-offset-domestic",
+     "readings": [
+      {
+       "value": "Domestic students will automatically be provided with a RTP Fees Offset.",
+       "excerpt": "Domestic students will automatically be provided with a RTP Fees Offset.",
+       "evidence_id": "ev-8",
+       "snapshot_id": "www-monash-edu-research-training-program-scholarship-d1473f3c"
+      }
+     ]
+    },
+    {
+     "kind": "conditions",
+     "state": "stated",
+     "value": "Automatically provided to domestic students.",
+     "reason": null,
+     "subject": "component:rtp-fees-offset-domestic",
+     "readings": [
+      {
+       "value": "Automatically provided to domestic students.",
+       "excerpt": "Domestic students will automatically be provided with a RTP Fees Offset.",
+       "evidence_id": "ev-8",
+       "snapshot_id": "www-monash-edu-research-training-program-scholarship-d1473f3c"
+      }
+     ]
+    },
+    {
+     "kind": "period",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No payment period is stated for the RTP Fees Offset.",
+     "subject": "component:rtp-fees-offset-domestic",
+     "readings": []
+    },
+    {
+     "kind": "coverage",
+     "state": "unspecified",
+     "value": null,
+     "reason": "The source does not state that the RTP Fees Offset covers full tuition.",
+     "subject": "component:rtp-fees-offset-domestic",
+     "readings": []
+    },
+    {
+     "kind": "amount",
+     "state": "unspecified",
+     "value": null,
+     "reason": "The source does not state the value of the RTP Fees Offset.",
+     "subject": "component:rtp-fees-offset-domestic",
+     "readings": []
+    },
+    {
+     "kind": "currency",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No currency is stated for the RTP Fees Offset.",
+     "subject": "component:rtp-fees-offset-domestic",
+     "readings": []
+    },
+    {
+     "kind": "funding_relationship",
+     "state": "stated",
+     "value": "tuition_reduction",
+     "reason": null,
+     "subject": "component:rtp-fees-offset-domestic",
+     "readings": [
+      {
+       "value": "tuition_reduction",
+       "excerpt": "Domestic students will automatically be provided with a RTP Fees Offset.",
+       "evidence_id": "ev-8",
+       "snapshot_id": "www-monash-edu-research-training-program-scholarship-d1473f3c"
+      }
+     ]
+    },
+    {
+     "kind": "rate_year",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No rate year is stated for the RTP Fees Offset.",
+     "subject": "component:rtp-fees-offset-domestic",
+     "readings": []
+    },
+    {
+     "kind": "label",
+     "state": "stated",
+     "value": "INTERNATIONAL (Round 1)",
+     "reason": null,
+     "subject": "round:international-round-1",
+     "readings": [
+      {
+       "value": "INTERNATIONAL (Round 1)",
+       "excerpt": "INTERNATIONAL (Round 1)",
+       "evidence_id": "ev-9",
+       "snapshot_id": "www-monash-edu-research-training-program-scholarship-d1473f3c"
+      }
+     ]
+    },
+    {
+     "kind": "intake",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No intake period is stated for this round.",
+     "subject": "round:international-round-1",
+     "readings": []
+    },
+    {
+     "kind": "application_route",
+     "state": "stated",
+     "value": "Graduate research scholarships applications are submitted at the same time as your course application, unless you are already enrolled.",
+     "reason": null,
+     "subject": "round:international-round-1",
+     "readings": [
+      {
+       "value": "Graduate research scholarships applications are submitted at the same time as your course application, unless you are already enrolled.",
+       "excerpt": "Graduate research scholarships applications are submitted at the same time as your course application, unless you are already enrolled. Whether you are a new applicant or a current student, the myApp Portal is used for both course admission and scholarship applications. You do not need to select specific scholarships, eligible applicants are automatically considered for all available graduate research scholarships.",
+       "evidence_id": "ev-10",
+       "snapshot_id": "www-monash-edu-research-training-program-scholarship-d1473f3c"
+      }
+     ]
+    },
+    {
+     "kind": "deadline",
+     "state": "stated",
+     "value": "28 February (Note: R1 Closing date for 2027 has been brought forward).",
+     "reason": null,
+     "subject": "round:international-round-1",
+     "readings": [
+      {
+       "value": "28 February (Note: R1 Closing date for 2027 has been brought forward).",
+       "excerpt": "closes 28 February (Note: R1 Closing date for 2027 has been brought forward).",
+       "evidence_id": "ev-11",
+       "snapshot_id": "www-monash-edu-research-training-program-scholarship-d1473f3c"
+      }
+     ]
+    },
+    {
+     "kind": "stage",
+     "state": "stated",
+     "value": "scholarship",
+     "reason": null,
+     "subject": "round:international-round-1",
+     "readings": [
+      {
+       "value": "scholarship",
+       "excerpt": "Graduate research scholarships applications are submitted at the same time as your course application, unless you are already enrolled. Whether you are a new applicant or a current student, the myApp Portal is used for both course admission and scholarship applications. You do not need to select specific scholarships, eligible applicants are automatically considered for all available graduate research scholarships.",
+       "evidence_id": "ev-10",
+       "snapshot_id": "www-monash-edu-research-training-program-scholarship-d1473f3c"
+      }
+     ]
+    },
+    {
+     "kind": "label",
+     "state": "stated",
+     "value": "DOMESTIC (Round 2)",
+     "reason": null,
+     "subject": "round:domestic-round-2",
+     "readings": [
+      {
+       "value": "DOMESTIC (Round 2)",
+       "excerpt": "DOMESTIC (Round 2)",
+       "evidence_id": "ev-12",
+       "snapshot_id": "www-monash-edu-research-training-program-scholarship-d1473f3c"
+      }
+     ]
+    },
+    {
+     "kind": "intake",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No intake period is stated for this round.",
+     "subject": "round:domestic-round-2",
+     "readings": []
+    },
+    {
+     "kind": "application_route",
+     "state": "stated",
+     "value": "Graduate research scholarships applications are submitted at the same time as your course application, unless you are already enrolled.",
+     "reason": null,
+     "subject": "round:domestic-round-2",
+     "readings": [
+      {
+       "value": "Graduate research scholarships applications are submitted at the same time as your course application, unless you are already enrolled.",
+       "excerpt": "Graduate research scholarships applications are submitted at the same time as your course application, unless you are already enrolled. Whether you are a new applicant or a current student, the myApp Portal is used for both course admission and scholarship applications. You do not need to select specific scholarships, eligible applicants are automatically considered for all available graduate research scholarships.",
+       "evidence_id": "ev-10",
+       "snapshot_id": "www-monash-edu-research-training-program-scholarship-d1473f3c"
+      }
+     ]
+    },
+    {
+     "kind": "deadline",
+     "state": "stated",
+     "value": "31 May",
+     "reason": null,
+     "subject": "round:domestic-round-2",
+     "readings": [
+      {
+       "value": "31 May",
+       "excerpt": "closes 31 May",
+       "evidence_id": "ev-13",
+       "snapshot_id": "www-monash-edu-research-training-program-scholarship-d1473f3c"
+      }
+     ]
+    },
+    {
+     "kind": "stage",
+     "state": "stated",
+     "value": "scholarship",
+     "reason": null,
+     "subject": "round:domestic-round-2",
+     "readings": [
+      {
+       "value": "scholarship",
+       "excerpt": "Graduate research scholarships applications are submitted at the same time as your course application, unless you are already enrolled. Whether you are a new applicant or a current student, the myApp Portal is used for both course admission and scholarship applications. You do not need to select specific scholarships, eligible applicants are automatically considered for all available graduate research scholarships.",
+       "evidence_id": "ev-10",
+       "snapshot_id": "www-monash-edu-research-training-program-scholarship-d1473f3c"
+      }
+     ]
+    },
+    {
+     "kind": "label",
+     "state": "stated",
+     "value": "INTERNATIONAL (Round 3)",
+     "reason": null,
+     "subject": "round:international-round-3",
+     "readings": [
+      {
+       "value": "INTERNATIONAL (Round 3)",
+       "excerpt": "INTERNATIONAL (Round 3)",
+       "evidence_id": "ev-14",
+       "snapshot_id": "www-monash-edu-research-training-program-scholarship-d1473f3c"
+      }
+     ]
+    },
+    {
+     "kind": "intake",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No intake period is stated for this round.",
+     "subject": "round:international-round-3",
+     "readings": []
+    },
+    {
+     "kind": "application_route",
+     "state": "stated",
+     "value": "Graduate research scholarships applications are submitted at the same time as your course application, unless you are already enrolled.",
+     "reason": null,
+     "subject": "round:international-round-3",
+     "readings": [
+      {
+       "value": "Graduate research scholarships applications are submitted at the same time as your course application, unless you are already enrolled.",
+       "excerpt": "Graduate research scholarships applications are submitted at the same time as your course application, unless you are already enrolled. Whether you are a new applicant or a current student, the myApp Portal is used for both course admission and scholarship applications. You do not need to select specific scholarships, eligible applicants are automatically considered for all available graduate research scholarships.",
+       "evidence_id": "ev-10",
+       "snapshot_id": "www-monash-edu-research-training-program-scholarship-d1473f3c"
+      }
+     ]
+    },
+    {
+     "kind": "deadline",
+     "state": "stated",
+     "value": "31 August",
+     "reason": null,
+     "subject": "round:international-round-3",
+     "readings": [
+      {
+       "value": "31 August",
+       "excerpt": "closes 31 August",
+       "evidence_id": "ev-15",
+       "snapshot_id": "www-monash-edu-research-training-program-scholarship-d1473f3c"
+      }
+     ]
+    },
+    {
+     "kind": "stage",
+     "state": "stated",
+     "value": "scholarship",
+     "reason": null,
+     "subject": "round:international-round-3",
+     "readings": [
+      {
+       "value": "scholarship",
+       "excerpt": "Graduate research scholarships applications are submitted at the same time as your course application, unless you are already enrolled. Whether you are a new applicant or a current student, the myApp Portal is used for both course admission and scholarship applications. You do not need to select specific scholarships, eligible applicants are automatically considered for all available graduate research scholarships.",
+       "evidence_id": "ev-10",
+       "snapshot_id": "www-monash-edu-research-training-program-scholarship-d1473f3c"
+      }
+     ]
+    },
+    {
+     "kind": "label",
+     "state": "stated",
+     "value": "DOMESTIC (Round 4)",
+     "reason": null,
+     "subject": "round:domestic-round-4",
+     "readings": [
+      {
+       "value": "DOMESTIC (Round 4)",
+       "excerpt": "DOMESTIC (Round 4)",
+       "evidence_id": "ev-16",
+       "snapshot_id": "www-monash-edu-research-training-program-scholarship-d1473f3c"
+      }
+     ]
+    },
+    {
+     "kind": "intake",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No intake period is stated for this round.",
+     "subject": "round:domestic-round-4",
+     "readings": []
+    },
+    {
+     "kind": "application_route",
+     "state": "stated",
+     "value": "Graduate research scholarships applications are submitted at the same time as your course application, unless you are already enrolled.",
+     "reason": null,
+     "subject": "round:domestic-round-4",
+     "readings": [
+      {
+       "value": "Graduate research scholarships applications are submitted at the same time as your course application, unless you are already enrolled.",
+       "excerpt": "Graduate research scholarships applications are submitted at the same time as your course application, unless you are already enrolled. Whether you are a new applicant or a current student, the myApp Portal is used for both course admission and scholarship applications. You do not need to select specific scholarships, eligible applicants are automatically considered for all available graduate research scholarships.",
+       "evidence_id": "ev-10",
+       "snapshot_id": "www-monash-edu-research-training-program-scholarship-d1473f3c"
+      }
+     ]
+    },
+    {
+     "kind": "deadline",
+     "state": "stated",
+     "value": "31 October",
+     "reason": null,
+     "subject": "round:domestic-round-4",
+     "readings": [
+      {
+       "value": "31 October",
+       "excerpt": "closes 31 October",
+       "evidence_id": "ev-17",
+       "snapshot_id": "www-monash-edu-research-training-program-scholarship-d1473f3c"
+      }
+     ]
+    },
+    {
+     "kind": "stage",
+     "state": "stated",
+     "value": "scholarship",
+     "reason": null,
+     "subject": "round:domestic-round-4",
+     "readings": [
+      {
+       "value": "scholarship",
+       "excerpt": "Graduate research scholarships applications are submitted at the same time as your course application, unless you are already enrolled. Whether you are a new applicant or a current student, the myApp Portal is used for both course admission and scholarship applications. You do not need to select specific scholarships, eligible applicants are automatically considered for all available graduate research scholarships.",
+       "evidence_id": "ev-10",
+       "snapshot_id": "www-monash-edu-research-training-program-scholarship-d1473f3c"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "You must be an Australian citizen, a New Zealand citizen, an Australian permanent resident, an Australian humanitarian visa holder, or an International student.",
+     "reason": null,
+     "subject": "rule:citizenship-or-visa-status",
+     "readings": [
+      {
+       "value": "You must be an Australian citizen, a New Zealand citizen, an Australian permanent resident, an Australian humanitarian visa holder, or an International student.",
+       "excerpt": "You must be one of the following:\nAn Australian citizen\nA New Zealand citizen\nAustralian permanent resident\nAustralian humanitarian visa holder\nAn International student",
+       "evidence_id": "ev-18",
+       "snapshot_id": "www-monash-edu-research-training-program-scholarship-d1473f3c"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "You must be undertaking a Research Doctorate or Research Masters degree at an Australian university.",
+     "reason": null,
+     "subject": "rule:research-degree-enrolment",
+     "readings": [
+      {
+       "value": "You must be undertaking a Research Doctorate or Research Masters degree at an Australian university.",
+       "excerpt": "Research Training Program (RTP) Scholarships, funded by the Australian Government, support both domestic and international students undertaking Research Doctorate and Research Masters degrees at Australian universities.",
+       "evidence_id": "ev-19",
+       "snapshot_id": "www-monash-edu-research-training-program-scholarship-d1473f3c"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "You must meet Monash's competitive scholarship selection process requirements.",
+     "reason": null,
+     "subject": "rule:monash-selection-process",
+     "readings": [
+      {
+       "value": "You must meet Monash's competitive scholarship selection process requirements.",
+       "excerpt": "You must meet the following criteria:\nmeet Monash's competitive scholarship selection process requirements; and",
+       "evidence_id": "ev-20",
+       "snapshot_id": "www-monash-edu-research-training-program-scholarship-d1473f3c"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "You must meet Monash English language proficiency requirements.",
+     "reason": null,
+     "subject": "rule:english-language-proficiency",
+     "readings": [
+      {
+       "value": "You must meet Monash English language proficiency requirements.",
+       "excerpt": "You must meet the following criteria:\nmeet Monash's competitive scholarship selection process requirements; and\nmeet Monash English language proficiency requirements.",
+       "evidence_id": "ev-21",
+       "snapshot_id": "www-monash-edu-research-training-program-scholarship-d1473f3c"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "The RTP Stipend supports students studying at a Monash Australia campus.",
+     "reason": null,
+     "subject": "rule:monash-australia-campus",
+     "readings": [
+      {
+       "value": "The RTP Stipend supports students studying at a Monash Australia campus.",
+       "excerpt": "As part of this program, a RTP Stipend (living allowance) is available to help support students with living costs whilst studying at a Monash Australia campus.",
+       "evidence_id": "ev-3",
+       "snapshot_id": "www-monash-edu-research-training-program-scholarship-d1473f3c"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "The scholarship is also available to students undertaking Joint Research Awards when Monash University is the home institution.",
+     "reason": null,
+     "subject": "rule:joint-research-awards",
+     "readings": [
+      {
+       "value": "The scholarship is also available to students undertaking Joint Research Awards when Monash University is the home institution.",
+       "excerpt": "This scholarship is also available to students undertaking Joint Research Awards when Monash University is the home institution.",
+       "evidence_id": "ev-22",
+       "snapshot_id": "www-monash-edu-research-training-program-scholarship-d1473f3c"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Monash scholarships are highly competitive and are awarded based on academic excellence, research outputs and prior research experience.",
+     "reason": null,
+     "subject": "rule:competitive-selection-criteria",
+     "readings": [
+      {
+       "value": "Monash scholarships are highly competitive and are awarded based on academic excellence, research outputs and prior research experience.",
+       "excerpt": "Monash scholarships are highly competitive and are awarded based on academic excellence, research outputs and prior research experience.",
+       "evidence_id": "ev-23",
+       "snapshot_id": "www-monash-edu-research-training-program-scholarship-d1473f3c"
+      }
+     ]
+    }
+   ]
+  },
+  "checks": [
+   {
+    "fact": "record.summary",
+    "claim": "summary for record",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Research Training Program (RTP) Scholarships, funded by the Australian Government, support both domestic and international students undertaking Research Doctorate and Research Masters degrees at Australian universities.\nAs part of this program, a RTP Stipend (living allowance) is available to help support students with living costs whilst studying at a Monash Australia campus.\nAdditionally, the RTP Stipend – Indigenous is specifically available to support Indigenous Australian students. For more details, refer to Monash Indigenous Research Scholarships.\nApplications\nFour rounds per year\nTotal scholarship value\n$41,100 p.a (2027 rate)",
+    "applies_to": {
+     "note": "The Australian Government-funded RTP Scholarships support domestic and international students undertaking Research Doctorate and Research Masters degrees at Australian universities. A separate RTP Stipend–Indigenous is mentioned for Indigenous Australian students. At Monash, the RTP Stipend is a living allowance to help with living costs while studying at a Monash Australia campus. Applications ha",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Research Training Program (RTP) Stipend – Monash",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-1",
+    "snapshot_id": "www-monash-edu-research-training-program-scholarship-d1473f3c"
+   },
+   {
+    "fact": "programme:doctoral-research.programme",
+    "claim": "programme for programme:doctoral-research",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Research Training Program (RTP) Scholarships, funded by the Australian Government, support both domestic and international students undertaking Research Doctorate and Research Masters degrees at Australian universities.\nAs part of this program, a RTP Stipend (living allowance) is available to help support students with living costs whilst studying at a Monash Australia campus.",
+    "applies_to": {
+     "note": "The RTP program supports students undertaking Research Doctorate degrees at Australian universities, and the Monash RTP Stipend is available while studying at a Monash Australia campus.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Research Training Program (RTP) Stipend – Monash",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-2",
+    "snapshot_id": "www-monash-edu-research-training-program-scholarship-d1473f3c"
+   },
+   {
+    "fact": "programme:research-masters.programme",
+    "claim": "programme for programme:research-masters",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Research Training Program (RTP) Scholarships, funded by the Australian Government, support both domestic and international students undertaking Research Doctorate and Research Masters degrees at Australian universities.\nAs part of this program, a RTP Stipend (living allowance) is available to help support students with living costs whilst studying at a Monash Australia campus.",
+    "applies_to": {
+     "note": "The RTP program supports students undertaking Research Masters degrees at Australian universities, and the Monash RTP Stipend is available while studying at a Monash Australia campus.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Research Training Program (RTP) Stipend – Monash",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-2",
+    "snapshot_id": "www-monash-edu-research-training-program-scholarship-d1473f3c"
+   },
+   {
+    "fact": "component:living-allowance-stipend.description",
+    "claim": "description for component:living-allowance-stipend",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "As part of this program, a RTP Stipend (living allowance) is available to help support students with living costs whilst studying at a Monash Australia campus.",
+    "applies_to": {
+     "note": "The RTP Stipend is a living allowance provided to help students with living costs while they study at a Monash Australia campus.",
+     "rounds": [],
+     "rate_year": "2027",
+     "scholarship": "Research Training Program (RTP) Stipend – Monash",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-3",
+    "snapshot_id": "www-monash-edu-research-training-program-scholarship-d1473f3c"
+   },
+   {
+    "fact": "component:living-allowance-stipend.period",
+    "claim": "period for component:living-allowance-stipend",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "$41,100 p.a (2027 rate)",
+    "applies_to": {
+     "note": "The quoted amount is expressed per annum: $41,100 p.a. at the 2027 rate.",
+     "rounds": [],
+     "rate_year": "2027",
+     "scholarship": "Research Training Program (RTP) Stipend – Monash",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-4",
+    "snapshot_id": "www-monash-edu-research-training-program-scholarship-d1473f3c"
+   },
+   {
+    "fact": "component:living-allowance-stipend.coverage",
+    "claim": "coverage for component:living-allowance-stipend",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "As part of this program, a RTP Stipend (living allowance) is available to help support students with living costs whilst studying at a Monash Australia campus.",
+    "applies_to": {
+     "note": "The stipend is a living allowance intended to help support students with living costs.",
+     "rounds": [],
+     "rate_year": "2027",
+     "scholarship": "Research Training Program (RTP) Stipend – Monash",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-3",
+    "snapshot_id": "www-monash-edu-research-training-program-scholarship-d1473f3c"
+   },
+   {
+    "fact": "component:living-allowance-stipend.amount",
+    "claim": "amount for component:living-allowance-stipend",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "$41,100 p.a (2027 rate)",
+    "applies_to": {
+     "note": "The stated total scholarship amount is $41,100 per annum at the 2027 rate.",
+     "rounds": [],
+     "rate_year": "2027",
+     "scholarship": "Research Training Program (RTP) Stipend – Monash",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-4",
+    "snapshot_id": "www-monash-edu-research-training-program-scholarship-d1473f3c"
+   },
+   {
+    "fact": "component:living-allowance-stipend.funding_relationship",
+    "claim": "funding relationship for component:living-allowance-stipend",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "a living allowance (stipend), and",
+    "applies_to": {
+     "note": "The RTP Stipend is described as a living allowance (stipend), which is non-repayable support.",
+     "rounds": [],
+     "rate_year": "2027",
+     "scholarship": "Research Training Program (RTP) Stipend – Monash",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-5",
+    "snapshot_id": "www-monash-edu-research-training-program-scholarship-d1473f3c"
+   },
+   {
+    "fact": "component:living-allowance-stipend.rate_year",
+    "claim": "rate year for component:living-allowance-stipend",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "$41,100 p.a (2027 rate)",
+    "applies_to": {
+     "note": "$41,100 p.a. is given as the 2027 rate.",
+     "rounds": [],
+     "rate_year": "2027",
+     "scholarship": "Research Training Program (RTP) Stipend – Monash",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-4",
+    "snapshot_id": "www-monash-edu-research-training-program-scholarship-d1473f3c"
+   },
+   {
+    "fact": "component:relocation-allowance.description",
+    "claim": "description for component:relocation-allowance",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "a relocation allowance, if eligible.",
+    "applies_to": {
+     "note": "The RTP Stipend provides a relocation allowance if the student is eligible.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Research Training Program (RTP) Stipend – Monash",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-6",
+    "snapshot_id": "www-monash-edu-research-training-program-scholarship-d1473f3c"
+   },
+   {
+    "fact": "component:relocation-allowance.conditions",
+    "claim": "conditions for component:relocation-allowance",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "a relocation allowance, if eligible.",
+    "applies_to": {
+     "note": "The relocation allowance is subject to the student being eligible.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Research Training Program (RTP) Stipend – Monash",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-6",
+    "snapshot_id": "www-monash-edu-research-training-program-scholarship-d1473f3c"
+   },
+   {
+    "fact": "component:relocation-allowance.funding_relationship",
+    "claim": "funding relationship for component:relocation-allowance",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "a relocation allowance, if eligible.",
+    "applies_to": {
+     "note": "A relocation allowance, where eligible, is provided as non-repayable support.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Research Training Program (RTP) Stipend – Monash",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-6",
+    "snapshot_id": "www-monash-edu-research-training-program-scholarship-d1473f3c"
+   },
+   {
+    "fact": "component:international-tuition-scholarships.description",
+    "claim": "description for component:international-tuition-scholarships",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "There are a number of tuition scholarships available for our international students that can be packaged with this stipend.",
+    "applies_to": {
+     "note": "A number of tuition scholarships are available to international students and can be packaged with the stipend.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Research Training Program (RTP) Stipend – Monash",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-7",
+    "snapshot_id": "www-monash-edu-research-training-program-scholarship-d1473f3c"
+   },
+   {
+    "fact": "component:international-tuition-scholarships.conditions",
+    "claim": "conditions for component:international-tuition-scholarships",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "There are a number of tuition scholarships available for our international students that can be packaged with this stipend.",
+    "applies_to": {
+     "note": "These tuition scholarships are available to international students and can be packaged with this stipend.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Research Training Program (RTP) Stipend – Monash",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-7",
+    "snapshot_id": "www-monash-edu-research-training-program-scholarship-d1473f3c"
+   },
+   {
+    "fact": "component:international-tuition-scholarships.funding_relationship",
+    "claim": "funding relationship for component:international-tuition-scholarships",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "There are a number of tuition scholarships available for our international students that can be packaged with this stipend.",
+    "applies_to": {
+     "note": "The quoted benefit consists of tuition scholarships, meaning tuition-fee support, that can be packaged with the stipend.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Research Training Program (RTP) Stipend – Monash",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-7",
+    "snapshot_id": "www-monash-edu-research-training-program-scholarship-d1473f3c"
+   },
+   {
+    "fact": "component:rtp-fees-offset-domestic.description",
+    "claim": "description for component:rtp-fees-offset-domestic",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Domestic students will automatically be provided with a RTP Fees Offset.",
+    "applies_to": {
+     "note": "Domestic students will automatically receive an RTP Fees Offset.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Research Training Program (RTP) Stipend – Monash",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-8",
+    "snapshot_id": "www-monash-edu-research-training-program-scholarship-d1473f3c"
+   },
+   {
+    "fact": "component:rtp-fees-offset-domestic.conditions",
+    "claim": "conditions for component:rtp-fees-offset-domestic",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Domestic students will automatically be provided with a RTP Fees Offset.",
+    "applies_to": {
+     "note": "The RTP Fees Offset is automatically provided to domestic students.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Research Training Program (RTP) Stipend – Monash",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-8",
+    "snapshot_id": "www-monash-edu-research-training-program-scholarship-d1473f3c"
+   },
+   {
+    "fact": "component:rtp-fees-offset-domestic.funding_relationship",
+    "claim": "funding relationship for component:rtp-fees-offset-domestic",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Domestic students will automatically be provided with a RTP Fees Offset.",
+    "applies_to": {
+     "note": "The RTP Fees Offset is tuition-fee support provided automatically to domestic students.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Research Training Program (RTP) Stipend – Monash",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-8",
+    "snapshot_id": "www-monash-edu-research-training-program-scholarship-d1473f3c"
+   },
+   {
+    "fact": "round:international-round-1.label",
+    "claim": "label for round:international-round-1",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "INTERNATIONAL (Round 1)",
+    "applies_to": {
+     "note": "The application round is labelled INTERNATIONAL (Round 1).",
+     "rounds": [
+      "international-round-1"
+     ],
+     "rate_year": null,
+     "scholarship": "Research Training Program (RTP) Stipend – Monash",
+     "degree_level": null,
+     "application_route": "Graduate research scholarships applications are submitted at the same time as your course application, unless you are already enrolled.",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-9",
+    "snapshot_id": "www-monash-edu-research-training-program-scholarship-d1473f3c"
+   },
+   {
+    "fact": "round:international-round-1.application_route",
+    "claim": "application route for round:international-round-1",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Graduate research scholarships applications are submitted at the same time as your course application, unless you are already enrolled. Whether you are a new applicant or a current student, the myApp Portal is used for both course admission and scholarship applications. You do not need to select specific scholarships, eligible applicants are automatically considered for all available graduate research scholarships.",
+    "applies_to": {
+     "note": "Graduate research scholarship applications are submitted at the same time as the course application, unless the applicant is already enrolled.",
+     "rounds": [
+      "international-round-1"
+     ],
+     "rate_year": null,
+     "scholarship": "Research Training Program (RTP) Stipend – Monash",
+     "degree_level": null,
+     "application_route": "Graduate research scholarships applications are submitted at the same time as your course application, unless you are already enrolled.",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-10",
+    "snapshot_id": "www-monash-edu-research-training-program-scholarship-d1473f3c"
+   },
+   {
+    "fact": "round:international-round-1.deadline",
+    "claim": "deadline for round:international-round-1",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "closes 28 February (Note: R1 Closing date for 2027 has been brought forward).",
+    "applies_to": {
+     "note": "Round 1 closes on 28 February, with a note that the Round 1 closing date for 2027 has been brought forward.",
+     "rounds": [
+      "international-round-1"
+     ],
+     "rate_year": null,
+     "scholarship": "Research Training Program (RTP) Stipend – Monash",
+     "degree_level": null,
+     "application_route": "Graduate research scholarships applications are submitted at the same time as your course application, unless you are already enrolled.",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-11",
+    "snapshot_id": "www-monash-edu-research-training-program-scholarship-d1473f3c"
+   },
+   {
+    "fact": "round:international-round-1.stage",
+    "claim": "stage for round:international-round-1",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Graduate research scholarships applications are submitted at the same time as your course application, unless you are already enrolled. Whether you are a new applicant or a current student, the myApp Portal is used for both course admission and scholarship applications. You do not need to select specific scholarships, eligible applicants are automatically considered for all available graduate research scholarships.",
+    "applies_to": {
+     "note": "The source describes applications for graduate research scholarships, submitted alongside the course application unless already enrolled.",
+     "rounds": [
+      "international-round-1"
+     ],
+     "rate_year": null,
+     "scholarship": "Research Training Program (RTP) Stipend – Monash",
+     "degree_level": null,
+     "application_route": "Graduate research scholarships applications are submitted at the same time as your course application, unless you are already enrolled.",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-10",
+    "snapshot_id": "www-monash-edu-research-training-program-scholarship-d1473f3c"
+   },
+   {
+    "fact": "round:domestic-round-2.label",
+    "claim": "label for round:domestic-round-2",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "DOMESTIC (Round 2)",
+    "applies_to": {
+     "note": "The application round is labelled DOMESTIC (Round 2).",
+     "rounds": [
+      "domestic-round-2"
+     ],
+     "rate_year": null,
+     "scholarship": "Research Training Program (RTP) Stipend – Monash",
+     "degree_level": null,
+     "application_route": "Graduate research scholarships applications are submitted at the same time as your course application, unless you are already enrolled.",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-12",
+    "snapshot_id": "www-monash-edu-research-training-program-scholarship-d1473f3c"
+   },
+   {
+    "fact": "round:domestic-round-2.application_route",
+    "claim": "application route for round:domestic-round-2",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Graduate research scholarships applications are submitted at the same time as your course application, unless you are already enrolled. Whether you are a new applicant or a current student, the myApp Portal is used for both course admission and scholarship applications. You do not need to select specific scholarships, eligible applicants are automatically considered for all available graduate research scholarships.",
+    "applies_to": {
+     "note": "Graduate research scholarship applications are submitted at the same time as the course application, unless the applicant is already enrolled.",
+     "rounds": [
+      "domestic-round-2"
+     ],
+     "rate_year": null,
+     "scholarship": "Research Training Program (RTP) Stipend – Monash",
+     "degree_level": null,
+     "application_route": "Graduate research scholarships applications are submitted at the same time as your course application, unless you are already enrolled.",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-10",
+    "snapshot_id": "www-monash-edu-research-training-program-scholarship-d1473f3c"
+   },
+   {
+    "fact": "round:domestic-round-2.deadline",
+    "claim": "deadline for round:domestic-round-2",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "closes 31 May",
+    "applies_to": {
+     "note": "Round 2 closes on 31 May.",
+     "rounds": [
+      "domestic-round-2"
+     ],
+     "rate_year": null,
+     "scholarship": "Research Training Program (RTP) Stipend – Monash",
+     "degree_level": null,
+     "application_route": "Graduate research scholarships applications are submitted at the same time as your course application, unless you are already enrolled.",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-13",
+    "snapshot_id": "www-monash-edu-research-training-program-scholarship-d1473f3c"
+   },
+   {
+    "fact": "round:domestic-round-2.stage",
+    "claim": "stage for round:domestic-round-2",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Graduate research scholarships applications are submitted at the same time as your course application, unless you are already enrolled. Whether you are a new applicant or a current student, the myApp Portal is used for both course admission and scholarship applications. You do not need to select specific scholarships, eligible applicants are automatically considered for all available graduate research scholarships.",
+    "applies_to": {
+     "note": "The source describes applications for graduate research scholarships, submitted alongside the course application unless already enrolled.",
+     "rounds": [
+      "domestic-round-2"
+     ],
+     "rate_year": null,
+     "scholarship": "Research Training Program (RTP) Stipend – Monash",
+     "degree_level": null,
+     "application_route": "Graduate research scholarships applications are submitted at the same time as your course application, unless you are already enrolled.",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-10",
+    "snapshot_id": "www-monash-edu-research-training-program-scholarship-d1473f3c"
+   },
+   {
+    "fact": "round:international-round-3.label",
+    "claim": "label for round:international-round-3",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "INTERNATIONAL (Round 3)",
+    "applies_to": {
+     "note": "The application round is labelled INTERNATIONAL (Round 3).",
+     "rounds": [
+      "international-round-3"
+     ],
+     "rate_year": null,
+     "scholarship": "Research Training Program (RTP) Stipend – Monash",
+     "degree_level": null,
+     "application_route": "Graduate research scholarships applications are submitted at the same time as your course application, unless you are already enrolled.",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-14",
+    "snapshot_id": "www-monash-edu-research-training-program-scholarship-d1473f3c"
+   },
+   {
+    "fact": "round:international-round-3.application_route",
+    "claim": "application route for round:international-round-3",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Graduate research scholarships applications are submitted at the same time as your course application, unless you are already enrolled. Whether you are a new applicant or a current student, the myApp Portal is used for both course admission and scholarship applications. You do not need to select specific scholarships, eligible applicants are automatically considered for all available graduate research scholarships.",
+    "applies_to": {
+     "note": "Graduate research scholarship applications are submitted at the same time as the course application, unless the applicant is already enrolled.",
+     "rounds": [
+      "international-round-3"
+     ],
+     "rate_year": null,
+     "scholarship": "Research Training Program (RTP) Stipend – Monash",
+     "degree_level": null,
+     "application_route": "Graduate research scholarships applications are submitted at the same time as your course application, unless you are already enrolled.",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-10",
+    "snapshot_id": "www-monash-edu-research-training-program-scholarship-d1473f3c"
+   },
+   {
+    "fact": "round:international-round-3.deadline",
+    "claim": "deadline for round:international-round-3",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "closes 31 August",
+    "applies_to": {
+     "note": "Round 3 closes on 31 August.",
+     "rounds": [
+      "international-round-3"
+     ],
+     "rate_year": null,
+     "scholarship": "Research Training Program (RTP) Stipend – Monash",
+     "degree_level": null,
+     "application_route": "Graduate research scholarships applications are submitted at the same time as your course application, unless you are already enrolled.",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-15",
+    "snapshot_id": "www-monash-edu-research-training-program-scholarship-d1473f3c"
+   },
+   {
+    "fact": "round:international-round-3.stage",
+    "claim": "stage for round:international-round-3",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Graduate research scholarships applications are submitted at the same time as your course application, unless you are already enrolled. Whether you are a new applicant or a current student, the myApp Portal is used for both course admission and scholarship applications. You do not need to select specific scholarships, eligible applicants are automatically considered for all available graduate research scholarships.",
+    "applies_to": {
+     "note": "The source describes applications for graduate research scholarships, submitted alongside the course application unless already enrolled.",
+     "rounds": [
+      "international-round-3"
+     ],
+     "rate_year": null,
+     "scholarship": "Research Training Program (RTP) Stipend – Monash",
+     "degree_level": null,
+     "application_route": "Graduate research scholarships applications are submitted at the same time as your course application, unless you are already enrolled.",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-10",
+    "snapshot_id": "www-monash-edu-research-training-program-scholarship-d1473f3c"
+   },
+   {
+    "fact": "round:domestic-round-4.label",
+    "claim": "label for round:domestic-round-4",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "DOMESTIC (Round 4)",
+    "applies_to": {
+     "note": "The application round is labelled DOMESTIC (Round 4).",
+     "rounds": [
+      "domestic-round-4"
+     ],
+     "rate_year": null,
+     "scholarship": "Research Training Program (RTP) Stipend – Monash",
+     "degree_level": null,
+     "application_route": "Graduate research scholarships applications are submitted at the same time as your course application, unless you are already enrolled.",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-16",
+    "snapshot_id": "www-monash-edu-research-training-program-scholarship-d1473f3c"
+   },
+   {
+    "fact": "round:domestic-round-4.application_route",
+    "claim": "application route for round:domestic-round-4",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Graduate research scholarships applications are submitted at the same time as your course application, unless you are already enrolled. Whether you are a new applicant or a current student, the myApp Portal is used for both course admission and scholarship applications. You do not need to select specific scholarships, eligible applicants are automatically considered for all available graduate research scholarships.",
+    "applies_to": {
+     "note": "Graduate research scholarship applications are submitted at the same time as the course application, unless the applicant is already enrolled.",
+     "rounds": [
+      "domestic-round-4"
+     ],
+     "rate_year": null,
+     "scholarship": "Research Training Program (RTP) Stipend – Monash",
+     "degree_level": null,
+     "application_route": "Graduate research scholarships applications are submitted at the same time as your course application, unless you are already enrolled.",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-10",
+    "snapshot_id": "www-monash-edu-research-training-program-scholarship-d1473f3c"
+   },
+   {
+    "fact": "round:domestic-round-4.deadline",
+    "claim": "deadline for round:domestic-round-4",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "closes 31 October",
+    "applies_to": {
+     "note": "Round 4 closes on 31 October.",
+     "rounds": [
+      "domestic-round-4"
+     ],
+     "rate_year": null,
+     "scholarship": "Research Training Program (RTP) Stipend – Monash",
+     "degree_level": null,
+     "application_route": "Graduate research scholarships applications are submitted at the same time as your course application, unless you are already enrolled.",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-17",
+    "snapshot_id": "www-monash-edu-research-training-program-scholarship-d1473f3c"
+   },
+   {
+    "fact": "round:domestic-round-4.stage",
+    "claim": "stage for round:domestic-round-4",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Graduate research scholarships applications are submitted at the same time as your course application, unless you are already enrolled. Whether you are a new applicant or a current student, the myApp Portal is used for both course admission and scholarship applications. You do not need to select specific scholarships, eligible applicants are automatically considered for all available graduate research scholarships.",
+    "applies_to": {
+     "note": "The source describes applications for graduate research scholarships, submitted alongside the course application unless already enrolled.",
+     "rounds": [
+      "domestic-round-4"
+     ],
+     "rate_year": null,
+     "scholarship": "Research Training Program (RTP) Stipend – Monash",
+     "degree_level": null,
+     "application_route": "Graduate research scholarships applications are submitted at the same time as your course application, unless you are already enrolled.",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-10",
+    "snapshot_id": "www-monash-edu-research-training-program-scholarship-d1473f3c"
+   },
+   {
+    "fact": "rule:citizenship-or-visa-status.eligibility_restriction",
+    "claim": "eligibility restriction for rule:citizenship-or-visa-status",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "You must be one of the following:\nAn Australian citizen\nA New Zealand citizen\nAustralian permanent resident\nAustralian humanitarian visa holder\nAn International student",
+    "applies_to": {
+     "note": "Applicants must be one of the following: an Australian citizen, a New Zealand citizen, an Australian permanent resident, an Australian humanitarian visa holder, or an international student.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Research Training Program (RTP) Stipend – Monash",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-18",
+    "snapshot_id": "www-monash-edu-research-training-program-scholarship-d1473f3c"
+   },
+   {
+    "fact": "rule:research-degree-enrolment.eligibility_restriction",
+    "claim": "eligibility restriction for rule:research-degree-enrolment",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Research Training Program (RTP) Scholarships, funded by the Australian Government, support both domestic and international students undertaking Research Doctorate and Research Masters degrees at Australian universities.",
+    "applies_to": {
+     "note": "The RTP Scholarships support domestic and international students undertaking Research Doctorate or Research Masters degrees at Australian universities.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Research Training Program (RTP) Stipend – Monash",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-19",
+    "snapshot_id": "www-monash-edu-research-training-program-scholarship-d1473f3c"
+   },
+   {
+    "fact": "rule:monash-selection-process.eligibility_restriction",
+    "claim": "eligibility restriction for rule:monash-selection-process",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "You must meet the following criteria:\nmeet Monash's competitive scholarship selection process requirements; and",
+    "applies_to": {
+     "note": "Applicants must meet Monash's competitive scholarship selection process requirements.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Research Training Program (RTP) Stipend – Monash",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-20",
+    "snapshot_id": "www-monash-edu-research-training-program-scholarship-d1473f3c"
+   },
+   {
+    "fact": "rule:english-language-proficiency.eligibility_restriction",
+    "claim": "eligibility restriction for rule:english-language-proficiency",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "You must meet the following criteria:\nmeet Monash's competitive scholarship selection process requirements; and\nmeet Monash English language proficiency requirements.",
+    "applies_to": {
+     "note": "Applicants must meet Monash's English language proficiency requirements.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Research Training Program (RTP) Stipend – Monash",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-21",
+    "snapshot_id": "www-monash-edu-research-training-program-scholarship-d1473f3c"
+   },
+   {
+    "fact": "rule:monash-australia-campus.eligibility_restriction",
+    "claim": "eligibility restriction for rule:monash-australia-campus",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "As part of this program, a RTP Stipend (living allowance) is available to help support students with living costs whilst studying at a Monash Australia campus.",
+    "applies_to": {
+     "note": "The RTP Stipend is available to help support students with living costs while they study at a Monash Australia campus.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Research Training Program (RTP) Stipend – Monash",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-3",
+    "snapshot_id": "www-monash-edu-research-training-program-scholarship-d1473f3c"
+   },
+   {
+    "fact": "rule:joint-research-awards.eligibility_restriction",
+    "claim": "eligibility restriction for rule:joint-research-awards",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "This scholarship is also available to students undertaking Joint Research Awards when Monash University is the home institution.",
+    "applies_to": {
+     "note": "The scholarship is also available to students undertaking Joint Research Awards when Monash University is the home institution.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Research Training Program (RTP) Stipend – Monash",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-22",
+    "snapshot_id": "www-monash-edu-research-training-program-scholarship-d1473f3c"
+   },
+   {
+    "fact": "rule:competitive-selection-criteria.eligibility_restriction",
+    "claim": "eligibility restriction for rule:competitive-selection-criteria",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Monash scholarships are highly competitive and are awarded based on academic excellence, research outputs and prior research experience.",
+    "applies_to": {
+     "note": "Monash scholarships are highly competitive and are awarded based on academic excellence, research outputs, and prior research experience.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "Research Training Program (RTP) Stipend – Monash",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-23",
+    "snapshot_id": "www-monash-edu-research-training-program-scholarship-d1473f3c"
+   }
+  ],
+  "omissions": [
+   {
+    "fact": "component:living-allowance-stipend.conditions",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:living-allowance-stipend.currency",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:relocation-allowance.period",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:relocation-allowance.coverage",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:relocation-allowance.amount",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:relocation-allowance.currency",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:relocation-allowance.rate_year",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:international-tuition-scholarships.period",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:international-tuition-scholarships.coverage",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:international-tuition-scholarships.amount",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:international-tuition-scholarships.currency",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:international-tuition-scholarships.rate_year",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:rtp-fees-offset-domestic.period",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:rtp-fees-offset-domestic.coverage",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:rtp-fees-offset-domestic.amount",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:rtp-fees-offset-domestic.currency",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:rtp-fees-offset-domestic.rate_year",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "round:international-round-1.intake",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "round:domestic-round-2.intake",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "round:international-round-3.intake",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "round:domestic-round-4.intake",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   }
+  ],
+  "checked_at": "2026-12-23T05:29:59.363999Z",
+  "facts_hash": "40bd479b22811598b4a7a9d9e2e8e72d81821cc882e8f23e583c3154e61d95c6",
+  "content_hash": "fb6498f0b5b6bb3519b80b7a19f069ae2a5c6ae78770ecc8c987c06c6d20b713",
+  "opportunity_id": "monash-rtp-stipend",
+  "policy_version": "s01.publication.6",
+  "snapshot_hashes": {
+   "www-monash-edu-research-training-program-scholarship-d1473f3c": "4b4476a8c6ee7ff042f0b16c44d4e3e559020573ab146531b8ff3a864f9aee9a"
+  }
+ },
+ "snapshots": [
+  {
+   "id": "www-monash-edu-research-training-program-scholarship-d1473f3c",
+   "url": "https://www.monash.edu/study/fees-scholarships/scholarships/find-a-scholarship/research-training-program-scholarship",
+   "body": "Research Training Program (RTP) Stipend\nResearch Training Program (RTP) Stipend\nResearch Training Program (RTP) Scholarships, funded by the Australian Government, support both domestic and international students undertaking Research Doctorate and Research Masters degrees at Australian universities.\nAs part of this program, a RTP Stipend (living allowance) is available to help support students with living costs whilst studying at a Monash Australia campus.\nAdditionally, the RTP Stipend – Indigenous is specifically available to support Indigenous Australian students. For more details, refer to Monash Indigenous Research Scholarships.\nApplications\nFour rounds per year\nTotal scholarship value\n$41,100 p.a (2027 rate)\nNumber offered\nVaries\nSee details\nBachelor of Engineering (Honours)\nAgnelle\nMy future seemed uncertain, with no hope of ever going on to higher education before this scholarship. It has changed my life. I'm now able to envision and work towards a better life for me and my family. I've been able to grow my skills from professional development activities such as Engineers without Borders, and am now working towards my goal to use engineering to give back to the less privileged communities.\nAm I eligible?\nYou must be one of the following:\nAn Australian citizen\nA New Zealand citizen\nAustralian permanent resident\nAustralian humanitarian visa holder\nAn International student\nYou must meet the following criteria:\nmeet Monash's competitive scholarship selection process requirements; and\nmeet Monash English language proficiency requirements.\nThis scholarship is also available to students undertaking Joint Research Awards when Monash University is the home institution.\nBenefits\nThe RTP Stipend provides:\na living allowance (stipend), and\na relocation allowance, if eligible.\nThere are a number of tuition scholarships available for our international students that can be packaged with this stipend.\nDomestic students will automatically be provided with a RTP Fees Offset.\nSelection criteria\nMonash scholarships are highly competitive and are awarded based on academic excellence, research outputs and prior research experience.\nIf you are awarded a RTP Stipend, it's important to familiarise yourself with the associated conditions and benefits as outlined in the policy and procedures.\nHow to apply\nGraduate research scholarships applications are submitted at the same time as your course application, unless you are already enrolled. Whether you are a new applicant or a current student, the myApp Portal is used for both course admission and scholarship applications. You do not need to select specific scholarships, eligible applicants are automatically considered for all available graduate research scholarships.\nINTERNATIONAL (Round 1)\ncloses 28 February (Note: R1 Closing date for 2027 has been brought forward).\nDOMESTIC (Round 2)\ncloses 31 May\nINTERNATIONAL (Round 3)\ncloses 31 August\nDOMESTIC (Round 4)\ncloses 31 October\nDifferent scholarships may have varying application requirements, so it's important to carefully review the details and ensure your application is submitted by the specified deadline.\nFor more information visit our website or contact our Graduate Research Admissions team on E: mgro-apply@monash.edu or T: +61 3 99051538",
+   "response_status": 200,
+   "retrieved_at": "2026-12-23T04:21:40Z",
+   "parser_version": "html-text/3"
+  }
+ ]
+}

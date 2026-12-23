@@ -1,0 +1,881 @@
+{
+ "record": {
+  "id": "utoronto-doctoral-excellence",
+  "links": {
+   "portal_url": "https://www.sgs.utoronto.ca/awards/university-doctoral-excellence-award/",
+   "summary_url": "https://www.sgs.utoronto.ca/awards/university-doctoral-excellence-award/",
+   "requirements_url": "https://www.sgs.utoronto.ca/awards/university-doctoral-excellence-award/"
+  },
+  "funder": "University of Toronto",
+  "rounds": [
+   {
+    "id": "fall-2026-divisional-round",
+    "label": "fall 2026",
+    "route": "Academic divisions will establish their own timelines, application, eligibility criteria, adjudication to best align with local award processes and initiatives.",
+    "intake": "fall 2026"
+   }
+  ],
+  "summary": "The University Doctoral Excellence Award is a Provostial scholarship initiative supported by the University Fund through the School of Graduate Studies that provides $10,000 awards, with 50 new awards available each year across all academic divisions. It is for students registered in a research-stream doctoral program (PhD or SJD) who have achieved candidacy and are within the degree time limit, expect to register in fall 2026 to take up the award, and demonstrate exceptional performance by consistently exceeding benchmarks in their discipline.",
+  "evidence": [
+   {
+    "id": "ev-1",
+    "url": "https://www.sgs.utoronto.ca/awards/university-doctoral-excellence-award/",
+    "passage": "The University Doctoral Excellence Award (UDEA) is a Provostial scholarship initiative supported by the University Fund through the School of Graduate Studies. The award is designed to recognize outstanding doctoral achievement by celebrating excellence at a critical stage of the PhD journey, and provide meaningful financial support, ensuring recipients are well supported as they advance their research. Each year, 50 new awards of $10,000 will be available across all academic divisions.\nEligibility\nIn addition to any additional divisional-level criteria applicants will:\nBe registered in a research-stream doctoral program (PhD or SJD)\nHave achieved candidacy and within the time limit for their degree\nExpect to register in the next academic year, i.e. fall 2026 to take up the award\nDemonstrate exceptional performance by consistently exceeding established benchmarks within the discipline",
+    "retrieved_at": "2026-12-23T04:37:48Z"
+   },
+   {
+    "id": "ev-2",
+    "url": "https://www.sgs.utoronto.ca/awards/university-doctoral-excellence-award/",
+    "passage": "Be registered in a research-stream doctoral program (PhD or SJD)",
+    "retrieved_at": "2026-12-23T04:37:48Z"
+   },
+   {
+    "id": "ev-3",
+    "url": "https://www.sgs.utoronto.ca/awards/university-doctoral-excellence-award/",
+    "passage": "Value & Duration: $10,000 for up to one year, to be held in addition to other graduate funding or awards",
+    "retrieved_at": "2026-12-23T04:37:48Z"
+   },
+   {
+    "id": "ev-4",
+    "url": "https://www.sgs.utoronto.ca/awards/university-doctoral-excellence-award/",
+    "passage": "Value & Duration: $10,000 for up to one year, to be held in addition to other graduate funding or awards\nLevel of Study: Doctoral\nRequired Legal Status: Domestic / International\nResults: Determined by academic division\nPurpose\nPurpose\nThe University Doctoral Excellence Award (UDEA) is a Provostial scholarship initiative supported by the University Fund through the School of Graduate Studies. The award is designed to recognize outstanding doctoral achievement by celebrating excellence at a critical stage of the PhD journey, and provide meaningful financial support, ensuring recipients are well supported as they advance their research. Each year, 50 new awards of $10,000 will be available across all academic divisions.\nEligibility\nIn addition to any additional divisional-level criteria applicants will:\nBe registered in a research-stream doctoral program (PhD or SJD)\nHave achieved candidacy and within the time limit for their degree\nExpect to register in the next academic year, i.e. fall 2026 to take up the award\nDemonstrate exceptional performance by consistently exceeding established benchmarks within the discipline\nApplication Process\nAcademic divisions will establish their own timelines, application, eligibility criteria, adjudication to best align with local award processes and initiatives.\nResults\nResults will be communicated to applicants by each division prior to the fall academic session.\nPayment will be issued by the School of Graduate Studies to award recipients in one installment, in the fall session following the release of results.",
+    "retrieved_at": "2026-12-23T04:37:48Z"
+   },
+   {
+    "id": "ev-5",
+    "url": "https://www.sgs.utoronto.ca/awards/university-doctoral-excellence-award/",
+    "passage": "The University Doctoral Excellence Award (UDEA) is a Provostial scholarship initiative supported by the University Fund through the School of Graduate Studies. The award is designed to recognize outstanding doctoral achievement by celebrating excellence at a critical stage of the PhD journey, and provide meaningful financial support, ensuring recipients are well supported as they advance their research. Each year, 50 new awards of $10,000 will be available across all academic divisions.",
+    "retrieved_at": "2026-12-23T04:37:48Z"
+   },
+   {
+    "id": "ev-6",
+    "url": "https://www.sgs.utoronto.ca/awards/university-doctoral-excellence-award/",
+    "passage": "Expect to register in the next academic year, i.e. fall 2026 to take up the award",
+    "retrieved_at": "2026-12-23T04:37:48Z"
+   },
+   {
+    "id": "ev-7",
+    "url": "https://www.sgs.utoronto.ca/awards/university-doctoral-excellence-award/",
+    "passage": "Academic divisions will establish their own timelines, application, eligibility criteria, adjudication to best align with local award processes and initiatives.",
+    "retrieved_at": "2026-12-23T04:37:48Z"
+   },
+   {
+    "id": "ev-8",
+    "url": "https://www.sgs.utoronto.ca/awards/university-doctoral-excellence-award/",
+    "passage": "Have achieved candidacy and within the time limit for their degree",
+    "retrieved_at": "2026-12-23T04:37:48Z"
+   },
+   {
+    "id": "ev-9",
+    "url": "https://www.sgs.utoronto.ca/awards/university-doctoral-excellence-award/",
+    "passage": "Demonstrate exceptional performance by consistently exceeding established benchmarks within the discipline",
+    "retrieved_at": "2026-12-23T04:37:48Z"
+   },
+   {
+    "id": "ev-10",
+    "url": "https://www.sgs.utoronto.ca/awards/university-doctoral-excellence-award/",
+    "passage": "In addition to any additional divisional-level criteria applicants will:",
+    "retrieved_at": "2026-12-23T04:37:48Z"
+   },
+   {
+    "id": "ev-11",
+    "url": "https://www.sgs.utoronto.ca/awards/university-doctoral-excellence-award/",
+    "passage": "Required Legal Status: Domestic / International",
+    "retrieved_at": "2026-12-23T04:37:48Z"
+   }
+  ],
+  "programmes": [
+   {
+    "id": "research-stream-doctoral",
+    "name": "Research-stream doctoral study (PhD or SJD)",
+    "country": "CA",
+    "institution": "University of Toronto",
+    "degree_level": "doctoral",
+    "duration_years": null,
+    "research_component": true
+   }
+  ],
+  "scheme_name": "University Doctoral Excellence Award (UDEA)",
+  "destinations": [
+   "CA"
+  ],
+  "eligibility_rules": [
+   {
+    "id": "research-stream-doctoral-program",
+    "kind": "degree_level",
+    "blocking": true,
+    "requirement": "Must be registered in a research-stream doctoral program (PhD or SJD).",
+    "evidence_refs": [
+     "ev-2"
+    ]
+   },
+   {
+    "id": "achieved-candidacy",
+    "kind": "degree_status",
+    "blocking": true,
+    "requirement": "Must have achieved candidacy.",
+    "evidence_refs": [
+     "ev-8"
+    ]
+   },
+   {
+    "id": "within-degree-time-limit",
+    "kind": "degree_duration",
+    "blocking": true,
+    "requirement": "Must be within the time limit for the degree.",
+    "evidence_refs": [
+     "ev-8"
+    ]
+   },
+   {
+    "id": "register-fall-2026",
+    "kind": "enrolment_status",
+    "blocking": true,
+    "requirement": "Must expect to register in the next academic year, namely fall 2026, to take up the award.",
+    "evidence_refs": [
+     "ev-6"
+    ]
+   },
+   {
+    "id": "exceptional-performance",
+    "kind": "other",
+    "blocking": true,
+    "requirement": "Must demonstrate exceptional performance by consistently exceeding established benchmarks within the discipline.",
+    "evidence_refs": [
+     "ev-9"
+    ]
+   },
+   {
+    "id": "additional-divisional-criteria",
+    "kind": "other",
+    "blocking": true,
+    "requirement": "Must also meet any additional criteria set at the divisional level.",
+    "evidence_refs": [
+     "ev-10"
+    ]
+   },
+   {
+    "id": "domestic-or-international",
+    "kind": "nationality",
+    "blocking": false,
+    "requirement": "The award is open to domestic and international students.",
+    "evidence_refs": [
+     "ev-11"
+    ]
+   }
+  ],
+  "last_retrieved_at": "2026-12-23T04:37:48Z",
+  "funding_components": [
+   {
+    "id": "udea-award",
+    "kind": "other",
+    "amount": "10000",
+    "period": "for up to one year",
+    "status": "specified",
+    "currency": null,
+    "conditions": [
+     "Award is for up to one year.",
+     "To be held in addition to other graduate funding or awards.",
+     "Payment will be issued by the School of Graduate Studies to award recipients in one installment, in the fall session following the release of results."
+    ],
+    "description": "An award of $10,000 for up to one year, held in addition to other graduate funding or awards.",
+    "relationship": "grant",
+    "evidence_refs": [
+     "ev-3",
+     "ev-4",
+     "ev-5"
+    ]
+   }
+  ]
+ },
+ "report": {
+  "facts": {
+   "facts": [
+    {
+     "kind": "summary",
+     "state": "stated",
+     "value": "The University Doctoral Excellence Award is a Provostial scholarship initiative supported by the University Fund through the School of Graduate Studies that provides $10,000 awards, with 50 new awards available each year across all academic divisions. It is for students registered in a research-stream doctoral program (PhD or SJD) who have achieved candidacy and are within the degree time limit, expect to register in fall 2026 to take up the award, and demonstrate exceptional performance by consistently exceeding benchmarks in their discipline.",
+     "reason": null,
+     "subject": "record",
+     "readings": [
+      {
+       "value": "The University Doctoral Excellence Award is a Provostial scholarship initiative supported by the University Fund through the School of Graduate Studies that provides $10,000 awards, with 50 new awards available each year across all academic divisions. It is for students registered in a research-stream doctoral program (PhD or SJD) who have achieved candidacy and are within the degree time limit, expect to register in fall 2026 to take up the award, and demonstrate exceptional performance by consistently exceeding benchmarks in their discipline.",
+       "excerpt": "The University Doctoral Excellence Award (UDEA) is a Provostial scholarship initiative supported by the University Fund through the School of Graduate Studies. The award is designed to recognize outstanding doctoral achievement by celebrating excellence at a critical stage of the PhD journey, and provide meaningful financial support, ensuring recipients are well supported as they advance their research. Each year, 50 new awards of $10,000 will be available across all academic divisions.\nEligibility\nIn addition to any additional divisional-level criteria applicants will:\nBe registered in a research-stream doctoral program (PhD or SJD)\nHave achieved candidacy and within the time limit for their degree\nExpect to register in the next academic year, i.e. fall 2026 to take up the award\nDemonstrate exceptional performance by consistently exceeding established benchmarks within the discipline",
+       "evidence_id": "ev-1",
+       "snapshot_id": "www-sgs-utoronto-ca-awards-university-doctoral-excellence-award-352a20aa"
+      }
+     ]
+    },
+    {
+     "kind": "programme",
+     "state": "stated",
+     "value": "{\"name\":\"Research-stream doctoral study (PhD or SJD)\",\"degree_level\":\"doctoral\",\"institution\":\"University of Toronto\",\"country\":\"CA\",\"duration_years\":null,\"research_component\":true}",
+     "reason": null,
+     "subject": "programme:research-stream-doctoral",
+     "readings": [
+      {
+       "value": "{\"name\":\"Research-stream doctoral study (PhD or SJD)\",\"degree_level\":\"doctoral\",\"institution\":\"University of Toronto\",\"country\":\"CA\",\"duration_years\":null,\"research_component\":true}",
+       "excerpt": "Be registered in a research-stream doctoral program (PhD or SJD)",
+       "evidence_id": "ev-2",
+       "snapshot_id": "www-sgs-utoronto-ca-awards-university-doctoral-excellence-award-352a20aa"
+      }
+     ]
+    },
+    {
+     "kind": "description",
+     "state": "stated",
+     "value": "An award of $10,000 for up to one year, held in addition to other graduate funding or awards.",
+     "reason": null,
+     "subject": "component:udea-award",
+     "readings": [
+      {
+       "value": "An award of $10,000 for up to one year, held in addition to other graduate funding or awards.",
+       "excerpt": "Value & Duration: $10,000 for up to one year, to be held in addition to other graduate funding or awards",
+       "evidence_id": "ev-3",
+       "snapshot_id": "www-sgs-utoronto-ca-awards-university-doctoral-excellence-award-352a20aa"
+      }
+     ]
+    },
+    {
+     "kind": "conditions",
+     "state": "stated",
+     "value": "Award is for up to one year.\nTo be held in addition to other graduate funding or awards.\nPayment will be issued by the School of Graduate Studies to award recipients in one installment, in the fall session following the release of results.",
+     "reason": null,
+     "subject": "component:udea-award",
+     "readings": [
+      {
+       "value": "Award is for up to one year.\nTo be held in addition to other graduate funding or awards.\nPayment will be issued by the School of Graduate Studies to award recipients in one installment, in the fall session following the release of results.",
+       "excerpt": "Value & Duration: $10,000 for up to one year, to be held in addition to other graduate funding or awards\nLevel of Study: Doctoral\nRequired Legal Status: Domestic / International\nResults: Determined by academic division\nPurpose\nPurpose\nThe University Doctoral Excellence Award (UDEA) is a Provostial scholarship initiative supported by the University Fund through the School of Graduate Studies. The award is designed to recognize outstanding doctoral achievement by celebrating excellence at a critical stage of the PhD journey, and provide meaningful financial support, ensuring recipients are well supported as they advance their research. Each year, 50 new awards of $10,000 will be available across all academic divisions.\nEligibility\nIn addition to any additional divisional-level criteria applicants will:\nBe registered in a research-stream doctoral program (PhD or SJD)\nHave achieved candidacy and within the time limit for their degree\nExpect to register in the next academic year, i.e. fall 2026 to take up the award\nDemonstrate exceptional performance by consistently exceeding established benchmarks within the discipline\nApplication Process\nAcademic divisions will establish their own timelines, application, eligibility criteria, adjudication to best align with local award processes and initiatives.\nResults\nResults will be communicated to applicants by each division prior to the fall academic session.\nPayment will be issued by the School of Graduate Studies to award recipients in one installment, in the fall session following the release of results.",
+       "evidence_id": "ev-4",
+       "snapshot_id": "www-sgs-utoronto-ca-awards-university-doctoral-excellence-award-352a20aa"
+      }
+     ]
+    },
+    {
+     "kind": "period",
+     "state": "stated",
+     "value": "for up to one year",
+     "reason": null,
+     "subject": "component:udea-award",
+     "readings": [
+      {
+       "value": "for up to one year",
+       "excerpt": "Value & Duration: $10,000 for up to one year, to be held in addition to other graduate funding or awards",
+       "evidence_id": "ev-3",
+       "snapshot_id": "www-sgs-utoronto-ca-awards-university-doctoral-excellence-award-352a20aa"
+      }
+     ]
+    },
+    {
+     "kind": "coverage",
+     "state": "unspecified",
+     "value": null,
+     "reason": "Not stated to cover tuition, living costs, or flights.",
+     "subject": "component:udea-award",
+     "readings": []
+    },
+    {
+     "kind": "amount",
+     "state": "stated",
+     "value": "10000",
+     "reason": null,
+     "subject": "component:udea-award",
+     "readings": [
+      {
+       "value": "10000",
+       "excerpt": "Value & Duration: $10,000 for up to one year, to be held in addition to other graduate funding or awards",
+       "evidence_id": "ev-3",
+       "snapshot_id": "www-sgs-utoronto-ca-awards-university-doctoral-excellence-award-352a20aa"
+      }
+     ]
+    },
+    {
+     "kind": "currency",
+     "state": "unspecified",
+     "value": null,
+     "reason": "The source prints a bare '$' figure without naming the currency.",
+     "subject": "component:udea-award",
+     "readings": []
+    },
+    {
+     "kind": "funding_relationship",
+     "state": "stated",
+     "value": "grant",
+     "reason": null,
+     "subject": "component:udea-award",
+     "readings": [
+      {
+       "value": "grant",
+       "excerpt": "The University Doctoral Excellence Award (UDEA) is a Provostial scholarship initiative supported by the University Fund through the School of Graduate Studies. The award is designed to recognize outstanding doctoral achievement by celebrating excellence at a critical stage of the PhD journey, and provide meaningful financial support, ensuring recipients are well supported as they advance their research. Each year, 50 new awards of $10,000 will be available across all academic divisions.",
+       "evidence_id": "ev-5",
+       "snapshot_id": "www-sgs-utoronto-ca-awards-university-doctoral-excellence-award-352a20aa"
+      }
+     ]
+    },
+    {
+     "kind": "rate_year",
+     "state": "unspecified",
+     "value": null,
+     "reason": "The $10,000 figure is not tied to a four-digit year on its line.",
+     "subject": "component:udea-award",
+     "readings": []
+    },
+    {
+     "kind": "label",
+     "state": "stated",
+     "value": "fall 2026",
+     "reason": null,
+     "subject": "round:fall-2026-divisional-round",
+     "readings": [
+      {
+       "value": "fall 2026",
+       "excerpt": "Expect to register in the next academic year, i.e. fall 2026 to take up the award",
+       "evidence_id": "ev-6",
+       "snapshot_id": "www-sgs-utoronto-ca-awards-university-doctoral-excellence-award-352a20aa"
+      }
+     ]
+    },
+    {
+     "kind": "intake",
+     "state": "stated",
+     "value": "fall 2026",
+     "reason": null,
+     "subject": "round:fall-2026-divisional-round",
+     "readings": [
+      {
+       "value": "fall 2026",
+       "excerpt": "Expect to register in the next academic year, i.e. fall 2026 to take up the award",
+       "evidence_id": "ev-6",
+       "snapshot_id": "www-sgs-utoronto-ca-awards-university-doctoral-excellence-award-352a20aa"
+      }
+     ]
+    },
+    {
+     "kind": "application_route",
+     "state": "stated",
+     "value": "Academic divisions will establish their own timelines, application, eligibility criteria, adjudication to best align with local award processes and initiatives.",
+     "reason": null,
+     "subject": "round:fall-2026-divisional-round",
+     "readings": [
+      {
+       "value": "Academic divisions will establish their own timelines, application, eligibility criteria, adjudication to best align with local award processes and initiatives.",
+       "excerpt": "Academic divisions will establish their own timelines, application, eligibility criteria, adjudication to best align with local award processes and initiatives.",
+       "evidence_id": "ev-7",
+       "snapshot_id": "www-sgs-utoronto-ca-awards-university-doctoral-excellence-award-352a20aa"
+      }
+     ]
+    },
+    {
+     "kind": "deadline",
+     "state": "unspecified",
+     "value": null,
+     "reason": "No fixed application deadline is given; the student deadline is determined by each academic division and dates may vary.",
+     "subject": "round:fall-2026-divisional-round",
+     "readings": []
+    },
+    {
+     "kind": "stage",
+     "state": "stated",
+     "value": "scholarship",
+     "reason": null,
+     "subject": "round:fall-2026-divisional-round",
+     "readings": [
+      {
+       "value": "scholarship",
+       "excerpt": "Academic divisions will establish their own timelines, application, eligibility criteria, adjudication to best align with local award processes and initiatives.",
+       "evidence_id": "ev-7",
+       "snapshot_id": "www-sgs-utoronto-ca-awards-university-doctoral-excellence-award-352a20aa"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Must be registered in a research-stream doctoral program (PhD or SJD).",
+     "reason": null,
+     "subject": "rule:research-stream-doctoral-program",
+     "readings": [
+      {
+       "value": "Must be registered in a research-stream doctoral program (PhD or SJD).",
+       "excerpt": "Be registered in a research-stream doctoral program (PhD or SJD)",
+       "evidence_id": "ev-2",
+       "snapshot_id": "www-sgs-utoronto-ca-awards-university-doctoral-excellence-award-352a20aa"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Must have achieved candidacy.",
+     "reason": null,
+     "subject": "rule:achieved-candidacy",
+     "readings": [
+      {
+       "value": "Must have achieved candidacy.",
+       "excerpt": "Have achieved candidacy and within the time limit for their degree",
+       "evidence_id": "ev-8",
+       "snapshot_id": "www-sgs-utoronto-ca-awards-university-doctoral-excellence-award-352a20aa"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Must be within the time limit for the degree.",
+     "reason": null,
+     "subject": "rule:within-degree-time-limit",
+     "readings": [
+      {
+       "value": "Must be within the time limit for the degree.",
+       "excerpt": "Have achieved candidacy and within the time limit for their degree",
+       "evidence_id": "ev-8",
+       "snapshot_id": "www-sgs-utoronto-ca-awards-university-doctoral-excellence-award-352a20aa"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Must expect to register in the next academic year, namely fall 2026, to take up the award.",
+     "reason": null,
+     "subject": "rule:register-fall-2026",
+     "readings": [
+      {
+       "value": "Must expect to register in the next academic year, namely fall 2026, to take up the award.",
+       "excerpt": "Expect to register in the next academic year, i.e. fall 2026 to take up the award",
+       "evidence_id": "ev-6",
+       "snapshot_id": "www-sgs-utoronto-ca-awards-university-doctoral-excellence-award-352a20aa"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Must demonstrate exceptional performance by consistently exceeding established benchmarks within the discipline.",
+     "reason": null,
+     "subject": "rule:exceptional-performance",
+     "readings": [
+      {
+       "value": "Must demonstrate exceptional performance by consistently exceeding established benchmarks within the discipline.",
+       "excerpt": "Demonstrate exceptional performance by consistently exceeding established benchmarks within the discipline",
+       "evidence_id": "ev-9",
+       "snapshot_id": "www-sgs-utoronto-ca-awards-university-doctoral-excellence-award-352a20aa"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "Must also meet any additional criteria set at the divisional level.",
+     "reason": null,
+     "subject": "rule:additional-divisional-criteria",
+     "readings": [
+      {
+       "value": "Must also meet any additional criteria set at the divisional level.",
+       "excerpt": "In addition to any additional divisional-level criteria applicants will:",
+       "evidence_id": "ev-10",
+       "snapshot_id": "www-sgs-utoronto-ca-awards-university-doctoral-excellence-award-352a20aa"
+      }
+     ]
+    },
+    {
+     "kind": "eligibility_restriction",
+     "state": "stated",
+     "value": "The award is open to domestic and international students.",
+     "reason": null,
+     "subject": "rule:domestic-or-international",
+     "readings": [
+      {
+       "value": "The award is open to domestic and international students.",
+       "excerpt": "Required Legal Status: Domestic / International",
+       "evidence_id": "ev-11",
+       "snapshot_id": "www-sgs-utoronto-ca-awards-university-doctoral-excellence-award-352a20aa"
+      }
+     ]
+    }
+   ]
+  },
+  "checks": [
+   {
+    "fact": "record.summary",
+    "claim": "summary for record",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "The University Doctoral Excellence Award (UDEA) is a Provostial scholarship initiative supported by the University Fund through the School of Graduate Studies. The award is designed to recognize outstanding doctoral achievement by celebrating excellence at a critical stage of the PhD journey, and provide meaningful financial support, ensuring recipients are well supported as they advance their research. Each year, 50 new awards of $10,000 will be available across all academic divisions.\nEligibility\nIn addition to any additional divisional-level criteria applicants will:\nBe registered in a research-stream doctoral program (PhD or SJD)\nHave achieved candidacy and within the time limit for their degree\nExpect to register in the next academic year, i.e. fall 2026 to take up the award\nDemonstrate exceptional performance by consistently exceeding established benchmarks within the discipline",
+    "applies_to": {
+     "note": "UDEA is a Provostial scholarship initiative supported by the University Fund through the School of Graduate Studies; each year 50 new awards of $10,000 are available across all academic divisions. Eligibility (in addition to any divisional-level criteria): be registered in a research-stream doctoral program (PhD or SJD); have achieved candidacy and be within the degree time limit; expect to regist",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "University Doctoral Excellence Award (UDEA)",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-1",
+    "snapshot_id": "www-sgs-utoronto-ca-awards-university-doctoral-excellence-award-352a20aa"
+   },
+   {
+    "fact": "programme:research-stream-doctoral.programme",
+    "claim": "programme for programme:research-stream-doctoral",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Be registered in a research-stream doctoral program (PhD or SJD)",
+    "applies_to": {
+     "note": "Applicants must be registered in a research-stream doctoral program (PhD or SJD); the page is for the University of Toronto award at the doctoral level.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "University Doctoral Excellence Award (UDEA)",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-2",
+    "snapshot_id": "www-sgs-utoronto-ca-awards-university-doctoral-excellence-award-352a20aa"
+   },
+   {
+    "fact": "component:udea-award.description",
+    "claim": "description for component:udea-award",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Value & Duration: $10,000 for up to one year, to be held in addition to other graduate funding or awards",
+    "applies_to": {
+     "note": "The value is $10,000 for up to one year, and the award is held in addition to other graduate funding or awards.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "University Doctoral Excellence Award (UDEA)",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-3",
+    "snapshot_id": "www-sgs-utoronto-ca-awards-university-doctoral-excellence-award-352a20aa"
+   },
+   {
+    "fact": "component:udea-award.conditions",
+    "claim": "conditions for component:udea-award",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Value & Duration: $10,000 for up to one year, to be held in addition to other graduate funding or awards\nLevel of Study: Doctoral\nRequired Legal Status: Domestic / International\nResults: Determined by academic division\nPurpose\nPurpose\nThe University Doctoral Excellence Award (UDEA) is a Provostial scholarship initiative supported by the University Fund through the School of Graduate Studies. The award is designed to recognize outstanding doctoral achievement by celebrating excellence at a critical stage of the PhD journey, and provide meaningful financial support, ensuring recipients are well supported as they advance their research. Each year, 50 new awards of $10,000 will be available across all academic divisions.\nEligibility\nIn addition to any additional divisional-level criteria applicants will:\nBe registered in a research-stream doctoral program (PhD or SJD)\nHave achieved candidacy and within the time limit for their degree\nExpect to register in the next academic year, i.e. fall 2026 to take up the award\nDemonstrate exceptional performance by consistently exceeding established benchmarks within the discipline\nApplication Process\nAcademic divisions will establish their own timelines, application, eligibility criteria, adjudication to best align with local award processes and initiatives.\nResults\nResults will be communicated to applicants by each division prior to the fall academic session.\nPayment will be issued by the School of Graduate Studies to award recipients in one installment, in the fall session following the release of results.",
+    "applies_to": {
+     "note": "The award is $10,000 for up to one year and is held in addition to other graduate funding or awards. Results are communicated by each division prior to the fall academic session, and payment is issued by the School of Graduate Studies to recipients in one installment, in the fall session following the release of results.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "University Doctoral Excellence Award (UDEA)",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-4",
+    "snapshot_id": "www-sgs-utoronto-ca-awards-university-doctoral-excellence-award-352a20aa"
+   },
+   {
+    "fact": "component:udea-award.period",
+    "claim": "period for component:udea-award",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Value & Duration: $10,000 for up to one year, to be held in addition to other graduate funding or awards",
+    "applies_to": {
+     "note": "The award runs for up to one year.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "University Doctoral Excellence Award (UDEA)",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-3",
+    "snapshot_id": "www-sgs-utoronto-ca-awards-university-doctoral-excellence-award-352a20aa"
+   },
+   {
+    "fact": "component:udea-award.amount",
+    "claim": "amount for component:udea-award",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Value & Duration: $10,000 for up to one year, to be held in addition to other graduate funding or awards",
+    "applies_to": {
+     "note": "The award value is $10,000.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "University Doctoral Excellence Award (UDEA)",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-3",
+    "snapshot_id": "www-sgs-utoronto-ca-awards-university-doctoral-excellence-award-352a20aa"
+   },
+   {
+    "fact": "component:udea-award.funding_relationship",
+    "claim": "funding relationship for component:udea-award",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "The University Doctoral Excellence Award (UDEA) is a Provostial scholarship initiative supported by the University Fund through the School of Graduate Studies. The award is designed to recognize outstanding doctoral achievement by celebrating excellence at a critical stage of the PhD journey, and provide meaningful financial support, ensuring recipients are well supported as they advance their research. Each year, 50 new awards of $10,000 will be available across all academic divisions.",
+    "applies_to": {
+     "note": "UDEA is a scholarship award providing meaningful financial support; 50 new awards of $10,000 are available each year — money awarded, not a loan.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "University Doctoral Excellence Award (UDEA)",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-5",
+    "snapshot_id": "www-sgs-utoronto-ca-awards-university-doctoral-excellence-award-352a20aa"
+   },
+   {
+    "fact": "round:fall-2026-divisional-round.label",
+    "claim": "label for round:fall-2026-divisional-round",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Expect to register in the next academic year, i.e. fall 2026 to take up the award",
+    "applies_to": {
+     "note": "Students must expect to register in the next academic year, i.e. fall 2026, to take up the award.",
+     "rounds": [
+      "fall-2026-divisional-round"
+     ],
+     "rate_year": null,
+     "scholarship": "University Doctoral Excellence Award (UDEA)",
+     "degree_level": null,
+     "application_route": "Academic divisions will establish their own timelines, application, eligibility criteria, adjudication to best align with local award processes and initiatives.",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-6",
+    "snapshot_id": "www-sgs-utoronto-ca-awards-university-doctoral-excellence-award-352a20aa"
+   },
+   {
+    "fact": "round:fall-2026-divisional-round.intake",
+    "claim": "intake for round:fall-2026-divisional-round",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Expect to register in the next academic year, i.e. fall 2026 to take up the award",
+    "applies_to": {
+     "note": "The relevant academic year for taking up the award is fall 2026.",
+     "rounds": [
+      "fall-2026-divisional-round"
+     ],
+     "rate_year": null,
+     "scholarship": "University Doctoral Excellence Award (UDEA)",
+     "degree_level": null,
+     "application_route": "Academic divisions will establish their own timelines, application, eligibility criteria, adjudication to best align with local award processes and initiatives.",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-6",
+    "snapshot_id": "www-sgs-utoronto-ca-awards-university-doctoral-excellence-award-352a20aa"
+   },
+   {
+    "fact": "round:fall-2026-divisional-round.application_route",
+    "claim": "application route for round:fall-2026-divisional-round",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Academic divisions will establish their own timelines, application, eligibility criteria, adjudication to best align with local award processes and initiatives.",
+    "applies_to": {
+     "note": "Academic divisions set their own timelines, application process, eligibility criteria and adjudication to align with local award processes.",
+     "rounds": [
+      "fall-2026-divisional-round"
+     ],
+     "rate_year": null,
+     "scholarship": "University Doctoral Excellence Award (UDEA)",
+     "degree_level": null,
+     "application_route": "Academic divisions will establish their own timelines, application, eligibility criteria, adjudication to best align with local award processes and initiatives.",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-7",
+    "snapshot_id": "www-sgs-utoronto-ca-awards-university-doctoral-excellence-award-352a20aa"
+   },
+   {
+    "fact": "round:fall-2026-divisional-round.stage",
+    "claim": "stage for round:fall-2026-divisional-round",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Academic divisions will establish their own timelines, application, eligibility criteria, adjudication to best align with local award processes and initiatives.",
+    "applies_to": {
+     "note": "Academic divisions set their own timelines, application, eligibility criteria and adjudication for the award; the page describes applying for the award itself.",
+     "rounds": [
+      "fall-2026-divisional-round"
+     ],
+     "rate_year": null,
+     "scholarship": "University Doctoral Excellence Award (UDEA)",
+     "degree_level": null,
+     "application_route": "Academic divisions will establish their own timelines, application, eligibility criteria, adjudication to best align with local award processes and initiatives.",
+     "applicant_category": null
+    },
+    "evidence_id": "ev-7",
+    "snapshot_id": "www-sgs-utoronto-ca-awards-university-doctoral-excellence-award-352a20aa"
+   },
+   {
+    "fact": "rule:research-stream-doctoral-program.eligibility_restriction",
+    "claim": "eligibility restriction for rule:research-stream-doctoral-program",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Be registered in a research-stream doctoral program (PhD or SJD)",
+    "applies_to": {
+     "note": "Applicants must be registered in a research-stream doctoral program (PhD or SJD).",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "University Doctoral Excellence Award (UDEA)",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-2",
+    "snapshot_id": "www-sgs-utoronto-ca-awards-university-doctoral-excellence-award-352a20aa"
+   },
+   {
+    "fact": "rule:achieved-candidacy.eligibility_restriction",
+    "claim": "eligibility restriction for rule:achieved-candidacy",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Have achieved candidacy and within the time limit for their degree",
+    "applies_to": {
+     "note": "Applicants must have achieved candidacy (and be within the degree time limit).",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "University Doctoral Excellence Award (UDEA)",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-8",
+    "snapshot_id": "www-sgs-utoronto-ca-awards-university-doctoral-excellence-award-352a20aa"
+   },
+   {
+    "fact": "rule:within-degree-time-limit.eligibility_restriction",
+    "claim": "eligibility restriction for rule:within-degree-time-limit",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Have achieved candidacy and within the time limit for their degree",
+    "applies_to": {
+     "note": "Applicants must be within the time limit for their degree (and have achieved candidacy).",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "University Doctoral Excellence Award (UDEA)",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-8",
+    "snapshot_id": "www-sgs-utoronto-ca-awards-university-doctoral-excellence-award-352a20aa"
+   },
+   {
+    "fact": "rule:register-fall-2026.eligibility_restriction",
+    "claim": "eligibility restriction for rule:register-fall-2026",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Expect to register in the next academic year, i.e. fall 2026 to take up the award",
+    "applies_to": {
+     "note": "Applicants must expect to register in the next academic year, i.e. fall 2026, to take up the award.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "University Doctoral Excellence Award (UDEA)",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-6",
+    "snapshot_id": "www-sgs-utoronto-ca-awards-university-doctoral-excellence-award-352a20aa"
+   },
+   {
+    "fact": "rule:exceptional-performance.eligibility_restriction",
+    "claim": "eligibility restriction for rule:exceptional-performance",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Demonstrate exceptional performance by consistently exceeding established benchmarks within the discipline",
+    "applies_to": {
+     "note": "Applicants must demonstrate exceptional performance by consistently exceeding established benchmarks within the discipline.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "University Doctoral Excellence Award (UDEA)",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-9",
+    "snapshot_id": "www-sgs-utoronto-ca-awards-university-doctoral-excellence-award-352a20aa"
+   },
+   {
+    "fact": "rule:additional-divisional-criteria.eligibility_restriction",
+    "claim": "eligibility restriction for rule:additional-divisional-criteria",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "In addition to any additional divisional-level criteria applicants will:",
+    "applies_to": {
+     "note": "In addition to any additional divisional-level criteria, applicants must meet the listed requirements.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "University Doctoral Excellence Award (UDEA)",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-10",
+    "snapshot_id": "www-sgs-utoronto-ca-awards-university-doctoral-excellence-award-352a20aa"
+   },
+   {
+    "fact": "rule:domestic-or-international.eligibility_restriction",
+    "claim": "eligibility restriction for rule:domestic-or-international",
+    "reason": null,
+    "result": "supported",
+    "excerpt": "Required Legal Status: Domestic / International",
+    "applies_to": {
+     "note": "Required legal status is domestic or international.",
+     "rounds": [],
+     "rate_year": null,
+     "scholarship": "University Doctoral Excellence Award (UDEA)",
+     "degree_level": null,
+     "application_route": null,
+     "applicant_category": null
+    },
+    "evidence_id": "ev-11",
+    "snapshot_id": "www-sgs-utoronto-ca-awards-university-doctoral-excellence-award-352a20aa"
+   }
+  ],
+  "omissions": [
+   {
+    "fact": "component:udea-award.coverage",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:udea-award.currency",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "component:udea-award.rate_year",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   },
+   {
+    "fact": "round:fall-2026-divisional-round.deadline",
+    "detail": null,
+    "stated": false,
+    "excerpt": null,
+    "snapshot_id": null
+   }
+  ],
+  "checked_at": "2026-12-23T04:53:35.566936Z",
+  "facts_hash": "fea1d6d14dc90459c664c07a30752891412716a1050f5bb49d930a8ac40b6b76",
+  "content_hash": "631e918de7c51489c66697174ec58d9487e7a93939cd0e119bcf34685f766f30",
+  "opportunity_id": "utoronto-doctoral-excellence",
+  "policy_version": "s01.publication.6",
+  "snapshot_hashes": {
+   "www-sgs-utoronto-ca-awards-university-doctoral-excellence-award-352a20aa": "9e5ccaafc24513e7faf00950f743e657837885e63514bc11f176c06f9e6222be"
+  }
+ },
+ "snapshots": [
+  {
+   "id": "www-sgs-utoronto-ca-awards-university-doctoral-excellence-award-352a20aa",
+   "url": "https://www.sgs.utoronto.ca/awards/university-doctoral-excellence-award/",
+   "body": "University Doctoral Excellence Award (UDEA)\nAward Overview\nAward Category: Completion Awards, Doctoral Awards, Graduating Awards, In-Course Awards, International Awards\nStudent Deadline: Determined by academic division\nApplication Dates: Dates may vary across academic divisions\nValue & Duration: $10,000 for up to one year, to be held in addition to other graduate funding or awards\nLevel of Study: Doctoral\nRequired Legal Status: Domestic / International\nResults: Determined by academic division\nPurpose\nPurpose\nThe University Doctoral Excellence Award (UDEA) is a Provostial scholarship initiative supported by the University Fund through the School of Graduate Studies. The award is designed to recognize outstanding doctoral achievement by celebrating excellence at a critical stage of the PhD journey, and provide meaningful financial support, ensuring recipients are well supported as they advance their research. Each year, 50 new awards of $10,000 will be available across all academic divisions.\nEligibility\nIn addition to any additional divisional-level criteria applicants will:\nBe registered in a research-stream doctoral program (PhD or SJD)\nHave achieved candidacy and within the time limit for their degree\nExpect to register in the next academic year, i.e. fall 2026 to take up the award\nDemonstrate exceptional performance by consistently exceeding established benchmarks within the discipline\nApplication Process\nAcademic divisions will establish their own timelines, application, eligibility criteria, adjudication to best align with local award processes and initiatives.\nResults\nResults will be communicated to applicants by each division prior to the fall academic session.\nPayment will be issued by the School of Graduate Studies to award recipients in one installment, in the fall session following the release of results.\nContacts & Resources\nStudent Inquiries:\nContact your graduate unit or Registrars Office directly about local deadlines and application requirements within each division.\nAcademic Divisions:\nQuestions can be directed to the School of Graduate Studies:\nGraduate Awards Office\nSGS Help Center",
+   "response_status": 200,
+   "retrieved_at": "2026-12-23T04:37:48Z",
+   "parser_version": "html-text/3"
+  }
+ ]
+}
