@@ -2715,6 +2715,109 @@
    "sites": [
     "britishcouncil.org"
    ]
+  },
+  {
+   "id": "chinese-government-high-level-postgraduate-programme",
+   "name": "Chinese Government High-Level Postgraduate Programme",
+   "names": [
+    "Chinese Government High-Level Postgraduate Programme"
+   ],
+   "provider": "Campus China",
+   "country": "CN",
+   "study_levels": [
+    "taught_master",
+    "research_master",
+    "doctoral"
+   ],
+   "urls": [
+    "https://www.campuschina.org/"
+   ],
+   "sites": [
+    "campuschina.org",
+    "csc.edu.cn"
+   ]
+  },
+  {
+   "id": "intergovernmental-exchange-scholarships",
+   "name": "Intergovernmental Exchange Scholarships",
+   "names": [
+    "Intergovernmental Exchange Scholarships"
+   ],
+   "provider": "Study in Czechia",
+   "country": "CZ",
+   "study_levels": [
+    "taught_master",
+    "research_master",
+    "doctoral"
+   ],
+   "urls": [
+    "https://studyin.gov.cz/scholarships"
+   ],
+   "sites": [
+    "studyin.gov.cz",
+    "msmt.gov.cz"
+   ]
+  },
+  {
+   "id": "iccr-ayush-scholarship-scheme",
+   "name": "ICCR AYUSH Scholarship Scheme",
+   "names": [
+    "ICCR AYUSH Scholarship Scheme"
+   ],
+   "provider": "ICCR A2A",
+   "country": "IN",
+   "study_levels": [
+    "bachelor",
+    "taught_master",
+    "research_master",
+    "doctoral"
+   ],
+   "urls": [
+    "https://a2ascholarships.iccr.gov.in/"
+   ],
+   "sites": [
+    "iccr.gov.in"
+   ]
+  },
+  {
+   "id": "allama-muhammad-iqbal-scholarships",
+   "name": "Allama Muhammad Iqbal Scholarships",
+   "names": [
+    "Allama Muhammad Iqbal Scholarships"
+   ],
+   "provider": "HEC",
+   "country": "PK",
+   "study_levels": [
+    "bachelor",
+    "taught_master",
+    "research_master",
+    "doctoral"
+   ],
+   "urls": [
+    "https://www.hec.gov.pk/"
+   ],
+   "sites": [
+    "hec.gov.pk"
+   ]
+  },
+  {
+   "id": "asean-scholarships",
+   "name": "ASEAN Scholarships",
+   "names": [
+    "ASEAN Scholarships",
+    "ASEAN Scholarship"
+   ],
+   "provider": "Ministry of Education, Singapore",
+   "country": "SG",
+   "study_levels": [
+    "bachelor"
+   ],
+   "urls": [
+    "https://www.moe.gov.sg/"
+   ],
+   "sites": [
+    "moe.gov.sg"
+   ]
   }
  ]
 }

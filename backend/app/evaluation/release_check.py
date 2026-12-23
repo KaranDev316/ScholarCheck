@@ -82,8 +82,8 @@ def select(name: str, *, seed: int, size: int, cap: int, pages: Path) -> dict:
             'cases': chosen[:size], 'passed_over': passed_over}
 
 
-def run(cohort: dict, dsn: str, *, pages: Path, passes, limit: int | None = None) -> dict[str, str]:
-    from app.autopilot import STOP
+def run(cohort: dict, dsn: str, *, pages: Path, passes, limit: int | None = None, tokens: int | None = None) -> dict[str, str]:
+    from app.autopilot import STOP, tokens_today
     if any(c['expected'] not in ('publish', 'refuse') for c in cohort['cases']):
         raise SystemExit('fill in "expected" for every page before a model reads it')
     results: dict[str, str] = {}
@@ -92,6 +92,9 @@ def run(cohort: dict, dsn: str, *, pages: Path, passes, limit: int | None = None
         if conn.execute('SELECT 1 FROM opportunity_revisions LIMIT 1').fetchone():
             raise SystemExit('this database holds published records; use an empty one')
         for case in cohort['cases'][:limit]:
+            if tokens is not None and tokens_today(conn) >= tokens:
+                print('stopped: the token limit is reached', flush=True)
+                break
             saved = SnapshotArtifact.model_validate_json((pages / f"{case['id']}.json").read_text(encoding='utf-8'))
             fetch = lambda url, saved=saved, case=case: saved if url_key(url) == url_key(case['official_url']) else collect(url, allowed_hosts=APPROVED_SOURCE_HOSTS)
             register(conn, Candidate(**{f: case[f] for f in FIELDS}, cohort='release-check'))
@@ -127,6 +130,7 @@ def main():
     parser.add_argument('--size', type=int, default=30)
     parser.add_argument('--cap', type=int, default=5, help='most pages from one provider')
     parser.add_argument('--limit', type=int)
+    parser.add_argument('--tokens', type=int, help='stop before a page once this many model tokens are used')
     args = parser.parse_args()
     path, pages = ROOT / f'content/benchmark/{args.name}.json', ROOT / f'var/evaluation/{args.name}'
     if args.action == 'select':
@@ -137,7 +141,7 @@ def main():
         print(f"{len(cohort['cases'])} pages chosen, {len(cohort['passed_over'])} passed over")
     elif args.action == 'run':
         from app.publication.model_pass import configured_pass
-        run(json.loads(path.read_text(encoding='utf-8')), os.environ['EVALUATION_DATABASE_URL'], pages=pages, passes=configured_pass, limit=args.limit)
+        run(json.loads(path.read_text(encoding='utf-8')), os.environ['EVALUATION_DATABASE_URL'], pages=pages, passes=configured_pass, limit=args.limit, tokens=args.tokens)
     else:
         grades = json.loads(path.with_name(f'{args.name}-grades.json').read_text(encoding='utf-8'))['grades']
         result = score(json.loads(path.read_text(encoding='utf-8')), {k: v['grade'] for k, v in grades.items()})

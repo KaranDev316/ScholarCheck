@@ -1,0 +1,386 @@
+{
+ "what": "The 61 proposals that the earlier checker passed, each compared with its saved official page by one assistant, and what the current rules decide. Development evidence: these pages shaped the rules.",
+ "rules": "s01.publication.12+assurance.1",
+ "verdicts": {
+  "accurate": "right, though some pages say little",
+  "wrong": "a student would have been misled",
+  "level_not_on_page": "a study level was inferred, not printed"
+ },
+ "counts": {
+  "accurate -> held": 8,
+  "accurate -> ready": 24,
+  "level_not_on_page -> held": 6,
+  "wrong -> held": 9,
+  "wrong -> ready": 14
+ },
+ "records": {
+  "a-star-graduate-scholarship": {
+   "old_checker": "wrong",
+   "mistake": "\"$\" without a currency",
+   "now": "ready",
+   "fixed_by": "display rules"
+  },
+  "anders-scholarship-programme": {
+   "old_checker": "accurate",
+   "now": "held",
+   "findings": [
+    "no_benefit"
+   ]
+  },
+  "ares-scholarships": {
+   "old_checker": "wrong",
+   "mistake": "the round closed on 18 September 2026 was not shown as closed",
+   "now": "ready",
+   "fixed_by": "display rules"
+  },
+  "australia-awards-scholarships": {
+   "old_checker": "level_not_on_page",
+   "now": "held",
+   "findings": [
+    "level_not_named"
+   ]
+  },
+  "banach-scholarship-programme": {
+   "old_checker": "wrong",
+   "mistake": "a diploma date shown as the deadline",
+   "now": "ready",
+   "fixed_by": "display rules"
+  },
+  "beca-generacion-del-bicentenario": {
+   "old_checker": "wrong",
+   "mistake": "the page says the competition has ended",
+   "now": "held",
+   "findings": [
+    "closed_not_shown"
+   ]
+  },
+  "carlos-quijano-scholarship": {
+   "old_checker": "accurate",
+   "now": "ready"
+  },
+  "chevening-scholarships": {
+   "old_checker": "accurate",
+   "now": "ready"
+  },
+  "chile-agcid-horizontal-cooperation-scholarships": {
+   "old_checker": "accurate",
+   "now": "ready"
+  },
+  "commonwealth-distance-learning-scholarships": {
+   "old_checker": "wrong",
+   "mistake": "cover for residential courses shown as cover for all; mid-March 2026 had passed",
+   "now": "ready",
+   "fixed_by": "display rules"
+  },
+  "commonwealth-master-s-scholarships": {
+   "old_checker": "accurate",
+   "now": "ready"
+  },
+  "commonwealth-phd-scholarships": {
+   "old_checker": "accurate",
+   "now": "ready"
+  },
+  "commonwealth-shared-scholarships": {
+   "old_checker": "accurate",
+   "now": "ready"
+  },
+  "danish-government-scholarships": {
+   "old_checker": "accurate",
+   "now": "held",
+   "findings": [
+    "level_not_named"
+   ]
+  },
+  "erasmus-mundus-joint-masters-emjm": {
+   "old_checker": "accurate",
+   "now": "ready"
+  },
+  "ernst-mach-grant-worldwide": {
+   "old_checker": "wrong",
+   "mistake": "a research stay of 1 to 9 months, not a degree award",
+   "now": "held",
+   "findings": [
+    "not_a_degree",
+    "no_benefit"
+   ]
+  },
+  "estonian-scholarship-programme-for-international-students": {
+   "old_checker": "accurate",
+   "now": "ready"
+  },
+  "france-excellence-eiffel-scholarship-doctorate": {
+   "old_checker": "accurate",
+   "now": "ready"
+  },
+  "france-excellence-eiffel-scholarship-master-s": {
+   "old_checker": "accurate",
+   "now": "ready"
+  },
+  "fulbright-foreign-student-program": {
+   "old_checker": "accurate",
+   "now": "held",
+   "findings": [
+    "level_not_named",
+    "no_benefit"
+   ]
+  },
+  "global-korea-scholarship-graduate-gks-g": {
+   "old_checker": "accurate",
+   "now": "ready"
+  },
+  "global-korea-scholarship-undergraduate-gks-u": {
+   "old_checker": "accurate",
+   "now": "ready"
+  },
+  "government-of-ireland-international-education-scholarships": {
+   "old_checker": "accurate",
+   "now": "held",
+   "findings": [
+    "no_benefit"
+   ]
+  },
+  "heydar-aliyev-international-education-grant-program": {
+   "old_checker": "wrong",
+   "mistake": "a round from 2025-26 shown as current",
+   "now": "held",
+   "findings": [
+    "old_cycle"
+   ]
+  },
+  "hong-kong-phd-fellowship-scheme": {
+   "old_checker": "wrong",
+   "mistake": "conference travel shown as flights",
+   "now": "ready",
+   "fixed_by": "display rules"
+  },
+  "hungarian-diaspora-scholarship": {
+   "old_checker": "wrong",
+   "mistake": "the page says applications are closed and the record did not",
+   "now": "held",
+   "findings": [
+    "level_not_named",
+    "level_not_named",
+    "level_not_named",
+    "level_not_named",
+    "no_benefit",
+    "closed_not_shown"
+   ]
+  },
+  "joint-japan-world-bank-graduate-scholarship": {
+   "old_checker": "accurate",
+   "now": "held",
+   "findings": [
+    "return_duty"
+   ]
+  },
+  "knb-scholarship-kemitraan-negara-berkembang": {
+   "old_checker": "accurate",
+   "now": "held",
+   "findings": [
+    "no_benefit"
+   ]
+  },
+  "latvian-state-scholarships": {
+   "old_checker": "level_not_on_page",
+   "now": "held",
+   "findings": [
+    "level_not_named",
+    "level_not_named",
+    "level_not_named",
+    "level_not_named",
+    "no_benefit"
+   ]
+  },
+  "malaysia-international-scholarship-mis": {
+   "old_checker": "wrong",
+   "mistake": "the period for checking results shown as the application period",
+   "now": "held",
+   "findings": [
+    "level_not_named",
+    "level_not_named"
+   ]
+  },
+  "manaaki-new-zealand-scholarships-tertiary": {
+   "old_checker": "wrong",
+   "mistake": "an internal working note in the text",
+   "now": "held",
+   "findings": [
+    "level_not_named"
+   ]
+  },
+  "marie-skodowska-curie-doctoral-networks": {
+   "old_checker": "accurate",
+   "now": "ready"
+  },
+  "master-mind-scholarships": {
+   "old_checker": "wrong",
+   "mistake": "EUR 5.375 could be read as five euros",
+   "now": "ready",
+   "fixed_by": "display rules"
+  },
+  "mext-scholarship-research-students-embassy-recommendation": {
+   "old_checker": "accurate",
+   "now": "ready"
+  },
+  "mext-scholarship-undergraduate-students": {
+   "old_checker": "accurate",
+   "now": "ready"
+  },
+  "mext-young-leaders-program": {
+   "old_checker": "accurate",
+   "now": "ready"
+  },
+  "nelson-mandela-scholarship": {
+   "old_checker": "accurate",
+   "now": "ready"
+  },
+  "nl-scholarship": {
+   "old_checker": "accurate",
+   "now": "ready"
+  },
+  "nrf-doctoral-scholarships": {
+   "old_checker": "wrong",
+   "mistake": "the deadline for extension support shown as the deadline",
+   "now": "ready",
+   "fixed_by": "display rules"
+  },
+  "nrf-master-s-scholarships": {
+   "old_checker": "accurate",
+   "now": "ready"
+  },
+  "nsf-graduate-research-fellowship-program": {
+   "old_checker": "wrong",
+   "mistake": "\"$\" without a currency",
+   "now": "ready",
+   "fixed_by": "display rules"
+  },
+  "open-doors-russian-scholarship-project": {
+   "old_checker": "wrong",
+   "mistake": "a stipend shown as full living cover although the page says living costs are the student's",
+   "now": "ready",
+   "fixed_by": "display rules"
+  },
+  "pec-g-brazil-undergraduate-agreement-programme": {
+   "old_checker": "accurate",
+   "now": "ready"
+  },
+  "poland-my-first-choice": {
+   "old_checker": "accurate",
+   "now": "ready"
+  },
+  "ptdf-in-country-scholarship": {
+   "old_checker": "accurate",
+   "now": "held",
+   "findings": [
+    "no_benefit"
+   ]
+  },
+  "ptdf-overseas-scholarship": {
+   "old_checker": "accurate",
+   "now": "ready"
+  },
+  "qatar-government-scholarships": {
+   "old_checker": "wrong",
+   "mistake": "\"generally includes\" shown as covered; local transport shown as flights",
+   "now": "ready",
+   "fixed_by": "display rules"
+  },
+  "quad-fellowship": {
+   "old_checker": "wrong",
+   "mistake": "an old round shown as current; \"$\" without a currency",
+   "now": "held",
+   "findings": [
+    "old_cycle"
+   ]
+  },
+  "queen-elizabeth-commonwealth-scholarships": {
+   "old_checker": "accurate",
+   "now": "ready"
+  },
+  "saudi-cultural-exchange-scholarship": {
+   "old_checker": "wrong",
+   "mistake": "cover of external scholars only shown for everybody",
+   "now": "ready",
+   "fixed_by": "display rules"
+  },
+  "scholarship-programme-for-christian-young-people": {
+   "old_checker": "wrong",
+   "mistake": "the page says applications are closed",
+   "now": "held",
+   "findings": [
+    "level_not_named",
+    "level_not_named",
+    "level_not_named",
+    "no_benefit",
+    "closed_not_shown"
+   ]
+  },
+  "shanghai-government-scholarship": {
+   "old_checker": "wrong",
+   "mistake": "cover of Category A only shown for everybody",
+   "now": "ready",
+   "fixed_by": "display rules"
+  },
+  "smart-scholarship-for-service": {
+   "old_checker": "wrong",
+   "mistake": "\"December\" shown without saying the year is unknown; service duty not listed",
+   "now": "held",
+   "findings": [
+    "service_duty"
+   ]
+  },
+  "stipendium-hungaricum-bachelor-s-and-master-s": {
+   "old_checker": "wrong",
+   "mistake": "a contribution to living costs shown as full cover",
+   "now": "ready",
+   "fixed_by": "display rules"
+  },
+  "stipendium-hungaricum-doctoral": {
+   "old_checker": "wrong",
+   "mistake": "a contribution to living costs shown as full cover",
+   "now": "ready",
+   "fixed_by": "display rules"
+  },
+  "swiss-government-excellence-scholarships": {
+   "old_checker": "level_not_on_page",
+   "now": "held",
+   "findings": [
+    "level_not_named"
+   ]
+  },
+  "thailand-international-postgraduate-programme-tipp": {
+   "old_checker": "level_not_on_page",
+   "now": "held",
+   "findings": [
+    "no_benefit"
+   ]
+  },
+  "tica-bilateral-long-term-scholarships": {
+   "old_checker": "level_not_on_page",
+   "now": "held",
+   "findings": [
+    "no_benefit"
+   ]
+  },
+  "turkiye-scholarships-turkiye-burslari": {
+   "old_checker": "accurate",
+   "now": "held",
+   "findings": [
+    "no_benefit"
+   ]
+  },
+  "vlir-uos-scholarships": {
+   "old_checker": "accurate",
+   "now": "ready"
+  },
+  "world-in-serbia-svet-u-srbiji": {
+   "old_checker": "level_not_on_page",
+   "now": "held",
+   "findings": [
+    "level_not_named",
+    "level_not_named",
+    "level_not_named"
+   ]
+  }
+ }
+}

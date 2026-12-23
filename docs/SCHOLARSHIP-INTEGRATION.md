@@ -3,18 +3,52 @@
 Branch `feature/scholarship-integration`. Input: 254 schemes in `scholarships_combined.json` (not committed).
 Every entry's outcome, source and reason: [`scholarship-integration-ledger.csv`](scholarship-integration-ledger.csv).
 
-**Nothing is published.** The list's own amounts, dates and coverage were not copied into any record. A record is
-read from an official page, must pass the evidence gate, and then waits for an operator.
+**Nothing from this list is published, and nobody has to approve anything.** Verified records are published
+automatically once the reliability evaluation has passed (`PUBLICATION-POLICY.md`). It has not been run yet: it costs
+model tokens and needs the owner's agreement.
 
 | Outcome | Entries |
 |---|---|
-| Passed the gate, waiting for operator approval | 61 |
-| Wrong or incomplete, blocked by a recorded finding (`beca-18`, `pec-pg-brazil-graduate-agreement-programme`, `anid-becas-chile`) | 3 |
-| Held by the gate (`camoes-institute-scholarships`) | 1 |
+| Verified, waiting for the release | 38 |
+| Held with a reason and a date for the next attempt | 26 |
+| Official page found by automatic recovery, waiting to be read | 6 |
+| Source could not be used; next automatic visit is scheduled | 115 |
+| DAAD, reserved for the held-out evaluation | 11 |
 | Already in the catalogue | 2 |
-| Possible duplicate of another entry in the list | 5 |
-| Out of scope: not a bachelor's, master's or doctoral award | 55 |
-| Manual review: official page blocked, unreadable, or without the terms | 127 |
+| Out of scope: not a bachelor's, master's or doctoral award | 56 |
+
+## What the old checker let through
+
+All 61 proposals that it passed were compared with their pages. Verdicts and today's decisions:
+[`audit-20261223.json`](../content/benchmark/audit-20261223.json).
+
+| Verdict on the old result | Proposals | Now verified | Now held |
+|---|---|---|---|
+| A student would have been misled | 23 | 14 | 9 |
+| A study level was inferred, not printed | 6 | 0 | 6 |
+| Right | 32 | 24 | 8 |
+
+- The 14 are verified because the wrong line is now shown correctly: cover, currency, dates, status. Each was read again.
+- Of the 8 right ones now held, 6 have pages that never say what the award pays, 1 left out a duty to return home, and
+  1 (Danish Government Scholarships) names its level only indirectly and may be held without need.
+- These pages shaped the rules, so this table says nothing about pages the system has not seen.
+
+## The 127 sources that could not be used
+
+`content/backlog.json` holds them, with five entries first marked as possible duplicates. None of the five is one:
+they are different or broader schemes. Without a model, 121 were visited; DAAD was left out.
+
+| Result | Awards | Next visit |
+|---|---|---|
+| Page with award, level and benefit found | 6 | read next |
+| No answer, or an invalid certificate | 34 | 7 days |
+| Automated reading refused; respected | 25 | 90 days |
+| Page no longer exists | 22 | 30 days |
+| No text without scripts | 18 | 30 days |
+| Pages read do not state the terms | 16 | 30 days |
+
+The first version accepted a Colombian award from a PDF on a South African university's site. A page now counts only on
+the provider's own site; there is a regression test.
 
 ## Awards studied in several countries
 
@@ -26,29 +60,13 @@ reviewed one by one: 9 registered, 14 out of scope, 25 for manual review.
   Skłodowska-Curie Doctoral Networks, PTDF Overseas, Beca Generación del Bicentenario, Doctorado Becas Chile, Beca
   Carlos Quijano and Quad Fellowship. The Quad page says study is in the United States, so it has one destination.
 - PTDF, Bicentenario and Becas Chile describe rounds that have closed.
-- Eight now wait for approval. Becas Chile is blocked: its benefits are only in a PDF whose host does not permit
+- Becas Chile is blocked: its benefits are only in a PDF whose host does not permit
   automated reading.
 - **A fixed list** is stored country by country and found under each country in the filter. The gate holds the record
   unless the page names every country.
 - **A destination that varies** is stored as `XX`, a code ISO reserves for private use. It is shown and filtered as
   "Multiple countries"; no country is guessed. The checker must find support for it on the page.
 - Records with one country are checked, and the models asked, exactly as before by this change.
-
-## Before approving
-
-Each of the first 26 passing records was read by an assistant; selected figures, dates and restrictions were compared
-with the retained page. That is not a full second check.
-
-- **States what the award provides (11):** A*STAR Graduate, Estonia, Eiffel doctorate, GKS graduate, Master Mind,
-  MEXT research students, NL, Poland My First Choice, SMART, VLIR-UOS, World in Serbia.
-- **Page does not itemise the coverage (14), and the record says so:** Anders, Ernst Mach worldwide, Fulbright
-  Foreign Student, GOI-IES, Hungarian Diaspora, KNB, Latvia, MIS, NRF master's, NRF doctoral, PTDF in-country,
-  SCYP, TICA bilateral, TIPP. Accurate, but of limited use to a student.
-- **`beca-18` is blocked.** The page prints "Pensión de estudios" and "Nivelación académica" on one line, so the
-  record limits tuition to levelling courses. Another official source has to settle it.
-- **Master Mind** copies the page's "€5.375 or €10.750" (a thousands point). Readers may take it for about five euros.
-- **None is labelled fully funded.** The policy needs tuition, living costs and flights all stated on the page.
-- **Closed rounds:** SCYP says it is closed; PTDF, NRF, MIS, Serbia and Estonia describe rounds that have ended.
 
 ## The 35 held records, rerun
 
@@ -82,16 +100,6 @@ $0.93 by account balance.
 | PEC-PG | one-way ticket shown as flights covered; passed again after the rule was added | blocked |
 | Beca 18 | tuition limited to levelling | blocked |
 
-**Accurate, with something to know before approving:**
-
-- Türkiye Scholarships: the page does not say what the award pays, so the record is of little use.
-- Eiffel: tuition is not covered; the record says so as a cost.
-- Stipendium Hungaricum (both): living costs show as covered, but the stipend is only a contribution. The conditions of
-  the master's record and the doctoral summary say so. Neither shows a deadline.
-- NSF: amounts have no currency, because the page prints only "$".
-- Quad: the page still shows a June 2022 deadline; both rounds are marked closed.
-- Manaaki: one sentence reads like an internal note.
-
 **Camões** is held because its amounts cannot be tied to a currency and period in one table row, and the checker rejects
 its nationality rule.
 
@@ -113,7 +121,7 @@ its nationality rule.
 DAAD (11 entries) redirects to an interim site after a cyberattack. That site belongs to the held-out evaluation
 cohort, so it was not used.
 
-## Reviewing the waiting records
+## Looking at the waiting records (optional)
 
 They are in an isolated PostgreSQL cluster in the worktree's ignored `var/`, so a fresh clone does not have them.
 From the worktree root, with `OPERATOR_TOKEN` set to 24 or more random characters:
@@ -124,4 +132,4 @@ cd backend && DATABASE_URL=postgresql://scholar@127.0.0.1:55439/integration FRON
   .venv/bin/python -m uvicorn app.main:app --host 127.0.0.1 --port 8147
 ```
 
-Open `http://127.0.0.1:8147/#operations`. Approved records reach the repository through `app.manage export-catalogue`.
+Open `http://127.0.0.1:8147/#operations`. Published records reach the repository through `app.manage export-catalogue`.
