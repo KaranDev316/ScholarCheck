@@ -10,8 +10,8 @@ interface CoverageChecklistProps {
 
 export function CoverageChecklist({ coverage, compact = false }: CoverageChecklistProps) {
   if (compact) {
-    const coveredKeys = COVERAGE_KEYS.filter((key) => coverage[key].state === 'stated')
-    const unknownKeys = COVERAGE_KEYS.filter((key) => coverage[key].state !== 'stated')
+    const coveredKeys = COVERAGE_KEYS.filter((key) => coverage[key].state !== 'unspecified')
+    const unknownKeys = COVERAGE_KEYS.filter((key) => coverage[key].state === 'unspecified')
 
     if (unknownKeys.length > 1) {
       return (
@@ -19,7 +19,7 @@ export function CoverageChecklist({ coverage, compact = false }: CoverageCheckli
           {coveredKeys.map((key) => (
             <li className="coverage-row" key={key}>
               <span>{COVERAGE_LABELS[key]}</span>
-              <CoverageChip state="stated" />
+              <CoverageChip state={coverage[key].state} />
             </li>
           ))}
           <li className="coverage-row">

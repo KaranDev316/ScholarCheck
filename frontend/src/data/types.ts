@@ -8,7 +8,7 @@
  */
 
 /** How well a material fact is supported by its official source. */
-export type FactState = 'stated' | 'unspecified' | 'conflicting'
+export type FactState = 'stated' | 'partial' | 'unspecified' | 'conflicting'
 
 /** Labels used by the filter controls and the "Fully funded" rule. */
 export const STUDY_LEVELS = ["Bachelor's", "Master's", 'PhD', 'Research degree'] as const

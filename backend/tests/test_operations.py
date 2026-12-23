@@ -429,3 +429,21 @@ def test_loading_an_empty_catalogue_is_an_error_not_a_quiet_success(conn, tmp_pa
     from app.publication.catalogue import load
     with pytest.raises(SystemExit, match='No checked records'):
         load(conn, tmp_path)
+
+
+def test_students_see_partial_support_and_a_tentative_date_in_the_providers_words(conn, tmp_path):
+    from app.models.public import _derive_deadline, public_record
+    register(conn, AWARD)
+    assert ingest(conn, tmp_path) == 'published'
+    record, report = conn.execute('SELECT payload, report FROM opportunity_revisions').fetchone()
+    from app.domain.models import Opportunity
+    from app.publication.contracts import ValidationReport
+    record, report = Opportunity.model_validate(record), ValidationReport.model_validate(report)
+    component = record.funding_components[0]
+    aid = type(component).model_validate({**component.model_dump(mode='json'), 'kind': 'tuition', 'description': 'Up to $3,200 per year.'})
+    shown = public_record(record.model_copy(update={'funding_components': (aid,)}), report, datetime.now(UTC))
+    assert (shown.coverage.tuition.state, shown.coverage.tuition.detail) == ('partial', 'Up to $3,200 per year.')
+    assert shown.funding_type is None and shown.coverage.flights.state == 'unspecified'
+    tentative = shown.rounds[0].model_copy(update={'date_as_published': 'Likely in December 2026'})
+    deadline = _derive_deadline(record, [tentative])
+    assert deadline.date is None and 'Likely in December 2026' in deadline.note

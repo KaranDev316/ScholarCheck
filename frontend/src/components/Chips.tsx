@@ -16,6 +16,7 @@ export function FactChip({ state }: { state: FactState }) {
 /** Coverage rows use the plain "Covered" / "Not stated" wording. */
 export function CoverageChip({ state }: { state: FactState }) {
   if (state === 'stated') return <span className="status-covered">Covered</span>
+  if (state === 'partial') return <span className="chip neutral">Some support</span>
   if (state === 'conflicting') return <span className="chip conflict">Sources conflict</span>
   return <UnknownBadge label="Not stated" />
 }

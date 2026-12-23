@@ -245,7 +245,11 @@ export function ScholarshipPage({ record, isDevelopment }: ScholarshipPageProps)
     : 'Award'
 
   const statedCoverage = COVERAGE_KEYS.filter((key) => record.coverage[key].state === 'stated')
-  const unstatedCoverage = COVERAGE_KEYS.filter((key) => record.coverage[key].state !== 'stated')
+  const partialCoverage = COVERAGE_KEYS.filter((key) => record.coverage[key].state === 'partial')
+  const unstatedCoverage = COVERAGE_KEYS.filter(
+    (key) => !['stated', 'partial'].includes(record.coverage[key].state),
+  )
+  const describedAward = record.components.find((c) => c.state === 'stated' && c.note)?.note
 
   const primaryActionHref = applyAction?.href ?? record.links.requirements
   const primaryActionLabel = applyAction
@@ -495,9 +499,15 @@ export function ScholarshipPage({ record, isDevelopment }: ScholarshipPageProps)
                           </li>
                         ))}
                       </ul>
-                    ) : (
+                    ) : partialCoverage.length === 0 ? (
                       <p className="small muted">No coverage categories explicitly stated yet.</p>
-                    )}
+                    ) : null}
+                    {partialCoverage.map((key) => (
+                      <p className="small" key={key}>
+                        <strong>{COVERAGE_LABELS[key]}: some support.</strong>{' '}
+                        {record.coverage[key].detail}
+                      </p>
+                    ))}
 
                     {unstatedCoverage.length > 0 ? (
                       <div className="detail-unstated-row">
@@ -528,6 +538,8 @@ export function ScholarshipPage({ record, isDevelopment }: ScholarshipPageProps)
                           <div className="small muted award-note">{headlineAward.currencyNote}</div>
                         ) : null}
                       </div>
+                    ) : describedAward ? (
+                      <p className="small">{describedAward}</p>
                     ) : (
                       <UnknownBadge label="Not specified" />
                     )}

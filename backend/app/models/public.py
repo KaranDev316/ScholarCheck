@@ -7,7 +7,8 @@ from app.domain.models import DomainModel, OfficialLinks as InternalLinks
 from app.publication.facts import MaterialFacts, FactState
 
 class Coverage(DomainModel):
-    state: Literal['stated', 'unspecified'] = 'unspecified'
+    # partial: the award helps with this cost, but its full cover is not stated.
+    state: Literal['stated', 'partial', 'unspecified'] = 'unspecified'
     detail: str | None = None
 
 class FundingCoverage(DomainModel):
@@ -130,6 +131,9 @@ def _derive_deadline(record, rounds: list[PublicRound]) -> PublicDeadline:
             note="Set by your institution. Confirm with your university's graduate office.",
             source_url=source_url,
         )
+    said = next((r.date_as_published for r in rounds if r.date_as_published != 'Not stated'), None)
+    if said:
+        return PublicDeadline(type='varies', note=f'The official page says: “{said}”.', source_url=source_url)
     if 'rolling' in combined or 'ongoing' in combined:
         return PublicDeadline(type='rolling', note='Rolling intake.', source_url=source_url)
     return PublicDeadline(
@@ -147,7 +151,9 @@ def public_record(record, report, checked_at):
     coverage = {}
     for field, expected, kind in [('tuition', 'full tuition', 'tuition'), ('living_costs', 'living costs', 'living_support'), ('flights', 'flights', 'travel')]:
         supported = any(c.kind.value == kind and c.status.value == 'specified' and value(f'component:{c.id}.coverage') == expected for c in record.funding_components)
-        coverage[field] = Coverage(state='stated' if supported else 'unspecified')
+        helps = next((c for c in record.funding_components if c.kind.value == kind and c.status.value != 'unspecified' and c.description), None)
+        coverage[field] = (Coverage(state='stated') if supported else
+                           Coverage(state='partial', detail=helps.description) if helps else Coverage())
     cov = FundingCoverage(**coverage)
     funding_type = ('Fully funded' if all(v.state == 'stated' for v in coverage.values()) else
                     'Tuition + stipend' if cov.tuition.state == cov.living_costs.state == 'stated' else
