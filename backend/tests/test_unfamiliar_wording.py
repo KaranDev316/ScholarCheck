@@ -122,3 +122,10 @@ def test_a_stipend_beside_money_for_the_institution_is_not_deleted():
     assert [f.id for f in settle([line], funding=[stipend, fees])[0].funding] == ['stipend', 'fees']
     overhead = {**funding(1, 'Overhead', kind='other'), 'id': 'overhead', 'amount': stated('16000', 1)}
     assert [f.id for f in settle([line], funding=[stipend, overhead])[0].funding] == ['stipend']
+
+
+@pytest.mark.parametrize('label, later', [('Third Stage registration deadline', True), ('Final stage interviews', True),
+                                          ('Stage 3', True), ('First stage registration', False), ('Registration deadline', False)])
+def test_every_stage_after_the_first_is_a_later_step(label, later):
+    from app.models.public import _is_later_step
+    assert _is_later_step(label, 'scholarship') is later

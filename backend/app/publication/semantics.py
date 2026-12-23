@@ -51,7 +51,7 @@ MAXIMUM_AFTER = _re(r'^\s*(?:\(\s*)?(?:maximum|max\b|or less)')
 SAYS_MAXIMUM = _re(r'\bup to\b|\bmax|\bor less\b|\bat most\b|\bjusqu')
 
 # --- deadlines
-LATER_STAGE = _re(r'\bsecond[- ]stage|\bstage (?:2|two)\b|\bsecond step|\bshort-?listed|\bfinalists?\b|\binterviews?\b')
+LATER_STAGE = _re(r'\b(?:second|third|fourth|fifth|final|[2-9](?:nd|rd|th))[- ]stage\b|\bstage (?:[2-9]|two|three|four)\b|\bsecond step|\bshort-?listed|\bfinalists?\b|\binterviews?\b')
 LATER_PAPERS = _re(r'\btranscripts?\b|\bsupporting documents?\b|\brefere(?:e|nce)s?\b|\bletters? of (?:reference|recommendation)\b|\brecommendation letters?\b')
 APPLYING = _re(r'\bappl(?:y|ies|ications?)\b')
 NOMINATING = _re(r'\bnominat(?:e|es|ing|ions?|ed by)\b')
