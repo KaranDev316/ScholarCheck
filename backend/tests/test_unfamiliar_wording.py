@@ -1,0 +1,85 @@
+"""The clean-up keeps what it cannot judge, and removes only what the quote contradicts."""
+import json
+from datetime import UTC, datetime
+from pathlib import Path
+from types import SimpleNamespace
+
+import pytest
+
+from app.domain.models import Round
+from app.models.public import public_record
+from app.publication.checklist import CHECK_INSTRUCTIONS, build_checklist
+from app.publication.facts import MaterialFacts
+from app.publication.values import contradiction
+from tests.publication_helpers import sample_record
+from tests.test_model_pass import draft, silent
+from tests.test_semantics import funding
+from tests.test_tidy import settle, stated
+
+REMOVED = json.loads((Path(__file__).parent / 'data/removed_answers.json').read_text())['blanks']
+
+
+def tidied(case):
+    lines = case['quote'].split('\n')
+    span = {'value': case['description'], 'first_line': 1, 'last_line': len(lines), 'not_stated_reason': None}
+    part = {**funding(1, 'x', kind=case['kind'], relationship=case['relationship'], status=case['status']), 'description': span,
+            'funding_relationship': {**span, 'value': case['relationship']}, case['field']: {**span, 'value': case['claim']}}
+    return settle(lines, funding=[part])[0].funding[0]
+
+
+@pytest.mark.parametrize('case', REMOVED, ids=lambda c: f"{c['record']}:{c['component']}:{c['field']}")
+def test_real_an_answer_the_page_supports_is_no_longer_removed(case):
+    item = tidied(case)
+    if case['expected'] == 'kept':
+        assert getattr(item, case['field']).value == case['claim'] and getattr(item, case['field']).first_line is not None
+    else:  # help towards a cost stays a benefit, shown as partly covered
+        assert (item.status.value, item.coverage.value) == ('partial', None) and item.description.value
+
+
+@pytest.mark.parametrize('claim, line, verdict', [
+    ('full tuition', 'Partial tuition fees are covered.', 'limited'), ('full tuition', 'Exemption of 50% of tuition fees', 'limited'),
+    ('full tuition', 'Exemption from the tuition fee differential', 'limited'), ('full tuition', 'The full tuition fee is not covered.', 'denied'),
+    ('full tuition', 'Up to $5,000 of tuition', 'limited'), ('full tuition', 'The award helps with tuition fees.', 'limited'),
+    ('flights', 'Airfare up to $2,000.', 'limited'), ('flights', 'A one-way airfare.', 'limited'),
+    ('flights', 'A contribution towards airfare.', 'limited'), ('flights', 'Airfare is not included.', 'denied'),
+    ('living costs', 'A top-up living allowance stipend.', 'limited'), ('living costs', 'Living costs are not covered.', 'denied'),
+    ('full tuition', '50 % de la matrícula', 'limited')])
+def test_a_limit_or_denial_of_this_benefit_is_still_caught(claim, line, verdict):
+    assert contradiction('coverage', claim, line) == verdict
+
+
+@pytest.mark.parametrize('claim, line', [
+    ('full tuition', 'Full fees are covered, and Scholars are not liable to pay for any part of the tuition fee.'),
+    ('full tuition', '100% tuition fees for up to 14 research periods.'), ('flights', 'Return airfare (fares for dependants are not reimbursed)'),
+    ('full tuition', 'Full tuition fees; partial help with accommodation'), ('living costs', 'A stipend of up to $30,000; tuition is not covered'),
+    ('flights', '往復航空券'), ('full tuition', 'الإعفاء من الرسوم الدراسية'), ('living costs', 'Miesięczne stypendium')])
+def test_a_limit_on_something_else_or_another_language_is_left_to_the_checker(claim, line):
+    assert contradiction('coverage', claim, line) is None
+
+
+def test_the_checker_is_asked_what_a_cover_claim_means_and_its_no_holds_the_record():
+    from app.publication.candidate import ExtractionProposal, extract_candidate
+    from app.publication.contracts import SourceSnapshot
+    from app.publication.draft import Draft, compile_draft
+    from tests.test_model_pass import IDENTITY, SNAPSHOT
+    page = SourceSnapshot(**{**SNAPSHOT.model_dump(), 'body': SNAPSHOT.body + '\nMatrícula y pensión pagadas.'})
+    part = {**draft()['funding'][0], 'id': 'fees', 'kind': 'tuition', 'description': stated('Enrolment and study fees are paid.', 6)
+            , 'amount': silent(), 'period': silent(), 'conditions': silent(), 'coverage': stated('full tuition', 6),
+            'funding_relationship': stated('tuition_reduction', 6)}
+    for field in ('description', 'coverage', 'funding_relationship'):
+        part[field].update(first_line=6, last_line=6)
+    made = compile_draft(Draft.model_validate(draft(funding=[part])), [page], IDENTITY)
+    candidate = extract_candidate(ExtractionProposal.model_validate(made), {page.id: page}).model_dump(mode='json')
+    claims = build_checklist(candidate, [page])[0]['claims']
+    asked = next(c for c in claims if 'coverage' in c['claim'])
+    assert 'WHOLE tuition' in asked['question'] and asked['quoted_lines'] == 'Matrícula y pensión pagadas.'
+    assert 'by meaning in the language of the page' in CHECK_INSTRUCTIONS and 'upfront_cost' in CHECK_INSTRUCTIONS
+
+
+def test_a_closed_round_is_shown_as_closed_and_never_as_open():
+    entry = lambda label: Round(id='r-one', label=label, route='Apply online')
+    show = lambda label: public_record(sample_record().model_copy(update={'rounds': (entry(label),)}),
+                                       SimpleNamespace(facts=MaterialFacts(facts=())), datetime(2026, 12, 23, tzinfo=UTC))
+    closed, usual = show('2025-26 round (closed)'), show('2025-26 round')
+    assert closed.rounds[0].status == 'Closed' and 'closed' in closed.deadline.note
+    assert usual.rounds[0].status == 'Confirm with provider'

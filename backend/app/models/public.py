@@ -136,6 +136,9 @@ def _parse_iso_deadline(text: str | None) -> str | None:
 LATER_STEP = re.compile(r'\b(?:nominations?|supporting documents)\b', re.I)
 
 
+CLOSED = re.compile(r'\(closed\)\s*$', re.I)
+
+
 def _is_later_step(label: str, stage: str | None) -> bool:
     return stage == 'nomination' or any(p.search(label) for p in (LATER_STEP, LATER_STAGE, LATER_PAPERS))
 
@@ -159,6 +162,9 @@ def _started_entry(text: str) -> str | None:
 def _derive_deadline(record, rounds: list[PublicRound]) -> PublicDeadline:
     source_url = str(record.links.requirements_url)
     own = [r for r in rounds if not r.later_step]
+    if own and all(r.status == 'Closed' for r in own):
+        return PublicDeadline(type='varies', source_url=source_url, note=(
+            'The official page says that applications are closed. Ask the provider about the next round.'))
     fixed_dates = sorted(
         iso for iso in (_parse_iso_deadline(r.date_as_published) for r in own) if iso
     )
@@ -231,7 +237,7 @@ def public_record(record, report, checked_at, source_state='matches'):
         # No year -> no inference of an open round. Client only ages complete dates.
         closes_on = _parse_iso_deadline(deadline)
         rounds.append(PublicRound(id=r.id, round=r.label, date_as_published=deadline or 'Not stated',
-            status='Deadline published' if closes_on else 'Confirm with provider',
+            status='Closed' if CLOSED.search(r.label) else 'Deadline published' if closes_on else 'Confirm with provider',
             note='; '.join(x for x in [r.route, stage] if x),
             closes_on=closes_on, later_step=_is_later_step(r.label, stage)))
     # A small extra (a family allowance) must not stand in for a main benefit of

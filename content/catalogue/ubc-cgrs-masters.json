@@ -1410,7 +1410,7 @@
   "facts_hash": "74a284164752cf4e2436b035fbd98270cf649f9a98934fcf0d44b5c63cc729f4",
   "content_hash": "750b0cc52d96c6a2570d45344d89270d90ea49dcfabb2d621d66adcdf99e3cf2",
   "opportunity_id": "ubc-cgrs-masters",
-  "policy_version": "s01.publication.11",
+  "policy_version": "s01.publication.12",
   "snapshot_hashes": {
    "www-grad-ubc-ca-canada-graduate-research-scholarships-masters-cgrs-m-p-0c9fa274": "3d12df4182371252a9e514835c0989a67ad3d4af41354dc68d40021b4aca6e27"
   }

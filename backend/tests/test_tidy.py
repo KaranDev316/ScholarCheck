@@ -89,8 +89,12 @@ def test_the_kind_of_money_is_cited_where_it_is_said_or_not_claimed():
     lines = ['The scholarship pays students.', 'Contact us']
     part = {**funding(1, 'A scholarship.'), 'funding_relationship': stated('grant', 2)}
     assert settle(lines, funding=[part])[0].funding[0].funding_relationship.first_line == 1
+    # Words the code does not know are kept with their line, and the evidence checker judges them.
     part = {**funding(1, 'Support.'), 'funding_relationship': stated('grant', 2)}
-    assert settle(['CIHR has a mechanism.', 'Contact us'], funding=[part])[0].funding[0].funding_relationship.value is None
+    kept = settle(['CIHR has a mechanism.', 'Contact us'], funding=[part])[0].funding[0].funding_relationship
+    assert (kept.value, kept.first_line) == ('grant', 2)
+    part = {**funding(1, 'Support.'), 'funding_relationship': stated('grant', 1)}
+    assert settle(['This sum must be repaid.'], funding=[part])[0].funding[0].funding_relationship.value is None
 
 
 @pytest.mark.parametrize('line,requirement,blocking', [

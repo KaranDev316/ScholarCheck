@@ -1,6 +1,6 @@
 # Publication policy — autonomous, evidence-first
 
-Status: **policy `s01.publication.11`, running locally only (23 December 2026).**
+Status: **policy `s01.publication.12`, running locally only (23 December 2026).**
 Nothing is deployed. The version history is in `backend/app/publication/policy.py`.
 
 Two locks apply. First the evidence gate below. Then, for a record that is already
@@ -150,7 +150,16 @@ published revision, including in development; neither held candidates nor mutabl
 seed data can appear through them. Funding labels derive from supported coverage
 facts. Full tuition requires explicit full coverage, living support a supported
 living-cost fact, and flights an explicit flight benefit. Partial tuition or a
-relocation allowance cannot produce a full-coverage category. Unknown-year dates
+relocation allowance cannot produce a full-coverage category.
+
+Code and the evidence checker share the work on cover and funding-relationship
+claims (policy `.12`). Code refuses one only when the quote contradicts it: a
+clause that names this cost also limits or denies it, or grant money is repaid.
+It never removes a claim because its words, or its language, are unfamiliar. The
+checker is asked the same precise question for a claimed cover as for a blank one,
+answers it by meaning, and only its explicit support lets the claim pass. Help
+towards a cost is kept as a partly covered benefit. Rounds the source calls closed
+are labelled "(closed)" and shown as closed. Unknown-year dates
 are displayed without inferring that applications are open.
 
 `api/opportunities.py` implements published list/search/filter/detail and

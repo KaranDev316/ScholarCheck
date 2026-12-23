@@ -17,7 +17,7 @@ from app.domain.enums import FundingStatus
 from app.publication.semantics import (
     AWARDED_EVERY, BODY_GETS, MANDATORY, PER_TIME, WHEN_TO_APPLY, PREFERENCE, SAYS_ESTIMATE, TO_BODY, TO_STUDENT, marked_estimate, sentences,
 )
-from app.publication.values import amount_in_text, number, value_in_text
+from app.publication.values import amount_in_text, contradiction, number, value_in_text
 
 if TYPE_CHECKING:
     from app.publication.draft import Draft, DraftFunding, Stated
@@ -156,7 +156,7 @@ def _extent(page: _Page, item: DraftFunding) -> None:
     if item.status.value == 'specified' or not item.description.value:
         return
     said, quote = item.description.value, page.text(item.description.first_line, item.description.last_line)
-    if item.kind.value == 'living_support' and item.status.value == 'unspecified':
+    if item.kind.value == 'living_support' and item.status.value == 'unspecified' and not item.coverage.value:
         if value_in_text('coverage', 'living costs', said) and value_in_text('coverage', 'living costs', quote):
             item.status = FundingStatus.PARTIAL
     elif item.kind.value == 'travel' and not item.conditions.value:
@@ -186,14 +186,21 @@ def _funding(page: _Page, item: DraftFunding) -> None:
                 stated.first_line, stated.last_line = other.first_line, other.last_line
                 break
         else:
-            _withdraw(stated, 'The source does not say how this money is given.')
+            # Unfamiliar wording or language is not an error: the checker judges it.
+            if contradiction('funding_relationship', stated.value, page.text(stated.first_line, stated.last_line)):
+                _withdraw(stated, 'The source says that this money is repaid.')
     if item.coverage.value:
         lines = page.text(item.coverage.first_line, item.coverage.last_line)
-        wrong = (item.coverage.value != COVERAGE.get(item.kind.value) or item.status.value != 'specified'
-                 or item.funding_relationship.value in (None, 'loan', 'employment', 'not_stated')
-                 or not value_in_text('coverage', item.coverage.value, lines))
-        if wrong:
-            _withdraw(item.coverage, 'The source does not say that this cost is covered in full.')
+        against = contradiction('coverage', item.coverage.value, lines)
+        if item.coverage.value != COVERAGE.get(item.kind.value) or item.funding_relationship.value in ('loan', 'employment'):
+            _withdraw(item.coverage, 'Cover does not apply to this kind of benefit.')
+        elif against or item.status.value == 'partial':
+            # Kept as a benefit, shown as partly covered with its own description.
+            _withdraw(item.coverage, 'The source limits this cover.' if against != 'denied' else 'The source says that this cost is not covered.')
+            if against == 'limited' and not item.amount.value:
+                item.status = FundingStatus.PARTIAL
+        elif item.status.value == 'unspecified':
+            item.status = FundingStatus.SPECIFIED  # the claimed cover is its extent
     elif item.status.value == 'specified' and item.funding_relationship.value == 'grant' and item.kind.value in ('living_support', 'travel'):
         # Both the benefit and its own line name the cost; the checker still judges the claim.
         name, at = COVERAGE[item.kind.value], item.description

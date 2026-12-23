@@ -31,7 +31,7 @@ Nothing here can be satisfied by a confidence score or by a person's approval.
 from collections.abc import Mapping, Sequence
 from decimal import Decimal
 import re
-from app.publication.values import amount_in_text, same_amount, value_in_text
+from app.publication.values import amount_in_text, contradiction, same_amount, value_in_text
 
 from app.domain.enums import FundingRelationship, PublicationAssurance
 from app.domain.hashing import content_hash
@@ -351,8 +351,12 @@ def _fact_problems(
         if not excerpt_in_text(snapshot.body, reading.excerpt):
             held.append(f"{fact.key}: the quoted span is not in the retained snapshot")
     if fact.value is not None:
+        judged = fact.kind in (MaterialFactKind.COVERAGE, MaterialFactKind.FUNDING_RELATIONSHIP)
         for reading in fact.readings:
-            if not value_in_text(fact.kind.value, fact.value, reading.excerpt):
+            # Meaning is the evidence checker's to judge; its supported verdict is required either way.
+            if judged and (against := contradiction(fact.kind.value, fact.value, reading.excerpt)):
+                held.append(f"{fact.key}: {fact.value!r} is {against} by the span that carries it")
+            elif not judged and not value_in_text(fact.kind.value, fact.value, reading.excerpt):
                 held.append(f"{fact.key}: value {fact.value!r} is not stated in the span that carries it")
     return rejected, held
 

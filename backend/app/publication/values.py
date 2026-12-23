@@ -35,6 +35,45 @@ def words(text: str) -> str:
     return ' '.join(text.casefold().replace('_', ' ').split())
 
 
+CLAUSE = re.compile(r'[;:()|\n]|[.,](?!\d)')  # not the comma in 5,000
+DENIED = re.compile(r'\b(?:not|no|without|excluding|excludes)\b')
+LIMITED = re.compile(r'\b(?:up to|at most|max(?:imum)?|capped?|contribut\w*|towards?|helps? with|one[- ]way|half|part|partial(?:ly)?'
+                     r'|differential)\b|\d ?%|[$€£] ?\d')
+# A stipend normally has a sum or a maximum; only help towards, or on top of, living costs is limited.
+TOPS_UP = re.compile(r'\b(?:contribut\w*|towards?|helps? with|partial(?:ly)?|top[- ]?up|supplement\w*)\b')
+# Neither the whole, nor how long a benefit lasts, is a limit on what it covers.
+NO_LIMIT = re.compile(r'\b100 ?(?:%|per ?cent)|\b(?:up to|max(?:imum)?(?: of)?) (?:a )?[\w-]+ (?:\w+ )?(?:periods?|years?|months?|semesters?|terms?)\b')
+COST = {'full tuition': re.compile(r'\b(?:tuition|fees?)\b'),
+        'living costs': re.compile(r'\b(?:living|stipends?|allowances?|subsistence)\b'),
+        'flights': re.compile(r'\b(?:air ?fares?|fares?|flights?|travel|tickets?|transport\w*)\b')}
+REPAID = re.compile(r'\b(?:loans?|repay\w*|repaid)\b')
+
+
+def contradiction(kind: str, value: str, excerpt: str) -> str | None:
+    """What in the quote rules out a cover or relationship claim: ``denied``, ``limited`` or None.
+
+    None does not mean the claim is right. It means code found nothing against it, and the
+    evidence checker, which reads every language, has to judge the meaning. Wording that code
+    does not recognise is never a reason to drop a claim. A denial or limit counts only in
+    the clauses that name this cost; one clause that names it freely leaves it to the checker.
+    """
+
+    text, value = words(excerpt), words(value)
+    if kind == 'funding_relationship':
+        repaid = value in ('grant', 'tuition reduction') and REPAID.search(text) and not value_in_text(kind, value, excerpt)
+        return 'denied' if repaid else None
+    if kind != 'coverage' or value not in COST:
+        return None
+    text = re.sub(r'\b(?:no|not) (?:less|fewer) than\b', 'at least', text)
+    clauses = [c for c in CLAUSE.split(text) if c.strip()]
+    named = [c for c in clauses if COST[value].search(c)] or (clauses if len(clauses) == 1 else [])
+    limit = TOPS_UP if value == 'living costs' else LIMITED
+    found = ['denied' if DENIED.search(c) else 'limited' if limit.search(NO_LIMIT.sub('', c)) else None for c in named]
+    if not found or None in found:
+        return None
+    return 'limited' if 'limited' in found else 'denied'
+
+
 def value_in_text(kind: str, value: str, excerpt: str) -> bool:
     text = words(excerpt)
     value = words(value)

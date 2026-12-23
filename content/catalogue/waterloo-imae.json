@@ -633,7 +633,7 @@
   "facts_hash": "995e1d415c63fbccca46dff8829155f27ad42d1289f455cca9dcdad510907f45",
   "content_hash": "babb2189706b538d4c66887bce553e2e4e1ce70116025c00c39c62b93da86b50",
   "opportunity_id": "waterloo-imae",
-  "policy_version": "s01.publication.11",
+  "policy_version": "s01.publication.12",
   "snapshot_hashes": {
    "uwaterloo-ca-awards-and-funding-international-student-funding-658d3016": "5d67e013b9b54f51ca5014f0e6ff3b19db5d3ec5f3e9243c2f31fc3f034da918"
   }

@@ -2045,7 +2045,7 @@
   "facts_hash": "40bd479b22811598b4a7a9d9e2e8e72d81821cc882e8f23e583c3154e61d95c6",
   "content_hash": "fb6498f0b5b6bb3519b80b7a19f069ae2a5c6ae78770ecc8c987c06c6d20b713",
   "opportunity_id": "monash-rtp-stipend",
-  "policy_version": "s01.publication.11",
+  "policy_version": "s01.publication.12",
   "snapshot_hashes": {
    "www-monash-edu-research-training-program-scholarship-d1473f3c": "4b4476a8c6ee7ff042f0b16c44d4e3e559020573ab146531b8ff3a864f9aee9a"
   }

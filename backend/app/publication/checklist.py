@@ -66,8 +66,10 @@ For every item in `claims`, read the quoted lines and their surroundings in `sou
   Fields with a fixed vocabulary are supported when the meaning fits, even if the word itself is absent:
   funding_relationship "grant" = money that is not repaid (scholarship, stipend, award, fellowship, bursary); "tuition_reduction" = fees waived, offset, reduced, reimbursed or paid; "loan" = everyone must repay it, so report a difference when repayment applies only in stated circumstances; "employment".
   coverage "living costs" = a stipend or living allowance; "full tuition" = the whole tuition fee is covered; "flights" = airfare is covered.
+  Judge these by meaning in the language of the page, never by whether a word appears: a waiver, an exemption, "tuition-free" or a fee that is simply paid can be full tuition; "tuition" in the lines does not make it so. A limit, exclusion or condition counts only when it applies to this benefit, not to dependants, another cost or another award. When a claim has a `question`, answer it from the lines; the claim is supported only if the answer is yes.
+  The kind in brackets after a benefit's name is part of its description claim: living_support = money for living costs; tuition = study or enrolment fees; upfront_cost = a cost the student must pay, never one the award pays; other = money for another or an unstated purpose. Report a difference when the kind contradicts what the lines say the money is for or who pays.
   stage "scholarship" = applying for or nominating to the award itself; "admission" = applying to the degree programme; "nomination" = a nomination step; "eoi" = expression of interest; "university" = the date is set by each university, faculty or programme.
-  A round's label and a programme's name are our own short descriptions: object only if they would mislead. Programme country, level and institution may come from context; object if the level, country or a stated duration is wrong, or if the award also funds other levels that neither `record` lists nor its summary mentions.
+  A round's label and a programme's name are our own short descriptions: object only if they would mislead. A label that does not end with "(closed)" misleads when the source says that this round, or applying in general, is closed. Programme country, level and institution may come from context; object if the level, country or a stated duration is wrong, or if the award also funds other levels that neither `record` lists nor its summary mentions.
 - about_this_award: whether the lines apply to the award in `award`, at the claimed study level.
 - result: supported only when the source fully states the claim; unsupported when it contradicts or does not state it; unclear when you cannot tell.
 A claim may draw on the quoted lines plus headings and context around them. `programme` claims are structured: null fields mean "not stated" and are not claims.
@@ -80,6 +82,10 @@ COVERAGE_QUESTIONS = {
     'living_support': 'Does the source say that this benefit is a stipend or living allowance in its own right? A top-up or supplement to other support does not count. Benefit: {}',
     'travel': 'Does the source say that this benefit covers airfare? A capped or partial contribution does not count. Benefit: {}'}
 OTHER_COVERAGE = 'Does the source say that this benefit itself pays the whole tuition fee, living costs or airfare? Naming the benefit is not enough. Benefit: {}'
+
+
+def _coverage_question(part: dict) -> str:
+    return COVERAGE_QUESTIONS.get(part['kind'], OTHER_COVERAGE).format(part['description'])
 
 
 def _statement(fact: dict, record: dict) -> str:
@@ -137,13 +143,14 @@ def build_checklist(candidate: dict, snapshots: list[SourceSnapshot], settled: d
                 claim_keys[identifier] = (fact, reading)
                 claims.append({'claim_id': identifier, 'claim': _statement(fact, record),
                                'quoted_lines': reading['excerpt']})
+                if fact['kind'] == 'coverage':  # the same question a blank would get, so the two answers cannot disagree
+                    claims[-1]['question'] = _coverage_question(parts[fact['subject']])
         elif fact['state'] == 'unspecified' and not not_applicable(fact['subject'], fact['kind'], stated, partial):
             identifier = f's{len(silences)}'
             silence_keys[identifier] = fact
             asked = {'question_id': identifier, 'field': key, 'extractor_reason': fact['reason']}
             if fact['kind'] == 'coverage':
-                part = parts[fact['subject']]
-                asked['question'] = COVERAGE_QUESTIONS.get(part['kind'], OTHER_COVERAGE).format(part['description'])
+                asked['question'] = _coverage_question(parts[fact['subject']])
             silences.append(asked)
     shown = {k: record[k] for k in ('summary', 'programmes', 'rounds', 'eligibility_rules', 'funding_components')}
     shown['stated_dates'] = [{'round': f['subject'], f['kind']: f['value']} for f in facts

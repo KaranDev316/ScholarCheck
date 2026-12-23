@@ -28,6 +28,8 @@ the source is silent about the currency, year or period of an amount it never gi
 ``s01.publication.11`` no longer asks whether living costs are covered by an
 allowance recorded as partial with no amount: the gate refuses that claim, so
 neither answer could pass. The site shows such an allowance as partial.
+``s01.publication.12`` leaves a cover or funding relationship stated in unfamiliar words,
+or in another language, to the evidence checker, and reads "not" only within its clause.
 
 The approved hosts are the official providers the regression fixtures and the
 launch set cite. Government portals, universities and established scholarship
@@ -46,7 +48,7 @@ from urllib.parse import urlsplit
 
 from pydantic import HttpUrl
 
-POLICY_VERSION = "s01.publication.11"
+POLICY_VERSION = "s01.publication.12"
 
 APPROVED_SOURCE_HOSTS: tuple[str, ...] = (
     "nserc-crsng.canada.ca",
