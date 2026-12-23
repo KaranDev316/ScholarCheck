@@ -622,3 +622,11 @@ def test_two_workers_reading_one_page_share_its_snapshot(conn, test_dsn):
         conn.commit()
         kept = retained(other, first)
     assert retained(conn, second) == kept and kept.retrieved_at == first.retrieved_at
+
+
+@pytest.mark.parametrize('intake,started', [
+    ('fall 2026', 'fall 2026'), ('Fall 2099', None), ('September 2025', 'September 2025'), ('each year', None),
+    ('Fall 2024 or fall 2099', None), ('Winter 2020', None)])
+def test_an_entry_term_that_has_begun_is_recognised_without_guessing(intake, started):
+    from app.models.public import _started_entry
+    assert _started_entry(intake) == started

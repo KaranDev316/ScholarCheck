@@ -128,6 +128,22 @@ def _is_later_step(label: str, stage: str | None) -> bool:
     return stage == 'nomination' or any(p.search(label) for p in (LATER_STEP, LATER_STAGE, LATER_PAPERS))
 
 
+# "Fall 2026 entry": only terms whose start is the same everywhere this catalogue covers.
+ENTRY_TERM = re.compile(r'\b(fall|autumn|january|february|march|april|may|june|july|august|september|october)\s+(20\d{2})\b', re.I)
+
+
+def _started_entry(text: str) -> str | None:
+    """The one entry term a round names, when that term has already begun."""
+    terms = {(m.group(1).casefold(), int(m.group(2))): m.group(0) for m in ENTRY_TERM.finditer(text)}
+    if len(terms) != 1:
+        return None
+    (term, year), said = next(iter(terms.items()))
+    month = 9 if term in ('fall', 'autumn') else datetime.strptime(term, '%B').month
+    today = datetime.now(timezone.utc).date()
+    # The month after, so a term beginning late in its month is not called started early.
+    return said if (today.year, today.month) > (year, month) else None
+
+
 def _derive_deadline(record, rounds: list[PublicRound]) -> PublicDeadline:
     source_url = str(record.links.requirements_url)
     own = [r for r in rounds if not r.later_step]
@@ -139,6 +155,12 @@ def _derive_deadline(record, rounds: list[PublicRound]) -> PublicDeadline:
         upcoming = [d for d in fixed_dates if d >= today]
         chosen = upcoming[0] if upcoming else fixed_dates[-1]
         return PublicDeadline(type='fixed', date=chosen, source_url=source_url)
+
+    entries = {r.id: r.intake or '' for r in record.rounds}
+    started = [_started_entry(entries.get(r.id, '')) for r in own]
+    if started and all(started):
+        return PublicDeadline(type='varies', source_url=source_url, note=(
+            f'The official page describes {started[0]} entry, which has already started. Ask the provider about the next round.'))
 
     combined = ' '.join(f'{r.round} {r.note}' for r in rounds).casefold()
     if 'institution' in combined or re.search(r'(?:^|; )(?:university|nomination)(?: |$)', combined):

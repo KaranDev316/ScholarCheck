@@ -30,7 +30,7 @@ def _round(name, date, stage='scholarship'):
 def _deadline(*rounds):
     from types import SimpleNamespace
     from app.models.public import _derive_deadline
-    return _derive_deadline(SimpleNamespace(links=SimpleNamespace(requirements_url='https://example.org/')), list(rounds))
+    return _derive_deadline(SimpleNamespace(rounds=(), links=SimpleNamespace(requirements_url='https://example.org/')), list(rounds))
 
 
 def test_a_nomination_date_never_reads_as_the_students_deadline():
