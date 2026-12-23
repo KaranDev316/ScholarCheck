@@ -295,6 +295,30 @@ def _current(rounds: list[PublicRound]) -> list[PublicRound]:
     return kept or rounds
 
 
+NOW_OPEN = re.compile(r'[,;]?\s*\(?\b(?:applications )?(?:are )?(?:now|currently) open\b\)?', re.I)
+SURE = {'Fully funded', 'Tuition + stipend', 'Tuition', 'Stipend'}
+
+
+def essentials(shown: PublicOpportunity) -> PublicOpportunity:
+    """The record as students see it: only what is confirmed gets a label of ours.
+
+    In three evaluations the benefit's own text was right where our label for it was wrong
+    ("living support" for money without a stated purpose, "partly covered" for free tuition).
+    So a cost is either confirmed as covered or left to the provider's words, which stay complete.
+    """
+
+    sure = lambda c: c if c.state == 'stated' else Coverage(state='unspecified')
+    cover = FundingCoverage(tuition=sure(shown.coverage.tuition), living_costs=sure(shown.coverage.living_costs), flights=sure(shown.coverage.flights))
+    kinds = {'Tuition': cover.tuition, 'Living Support': cover.living_costs, 'Travel': cover.flights}
+    plain_label = lambda label: 'Award component' if label in kinds and kinds[label].state != 'stated' else label
+    today = meaning.today().isoformat()
+    return shown.model_copy(update={
+        'coverage': cover, 'funding_type': shown.funding_type if shown.funding_type in SURE else None,
+        'components': tuple(c.model_copy(update={'label': plain_label(c.label)}) for c in shown.components),
+        'headline': shown.headline and shown.headline.model_copy(update={'component': plain_label(shown.headline.component)}),
+        'rounds': tuple(r.model_copy(update={'round': NOW_OPEN.sub('', r.round).strip() or r.round}) if r.closes_on and r.closes_on < today else r for r in shown.rounds)})
+
+
 def public_record(record, report, checked_at, source_state='matches', uncertain=None):
     """What a student may see. ``uncertain`` names the facts whose line left a changed page;
     None with a changed page means that nobody knows which, so every date is doubtful."""

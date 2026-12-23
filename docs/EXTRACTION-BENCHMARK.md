@@ -3,6 +3,21 @@
 Goal: raise the share of new records that reach the right gate decision with no
 human edits, without relaxing any gate.
 
+## Planned comparison of model setups (not run)
+
+Fixing causes one by one has not raised accuracy on unseen pages, so the next question is whether the model is the limit.
+`content/benchmark/compare-models-1.json` holds 24 pages of the three finished tests, chosen at random (seed 1): 20 awards and
+4 unsuitable pages. They were seen before, so `score` refuses them and the comparison can never open the release.
+
+| Setup | Extraction | Checking and blind reading | Estimated cost |
+|---|---|---|---|
+| A | `deepseek-flash` | `deepseek-flash` | about $0.45 |
+| B | `deepseek-v4-pro` | `deepseek-flash` | about $1.05 |
+
+The estimate uses the average tokens of the 91 test pages (per page: extraction 10,100 in and 14,500 out, the rest 11,400 in and
+11,400 out) and DeepSeek's off-peak prices of 24 December 2026. Peak hours cost twice as much. Setup B may use more
+or fewer tokens. Records are to be graded in mixed order without knowing the setup.
+
 ## Third release evaluation: failed, 24 December 2026
 
 24 unseen pages from Auckland, Edinburgh, Toronto and UBC, code frozen at `cd86c06` (`assurance.3`), one run each.

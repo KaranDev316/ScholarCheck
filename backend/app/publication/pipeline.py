@@ -128,7 +128,7 @@ def validate(snapshots, extractor: JsonPass, checker: JsonPass, audit: Path, pre
             return candidate, report, evaluate(candidate.opportunity, report, by_id, register=load_register())
         answer = proposal, verdicts, omissions
         candidate, report, decision = judged(*answer)
-        if decision.decision is DecisionType.HOLD and (less := settle(*answer)):
+        if decision.decision is DecisionType.HOLD and (less := settle(*answer, last=number > 1)):
             weaker = judged(*less)
             if weaker[2].decision is DecisionType.PUBLISH:
                 save('settled.json', {'before': list(decision.reasons)})
@@ -148,7 +148,7 @@ def validate(snapshots, extractor: JsonPass, checker: JsonPass, audit: Path, pre
                     candidate, report, decision = judged(*answer)
                 found = second_findings(candidate.opportunity, report, by_id, blind)
                 # Cover that only some holders get is shown as partial, in the page's own words.
-                if found and all(f.code == 'second_cover' for f in found) and (part := partial_cover(candidate.opportunity, report, by_id, blind)) and (less := settle(*answer, part)):
+                if found and all(f.code == 'second_cover' for f in found) and (part := partial_cover(candidate.opportunity, report, by_id, blind)) and (less := settle(*answer, part, last=number > 1)):
                     weaker = judged(*less)
                     if weaker[2].decision is DecisionType.PUBLISH:
                         save('settled.json', {'before': [str(f) for f in found]})

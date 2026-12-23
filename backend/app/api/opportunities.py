@@ -8,7 +8,7 @@ from pydantic import Field
 from app.api.errors import ApiError, ErrorCode
 from app.domain.models import DomainModel, Opportunity
 from app.monitoring.worker import HIDE_AFTER, STALE_AFTER
-from app.models.public import PublicOpportunity, CatalogueResponse, public_record
+from app.models.public import PublicOpportunity, CatalogueResponse, essentials, public_record
 from app.publication.contracts import ValidationReport
 
 router = APIRouter(prefix='/v1/opportunities', tags=['opportunities'])
@@ -35,7 +35,7 @@ def published(conn, identifier=None):
           -- A record whose source could not be read for a month is left out until it can be read again.
           AND NOT (s.freshness = 'stale' AND greatest(r.checked_at, m.last_success_at) < now() - %s)
         ORDER BY r.opportunity_id''', (STALE_AFTER, identifier, identifier, HIDE_AFTER)).fetchall()
-    return [public_record(Opportunity.model_validate(p), ValidationReport.model_validate(r), t, state, doubtful) for p,r,t,state,doubtful in rows]
+    return [essentials(public_record(Opportunity.model_validate(p), ValidationReport.model_validate(r), t, state, doubtful)) for p,r,t,state,doubtful in rows]
 
 
 def unavailable(exc):

@@ -93,6 +93,7 @@ ELSEWHERE = re.compile(r'\bexchange|\bvisiting\b|\bpost-?doc|\binternship|\babro
 # A stipend is always a sum. It is part cover only when the page itself says that it is not meant to be enough, or not for all.
 ONLY_PART = re.compile(r'\bcontribut|\btowards?\b|\btop[- ]?up|\bsupplement|\bpart(?:ial|ly)?\b|\bup to\b|\bsome\b|\bmay\b|\blimited\b|\bnot (?:cover|pay|include)|\bonly\b|\bsubsid', re.I)
 
+NAMED = {'tuition': re.compile(r'\btuition|\bfees?\b', re.I), 'living_costs': re.compile(r'\bliving|\bstipend|\ballowance|\bmaintenance|\bassist|[$€£]|\d{3}', re.I), 'flights': meaning.AIR}
 STATE = {'full': {'stated'}, 'part': {'partial'}, 'none': {'unspecified', 'partial'}, 'not_said': {'unspecified'}}
 
 
@@ -142,6 +143,7 @@ def second_findings(record: Opportunity, report: ValidationReport, snapshots: Ma
     if headline and theirs and (int(headline[5:7]), int(headline[8:10])) not in theirs and not missing:
         differ('second_deadline', 'rounds', f'that the date to apply by is {", ".join(c.date_text for c in theirs.values())}, not {headline}', next(iter(theirs.values())))
 
+    benefits = ' '.join(meaning.benefit_text(c) for c in record.funding_components)
     for field, kind, answer in (('tuition', 'tuition', reading.tuition), ('living_costs', 'living costs', reading.living), ('flights', 'flights', reading.flights)):
         current = getattr(shown.coverage, field).state
         # Only a claim that is stronger than the other reading can mislead a student.
@@ -152,7 +154,8 @@ def second_findings(record: Opportunity, report: ValidationReport, snapshots: Ma
             continue
         if answer.value in STATE and current == 'stated' and current not in STATE[answer.value]:
             differ('second_cover', 'funding', f'that {kind} is ' + {'part': 'paid only in part or only for some holders', 'none': 'not paid', 'not_said': 'not mentioned as paid'}[answer.value], answer)
-        elif answer.value in ('full', 'part') and current == 'unspecified' and quote(answer):
+        # Students see our label only for confirmed cover. What must not be missing is the benefit itself.
+        elif answer.value in ('full', 'part') and current == 'unspecified' and quote(answer) and not NAMED[field].search(benefits):
             differ('second_cover', 'funding', f'that the award pays {kind}, which the record leaves out', answer)
 
     codes = {c for c in reading.study_countries.values if c in COUNTRIES}

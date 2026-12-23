@@ -19,8 +19,6 @@ export const FUNDING_TYPES = [
   'Tuition + stipend',
   'Tuition',
   'Stipend',
-  'Partial funding',
-  'Variable funding',
 ] as const
 export type FundingType = (typeof FUNDING_TYPES)[number]
 

@@ -14,6 +14,7 @@ import argparse
 import json
 import os
 import random
+import shutil
 from datetime import UTC, date, datetime
 from pathlib import Path
 
@@ -82,7 +83,20 @@ def select(name: str, *, seed: int, size: int, cap: int, pages: Path) -> dict:
             'cases': chosen[:size], 'passed_over': passed_over}
 
 
-def run(cohort: dict, dsn: str, *, pages: Path, passes, limit: int | None = None, tokens: int | None = None) -> dict[str, str]:
+def compare_set(name: str, cohorts: list[str], *, seed: int, award_pages: int = 20, other_pages: int = 4, folder: Path = ROOT / 'content/benchmark') -> dict:
+    """Pages of finished tests, to run through two model setups. They were seen, so they say nothing about a release."""
+
+    chance, cases = random.Random(seed), []
+    for cohort in cohorts:
+        for case in json.loads((folder / f'{cohort}.json').read_text(encoding='utf-8'))['cases']:
+            cases.append({**case, 'from': cohort})
+    chance.shuffle(cases)
+    of = lambda expected, count: [c for c in cases if c['expected'] == expected][:count]
+    return {'what': 'Pages of earlier tests, chosen at random to compare model setups. Not unseen.', 'name': name, 'seed': seed, 'unseen': False,
+            'cases': of('publish', award_pages) + of('refuse', other_pages)}
+
+
+def run(cohort: dict, dsn: str, *, pages: Path, passes, limit: int | None = None, tokens: int | None = None, audit: str = 'audit') -> dict[str, str]:
     from app.autopilot import STOP, tokens_today
     if any(c['expected'] not in ('publish', 'refuse') for c in cohort['cases']):
         raise SystemExit('fill in "expected" for every page before a model reads it')
@@ -100,7 +114,7 @@ def run(cohort: dict, dsn: str, *, pages: Path, passes, limit: int | None = None
             register(conn, Candidate(**{f: case[f] for f in FIELDS}, cohort='release-check'))
             if (candidate := claim(conn, case['id'])) is None:
                 continue  # done in an earlier, interrupted run
-            results[case['id']] = process(conn, candidate, passes('EXTRACT'), passes('CHECK'), reader=passes('VERIFY'), fetch=fetch, audit_root=pages / 'audit')
+            results[case['id']] = process(conn, candidate, passes('EXTRACT'), passes('CHECK'), reader=passes('VERIFY'), fetch=fetch, audit_root=pages / audit)
             print(case['id'], results[case['id']], sep='\t', flush=True)
             if conn.execute('SELECT failure_category FROM candidates WHERE id = %s', (case['id'],)).fetchone()[0] in STOP:
                 break
@@ -109,6 +123,9 @@ def run(cohort: dict, dsn: str, *, pages: Path, passes, limit: int | None = None
 
 def score(cohort: dict, grades: dict) -> dict:
     """Counts only. ``grades`` gives accurate, minor or critical for every record the system would publish."""
+
+    if cohort.get('unseen') is False:
+        raise ValueError('these pages were seen before; they cannot open the release')
 
     in_scope = {c['id'] for c in cohort['cases'] if c['expected'] == 'publish'}
     known = {c['id'] for c in cohort['cases']}
@@ -124,15 +141,27 @@ def score(cohort: dict, grades: dict) -> dict:
 
 def main():
     parser = argparse.ArgumentParser(prog='python -m app.evaluation.release_check')
-    parser.add_argument('action', choices=['select', 'run', 'score'])
+    parser.add_argument('action', choices=['select', 'compare', 'run', 'score'])
     parser.add_argument('name')
     parser.add_argument('--seed', type=int, default=int(date.today().strftime('%Y%m%d')))
     parser.add_argument('--size', type=int, default=30)
     parser.add_argument('--cap', type=int, default=5, help='most pages from one provider')
     parser.add_argument('--limit', type=int)
+    parser.add_argument('--audit', default='audit', help='folder for the answers of this run, one for each model setup')
+    parser.add_argument('--of', nargs='*', default=[], help='finished tests to take the pages of a comparison from')
     parser.add_argument('--tokens', type=int, help='stop before a page once this many model tokens are used')
     args = parser.parse_args()
     path, pages = ROOT / f'content/benchmark/{args.name}.json', ROOT / f'var/evaluation/{args.name}'
+    if args.action == 'compare':
+        if path.exists():
+            raise SystemExit(f'{path} exists; a set is chosen once')
+        chosen = compare_set(args.name, args.of, seed=args.seed)
+        pages.mkdir(parents=True, exist_ok=True)
+        for case in chosen['cases']:
+            shutil.copy(ROOT / f"var/evaluation/{case['from']}/{case['id']}.json", pages)
+        path.write_text(json.dumps(chosen, indent=1, ensure_ascii=False), encoding='utf-8')
+        print(f"{len(chosen['cases'])} pages chosen")
+        return
     if args.action == 'select':
         if path.exists():
             raise SystemExit(f'{path} exists; a cohort is chosen once')
@@ -141,7 +170,7 @@ def main():
         print(f"{len(cohort['cases'])} pages chosen, {len(cohort['passed_over'])} passed over")
     elif args.action == 'run':
         from app.publication.model_pass import configured_pass
-        run(json.loads(path.read_text(encoding='utf-8')), os.environ['EVALUATION_DATABASE_URL'], pages=pages, passes=configured_pass, limit=args.limit, tokens=args.tokens)
+        run(json.loads(path.read_text(encoding='utf-8')), os.environ['EVALUATION_DATABASE_URL'], pages=pages, passes=configured_pass, limit=args.limit, tokens=args.tokens, audit=args.audit)
     else:
         grades = json.loads(path.with_name(f'{args.name}-grades.json').read_text(encoding='utf-8'))['grades']
         result = score(json.loads(path.read_text(encoding='utf-8')), {k: v['grade'] for k, v in grades.items()})

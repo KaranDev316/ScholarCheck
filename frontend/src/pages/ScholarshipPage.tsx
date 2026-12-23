@@ -516,7 +516,7 @@ export function ScholarshipPage({ record, isDevelopment }: ScholarshipPageProps)
                     {unstatedCoverage.length > 0 ? (
                       <div className="detail-unstated-row">
                         <UnknownBadge
-                          label={`Not stated: ${unstatedCoverage
+                          label={`Not confirmed: ${unstatedCoverage
                             .map((k) => COVERAGE_LABELS[k].toLowerCase())
                             .join(', ')}`}
                         />

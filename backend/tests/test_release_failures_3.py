@@ -92,3 +92,11 @@ def test_a_printed_day_is_shown_when_the_institution_applies():  # edinburgh-lev
              'application_route': stated("submitted by the student's institution", 7)}
     record, report, _, _ = judge(BODY + "\nApplications are submitted by the student's institution and close on the 15th of October", rounds=[entry])
     assert '15th of October' in public_record(record, report, report.checked_at).deadline.note
+
+
+def test_a_comparison_of_models_can_never_open_the_release():
+    from app.evaluation.release_check import compare_set, score
+    chosen = compare_set('compare-test', ['release-20261224', 'release-20261225'], seed=1)
+    assert len(chosen['cases']) == 24 and sum(c['expected'] == 'refuse' for c in chosen['cases']) == 4
+    with pytest.raises(ValueError, match='seen before'):
+        score(chosen, {c['id']: 'accurate' for c in chosen['cases']})

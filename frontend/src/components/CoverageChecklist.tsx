@@ -24,7 +24,7 @@ export function CoverageChecklist({ coverage, compact = false }: CoverageCheckli
           ))}
           <li className="coverage-row">
             <UnknownBadge
-              label={`Not stated by provider: ${unknownKeys.map((k) => COVERAGE_LABELS[k].toLowerCase()).join(', ')}`}
+              label={`Not confirmed: ${unknownKeys.map((k) => COVERAGE_LABELS[k].toLowerCase()).join(', ')}`}
             />
           </li>
         </ul>
@@ -57,7 +57,7 @@ export function CoverageChecklist({ coverage, compact = false }: CoverageCheckli
       </strong>
       <div className="small muted">
         “Fully funded” is shown only when tuition, living costs and flights are all stated as
-        covered.
+        covered. For a cost that is not confirmed, read what the award pays below.
       </div>
       {COVERAGE_KEYS.map((key) => (
         <div className="coverage-row covrow" key={key}>

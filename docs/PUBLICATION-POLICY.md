@@ -6,7 +6,7 @@ Nothing is deployed. The version history is in `backend/app/publication/policy.p
 Nobody approves records. Three locks decide, and each is code:
 
 1. **The evidence gate** (`gates.py`), below. Every claim must agree with a quoted line of a retained official page.
-2. **An independent reading** (`assurance.py`, version `assurance.4`). It reads the saved pages without looking at
+2. **An independent reading** (`assurance.py`, version `assurance.5`). It reads the saved pages without looking at
    what the models said, and searches for the mistakes that the first two passes are known to miss: a page that says
    applications are closed, a printed deadline that the record lacks, a date that is not an application date, a level
    the page never names, no stated benefit, a duty to return home or to serve, an old round, an award that is not a
@@ -21,7 +21,12 @@ An optional third model pass (`second_reading.py`, `VERIFY_MODEL`) answers a few
 without seeing the record; a difference sends the record back. Agreement between models is never taken as proof.
 When an award was found on a provider's own list, that shows who lists it, not who gives it. The reader is asked who gives it,
 and a name is shown as the provider only when its cited line says that this body awards it or takes the applications, not when it is
-only the donor. Cover that only some holders get is shown as partial.
+only the donor. Cover that only some holders get is never shown as covered.
+
+**What students see** (`essentials` in `models/public.py`). Tuition, living costs and flights are shown as "Covered" only
+when that is confirmed, otherwise as "Not confirmed"; the benefit itself always stands below in the provider's terms, with
+its figure and conditions. "Partial funding" and "Variable funding" are no longer shown. A dispute about such a label
+no longer holds a record once a repair has not settled it; a benefit that is missing altogether still does.
 
 **Correction.** A finding names a field. The extractor gets the finding and answers again, at most twice; a problem
 that a repair uncovers gets one repair of its own, at most four readings in all. When the only dispute left is how far a

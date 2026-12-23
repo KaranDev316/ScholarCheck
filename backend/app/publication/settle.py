@@ -33,14 +33,18 @@ HELPS = re.compile(r'\bhelps? (?:\w+ ){0,3}(?:with|towards?|cover|meet|started)\
 COST_KINDS = {'tuition', 'living_support', 'travel'}
 
 
-def _answered(entry: OmissionCheck, record) -> bool:
-    """The checker reports as left out what the record prints in another field."""
+def _answered(entry: OmissionCheck, record, last: bool = False) -> bool:
+    """The checker reports as left out what the record prints in another field.
+
+    After a repair (``last``) a described benefit without a cover claim is enough: students then
+    see "not confirmed" and the provider's own words.
+    """
 
     subject, _, kind = entry.fact.rpartition('.')
     said, name = entry.detail or entry.excerpt or '', subject.partition(':')[2]
     part = next((c for c in record.funding_components if c.id == name), None)
     if kind == 'coverage':
-        return bool(part and part.kind.value in COST_KINDS and part.description and HELPS.search(said))
+        return bool(part and part.kind.value in COST_KINDS and part.description and (last or HELPS.search(said)))
     if kind == 'period':
         return bool(part and _lengths(said) and _lengths(said) <= _lengths(' '.join([part.description or '', *part.conditions])))
     if kind == 'intake':
@@ -50,7 +54,7 @@ def _answered(entry: OmissionCheck, record) -> bool:
     return False
 
 
-def settle(proposal: ExtractionProposal, verdicts: list, omissions: list[OmissionCheck], disputed: dict[str, str] | None = None) -> tuple[ExtractionProposal, list, list] | None:
+def settle(proposal: ExtractionProposal, verdicts: list, omissions: list[OmissionCheck], disputed: dict[str, str] | None = None, *, last: bool = False) -> tuple[ExtractionProposal, list, list] | None:
     """The same proposal without its disputed open-able fields, or None when there is nothing to settle.
 
     ``disputed`` names further fields to take back, with the reason: cover that the blind
@@ -70,7 +74,7 @@ def settle(proposal: ExtractionProposal, verdicts: list, omissions: list[Omissio
             continue  # whether money must be repaid is never left open quietly
         taken[v.fact] = v.reason or 'the lines do not state this'
     kept = [e.model_copy(update={'stated': False, 'detail': f'The record prints this in another field: {e.detail or e.excerpt}', 'snapshot_id': None, 'excerpt': None})
-            if e.fact and e.stated and _answered(e, proposal.opportunity) else e for e in omissions]
+            if e.fact and e.stated and _answered(e, proposal.opportunity, last) else e for e in omissions]
     if not taken and kept == list(omissions):
         return None
 

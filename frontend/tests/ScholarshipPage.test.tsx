@@ -31,7 +31,7 @@ describe('ScholarshipPage', () => {
 
     expect(screen.getByText('Living costs', { selector: 'span' })).toBeInTheDocument()
     expect(screen.getByText('Flights', { selector: 'span' })).toBeInTheDocument()
-    expect(screen.getAllByText('Not stated')).toHaveLength(2)
+    expect(screen.getAllByText('Not confirmed')).toHaveLength(2)
     expect(screen.getAllByText('Covered')).toHaveLength(1)
   })
 

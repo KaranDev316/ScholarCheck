@@ -31,7 +31,7 @@ from app.publication.contracts import SourceSnapshot, ValidationReport
 from app.publication.facts import FactState
 from app.publication.policy import CONFIRMED_HOSTS, is_approved_source
 
-ASSURANCE_VERSION = 'assurance.4'
+ASSURANCE_VERSION = 'assurance.5'
 
 
 # Findings that another official page may answer.
