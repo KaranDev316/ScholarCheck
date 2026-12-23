@@ -207,3 +207,8 @@ def test_first_try_failures_survive_a_successful_retry_and_a_failed_one(tmp_path
 
     failed = harness.run_case(CASES['usyd-rtp-stipend'], harness.SelfCorrecting(extractor), supported_checker, tmp_path / 'b')
     assert failed['stage'] == 'candidate' and 'TimeoutError' in failed['retry_error']
+
+
+def test_shape_counts_camel_case_model_output():
+    raw = {'opportunity': {'eligibilityRules': [{}, {}], 'fundingComponents': [{}]}, 'facts': []}
+    assert harness._shape(raw) == {'programmes': 0, 'rounds': 0, 'eligibility_rules': 2, 'funding_components': 1}

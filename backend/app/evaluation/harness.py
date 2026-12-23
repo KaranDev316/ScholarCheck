@@ -95,8 +95,10 @@ def _values(proposal: dict) -> Counter:
 
 def _shape(proposal: dict) -> dict:
     opportunity = proposal.get('opportunity', {})
-    return {name: len(opportunity.get(name, []) or [])
-            for name in ('programmes', 'rounds', 'eligibility_rules', 'funding_components')}
+    # Model output uses camelCase keys; references use the Python names.
+    names = {'programmes': 'programmes', 'rounds': 'rounds',
+             'eligibility_rules': 'eligibilityRules', 'funding_components': 'fundingComponents'}
+    return {name: len(opportunity.get(name) or opportunity.get(alias) or []) for name, alias in names.items()}
 
 
 def score(proposal: dict, reference: dict) -> dict:

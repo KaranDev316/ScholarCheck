@@ -92,3 +92,61 @@ wanted; that needs deciding before UdeM's score is read as extraction quality.
 
 The next live run (`run --repeats 3`) uses all three. `--parser html-text/1
 --retries 0` isolates the prompt change.
+
+## Targeted benchmark — 23 December 2026
+
+A new benchmark, not a rerun of the baseline: the extractor is told which one
+award to extract. GPT-4.1 for both passes, commit `51ffeab`, 4 cases, 3 runs
+each, 482,431 tokens. The target, `html-text/2`, the prompt rules and the retry
+changed together, so this shows what the new setup does, **not which change
+caused it**. Outputs are in the ignored `var/eval/targeted-20261223/`.
+
+| Measure | Baseline | Targeted |
+|---|---|---|
+| Publish decision, first try | 0 of 9 | 0 of 9 |
+| Publish decision, after one automatic retry | not available | 2 of 9 (both Sydney) |
+| **Published records that are also accurate (read against the source)** | 0 of 9 | **0 of 9** |
+| On the target award | not targeted | 9 of 9 |
+| Correct hold (RMIT) | 1 of 3 | 1 of 3 |
+| Mean value recall | 0.474 | 0.528 |
+| Mean tokens per run | 24,905 | 40,203 |
+
+All 12 runs needed the retry. The harness never writes to a database, so
+neither record was published to the catalogue.
+
+### Both publish decisions were wrong
+
+- **Sydney run 2** marks all four deadlines "not stated" while quoting the
+  table rows that contain them. The gate and the checker only examine stated
+  facts, so a false "unspecified" passes. It did so on both attempts; the new
+  prompt line tying a deadline to a stated stage may have encouraged it.
+- **Sydney run 3** says applicants "must not have previously received" a
+  scholarship or completed a course at that level. The page says *preference
+  may be given* to such applicants. The checker marked both claims supported.
+
+The checker returned 116 verdicts in this run and rejected none, as in the
+baseline. Its approvals are therefore not yet evidence of accuracy, and the
+publish rate alone must not be read as a quality measure.
+
+### Why the other seven publish-case runs failed (final attempt)
+
+| Run | Code-check failure |
+|---|---|
+| CGRS D 1, 2 | facts name `rule:36months` where the record's rule is `rule-36months` |
+| CGRS D 3 | `grant` not in its quote; programme fact differs; deadline without stage; unused evidence |
+| UdeM 1, 2 | only unused evidence entries |
+| UdeM 3 | reworded period; unused evidence |
+| Sydney 1 | fact about a rule missing from the record |
+
+The dropped-prefix slip accounts for 4 of the 5 runs that stopped at the
+candidate stage (CGRS D 1 and 2, RMIT 1 and 3). Full reasons for each attempt
+are in `results.jsonl` and `summary.md` of the run.
+
+### Next
+
+1. Catch false omissions: refuse "unspecified" when the quoted row or cited
+   page visibly holds a date, amount or year for that field.
+2. Test the checker on known-wrong claims (preference stated as requirement,
+   wrong year, wrong award) and measure how many it rejects.
+3. Then remove the id slip and unused-evidence failures in code. Doing this
+   first would raise the publish rate without making records more accurate.
