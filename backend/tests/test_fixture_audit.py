@@ -48,6 +48,7 @@ pytestmark = pytest.mark.skipif(not SNAPSHOT_DIR.exists(), reason="needs the ret
 FINDING_CASES = [
     (opportunity_id, finding)
     for opportunity_id, findings in FINDINGS["findings"].items()
+    if (CONTENT_DIR / f"{opportunity_id}.yaml").exists()  # queued candidates have no seed file
     for finding in findings
 ]
 # Findings on queued candidates have no seed file; the tests below read seed files.
@@ -176,8 +177,8 @@ def test_retained_snapshots_keep_their_provenance() -> None:
 
 
 def test_every_recorded_finding_names_a_real_claim() -> None:
-    for opportunity_id, findings in FINDINGS["findings"].items():
-        record = _record(opportunity_id)
+    for opportunity_id in HELD_IDS:
+        findings, record = FINDINGS["findings"][opportunity_id], _record(opportunity_id)
         citations = {entry.id: str(entry.url) for entry in record.evidence}
         for finding in findings:
             assert finding["evidence_id"] in citations

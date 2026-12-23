@@ -18,6 +18,14 @@
         "result": "unclear",
         "reason": "the call page names only a side agreement with universities; the scholarship's own benefits (tuition, allowance, travel) are only in the rules PDF, whose host does not permit automated reading, so a record made from this page leaves out what the award pays. The 2026 round closed on 19 May 2026"
       }
+    ],
+    "pec-pg-brazil-graduate-agreement-programme": [
+      {
+        "evidence_id": "ev-1",
+        "evidence_url": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/multinacional/programa-de-estudantes-convenio-de-pos-graduacao-pec-pg",
+        "result": "unsupported",
+        "reason": "the page offers a ticket from Brazil abroad (\"Passagem Brasil – exterior\"), one direction only; the record shows flights as covered. Two evidence checks accepted it"
+      }
     ]
   }
 }
