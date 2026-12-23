@@ -2,7 +2,7 @@
 import re
 from decimal import Decimal, InvalidOperation
 
-NUMBER = re.compile(r"(?<![\w.,+\-])(?:\d{1,3}(?:[, \u00a0\u202f]\d{3})+(?:[.,]\d{1,2})?|\d+(?:[.,]\d{1,2})?)(?![\w.,%])")
+NUMBER = re.compile(r"(?<![\w.,+\-])(?:\d{1,3}(?:[, \u00a0\u202f]\d{3})+(?:[.,]\d{1,2})?|\d+(?:[.,]\d{1,2})?)(?![\w%]|[.,]\d)")
 
 
 def number(value: str) -> Decimal:

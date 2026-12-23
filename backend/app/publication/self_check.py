@@ -59,18 +59,18 @@ def mechanical(proposal_raw: object, snapshots: list[SourceSnapshot]) -> dict:
         fact = candidate.facts.find(subject + '.rate_year')
         return fact.value if fact and fact.state is FactState.STATED else None
 
-    verdicts = []
-    for fact in candidate.facts.stated:
-        route = next((r.route for r in record.rounds if fact.subject == f'round:{r.id}'), None)
-        rounds = (fact.subject.split(':', 1)[1],) if fact.subject.startswith('round:') else ()
-        for reading in fact.readings:
-            verdicts.append(Adjudication(
-                fact=fact.key, snapshot_id=reading.snapshot_id, evidence_id=reading.evidence_id,
-                excerpt=reading.excerpt, result='supported',
-                applies_to={'scholarship': record.scheme_name, 'rounds': rounds,
-                            'rate_year': year(fact.subject), 'application_route': route,
-                            'note': 'mechanical check: support assumed'}))
     try:
+        verdicts = []
+        for fact in candidate.facts.stated:
+            route = next((r.route for r in record.rounds if fact.subject == f'round:{r.id}'), None)
+            rounds = (fact.subject.split(':', 1)[1],) if fact.subject.startswith('round:') else ()
+            for reading in fact.readings:
+                verdicts.append(Adjudication(
+                    fact=fact.key, snapshot_id=reading.snapshot_id, evidence_id=reading.evidence_id,
+                    excerpt=reading.excerpt, result='supported',
+                    applies_to={'scholarship': record.scheme_name, 'rounds': rounds,
+                                'rate_year': year(fact.subject), 'application_route': route,
+                                'note': 'mechanical check: support assumed'}))
         report = check_candidate(candidate, verdicts, checked_at=datetime.now(UTC),
                                  omissions=[OmissionCheck(fact=f.key, stated=False) for f in candidate.facts.unspecified])
     except (EvidenceCheckRefused, ValidationError, ValueError) as error:

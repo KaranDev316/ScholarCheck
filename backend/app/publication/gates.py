@@ -60,6 +60,7 @@ from app.publication.policy import (
     source_host,
 )
 from app.publication.register import FindingsRegister
+from app.publication.semantics import semantic_problems
 
 
 class PublicationBlocked(Exception):
@@ -241,6 +242,7 @@ def evaluate(
     held.extend(_silence_problems(report))
     held.extend(_quoted_but_unstated(record, report.facts))
     held.extend(_qualifier_problems(record, report.facts, snapshots))
+    held.extend(semantic_problems(record, report.facts, snapshots))
 
     if rejected:
         decision = DecisionType.REJECT

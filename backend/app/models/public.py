@@ -5,6 +5,7 @@ from typing import Literal
 from pydantic import Field
 from app.domain.models import DomainModel, OfficialLinks as InternalLinks
 from app.publication.facts import MaterialFacts, FactState
+from app.publication.semantics import LATER_PAPERS, LATER_STAGE
 
 class Coverage(DomainModel):
     # partial: the award helps with this cost, but its full cover is not stated.
@@ -117,11 +118,11 @@ def _parse_iso_deadline(text: str | None) -> str | None:
 
 # A date for a step after applying. It belongs in the list of rounds, never in the
 # one line a student reads as "apply by".
-LATER_STEP = re.compile(r'\b(?:second[- ]stage|stage (?:2|two)|nominations?|transcripts?|supporting documents|finalists?|interviews?)\b', re.I)
+LATER_STEP = re.compile(r'\b(?:nominations?|supporting documents)\b', re.I)
 
 
 def _is_later_step(label: str, stage: str | None) -> bool:
-    return stage == 'nomination' or bool(LATER_STEP.search(label))
+    return stage == 'nomination' or any(p.search(label) for p in (LATER_STEP, LATER_STAGE, LATER_PAPERS))
 
 
 def _derive_deadline(record, rounds: list[PublicRound]) -> PublicDeadline:

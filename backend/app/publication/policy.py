@@ -15,6 +15,9 @@ needs the checker's confirmation that the source is silent, a quoted span may no
 contain the date or figure its record calls unstated, and a figure the source
 qualifies ("up to") must keep its qualifier in the description.
 
+``s01.publication.7`` adds ``semantics``: a quote must also mean what the claim
+says about who is paid, on what condition, for which step and with what certainty.
+
 The approved hosts are the official providers the regression fixtures and the
 launch set cite. Government portals, universities and established scholarship
 NGOs only (``ARCHITECTURE.md`` boundary 1). The list moves to configuration when
@@ -32,7 +35,7 @@ from urllib.parse import urlsplit
 
 from pydantic import HttpUrl
 
-POLICY_VERSION = "s01.publication.6"
+POLICY_VERSION = "s01.publication.7"
 
 APPROVED_SOURCE_HOSTS: tuple[str, ...] = (
     "nserc-crsng.canada.ca",
