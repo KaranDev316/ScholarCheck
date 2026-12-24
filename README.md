@@ -99,6 +99,13 @@ readable text and its provenance in the private evidence directory, which is not
 cd backend && PYTHONPATH=. .venv/bin/python -m app.collect.snapshot --out ../var/evidence/retained 'https://www.rmit.edu.au/scholarships/research/research-stipend'
 ```
 
+Finding awards to consider: list the official pages that Scholar Fahad links to
+(leads only, written to `var/discovery/scholarfahad.json`; nothing is registered):
+
+```bash
+cd backend && .venv/bin/python -m app.discover.scholarfahad
+```
+
 PostgreSQL integration tests require a disposable database:
 `SCHOLARCHECK_TEST_DATABASE_URL=postgresql://localhost/scholarcheck_test`.
 They create and remove isolated schemas and skip when this variable is absent.
