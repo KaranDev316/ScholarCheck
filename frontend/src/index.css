@@ -450,6 +450,15 @@ section {
   font: inherit;
   background: var(--surface);
   color: var(--text);
+  text-overflow: ellipsis;
+}
+
+/* The wrapper draws the box and the focus ring. */
+.search .search-input-wrap input {
+  border: 0;
+  padding: 0;
+  background: transparent;
+  outline: none;
 }
 
 .schcard {
@@ -1424,13 +1433,21 @@ section {
     border-radius: 0 var(--radius-card) var(--radius-card) 0;
     z-index: 50;
     transform: translateX(-105%);
-    transition: transform 0.22s ease;
+    /* Hidden while closed, so its controls cannot take focus off screen. */
+    visibility: hidden;
+    transition: transform 0.22s ease, visibility 0.22s;
     display: flex;
     flex-direction: column;
     overflow: hidden;
   }
 
+  body:has(.finder-sidebar.is-open) {
+    overflow: hidden;
+  }
+
   .card.finder-sidebar.is-open {
+    visibility: visible;
+    transition: transform 0.22s ease, visibility 0s;
     transform: translateX(0);
   }
 
@@ -1441,6 +1458,7 @@ section {
   .finder-sidebar-scroll {
     flex: 1;
     overflow-y: auto;
+    overscroll-behavior: contain;
     padding-right: 2px;
     align-content: start;
   }
@@ -2506,6 +2524,14 @@ section {
   margin: var(--space-6) auto var(--space-3);
 }
 
+.crumbs.detail-crumbs {
+  margin: 0 0 var(--space-3);
+}
+
+.crumbs .crumb-home {
+  padding-inline: 0;
+}
+
 .detail {
   display: grid;
   grid-template-columns: 1fr 320px;
@@ -2609,6 +2635,16 @@ section {
   display: flex;
   gap: var(--space-2);
   flex-wrap: wrap;
+}
+
+.dsec.detail-tab-panel {
+  margin-top: 0;
+}
+
+/* Retained sources can hold long unbroken web addresses. */
+.evidence {
+  min-width: 0;
+  overflow-wrap: anywhere;
 }
 
 .dsec {
@@ -2971,6 +3007,9 @@ dialog::backdrop {
   padding: var(--space-3) var(--space-4);
   border-radius: var(--radius-button);
   font-weight: 600;
+  width: max-content;
+  max-width: calc(100vw - var(--space-8));
+  box-sizing: border-box;
   opacity: 0;
   pointer-events: none;
   transition: opacity 0.2s;

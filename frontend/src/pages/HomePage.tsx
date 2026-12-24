@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState } from 'react'
+import { useEffect, useMemo, useRef, useState } from 'react'
 import type { FormEvent } from 'react'
 
 import { Card } from '../components/Card'
@@ -64,6 +64,9 @@ function writeFinderState(state: FinderState): void {
   if (state.view !== 'list') params.set('view', state.view)
   replaceHashParams(params)
 }
+
+/** Matches the breakpoint in index.css where the filters become a drawer. */
+const DRAWER_MAX_WIDTH = 980
 
 const PRIMARY_LEVELS: readonly StudyLevel[] = ["Bachelor's", "Master's", 'PhD']
 
@@ -254,13 +257,29 @@ export function HomePage({ records, isDevelopment }: HomePageProps) {
   }, [query, selectedLevels, selectedFunding, selectedCountries, sortBy, viewMode])
   const [mobileFiltersOpen, setMobileFiltersOpen] = useState(false)
 
+  const filterTriggerRef = useRef<HTMLButtonElement>(null)
+  const filterCloseRef = useRef<HTMLButtonElement>(null)
+
+  // The drawer covers the results, so focus moves into it and returns to the
+  // button that opened it.
   useEffect(() => {
     if (!mobileFiltersOpen) return
+    const trigger = filterTriggerRef.current
+    filterCloseRef.current?.focus()
     function onKeyDown(event: KeyboardEvent) {
       if (event.key === 'Escape') setMobileFiltersOpen(false)
     }
+    // Turning a tablet can reach the desktop layout, which has no drawer.
+    function onResize() {
+      if (window.innerWidth > DRAWER_MAX_WIDTH) setMobileFiltersOpen(false)
+    }
     window.addEventListener('keydown', onKeyDown)
-    return () => window.removeEventListener('keydown', onKeyDown)
+    window.addEventListener('resize', onResize)
+    return () => {
+      window.removeEventListener('keydown', onKeyDown)
+      window.removeEventListener('resize', onResize)
+      trigger?.focus({ preventScroll: true })
+    }
   }, [mobileFiltersOpen])
 
   const countries = availableCountries(records)
@@ -366,6 +385,8 @@ export function HomePage({ records, isDevelopment }: HomePageProps) {
 
   function submitSearch(event: FormEvent<HTMLFormElement>) {
     event.preventDefault()
+    // Results update while typing; submitting closes the on-screen keyboard.
+    if (document.activeElement instanceof HTMLElement) document.activeElement.blur()
   }
 
   function applyFilters() {
@@ -419,6 +440,7 @@ export function HomePage({ records, isDevelopment }: HomePageProps) {
                 Clear all
               </button>
               <button
+                ref={filterCloseRef}
                 type="button"
                 className="finder-drawer-close"
                 aria-label="Close filters"
@@ -566,12 +588,13 @@ export function HomePage({ records, isDevelopment }: HomePageProps) {
           </div>
         </aside>
 
-        <section id="finder-results" className="finder-results card finder-results-shell">
+        <section id="finder-results" className="finder-results card finder-results-shell" inert={mobileFiltersOpen}>
           <form className="search finder-search-inline" role="search" onSubmit={submitSearch}>
             <div className="search-input-wrap">
               <SearchIcon />
               <input
                 name="q"
+                enterKeyHint="search"
                 aria-label="Search scholarships"
                 placeholder="Search scholarships (e.g., doctoral, Canada, stipend)"
                 value={query}
@@ -586,6 +609,7 @@ export function HomePage({ records, isDevelopment }: HomePageProps) {
           <div className="finder-toolbar">
             <div className="finder-toolbar-left">
               <button
+                ref={filterTriggerRef}
                 type="button"
                 className="btn btn-secondary finder-mobile-trigger"
                 aria-controls="finder-filters"

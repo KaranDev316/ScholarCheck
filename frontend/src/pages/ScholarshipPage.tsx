@@ -203,6 +203,7 @@ function CheckCircleGreen() {
 export function ScholarshipPage({ record, isDevelopment }: ScholarshipPageProps) {
   const [activeTab, setActiveTab] = useState<DetailTab>(initialTab)
   const tabRefs = useRef<Partial<Record<DetailTab, HTMLButtonElement | null>>>({})
+  const tabListRef = useRef<HTMLDivElement>(null)
   useDocumentTitle(record.title)
 
   useEffect(() => {
@@ -211,6 +212,21 @@ export function ScholarshipPage({ record, isDevelopment }: ScholarshipPageProps)
     else params.set('tab', activeTab)
     replaceHashParams(params)
   }, [activeTab])
+
+  // On a phone the tabs scroll sideways; keep the active one in view.
+  useEffect(() => {
+    const list = tabListRef.current
+    const tab = tabRefs.current[activeTab]
+    if (!list || !tab) return
+    list.scrollLeft = tab.offsetLeft - list.offsetLeft - (list.clientWidth - tab.offsetWidth) / 2
+  }, [activeTab])
+
+  /** For links further down the page: open the tab and show its start. */
+  function openTab(tab: DetailTab) {
+    setActiveTab(tab)
+    tabListRef.current?.scrollIntoView?.({ block: 'start' })
+    tabRefs.current[tab]?.focus({ preventScroll: true })
+  }
 
   // WAI-ARIA tabs: arrows move between tabs, Home/End jump to the ends, and
   // only the active tab is in the Tab sequence.
@@ -373,6 +389,7 @@ export function ScholarshipPage({ record, isDevelopment }: ScholarshipPageProps)
           </div>
 
           <div
+            ref={tabListRef}
             className="detail-tabs"
             role="tablist"
             aria-label="Scholarship sections"
@@ -556,7 +573,7 @@ export function ScholarshipPage({ record, isDevelopment }: ScholarshipPageProps)
                     <button
                       type="button"
                       className="detail-inline-link small"
-                      onClick={() => setActiveTab('benefits')}
+                      onClick={() => openTab('benefits')}
                     >
                       See full funding breakdown →
                     </button>
@@ -577,9 +594,11 @@ export function ScholarshipPage({ record, isDevelopment }: ScholarshipPageProps)
                   <strong className="detail-deadline-date">
                     {deadline.text ?? deadline.badgeLabel}
                   </strong>
-                  <span className={`detail-deadline-pill detail-deadline-pill--${deadline.badgeTone}`}>
-                    {deadline.badgeLabel}
-                  </span>
+                  {deadline.text && deadline.text !== deadline.badgeLabel ? (
+                    <span className={`detail-deadline-pill detail-deadline-pill--${deadline.badgeTone}`}>
+                      {deadline.badgeLabel}
+                    </span>
+                  ) : null}
                 </div>
                 {deadline.note ? <p className="small muted">{deadline.note}</p> : null}
               </div>
@@ -628,7 +647,7 @@ export function ScholarshipPage({ record, isDevelopment }: ScholarshipPageProps)
               <button
                 type="button"
                 className="detail-elig-cta"
-                onClick={() => setActiveTab('eligibility')}
+                onClick={() => openTab('eligibility')}
               >
                 <span className="detail-elig-cta-icon">
                   <DocCheckIcon />
